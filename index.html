@@ -40,7 +40,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <header class="top"><div class="wrap">
   <div class="brand">
     <div class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#13284d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
-    <div><b>MedPath Academy</b><small>Zero to mastery, one subject at a time</small></div>
+    <div><b>MedPath Academy</b><small>Zero to mastery, one subject at a time · <span style="opacity:.7">v2026.12.08c</span></small></div>
   </div>
   <nav class="subs" id="subs" aria-label="Subjects"></nav>
 </div></header>
@@ -119,26 +119,88 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 </style>
 
 <script>
-window.MP={units:[],ext:{},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
+window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
 </script>
-<script src="content/u1.js"></script>
-<script src="content/u2.js"></script>
-<script src="content/u3.js"></script>
-<script src="content/u4.js"></script>
-<script src="content/u5.js"></script>
-<script src="content/u6.js"></script>
-<script src="content/u7.js"></script>
-<script src="content/u8.js"></script>
-<script src="content/u9.js"></script>
-<script src="content/x1.js"></script>
-<script src="content/x2.js"></script>
-<script src="content/x3.js"></script>
-<script src="content/x4.js"></script>
-<script src="content/x5.js"></script>
-<script src="content/x6.js"></script>
-<script src="content/x7.js"></script>
-<script src="content/x8.js"></script>
-<script src="content/x9.js"></script>
+<script src="content/u1.js?v=2026.12.08c"></script>
+<script src="content/u2.js?v=2026.12.08c"></script>
+<script src="content/u3.js?v=2026.12.08c"></script>
+<script src="content/u4.js?v=2026.12.08c"></script>
+<script src="content/u5.js?v=2026.12.08c"></script>
+<script src="content/u6.js?v=2026.12.08c"></script>
+<script src="content/u7.js?v=2026.12.08c"></script>
+<script src="content/u8.js?v=2026.12.08c"></script>
+<script src="content/u9.js?v=2026.12.08c"></script>
+<script src="content/x1.js?v=2026.12.08c"></script>
+<script src="content/x2.js?v=2026.12.08c"></script>
+<script src="content/x3.js?v=2026.12.08c"></script>
+<script src="content/x4.js?v=2026.12.08c"></script>
+<script src="content/x5.js?v=2026.12.08c"></script>
+<script src="content/x6.js?v=2026.12.08c"></script>
+<script src="content/x7.js?v=2026.12.08c"></script>
+<script src="content/x8.js?v=2026.12.08c"></script>
+<script src="content/x9.js?v=2026.12.08c"></script>
+<script src="content/s1.js?v=2026.12.08c"></script>
+<script src="content/s2.js?v=2026.12.08c"></script>
+<script src="content/s3.js?v=2026.12.08c"></script>
+<script src="content/s4.js?v=2026.12.08c"></script>
+<script src="content/s5.js?v=2026.12.08c"></script>
+<script src="content/s6.js?v=2026.12.08c"></script>
+<script src="content/s7.js?v=2026.12.08c"></script>
+<script src="content/s8.js?v=2026.12.08c"></script>
+<script src="content/s9.js?v=2026.12.08c"></script>
+<style>
+.scene text{font:600 11px Inter,system-ui,sans-serif;fill:var(--ink)}
+.scene .s{font-size:9.5px;font-weight:500;fill:var(--mute)}
+.scene .b{font-weight:800}
+.scene .bx{fill:none;stroke:var(--line);stroke-width:2}
+.scene .ln{stroke:var(--mute);stroke-width:1.5;fill:none}
+.scene .ar{stroke:var(--mute);stroke-width:1.6;fill:none;marker-end:url(#mpArrow)}
+.scene .fB{fill:#60a5fa;fill-opacity:.35;stroke:#2563eb;stroke-width:1.5}
+.scene .fR{fill:#fca5a5;fill-opacity:.45;stroke:#dc2626;stroke-width:1.5}
+.scene .fP{fill:#c4b5fd;fill-opacity:.45;stroke:#7c3aed;stroke-width:1.5}
+.scene .fG{fill:#86efac;fill-opacity:.45;stroke:#16a34a;stroke-width:1.5}
+.scene .fY{fill:#fde68a;fill-opacity:.7;stroke:#ca8a04;stroke-width:1.5}
+.scene .fO{fill:#fdba74;fill-opacity:.5;stroke:#ea580c;stroke-width:1.5}
+.scene .fK{fill:#f9a8d4;fill-opacity:.5;stroke:#be185d;stroke-width:1.5}
+.scene .fN{fill:var(--soft);stroke:var(--line);stroke-width:1.5}
+.scene .dB{fill:#2563eb}.scene .dR{fill:#dc2626}.scene .dG{fill:#16a34a}.scene .dY{fill:#ca8a04}.scene .dP{fill:#7c3aed}.scene .dO{fill:#ea580c}.scene .dK{fill:#be185d}.scene .dN{fill:var(--mute)}
+.scene .tB{fill:#2563eb}.scene .tR{fill:#dc2626}.scene .tG{fill:#15803d}.scene .tP{fill:#7c3aed}.scene .tO{fill:#ea580c}
+.scene .hl{fill:none;stroke:var(--acc);stroke-width:3}
+.scene [data-tf]{transition:transform 1.1s ease;transform-box:fill-box;transform-origin:50% 50%}
+.scene .ob{transform-origin:50% 100%!important}.scene .ol{transform-origin:0 50%!important}.scene .ot{transform-origin:50% 0!important}
+.scene [data-show],.scene [data-op]{transition:opacity .55s}
+.scene [data-fill]{transition:fill 1s,fill-opacity 1s}
+.scene [data-move]>*{opacity:0}
+.scene [data-move].run>*{animation:mpMove var(--t,1.8s) linear infinite}
+.scene [data-move].run>*:nth-child(2){animation-delay:calc(var(--t,1.8s)/3)}.scene [data-move].run>*:nth-child(3){animation-delay:calc(var(--t,1.8s)*2/3)}
+.scene [data-move].run>*:nth-child(4){animation-delay:calc(var(--t,1.8s)/6)}.scene [data-move].run>*:nth-child(5){animation-delay:calc(var(--t,1.8s)/2)}
+@keyframes mpMove{0%{opacity:0;transform:translate(0,0)}12%,82%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.scene .pz{animation:mpPulse 1s ease-in-out infinite}
+@keyframes mpPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.scene [data-move].run>*{animation:none;opacity:1;transform:translate(calc(var(--dx)/2),calc(var(--dy)/2))}}
+</style>
+<script>
+/* Scene engine. In a scene's SVG, these attributes drive each step (i = step index from 0):
+   data-show="0,2-4,6-"   visible only on those steps        data-op="0:.2;3:1"   opacity by step
+   data-tf="2:scale(1.2);5:none"  transform from that step on  data-fill="1:#f00"  fill colour from that step on
+   data-tx="0:285;2:↓ 280" text from that step on              data-pulse="3-4"     blink on those steps
+   data-move="dx,dy" data-on="0,3" [data-t="2.4s"]   children travel by dx,dy on those steps (repeating) */
+function stepIn(spec,i){return spec.split(",").some(r=>{r=r.trim();if(!r)return false;if(r.endsWith("-"))return i>=+r.slice(0,-1);const[a,b]=r.split("-");return b===undefined?i===+a:i>=+a&&i<=+b})}
+function stepVal(spec,i){let v=null,best=-1;spec.split(";").forEach(p=>{const k=p.indexOf(":");if(k<0)return;const n=+p.slice(0,k);if(n<=i&&n>best){best=n;v=p.slice(k+1)}});return v}
+function sceneApply(root,i){
+  root.querySelectorAll("[data-show]").forEach(e=>e.style.opacity=stepIn(e.dataset.show,i)?1:0);
+  root.querySelectorAll("[data-op]").forEach(e=>{const v=stepVal(e.dataset.op,i);e.style.opacity=v==null?"":v});
+  root.querySelectorAll("[data-tf]").forEach(e=>{const v=stepVal(e.dataset.tf,i);e.style.transform=v==null||v==="none"?"":v});
+  root.querySelectorAll("[data-fill]").forEach(e=>{const v=stepVal(e.dataset.fill,i);e.style.fill=v==null?"":v});
+  root.querySelectorAll("[data-tx]").forEach(e=>{if(e.dataset.tx0==null)e.dataset.tx0=e.textContent;const v=stepVal(e.dataset.tx,i);e.textContent=v==null?e.dataset.tx0:v});
+  root.querySelectorAll("[data-pulse]").forEach(e=>e.classList.toggle("pz",stepIn(e.dataset.pulse,i)));
+  root.querySelectorAll("[data-move]").forEach(e=>{const[dx,dy]=e.dataset.move.split(",");e.style.setProperty("--dx",dx+"px");e.style.setProperty("--dy",dy+"px");if(e.dataset.t)e.style.setProperty("--t",e.dataset.t);e.classList.toggle("run",stepIn(e.dataset.on||"",i))});
+}
+/* phone home-screen apps can hold an old copy: check for a newer version and reload once */
+(function(){const V="2026.12.08c";if(!/github\.io$/.test(location.hostname))return;try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k="mp-up-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}location.replace(location.pathname+"?v="+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})}catch(e){}})();
+</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="mpArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs></svg>
+
 <style>
 .viz{border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 22px;background:linear-gradient(180deg,var(--soft),transparent 70%)}
 .vzh{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:12px}
@@ -194,7 +256,7 @@ function vizHTML(l){
   if(l.curve){const c=l.curve;h+=`<section class="viz" data-k="curve"><div class="vzh"><span class="tag vzt">▶ Animated graph</span><h3>${c.t}</h3></div>${curveSVG(c)}
   ${c.note?`<p class="vznote">${c.note}</p>`:""}<div class="cap" aria-live="polite"></div>${ctl("curve")}</section>`}
   if(l.flow){const f=l.flow,sc=f.scene;h+=`<section class="viz" data-k="flow"><div class="vzh"><span class="tag vzt">▶ ${sc?"Animated illustration":"Step-by-step pathway"}</span><h3>${f.t}</h3></div>
-  ${sc?`<style>${sc.css}</style><div class="scene sc-${l.id}">${sc.svg}</div>`:""}
+  ${sc?`${sc.css?`<style>${sc.css}</style>`:""}<div class="scene sc-${l.id}">${sc.svg}</div>`:""}
   <div class="cap" aria-live="polite"></div>${ctl("flow")}
   <ol class="flow" style="margin-top:14px">${f.s.map((n,i)=>`<li><button data-vz="go" data-k="flow" data-i="${i}"><span class="n">${i+1}</span><span>${n[0]}</span></button></li>`).join("")}</ol></section>`}
   return h;
@@ -226,7 +288,7 @@ function vzStop(){Object.values(VZ).forEach(v=>{clearInterval(v.timer);cancelAni
 function vzN(k){return k==="flow"?VZL.flow.s.length:VZL.curve.m.length}
 function vzShow(k,i,first){const v=VZ[k];if(!v)return;const n=vzN(k);i=Math.max(0,Math.min(n-1,i));v.i=i;const el=v.el;
   let lab,txt;
-  if(k==="flow"){const s=VZL.flow.s;const scn=el.querySelector(".scene");if(scn)scn.setAttribute("class",`scene sc-${VZL.id} s${i} `+Array.from({length:i+1},(_,j)=>"g"+j).join(" "));el.querySelectorAll(".flow li").forEach((li,j)=>{li.className=j<i?"past":j===i?"now":""});lab=s[i][0];txt=s[i][1]}
+  if(k==="flow"){const s=VZL.flow.s;const scn=el.querySelector(".scene");if(scn)scn.setAttribute("class",`scene sc-${VZL.id} s${i} `+Array.from({length:i+1},(_,j)=>"g"+j).join(" "));if(scn)sceneApply(scn,i);el.querySelectorAll(".flow li").forEach((li,j)=>{li.className=j<i?"past":j===i?"now":""});lab=s[i][0];txt=s[i][1]}
   else{const c=VZL.curve,mk=c.m[i];lab=mk[1];txt=mk[2];vzDraw(k,v.L[i],c.pts.map(cmap(c))[mk[0]],mk[1],first);
     el.querySelectorAll(".ex,.exl").forEach(e=>e.classList.toggle("on",i>=+e.dataset.m))}
   const cap=el.querySelector(".cap");cap.innerHTML=`<b>Step ${i+1} of ${n} · ${lab}</b>${txt}`;cap.classList.remove("in");void cap.offsetWidth;cap.classList.add("in");
@@ -259,7 +321,7 @@ const LVL={1:"Foundations",2:"Core systems I",3:"Core systems II",4:"Mastery"};
 const L={},UNIT={},ORDER=[];
 MP.units.forEach(u=>u.lessons.forEach((l,i)=>{L[l.id]=l;UNIT[l.id]={u,i};ORDER.push(l.id)}));
 /* merge extra content: animated diagrams, more quiz questions, more vignettes */
-Object.entries(MP.ext).forEach(([id,o])=>{const l=L[id];if(!l)return;if(o.quiz)l.quiz=l.quiz.concat(o.quiz);if(o.cases)l.cases=l.cases.concat(o.cases);if(o.flow)l.flow=o.flow;if(o.curve)l.curve=o.curve});
+Object.entries(MP.ext).forEach(([id,o])=>{const l=L[id];if(!l)return;if(o.quiz)l.quiz=l.quiz.concat(o.quiz);if(o.cases)l.cases=l.cases.concat(o.cases);if(o.flow)l.flow=o.flow;if(l.flow&&!l.flow.scene&&MP.scn[id])l.flow.scene={svg:MP.scn[id]};if(o.curve)l.curve=o.curve});
 /* fixed, per-case shuffle of vignette answer choices so the correct letter varies */
 const seed=str=>{let h=2166136261;for(const ch of str){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return ()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return ((h^=h>>>16)>>>0)/4294967296}};
 ORDER.forEach(id=>L[id].cases.forEach((c,ci)=>{const r=seed(id+ci),ix=c.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}c.o=ix.map(j=>c.o[j]);c.why=ix.map(j=>c.why[j]);c.a=ix.indexOf(c.a)}));
