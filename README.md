@@ -8,7 +8,11 @@ Every lesson follows three steps:
 3. **Vignette** – USMLE-style clinical cases with an explanation for every answer choice
 
 ## Status
-- **Physiology** – roadmap of 4 levels, 12 units and 53 lessons. Unit 1 (Cell and membrane physiology, 4 lessons) is complete.
+- **Physiology – complete first draft.** 4 levels, 9 units, 43 lessons, each with a Foundation/USMLE reading, a quiz and a USMLE-style vignette, plus 3 timed mixed mastery exams (20, 20 and 40 questions) drawn from the whole course.
 - Other subjects are planned.
 
-Open `index.html` in a browser, or visit the GitHub Pages site.
+## Structure
+- `index.html` – the app (roadmap, lessons, exams, progress tracking)
+- `content/u1.js` … `content/u9.js` – lesson content, one file per unit
+
+Open `index.html` in a browser, or visit https://learnecho.github.io/MedPath-Academy/

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MedPath Academy</title>
-<meta name="claude:search" content="A medical learning platform that teaches each preclinical subject from zero to mastery. Physiology is laid out as a four-level roadmap of units and lessons; each lesson has a reading with a Foundation or USMLE depth switch, a short quiz, and a long exam-style clinical vignette with explanations for every answer choice. Progress and mastery are tracked per lesson. Resembles a course app or a board-prep question bank.">
+<meta name="claude:search" content="A medical learning platform that teaches physiology from zero to mastery across four levels and nine units. Each lesson has a reading with a Foundation or USMLE depth switch, a short quiz and a long USMLE-style clinical vignette with explanations for every answer choice, followed by timed mixed mastery exams. Progress is tracked per lesson. Resembles a course app or a board-prep question bank.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -119,205 +119,142 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 </style>
 
 <script>
+window.MP={units:[],unit(u){this.units.push(u)},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
+</script>
+<script src="content/u1.js"></script>
+<script src="content/u2.js"></script>
+<script src="content/u3.js"></script>
+<script src="content/u4.js"></script>
+<script src="content/u5.js"></script>
+<script src="content/u6.js"></script>
+<script src="content/u7.js"></script>
+<script src="content/u8.js"></script>
+<script src="content/u9.js"></script>
+<style>
+.timer{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-radius:0 0 12px 12px;padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600;margin-bottom:12px}
+.qn{font-size:13px;color:var(--mute);font-weight:600;margin-top:22px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:6px;margin:12px 0}
+.res a{display:grid;place-items:center;height:36px;border-radius:8px;font-weight:700;font-size:13px;color:#fff;text-decoration:none}
+</style>
+<script>
 {
 const SUBJECTS=[["Physiology",1],["Anatomy",0],["Biochemistry",0],["Pathology",0],["Pharmacology",0],["Microbiology",0],["Immunology",0],["Behavioral science",0],["Internal medicine",0]];
-
-const L={};
-L.fluids={title:"Body fluid compartments",mins:15,
-found:`<h3>Where the water in your body lives</h3><p>About <b>60% of body weight is water</b> (total body water, TBW). In a 70-kg adult that is about 42 L. That water sits in two main compartments separated by cell membranes.</p>
-<table><tr><th>Compartment</th><th>Share</th><th>70-kg adult</th></tr>
-<tr><td>Intracellular fluid (ICF)</td><td>2/3 of TBW (~40% body weight)</td><td>~28 L</td></tr>
-<tr><td>Extracellular fluid (ECF)</td><td>1/3 of TBW (~20% body weight)</td><td>~14 L</td></tr>
-<tr><td>&nbsp;&nbsp;Interstitial fluid</td><td>3/4 of ECF</td><td>~10.5 L</td></tr>
-<tr><td>&nbsp;&nbsp;Plasma</td><td>1/4 of ECF</td><td>~3.5 L</td></tr></table>
-<div class="key"><b>Remember 60-40-20:</b> 60% total water, 40% inside cells, 20% outside cells.</div>
-<h3>Different fluids, different ions</h3><p>The ECF is rich in <b>Na⁺, Cl⁻ and HCO₃⁻</b>. The ICF is rich in <b>K⁺, Mg²⁺, phosphates and proteins</b>. The Na⁺/K⁺ pump keeps it that way.</p>
-<h3>Water follows solute</h3><p>Water crosses cell membranes freely and moves by <b>osmosis</b> until the osmolarity inside and outside cells is equal. Because Na⁺ is effectively locked in the ECF, the amount of Na⁺ decides how big the ECF is, and the Na⁺ <i>concentration</i> tells you whether cells swell or shrink.</p>`,
-usmle:`<div class="hy"><h3>Plasma osmolality</h3><p>P<sub>osm</sub> ≈ 2[Na⁺] + glucose/18 + BUN/2.8 ≈ 285–295 mOsm/kg. Na⁺ is the main driver, so serum Na⁺ is a quick proxy for ICF volume: high Na⁺ means shrunken cells; low Na⁺ means swollen cells.</p>
-<h3>Measuring compartments (indicator-dilution)</h3><table><tr><th>Compartment</th><th>Marker</th></tr><tr><td>TBW</td><td>Tritiated water, D₂O</td></tr><tr><td>ECF</td><td>Inulin, mannitol</td></tr><tr><td>Plasma</td><td>Evans blue, radio-iodinated albumin</td></tr><tr><td>Interstitial / ICF</td><td>Calculated: ECF − plasma; TBW − ECF</td></tr></table>
-<h3>Volume shifts (Darrow-Yannet)</h3><table><tr><th>Event</th><th>ECF</th><th>ICF</th><th>Osm</th></tr>
-<tr><td>Isotonic loss (diarrhea, hemorrhage)</td><td>↓</td><td>—</td><td>—</td></tr>
-<tr><td>Isotonic saline infusion</td><td>↑</td><td>—</td><td>—</td></tr>
-<tr><td>Hypotonic loss (sweating, diabetes insipidus)</td><td>↓</td><td>↓</td><td>↑</td></tr>
-<tr><td>High-salt intake / hypertonic saline</td><td>↑</td><td>↓</td><td>↑</td></tr>
-<tr><td>SIADH (water gain)</td><td>↑</td><td>↑</td><td>↓</td></tr>
-<tr><td>Adrenal insufficiency (salt loss)</td><td>↓</td><td>↑</td><td>↓</td></tr></table>
-<div class="key"><b>Rule:</b> ICF volume moves opposite to ECF osmolarity. Osm up means cells shrink; osm down means cells swell.</div></div>`,
-quiz:[
-{q:"A healthy 70-kg man has about how much extracellular fluid?",o:["42 L","28 L","14 L","3.5 L"],a:2,e:"ECF is 1/3 of TBW (20% of body weight): 0.2 × 70 = 14 L. 42 L is TBW, 28 L is ICF, 3.5 L is plasma."},
-{q:"Which substance is used to measure ECF volume?",o:["Deuterium oxide (D₂O)","Inulin","Evans blue dye","Radio-iodinated albumin"],a:1,e:"Inulin crosses capillaries but not cell membranes, so it spreads through the whole ECF. D₂O measures TBW; Evans blue and labeled albumin stay in plasma."},
-{q:"Which is the most abundant cation inside cells?",o:["Na⁺","Ca²⁺","K⁺","H⁺"],a:2,e:"K⁺ is the dominant intracellular cation (~140 mEq/L), maintained by the Na⁺/K⁺-ATPase."}],
-cases:[{stem:`A 24-year-old man is brought to the emergency department after collapsing near the finish line of a summer marathon. The temperature was 35°C (95°F), and he reports drinking no fluids during the 4-hour race because he "didn't want to cramp." He feels dizzy and very thirsty. His pulse is 118/min and blood pressure is 98/62 mm Hg; there is an orthostatic drop. Mucous membranes are dry and skin turgor is reduced. Serum sodium is 153 mEq/L, and urine is concentrated.
-
-Sweat is hypotonic compared with plasma.`,q:"Which set of changes best describes this patient's body fluid compartments compared with before the race?",
-o:["ECF ↓, ICF ↓, osmolarity ↑","ECF ↓, ICF unchanged, osmolarity unchanged","ECF ↑, ICF ↓, osmolarity ↑","ECF ↑, ICF ↑, osmolarity ↓","ECF ↓, ICF ↑, osmolarity ↓"],a:0,
-why:["Correct. Losing hypotonic sweat removes more water than salt. ECF shrinks and becomes hyperosmolar, so water leaves cells and the ICF shrinks too. The high sodium confirms it.","Isotonic loss, such as diarrhea or hemorrhage. Osmolarity would not change, but this patient's sodium is 153.","Hypertonic gain, such as eating a lot of salt or receiving hypertonic saline. His ECF is contracted, not expanded.","Hypotonic gain, as in SIADH. His sodium is high, not low.","Hypertonic loss, as in adrenal insufficiency. His osmolarity is high, not low."],
-take:"Hypotonic fluid loss shrinks both compartments and raises osmolarity. Serum sodium tells you which way the cells went."}]};
-
-L.transport={title:"Membrane transport",mins:15,
-found:`<h3>The membrane is a gatekeeper</h3><p>The cell membrane is a lipid bilayer. Small, fat-soluble molecules pass through it easily. Ions, glucose and other polar molecules need a protein to help them across.</p>
-<table><tr><th>Type</th><th>Energy?</th><th>Direction</th><th>Example</th></tr>
-<tr><td>Simple diffusion</td><td>No</td><td>Downhill</td><td>O₂, CO₂, steroids</td></tr>
-<tr><td>Facilitated diffusion</td><td>No</td><td>Downhill, uses a carrier</td><td>Glucose via GLUT</td></tr>
-<tr><td>Primary active</td><td>ATP directly</td><td>Uphill</td><td>Na⁺/K⁺-ATPase, Ca²⁺-ATPase, H⁺/K⁺-ATPase</td></tr>
-<tr><td>Secondary active</td><td>Uses the Na⁺ gradient</td><td>One substance uphill</td><td>SGLT (Na⁺–glucose), Na⁺/Ca²⁺ exchanger</td></tr></table>
-<div class="key"><b>The Na⁺/K⁺-ATPase</b> pumps <b>3 Na⁺ out and 2 K⁺ in</b> for every ATP. The Na⁺ gradient it builds powers most secondary active transport.</div>
-<h3>Cotransport and countertransport</h3><p>In <b>cotransport (symport)</b> both substances move the same way, such as Na⁺ and glucose entering gut and kidney cells. In <b>countertransport (antiport)</b> they move opposite ways, such as the Na⁺/Ca²⁺ exchanger, which lets 3 Na⁺ in to push 1 Ca²⁺ out.</p>`,
-usmle:`<div class="hy"><h3>Fick's law of diffusion</h3><p>J = P × A × (C₁ − C₂). Flux rises with permeability, surface area and the concentration gradient. Permeability rises with lipid solubility and falls with molecular size and membrane thickness. That is why fibrosis (thick membrane) and emphysema (lost area) both impair lung diffusion.</p>
-<h3>Carrier-mediated transport</h3><p>Shows <b>saturation</b> (transport maximum, T<sub>m</sub>), <b>stereospecificity</b> (D-glucose, not L-glucose) and <b>competition</b>. Glucosuria appears when filtered glucose exceeds the SGLT T<sub>m</sub> in the proximal tubule (plasma glucose ~200 mg/dL threshold).</p>
-<h3>High-yield clinical links</h3><ul>
-<li><b>Digoxin</b> inhibits Na⁺/K⁺-ATPase → ↑ intracellular Na⁺ → less Ca²⁺ extruded by the Na⁺/Ca²⁺ exchanger → ↑ intracellular Ca²⁺ → ↑ contractility. Hypokalemia increases digoxin binding and toxicity.</li>
-<li><b>SGLT2 inhibitors</b> (empagliflozin, dapagliflozin) block proximal tubule glucose reabsorption → glucosuria.</li>
-<li><b>Oral rehydration solution</b> works because SGLT1 still pulls Na⁺ and water in with glucose during secretory diarrhea such as cholera.</li>
-<li><b>PPIs</b> (omeprazole) irreversibly block the parietal-cell H⁺/K⁺-ATPase.</li></ul></div>`,
-quiz:[
-{q:"Glucose enters red blood cells through GLUT1, moving down its concentration gradient without using energy. This is:",o:["Simple diffusion","Facilitated diffusion","Primary active transport","Secondary active transport"],a:1,e:"A carrier is used, but the movement is downhill with no energy, so it is facilitated diffusion."},
-{q:"For each ATP hydrolyzed, the Na⁺/K⁺-ATPase moves:",o:["3 Na⁺ in, 2 K⁺ out","2 Na⁺ out, 3 K⁺ in","3 Na⁺ out, 2 K⁺ in","1 Na⁺ out, 1 K⁺ in"],a:2,e:"3 Na⁺ out and 2 K⁺ in, so the pump is electrogenic: it adds a small amount of negativity inside the cell."},
-{q:"Which property distinguishes carrier-mediated transport from simple diffusion?",o:["It depends on the concentration gradient","It shows saturation at high solute concentration","It is faster for lipid-soluble molecules","It never needs energy"],a:1,e:"Carriers have a limited number of binding sites, so transport reaches a maximum (T_m). Simple diffusion rises linearly with the gradient."}],
-cases:[{stem:`A 76-year-old woman with heart failure with reduced ejection fraction and atrial fibrillation is brought in by her daughter for 3 days of nausea, vomiting, poor appetite and confusion. She says lights look "yellowish." Two weeks ago, hydrochlorothiazide was added to her regimen for leg swelling. Her other medications include metoprolol and a drug started years ago to improve her heart's pumping and slow her ventricular rate.
-
-Pulse is 48/min and irregular. ECG shows scooped ST segments and frequent premature ventricular beats. Serum potassium is 2.9 mEq/L and creatinine is mildly elevated.`,q:"The drug causing her symptoms increases cardiac contractility by which mechanism?",
-o:["Stimulating β₁ receptors to raise cAMP","Inhibiting the Na⁺/K⁺-ATPase, which reduces Ca²⁺ removal by the Na⁺/Ca²⁺ exchanger","Blocking L-type Ca²⁺ channels","Inhibiting phosphodiesterase-3","Opening ATP-sensitive K⁺ channels"],a:1,
-why:["β₁ agonists such as dobutamine raise cAMP. The yellow vision and setting point to digoxin, which is not a β agonist.","Correct. Digoxin blocks the Na⁺/K⁺-ATPase. Intracellular Na⁺ rises, the Na⁺ gradient that drives Ca²⁺ out shrinks, and more Ca²⁺ is stored and released. The new thiazide caused hypokalemia, and low K⁺ lets more digoxin bind the pump, precipitating toxicity.","L-type Ca²⁺ channel blockers such as verapamil decrease contractility.","PDE-3 inhibitors such as milrinone raise cAMP; they are IV inotropes, not long-term oral drugs that cause yellow vision.","K⁺ channel openers such as minoxidil are vasodilators and do not increase contractility."],
-take:"Digoxin works through the Na⁺/K⁺ pump and the Na⁺/Ca²⁺ exchanger. Hypokalemia, often from diuretics, makes toxicity more likely."}]};
-
-L.rmp={title:"Resting membrane potential",mins:20,
-found:`<h3>Cells are tiny batteries</h3><p>Every cell has a voltage across its membrane, with the inside negative. At rest this is about <b>−70 mV in neurons</b> and about <b>−90 mV in skeletal and cardiac muscle</b>.</p>
-<h3>Why the inside is negative</h3><p>At rest the membrane has many open <b>K⁺ leak channels</b>. K⁺ is concentrated inside, so it diffuses out and leaves unbalanced negative charge (proteins) behind. The growing negativity pulls K⁺ back. When the electrical pull exactly balances the chemical push, there is no net movement. That voltage is the ion's <b>equilibrium potential</b>.</p>
-<div class="key"><b>Big idea:</b> the resting potential sits closest to the equilibrium potential of the ion the membrane is most permeable to. At rest that is K⁺.</div>
-<h3>The role of the pump</h3><p>The Na⁺/K⁺-ATPase does not create most of the voltage directly. Its main job is to keep the Na⁺ and K⁺ gradients in place so the leak channels can do their work.</p>`,
-usmle:`<div class="hy"><h3>Nernst equation (37 °C)</h3><p>E = (61.5 / z) × log([C]<sub>out</sub> / [C]<sub>in</sub>)</p>
-<table><tr><th>Ion</th><th>Typical out / in (mEq/L)</th><th>Equilibrium potential</th></tr>
-<tr><td>K⁺</td><td>4 / 140</td><td>≈ −95 mV</td></tr><tr><td>Na⁺</td><td>140 / 14</td><td>≈ +65 mV</td></tr>
-<tr><td>Ca²⁺</td><td>2.5 / 0.0001</td><td>≈ +120 mV</td></tr><tr><td>Cl⁻</td><td>105 / 10</td><td>≈ −65 mV (varies by cell)</td></tr></table>
-<p>The membrane potential is a conductance-weighted average of these values (Goldman equation). The ion with the highest conductance pulls the membrane toward its own equilibrium potential.</p>
-<h3>Electrolytes and excitability</h3><ul>
-<li><b>Hyperkalemia</b> makes E<sub>K</sub> less negative, so the resting potential <b>depolarizes</b>. At first cells are closer to threshold; with sustained depolarization Na⁺ channels inactivate, and cardiac conduction slows (peaked T waves, wide QRS, sine wave, arrest).</li>
-<li><b>Hypokalemia</b> hyperpolarizes the resting potential (weakness, U waves, arrhythmias).</li>
-<li><b>Calcium sets the threshold.</b> High Ca²⁺ raises threshold (less excitable); low Ca²⁺ lowers it (tetany, Chvostek and Trousseau signs).</li>
-<li><b>IV calcium in hyperkalemia</b> raises the threshold back toward normal, restoring the gap between resting and threshold potential. It protects the heart within minutes but does not lower K⁺.</li></ul></div>`,
-quiz:[
-{q:"The resting membrane potential of a neuron is determined mainly by:",o:["High membrane conductance to Na⁺","High membrane conductance to K⁺","The electrogenic Na⁺/K⁺ pump alone","Intracellular Ca²⁺ stores"],a:1,e:"At rest K⁺ leak channels dominate, so the potential lies near E_K. The pump contributes only a few millivolts directly."},
-{q:"With [K⁺] 4 mEq/L outside and 140 mEq/L inside, the K⁺ equilibrium potential is closest to:",o:["+65 mV","−95 mV","−70 mV","0 mV"],a:1,e:"61.5 × log(4/140) = 61.5 × (−1.54) ≈ −95 mV."},
-{q:"Raising extracellular K⁺ from 4 to 8 mEq/L will make the resting membrane potential:",o:["More negative (hyperpolarized)","Less negative (depolarized)","Unchanged, because the pump compensates","Positive"],a:1,e:"A smaller K⁺ gradient makes E_K less negative. The resting potential follows E_K, so the cell depolarizes."}],
-cases:[{stem:`A 61-year-old man with end-stage kidney disease on hemodialysis three times weekly is brought to the emergency department with generalized weakness and palpitations. He missed his last two dialysis sessions because of transportation problems. He has eaten several bananas and drunk orange juice over the past two days.
-
-He is alert. Pulse is 52/min and blood pressure is 142/88 mm Hg. Muscle strength is 4/5 in all extremities. ECG shows tall, peaked T waves, a prolonged PR interval and a QRS duration of 140 ms. Serum potassium is 7.4 mEq/L; a repeat sample without hemolysis confirms it.`,q:"Which treatment should be given first, and acts by restoring the difference between the resting and threshold potentials of cardiac cells?",
-o:["IV regular insulin with dextrose","IV calcium gluconate","Oral sodium polystyrene sulfonate","IV furosemide","Nebulized albuterol"],a:1,
-why:["Insulin shifts K⁺ into cells through the Na⁺/K⁺-ATPase. It is given next, but it lowers K⁺ rather than stabilizing the membrane, and takes 15–30 minutes.","Correct. ECG changes in hyperkalemia call for IV calcium first. Calcium raises the threshold potential, re-opening the gap to the depolarized resting potential and protecting against arrhythmia within minutes. It does not change serum K⁺.","Binding resins remove K⁺ from the body over hours. Too slow for an unstable ECG.","Loop diuretics remove K⁺ in the urine, which is of little use in a patient on dialysis.","β₂ agonists shift K⁺ into cells. Useful, but they do not stabilize the membrane."],
-take:"Hyperkalemia with ECG changes: calcium first to stabilize the membrane, then shift K⁺ in (insulin, albuterol), then remove it (dialysis)."}]};
-
-L.ap={title:"The action potential",mins:20,
-found:`<h3>An all-or-none signal</h3><p>When a nerve or muscle cell is depolarized to <b>threshold</b> (about −55 mV in neurons), it fires an action potential: a rapid, stereotyped flip of the membrane voltage. A stronger stimulus does not make a bigger spike; it makes spikes more often.</p>
-<h3>The four phases</h3><table><tr><th>Phase</th><th>What happens</th></tr>
-<tr><td>Upstroke</td><td>Voltage-gated <b>Na⁺ channels open</b>; Na⁺ rushes in and the voltage heads toward E<sub>Na</sub> (+65 mV)</td></tr>
-<tr><td>Peak</td><td>Na⁺ channels <b>inactivate</b> and slow K⁺ channels open</td></tr>
-<tr><td>Repolarization</td><td>K⁺ flows out, bringing the voltage back down</td></tr>
-<tr><td>Afterhyperpolarization</td><td>K⁺ channels stay open briefly, so the voltage dips below rest toward E<sub>K</sub></td></tr></table>
-<div class="key"><b>Refractory periods:</b> during the <b>absolute</b> refractory period no stimulus can trigger a spike, because Na⁺ channels are inactivated. During the <b>relative</b> period a stronger-than-normal stimulus can.</div>
-<h3>How signals travel</h3><p>Larger axons conduct faster. <b>Myelin</b> insulates the axon so the impulse jumps from one node of Ranvier to the next (<b>saltatory conduction</b>), which is much faster and uses less energy.</p>`,
-usmle:`<div class="hy"><h3>Na⁺ channel gates</h3><p>Each Na⁺ channel has an activation (m) gate that opens fast on depolarization and an inactivation (h) gate that closes more slowly. The h gate resets only after repolarization. Slow, sustained depolarization (for example hyperkalemia) closes h gates without a spike: this is <b>accommodation</b>.</p>
-<h3>Cable properties</h3><p>Myelin raises membrane resistance and lowers capacitance. That lengthens the <b>length constant</b> (current spreads farther) and shortens the <b>time constant</b> (the membrane charges faster), so conduction speeds up.</p>
-<h3>Clinical links</h3><ul>
-<li><b>Local anesthetics</b> (lidocaine, bupivacaine) enter the axon in their uncharged form and block Na⁺ channels from inside in their charged form. Small myelinated fibers are blocked first: pain and temperature go before touch and pressure. Acidic, infected tissue keeps more drug charged and outside the nerve, so blocks fail.</li>
-<li><b>Tetrodotoxin</b> (pufferfish) and <b>saxitoxin</b> block Na⁺ channels from the outside.</li>
-<li><b>Demyelination</b> slows or blocks conduction: multiple sclerosis in the CNS, Guillain-Barré syndrome in the peripheral nerves.</li>
-<li><b>Class I antiarrhythmics</b> block cardiac Na⁺ channels and slow phase 0.</li></ul></div>`,
-quiz:[
-{q:"The upstroke of a nerve action potential is caused by:",o:["K⁺ efflux through delayed rectifier channels","Na⁺ influx through voltage-gated Na⁺ channels","Ca²⁺ influx through L-type channels","Cl⁻ influx through GABA-A receptors"],a:1,e:"Voltage-gated Na⁺ channels open and Na⁺ influx drives the voltage toward E_Na. (In cardiac pacemaker and smooth muscle cells, Ca²⁺ carries the upstroke instead.)"},
-{q:"The absolute refractory period is mainly due to:",o:["Closure of K⁺ channels","Inactivation of voltage-gated Na⁺ channels","Depletion of intracellular K⁺","Failure of the Na⁺/K⁺-ATPase"],a:1,e:"Inactivated Na⁺ channels cannot reopen until the membrane repolarizes and the h gates reset."},
-{q:"Myelination increases conduction velocity mainly by:",o:["Increasing the number of Na⁺ channels along the whole axon","Increasing membrane resistance and decreasing capacitance","Raising the threshold potential","Increasing axon diameter"],a:1,e:"High resistance and low capacitance let current spread far and fast between nodes, producing saltatory conduction."}],
-cases:[{stem:`A 38-year-old woman comes to her dentist with 4 days of throbbing pain and swelling over her left lower molar. Examination shows a fluctuant, erythematous swelling of the gum next to the tooth with surrounding warmth, consistent with a periapical abscess. The dentist plans incision and drainage and infiltrates the area with lidocaine at the usual dose.
-
-After 10 minutes she still feels sharp pain when the area is probed. An inferior alveolar nerve block, injected at a distant, uninflamed site, then gives adequate anesthesia.`,q:"Which best explains why the first injection failed?",
-o:["The low pH of infected tissue increases the ionized fraction of lidocaine, so less drug crosses the nerve membrane","Plasma esterases in inflamed tissue rapidly hydrolyze lidocaine","Inflammation causes K⁺ channel overexpression that bypasses the Na⁺ channel block","Lidocaine preferentially blocks large myelinated fibers, sparing pain fibers","Pus physically blocks lidocaine binding to the external face of the Na⁺ channel"],a:0,
-why:["Correct. Lidocaine is a weak base. In acidic tissue more of it is protonated (charged) and cannot cross the lipid membrane to reach its binding site inside the Na⁺ channel. Injecting at a distant, non-acidic site works.","Lidocaine is an amide, metabolized in the liver. Ester anesthetics (procaine, tetracaine) are the ones hydrolyzed by plasma esterases.","K⁺ channel changes do not explain failure of a Na⁺ channel blocker; there is no such mechanism.","The opposite: small fibers (pain, temperature) are blocked first.","Local anesthetics bind the channel from the inside, not the outside. Tetrodotoxin acts on the outside."],
-take:"Local anesthetics must cross the membrane uncharged and block from inside. Acidic, infected tissue keeps them charged and outside."}]};
-
-const LEVELS=[
-{n:"Level 1",name:"Foundations",units:[
- {t:"Cell and membrane physiology",ls:[["fluids"],["transport"],["rmp"],["ap"]]},
- {t:"Nerve and muscle",ls:[["Synapses and the neuromuscular junction"],["Skeletal muscle contraction"],["Smooth muscle"],["Cardiac muscle and excitation-contraction coupling"]]}]},
-{n:"Level 2",name:"Core systems I",units:[
- {t:"Cardiovascular physiology",ls:[["Cardiac electrophysiology and the ECG"],["The cardiac cycle and Wiggers diagram"],["Frank-Starling and pressure-volume loops"],["Hemodynamics: flow, resistance, compliance"],["Microcirculation and Starling forces"],["Regulation of blood pressure"]]},
- {t:"Respiratory physiology",ls:[["Lung volumes and mechanics"],["Compliance, surfactant and airway resistance"],["Gas exchange and diffusion"],["V/Q relationships and A–a gradient"],["Oxygen and CO₂ transport"],["Control of breathing"]]}]},
-{n:"Level 3",name:"Core systems II",units:[
- {t:"Renal and acid–base",ls:[["GFR, clearance and renal blood flow"],["Tubular transport by segment"],["Concentrating and diluting urine"],["Potassium, calcium and phosphate handling"],["Acid–base disorders step by step"]]},
- {t:"Gastrointestinal",ls:[["GI hormones and regulation"],["Motility, swallowing and vomiting"],["Secretion: saliva, gastric, pancreatic, bile"],["Digestion and absorption"]]},
- {t:"Endocrine and reproductive",ls:[["Hormone mechanisms and the hypothalamic–pituitary axis"],["Thyroid"],["Adrenal cortex and medulla"],["Endocrine pancreas and glucose"],["Calcium, PTH and vitamin D"],["Male and female reproduction, pregnancy"]]}]},
-{n:"Level 4",name:"Mastery",units:[
- {t:"Neurophysiology",ls:[["Sensory systems"],["Motor control and reflexes"],["Autonomic nervous system"],["Higher functions, sleep, CSF"]]},
- {t:"Integrated physiology",ls:[["Exercise"],["High altitude and diving"],["Shock: integrated responses"],["Physiology of aging and pregnancy"]]},
- {t:"Mastery blocks",ls:[["Mixed USMLE-style block 1 (40 questions, timed)"],["Mixed block 2"],["Final mastery exam"]]}]}];
+const LVL={1:"Foundations",2:"Core systems I",3:"Core systems II",4:"Mastery"};
+const L={},UNIT={},ORDER=[];
+MP.units.forEach(u=>u.lessons.forEach((l,i)=>{L[l.id]=l;UNIT[l.id]={u,i};ORDER.push(l.id)}));
+/* fixed, per-case shuffle of vignette answer choices so the correct letter varies */
+const seed=str=>{let h=2166136261;for(const ch of str){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return ()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return ((h^=h>>>16)>>>0)/4294967296}};
+ORDER.forEach(id=>L[id].cases.forEach((c,ci)=>{const r=seed(id+ci),ix=c.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}c.o=ix.map(j=>c.o[j]);c.why=ix.map(j=>c.why[j]);c.a=ix.indexOf(c.a)}));
+ORDER.forEach(id=>L[id].quiz.forEach((q,qi)=>{if(q.o.every(x=>/^[−+\-]?\d/.test(x)))return;const r=seed(id+"q"+qi),ix=q.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}q.o=ix.map(j=>q.o[j]);q.a=ix.indexOf(q.a)}));
+const BLOCKS=[{id:"block1",title:"Mixed USMLE-style block 1",n:20},{id:"block2",title:"Mixed USMLE-style block 2",n:20},{id:"final",title:"Final physiology mastery exam",n:40}];
+const B={};BLOCKS.forEach(b=>B[b.id]=b);
+const POOL=[];ORDER.forEach(id=>{const l=L[id];l.quiz.forEach((q,i)=>POOL.push(id+":q:"+i));l.cases.forEach((c,i)=>POOL.push(id+":c:"+i))});
+const item=ref=>{const [id,k,i]=ref.split(":"),l=L[id];if(!l)return null;const x=k==="q"?l.quiz[+i]:l.cases[+i];return {id,k,x,l}};
 
 let P={};try{P=JSON.parse(localStorage.getItem("medpath-p")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("medpath-p",JSON.stringify(P))}catch(e){}};
 const st=id=>P[id]||(P[id]={learn:0,quiz:null,ans:{},cans:{},case:null});
 const app=document.getElementById("app");
-let mode="found",tab="learn",cur=null;
+let mode="found",tab="learn",cur=null,tick=null;
 
 document.getElementById("subs").innerHTML=SUBJECTS.map(([s,on])=>`<button class="${on?"on":""}" ${on?'aria-current="page"':""} data-s="${s}">${s}${on?"":"<i>soon</i>"}</button>`).join("");
-document.getElementById("subs").onclick=e=>{const b=e.target.closest("button");if(b&&!b.classList.contains("on")){b.blur();toast(b.dataset.s+" is planned. Physiology is the first subject being built.")}};
+document.getElementById("subs").onclick=e=>{const b=e.target.closest("button");if(b&&!b.classList.contains("on"))toast(b.dataset.s+" is planned. Physiology is the first subject.")};
 function toast(m){let t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#13284d;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;max-width:90vw;z-index:9;box-shadow:0 6px 20px #0004";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",2600)}
 
 const pct=id=>{const s=P[id];if(!s)return 0;return Math.round(((s.learn?1:0)+(s.quiz!=null?1:0)+(s.case!=null?1:0))/3*100)};
-const mastered=id=>{const s=P[id];return s&&s.learn&&s.quiz!=null&&s.quiz>=2&&s.case===true};
+const mastered=id=>{if(B[id]){const s=P[id];return !!(s&&s.best!=null&&s.best>=70)}const s=P[id];return !!(s&&s.learn&&s.quiz!=null&&s.quiz>=Math.ceil(L[id].quiz.length*2/3)&&s.case===true)};
+const L4=l=>"ABCDE"[l];
 
 function home(){
-  const built=Object.keys(L);const total=LEVELS.reduce((a,l)=>a+l.units.reduce((b,u)=>b+u.ls.length,0),0);
-  const done=built.filter(mastered).length;
+  const done=ORDER.filter(mastered).length,ex=BLOCKS.filter(b=>mastered(b.id)).length;
+  const units=MP.units.concat([{level:4,title:"Mastery exams",blocks:1}]);
+  const lv=[1,2,3,4].map(n=>({n,us:units.filter(u=>u.level===n)}));
   app.innerHTML=`<div class="wrap"><section class="hero"><span class="tag">Physiology</span><h1 style="margin-top:10px">Human physiology, from zero to mastery</h1>
-  <p>Every lesson runs the same three stations: learn the concept, check it with a quick quiz, then apply it to a USMLE-style clinical vignette. Switch any lesson between Foundation and USMLE depth.</p>
-  <div class="stats"><div class="stat"><b>${total}</b><span>lessons in the roadmap</span></div><div class="stat"><b>${built.length}</b><span>lessons ready now</span></div><div class="stat"><b>${done}</b><span>lessons mastered</span></div></div></section>
-  ${LEVELS.map(lv=>`<section class="lvl"><div class="lvlh"><span class="tag">${lv.n}</span><h2>${lv.name}</h2></div>
-   ${lv.units.map(u=>{const ids=u.ls.filter(x=>L[x[0]]).map(x=>x[0]);const p=ids.length?Math.round(ids.reduce((a,i)=>a+pct(i),0)/u.ls.length):0;
-    return `<div class="unit"><div class="meta"><h3>${u.t}</h3><small style="color:var(--mute);font-size:13px">${ids.length?p+"% complete":"Planned"}</small></div>
-    ${ids.length?`<div class="bar"><i style="width:${p}%"></i></div>`:""}
-    <ul class="ls">${u.ls.map((x,i)=>{const l=L[x[0]];if(!l)return `<li><div><span class="dot">${i+1}</span><span class="t">${x[0]}</span><small>Planned</small></div></li>`;
-     const m=mastered(x[0]),c=pct(x[0]);return `<li><button data-go="${x[0]}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${l.title}</span><small>${m?"Mastered":c?c+"%":l.mins+" min"}</small></button></li>`}).join("")}</ul></div>`}).join("")}</section>`).join("")}
-  <p class="note">Prototype: the four Cell and membrane physiology lessons are complete. Remaining lessons are planned. Progress is saved in this browser only.</p></div>`;
+  <p>Every lesson runs the same three stations: learn the concept, check it with a quiz, then apply it to a USMLE-style clinical vignette. Switch any lesson between Foundation and USMLE depth. Finish with timed mixed exams drawn from the whole course.</p>
+  <div class="stats"><div class="stat"><b>${ORDER.length}</b><span>lessons in ${MP.units.length} units</span></div><div class="stat"><b>${done}</b><span>lessons mastered</span></div><div class="stat"><b>${ex}/${BLOCKS.length}</b><span>mastery exams passed</span></div></div></section>
+  ${lv.map(L_=>`<section class="lvl"><div class="lvlh"><span class="tag">Level ${L_.n}</span><h2>${LVL[L_.n]}</h2></div>${L_.us.map(u=>u.blocks?blockUnit():unitCard(u)).join("")}</section>`).join("")}
+  <p class="note">Progress is saved in this browser only. A lesson counts as mastered when you finish the reading, score at least 2 of 3 on the quiz and answer the vignette correctly. An exam counts as passed at 70% or higher.</p></div>`;
 }
+function unitCard(u){const p=Math.round(u.lessons.reduce((a,l)=>a+pct(l.id),0)/u.lessons.length);
+  return `<div class="unit"><div class="meta"><h3>${u.title}</h3><small style="color:var(--mute);font-size:13px">${p}% complete</small></div><div class="bar"><i style="width:${p}%"></i></div>
+  <ul class="ls">${u.lessons.map((l,i)=>{const m=mastered(l.id),c=pct(l.id);return `<li><button data-go="${l.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${l.title}</span><small>${m?"Mastered":c?c+"%":l.mins+" min"}</small></button></li>`}).join("")}</ul></div>`}
+function blockUnit(){return `<div class="unit"><div class="meta"><h3>Mastery exams</h3><small style="color:var(--mute);font-size:13px">Timed · 90 s per question</small></div>
+  <ul class="ls">${BLOCKS.map((b,i)=>{const s=P[b.id],m=mastered(b.id);return `<li><button data-go="${b.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${b.title} · ${b.n} questions</span><small>${s&&s.best!=null?"Best "+s.best+"%":"Not taken"}</small></button></li>`}).join("")}</ul></div>`}
+
+function opts(o,a,sel,key,dis){return o.map((x,j)=>`<button class="opt ${a==null?(sel===j?"sel":""):j===a?"right":j===sel?"wrong":""}" ${dis?"disabled":""} ${key}="${j}"><span class="l">${L4(j)}</span><span>${x}</span></button>`).join("")}
 
 function lesson(id){
-  const l=L[id],s=st(id);cur=id;
-  const order=Object.keys(L),ix=order.indexOf(id),nx=order[ix+1];
+  const l=L[id],s=st(id),{u,i}=UNIT[id];cur=id;
+  const ix=ORDER.indexOf(id),nx=ORDER[ix+1];
   const stp=[["learn","Learn","Concept"],["quiz","Quiz",l.quiz.length+" questions"],["case","Vignette","Clinical case"]];
   let body="";
   if(tab==="learn"){
-    body=`<div class="mode" role="tablist"><button class="${mode==="found"?"on":""}" data-mode="found">Foundation</button><button class="${mode==="usmle"?"on":""}" data-mode="usmle">USMLE</button></div>
+    body=`<div class="mode"><button class="${mode==="found"?"on":""}" data-mode="found">Foundation</button><button class="${mode==="usmle"?"on":""}" data-mode="usmle">USMLE</button></div>
     ${l.found}${mode==="usmle"?l.usmle:`<p style="color:var(--mute);font-size:14px;margin-top:18px">Switch to USMLE for equations, high-yield tables and clinical links.</p>`}
     <div class="next"><button class="btn" data-tab="quiz">I've got it — start the quiz</button></div>`;
   }else if(tab==="quiz"){
-    const n=l.quiz.filter((q,i)=>s.ans[i]!=null).length,sc=l.quiz.filter((q,i)=>s.ans[i]===q.a).length;
-    body=l.quiz.map((q,i)=>{const a=s.ans[i];return `<div class="q"><p class="s">${i+1}. ${q.q}</p>${q.o.map((o,j)=>`<button class="opt ${a==null?"":j===q.a?"right":j===a?"wrong":""}" ${a!=null?"disabled":""} data-q="${i}" data-o="${j}"><span class="l">${"ABCDE"[j]}</span><span>${o}</span></button>`).join("")}
+    const n=l.quiz.filter((q,k)=>s.ans[k]!=null).length,sc=l.quiz.filter((q,k)=>s.ans[k]===q.a).length;
+    body=l.quiz.map((q,k)=>{const a=s.ans[k];return `<div class="q"><p class="s">${k+1}. ${q.q}</p>${opts(q.o,a==null?null:q.a,a,`data-q="${k}" data-o`,a!=null)}
     ${a!=null?`<div class="fb"><b class="${a===q.a?"ok":"no"}">${a===q.a?"Correct.":"Not quite."}</b> ${q.e}</div>`:""}</div>`}).join("")+
     (n===l.quiz.length?`<div class="fb"><span class="score">${sc}/${l.quiz.length}</span><br>${sc===l.quiz.length?"Excellent. You're ready for the clinical case.":"Review the explanations, then try the case."}</div><div class="next" style="gap:10px"><button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-reset="quiz">Retry quiz</button><button class="btn" data-tab="case">Go to the vignette</button></div>`:"");
   }else{
-    body=l.cases.map((c,ci)=>{const a=s.cans[ci];return `<span class="tag">USMLE Step 1 style</span><p class="stem" style="margin-top:14px">${c.stem}</p><p class="s" style="font-weight:600">${c.q}</p>
-    ${c.o.map((o,j)=>`<button class="opt ${a==null?"":j===c.a?"right":j===a?"wrong":""}" ${a!=null?"disabled":""} data-c="${ci}" data-o="${j}"><span class="l">${"ABCDE"[j]}</span><span>${o}</span></button>`).join("")}
-    ${a!=null?`<div class="fb"><b class="${a===c.a?"ok":"no"}">${a===c.a?"Correct.":"Not quite — the answer is "+"ABCDE"[c.a]+"."}</b><ul class="why">${c.why.map((w,j)=>`<li><b>${"ABCDE"[j]}.</b> ${w}</li>`).join("")}</ul></div>
+    body=l.cases.map((c,ci)=>{const a=s.cans[ci];return `<span class="tag">USMLE Step 1 style</span><p class="stem" style="margin-top:14px">${c.stem}</p><p style="font-weight:600">${c.q}</p>
+    ${opts(c.o,a==null?null:c.a,a,`data-c="${ci}" data-o`,a!=null)}
+    ${a!=null?`<div class="fb"><b class="${a===c.a?"ok":"no"}">${a===c.a?"Correct.":"Not quite — the answer is "+L4(c.a)+"."}</b><ul class="why">${c.why.map((w,j)=>`<li><b>${L4(j)}.</b> ${w}</li>`).join("")}</ul></div>
     <div class="key" style="margin-top:14px"><b>Take-home:</b> ${c.take}</div>`:""}`}).join("")+
-    (s.case!=null?`<div class="next" style="gap:10px;flex-wrap:wrap"><button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-reset="case">Retry case</button>${nx?`<button class="btn" data-go="${nx}">Next lesson: ${L[nx].title}</button>`:`<button class="btn" data-home="1">Back to roadmap</button>`}</div>`:"");
+    (s.case!=null?`<div class="next" style="gap:10px;flex-wrap:wrap"><button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-reset="case">Retry case</button>${nx?`<button class="btn" data-go="${nx}">Next: ${L[nx].title}</button>`:`<button class="btn" data-go="block1">Take mastery block 1</button>`}</div>`:"");
   }
-  app.innerHTML=`<div class="wrap"><div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">Cell and membrane physiology · Lesson ${ix+1}</span></div>
+  app.innerHTML=`<div class="wrap"><div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">${u.title} · Lesson ${i+1} of ${u.lessons.length}</span></div>
   <h1 class="lh">${l.title}</h1><p style="color:var(--mute);margin:0">${l.mins} min · ${mastered(id)?"Mastered":pct(id)+"% complete"}</p>
   <div class="steps">${stp.map(([k,a,b])=>`<button class="${tab===k?"on":""} ${(k==="learn"&&s.learn)||(k==="quiz"&&s.quiz!=null)||(k==="case"&&s.case!=null)?"done":""}" data-tab="${k}"><b>${a}</b>${b}</button>`).join("")}</div>
   <section class="panel">${body}</section></div>`;
 }
 
-function route(){const h=location.hash.slice(1);if(L[h]){if(cur!==h){tab="learn"}lesson(h)}else{cur=null;home()}window.scrollTo(0,0)}
-app.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=cur&&st(cur),d=b.dataset;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startBlock(id){const b=B[id],old=P[id]||{};const cases=shuffle(POOL.filter(r=>r.includes(":c:"))),qs=shuffle(POOL.filter(r=>r.includes(":q:")));
+  const nc=Math.min(cases.length,Math.round(b.n/2));const pick=shuffle(cases.slice(0,nc).concat(qs.slice(0,b.n-nc)));
+  P[id]={best:old.best??null,tries:(old.tries||0)+1,qs:pick,ans:{},start:Date.now(),done:false,score:null};save();}
+function finishBlock(id){const s=P[id];if(!s||s.done)return;let c=0;s.qs.forEach((r,k)=>{const it=item(r);if(it&&s.ans[k]===it.x.a)c++});s.score=Math.round(c/s.qs.length*100);s.done=true;s.best=Math.max(s.best??0,s.score);save();}
+function block(id){
+  const b=B[id],s=P[id];cur=id;clearInterval(tick);
+  const head=`<div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">Mastery exam</span></div><h1 class="lh">${b.title}</h1>`;
+  if(!s||!s.qs){app.innerHTML=`<div class="wrap">${head}<section class="panel"><p>${b.n} questions drawn at random from every lesson in the course: about half are long clinical vignettes and half are knowledge checks. You have <b>${Math.round(b.n*1.5)} minutes</b> (90 seconds per question). Answers are revealed only when you submit. Pass mark: 70%.</p><div class="next"><button class="btn" data-start="${id}">Start exam</button></div></section></div>`;return}
+  const limit=b.n*90000;
+  if(!s.done&&Date.now()-s.start>limit)finishBlock(id);
+  const answered=Object.keys(s.ans).length;
+  const qhtml=s.qs.map((r,k)=>{const it=item(r);if(!it)return"";const x=it.x,a=s.ans[k],shown=s.done;
+    return `<div class="q" id="q${k+1}"><p class="qn">Question ${k+1} · ${it.l.title}</p>${it.k==="c"?`<p class="stem">${x.stem}</p><p style="font-weight:600">${x.q}</p>`:`<p class="s" style="font-weight:600">${x.q}</p>`}
+    ${opts(x.o,shown?x.a:null,a,`data-b="${k}" data-o`,shown)}
+    ${shown?`<div class="fb"><b class="${a===x.a?"ok":"no"}">${a===x.a?"Correct.":a==null?"Not answered. The answer is "+L4(x.a)+".":"Incorrect. The answer is "+L4(x.a)+"."}</b> ${it.k==="c"?`<ul class="why">${x.why.map((w,j)=>`<li><b>${L4(j)}.</b> ${w}</li>`).join("")}</ul><div class="key" style="margin-top:10px"><b>Take-home:</b> ${x.take}</div>`:x.e}</div>`:""}</div>`}).join("");
+  if(s.done){
+    app.innerHTML=`<div class="wrap">${head}<section class="panel"><span class="score">${s.score}%</span><p>${s.score>=70?"Passed. Well done.":"Not yet passed. Review the explanations below and the lessons they came from, then try a new set."} Best score: ${s.best}%.</p>
+    <div class="res">${s.qs.map((r,k)=>{const it=item(r);const ok=it&&s.ans[k]===it.x.a;return `<a href="#${id}" data-jump="${k+1}" style="background:${ok?"var(--ok)":"var(--acc)"}">${k+1}</a>`}).join("")}</div>
+    <div class="next" style="gap:10px"><button class="btn" data-start="${id}">Take a new set</button></div></section><section class="panel">${qhtml}</section></div>`;
+  }else{
+    app.innerHTML=`<div class="wrap">${head}<div class="timer"><span id="tm"></span><span>${answered}/${s.qs.length} answered</span></div><section class="panel">${qhtml}<div class="next"><button class="btn" data-submit="${id}">Submit exam</button></div></section></div>`;
+    const tm=document.getElementById("tm");const up=()=>{const left=Math.max(0,limit-(Date.now()-s.start));const m=Math.floor(left/60000),sec=Math.floor(left%60000/1000);tm.textContent="Time left "+m+":"+String(sec).padStart(2,"0");if(!left){clearInterval(tick);finishBlock(id);block(id);window.scrollTo(0,0)}};up();tick=setInterval(up,1000);
+  }
+}
+
+function route(){clearInterval(tick);const h=location.hash.slice(1);if(L[h]){if(cur!==h)tab="learn";lesson(h)}else if(B[h])block(h);else{cur=null;home()}window.scrollTo(0,0)}
+app.addEventListener("click",e=>{const b=e.target.closest("button,a[data-jump]");if(!b)return;const d=b.dataset;
+  if(d.jump){e.preventDefault();document.getElementById("q"+d.jump)?.scrollIntoView({behavior:"smooth"});return}
   if(d.go){tab="learn";location.hash=d.go;return}
   if(d.home){location.hash="home";return}
+  if(d.start){startBlock(d.start);block(d.start);window.scrollTo(0,0);return}
+  if(d.submit){const s=P[d.submit],left=s.qs.length-Object.keys(s.ans).length;if(left&&!b.dataset.sure){b.dataset.sure=1;b.textContent=left+" unanswered — tap again to submit";return}finishBlock(d.submit);block(d.submit);window.scrollTo(0,0);return}
+  if(d.b!=null){const s=P[cur];if(s.done)return;s.ans[d.b]=+d.o;save();const y=window.scrollY;block(cur);window.scrollTo(0,y);return}
+  const s=cur&&L[cur]&&st(cur);if(!s)return;
   if(d.mode){mode=d.mode;lesson(cur);return}
   if(d.tab){if(tab==="learn")s.learn=1;tab=d.tab;save();lesson(cur);window.scrollTo(0,0);return}
   if(d.reset){if(d.reset==="quiz"){s.ans={};s.quiz=null}else{s.cans={};s.case=null}save();lesson(cur);return}
-  if(d.q!=null){const l=L[cur];s.ans[d.q]=+d.o;s.learn=1;if(l.quiz.every((q,i)=>s.ans[i]!=null))s.quiz=l.quiz.filter((q,i)=>s.ans[i]===q.a).length;save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
-  if(d.c!=null){const l=L[cur];s.cans[d.c]=+d.o;s.learn=1;s.case=l.cases.every((c,i)=>s.cans[i]===c.a);save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
+  if(d.q!=null){const l=L[cur];s.ans[d.q]=+d.o;s.learn=1;if(l.quiz.every((q,k)=>s.ans[k]!=null))s.quiz=l.quiz.filter((q,k)=>s.ans[k]===q.a).length;save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
+  if(d.c!=null){const l=L[cur];s.cans[d.c]=+d.o;s.learn=1;s.case=l.cases.every((c,k)=>s.cans[k]===c.a);save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
 });
 window.addEventListener("hashchange",route);
 route();
 }
 </script>
+
 </body>
 </html>
