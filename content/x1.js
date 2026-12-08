@@ -1,6 +1,86 @@
 /* Unit 1 extras: Cell and membrane physiology */
+const FLUIDS_SCENE={css:`
+.sc-fluids text{font:600 11px Inter,sans-serif;fill:var(--ink)}
+.sc-fluids .sm{font-size:9.5px;font-weight:500;fill:var(--mute)}
+.sc-fluids .box{fill:none;stroke:var(--line);stroke-width:2}
+.sc-fluids .wat{fill:#60a5fa;opacity:.32;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(1);transition:transform 1.2s ease}
+.sc-fluids .cell{fill:#93c5fd;fill-opacity:.35;stroke:#2563eb;stroke-width:1.5;transform-box:fill-box;transform-origin:center;transition:transform 1.2s ease}
+.sc-fluids .wall{stroke:#2563eb;stroke-width:2;stroke-dasharray:4 4}
+.sc-fluids .mem{stroke:#7c3aed;stroke-width:2.5;stroke-dasharray:10 3}
+.sc-fluids .drop{fill:#2563eb;opacity:0}
+.sc-fluids .gain,.sc-fluids .o2,.sc-fluids .o3{opacity:0;transition:opacity .6s}
+.sc-fluids .o1{transition:opacity .6s}
+.sc-fluids .gain{fill:#1d4ed8;font-weight:700}
+.sc-fluids .glassw{fill:#60a5fa;opacity:.55;transform-box:fill-box;transform-origin:50% 100%;transition:transform 1.4s ease}
+.sc-fluids .urine{fill:#fde68a;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform 1.6s ease}
+.sc-fluids .adh{fill:var(--acc);transform-box:fill-box;transform-origin:0 50%;transition:transform 1.2s ease}
+.sc-fluids .hl{fill:none;stroke:var(--acc);stroke-width:3;opacity:0;transition:opacity .4s}
+.sc-fluids .brain{fill:#f9a8d4;stroke:#be185d;stroke-width:1.5;transform-box:fill-box;transform-origin:center}
+@keyframes fl-a{0%{opacity:0;transform:translate(0,0)}15%,80%{opacity:1}100%{opacity:0;transform:translate(14px,118px)}}
+@keyframes fl-b{0%{opacity:0;transform:translate(0,0)}15%,80%{opacity:1}100%{opacity:0;transform:translate(82px,0)}}
+@keyframes fl-c{0%{opacity:0;transform:translate(0,0)}15%,80%{opacity:1}100%{opacity:0;transform:translate(96px,0)}}
+@keyframes fl-d{0%{opacity:0;transform:translate(0,0)}15%,80%{opacity:1}100%{opacity:0;transform:translate(172px,-104px)}}
+@keyframes fl-p{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.sc-fluids.s0 .da .drop{animation:fl-a 1.8s linear infinite}
+.sc-fluids.s1 .db .drop,.sc-fluids.s3 .db .drop{animation:fl-b 1.8s linear infinite}
+.sc-fluids.s2 .dc .drop,.sc-fluids.s3 .dc .drop{animation:fl-c 1.8s linear infinite}
+.sc-fluids.s6 .dd .drop{animation:fl-d 2s linear infinite}
+.sc-fluids .drop:nth-child(2){animation-delay:.6s!important}.sc-fluids .drop:nth-child(3){animation-delay:1.2s!important}
+.sc-fluids.g0 .glassw{transform:scaleY(.08)}
+.sc-fluids.g0:not(.g1) .pl{transform:scaleY(1.22)}
+.sc-fluids.g1:not(.g2) .pl{transform:scaleY(1.1)}.sc-fluids.g1:not(.g2) .it{transform:scaleY(1.05)}
+.sc-fluids.g2 .pl,.sc-fluids.g2 .it{transform:scaleY(1.04)}.sc-fluids.g2 .cell{transform:scale(1.1)}
+.sc-fluids.g1 .o1{opacity:0}.sc-fluids.g1 .o2{opacity:1}
+.sc-fluids.g3 .gain{opacity:1}
+.sc-fluids.s4 .hl{opacity:1}
+.sc-fluids.g5 .adh{transform:scaleX(.15)}
+.sc-fluids.s5 .brain{animation:fl-p 1s ease-in-out infinite}
+.sc-fluids.g6 .urine{transform:scaleY(1)}
+.sc-fluids.g6 .pl,.sc-fluids.g6 .it{transform:scaleY(1)}.sc-fluids.g6 .cell{transform:scale(1)}
+.sc-fluids.g6 .o2{opacity:0}.sc-fluids.g6 .o3{opacity:1}.sc-fluids.g6 .gain{opacity:0}
+`,svg:`<svg viewBox="0 0 360 290" role="img" aria-label="Animated diagram of water moving from the gut into plasma, interstitial fluid and cells, then out in urine">
+<text x="40" y="12" text-anchor="middle">You drink</text>
+<path d="M24 18 L56 18 L52 74 L28 74 Z" class="box"/>
+<rect class="glassw" x="27" y="24" width="26" height="49" rx="2"/>
+<text x="40" y="86" text-anchor="middle" class="sm">1 L water</text>
+<text x="130" y="30" text-anchor="middle">Body osmolality</text>
+<text class="o1" x="130" y="48" text-anchor="middle" style="font-size:15px">285</text>
+<text class="o2" x="130" y="48" text-anchor="middle" style="font-size:15px;fill:#2563eb">↓ 280</text>
+<text class="o3" x="130" y="48" text-anchor="middle" style="font-size:15px;fill:#15803d">285 ✓</text>
+<text x="130" y="62" text-anchor="middle" class="sm">mOsm/kg</text>
+<text x="222" y="12" text-anchor="middle">Urine</text>
+<path d="M206 18 L238 18 L235 66 L209 66 Z" class="box"/>
+<rect class="urine" x="209" y="22" width="26" height="43" rx="2"/>
+<ellipse class="brain" cx="296" cy="30" rx="22" ry="15"/>
+<text x="296" y="34" text-anchor="middle" style="font-size:9px">brain</text>
+<text x="262" y="66" class="sm">ADH</text>
+<rect x="284" y="58" width="56" height="10" rx="5" fill="var(--soft)"/>
+<rect class="adh" x="284" y="58" width="56" height="10" rx="5"/>
+<rect class="box" x="14" y="104" width="72" height="140" rx="10"/>
+<rect class="wat pl" x="16" y="150" width="68" height="92" rx="8"/>
+<rect class="box" x="96" y="104" width="100" height="140" rx="10"/>
+<rect class="wat it" x="98" y="150" width="96" height="92" rx="8"/>
+<rect class="box" x="206" y="104" width="140" height="140" rx="10"/>
+<ellipse class="cell" cx="240" cy="148" rx="26" ry="22"/><ellipse class="cell" cx="308" cy="148" rx="26" ry="22"/>
+<ellipse class="cell" cx="240" cy="204" rx="26" ry="22"/><ellipse class="cell" cx="308" cy="204" rx="26" ry="22"/>
+<line class="wall" x1="91" y1="108" x2="91" y2="240"/><line class="mem" x1="201" y1="108" x2="201" y2="240"/>
+<rect class="hl" x="12" y="102" width="76" height="144" rx="12"/>
+<text x="50" y="98" text-anchor="middle" class="gain">+83 mL</text>
+<text x="146" y="98" text-anchor="middle" class="gain">+250 mL</text>
+<text x="276" y="98" text-anchor="middle" class="gain">+667 mL</text>
+<text x="50" y="260" text-anchor="middle">Plasma</text><text x="50" y="273" text-anchor="middle" class="sm">3.5 L</text>
+<text x="146" y="260" text-anchor="middle">Interstitial</text><text x="146" y="273" text-anchor="middle" class="sm">10.5 L</text>
+<text x="276" y="260" text-anchor="middle">Inside cells (ICF)</text><text x="276" y="273" text-anchor="middle" class="sm">28 L</text>
+<text x="91" y="287" text-anchor="middle" class="sm" style="font-size:8.5px">capillary wall</text>
+<text x="201" y="287" text-anchor="middle" class="sm" style="font-size:8.5px">cell membrane</text>
+<g class="da"><circle class="drop" cx="36" cy="60" r="4.5"/><circle class="drop" cx="42" cy="56" r="4.5"/><circle class="drop" cx="38" cy="64" r="4.5"/></g>
+<g class="db"><circle class="drop" cx="60" cy="170" r="4.5"/><circle class="drop" cx="62" cy="195" r="4.5"/><circle class="drop" cx="58" cy="220" r="4.5"/></g>
+<g class="dc"><circle class="drop" cx="166" cy="150" r="4.5"/><circle class="drop" cx="168" cy="176" r="4.5"/><circle class="drop" cx="164" cy="204" r="4.5"/></g>
+<g class="dd"><circle class="drop" cx="40" cy="160" r="4.5"/><circle class="drop" cx="46" cy="180" r="4.5"/><circle class="drop" cx="44" cy="200" r="4.5"/></g>
+</svg>`};
+
 MP.x("fluids",{
-flow:{t:"What happens to the compartments when you drink 1 L of pure water",s:[
+flow:{t:"What happens to the compartments when you drink 1 L of pure water",scene:FLUIDS_SCENE,s:[
 ["Water absorbed into plasma","1 L of electrolyte-free water enters the plasma from the gut. Plasma osmolarity starts to fall."],
 ["ECF osmolarity falls","Plasma and interstitial fluid mix freely, so the whole ECF becomes slightly hypotonic compared with cells."],
 ["Water moves into cells","Water follows the osmotic gradient into the ICF until osmolarity is equal on both sides of the membrane."],

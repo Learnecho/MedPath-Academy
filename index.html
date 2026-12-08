@@ -182,6 +182,7 @@ window.MP={units:[],ext:{},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},t
 .vzsvg .dot{fill:var(--acc)}.vzsvg .halo{fill:var(--acc);opacity:.18}
 .vzsvg .dl{fill:var(--ink);font-weight:700;font-size:12px;paint-order:stroke;stroke:var(--card);stroke-width:4px}
 .case.sep{border-top:2px solid var(--line);margin-top:30px;padding-top:24px}
+.scene{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}.scene svg{display:block;width:100%;height:auto;max-height:420px}
 .vznote{font-size:13px;color:var(--mute);margin:8px 0 0}
 </style>
 <script>
@@ -192,9 +193,10 @@ function vizHTML(l){
   let h="";
   if(l.curve){const c=l.curve;h+=`<section class="viz" data-k="curve"><div class="vzh"><span class="tag vzt">▶ Animated graph</span><h3>${c.t}</h3></div>${curveSVG(c)}
   ${c.note?`<p class="vznote">${c.note}</p>`:""}<div class="cap" aria-live="polite"></div>${ctl("curve")}</section>`}
-  if(l.flow){const f=l.flow;h+=`<section class="viz" data-k="flow"><div class="vzh"><span class="tag vzt">▶ Animated pathway</span><h3>${f.t}</h3></div>
-  <ol class="flow">${f.s.map((n,i)=>`<li><button data-vz="go" data-k="flow" data-i="${i}"><span class="n">${i+1}</span><span>${n[0]}</span></button></li>`).join("")}</ol>
-  <div class="cap" aria-live="polite"></div>${ctl("flow")}</section>`}
+  if(l.flow){const f=l.flow,sc=f.scene;h+=`<section class="viz" data-k="flow"><div class="vzh"><span class="tag vzt">▶ ${sc?"Animated illustration":"Step-by-step pathway"}</span><h3>${f.t}</h3></div>
+  ${sc?`<style>${sc.css}</style><div class="scene sc-${l.id}">${sc.svg}</div>`:""}
+  <div class="cap" aria-live="polite"></div>${ctl("flow")}
+  <ol class="flow" style="margin-top:14px">${f.s.map((n,i)=>`<li><button data-vz="go" data-k="flow" data-i="${i}"><span class="n">${i+1}</span><span>${n[0]}</span></button></li>`).join("")}</ol></section>`}
   return h;
 }
 function ctl(k){return `<div class="ctl"><button data-vz="prev" data-k="${k}" aria-label="Previous step">◀ Back</button><button data-vz="play" data-k="${k}">▶ Play</button><button data-vz="next" data-k="${k}" aria-label="Next step">Next ▶</button><button data-vz="reset" data-k="${k}">↺</button><span class="cnt"></span></div>`}
@@ -224,7 +226,7 @@ function vzStop(){Object.values(VZ).forEach(v=>{clearInterval(v.timer);cancelAni
 function vzN(k){return k==="flow"?VZL.flow.s.length:VZL.curve.m.length}
 function vzShow(k,i,first){const v=VZ[k];if(!v)return;const n=vzN(k);i=Math.max(0,Math.min(n-1,i));v.i=i;const el=v.el;
   let lab,txt;
-  if(k==="flow"){const s=VZL.flow.s;el.querySelectorAll(".flow li").forEach((li,j)=>{li.className=j<i?"past":j===i?"now":""});lab=s[i][0];txt=s[i][1]}
+  if(k==="flow"){const s=VZL.flow.s;const scn=el.querySelector(".scene");if(scn)scn.setAttribute("class",`scene sc-${VZL.id} s${i} `+Array.from({length:i+1},(_,j)=>"g"+j).join(" "));el.querySelectorAll(".flow li").forEach((li,j)=>{li.className=j<i?"past":j===i?"now":""});lab=s[i][0];txt=s[i][1]}
   else{const c=VZL.curve,mk=c.m[i];lab=mk[1];txt=mk[2];vzDraw(k,v.L[i],c.pts.map(cmap(c))[mk[0]],mk[1],first);
     el.querySelectorAll(".ex,.exl").forEach(e=>e.classList.toggle("on",i>=+e.dataset.m))}
   const cap=el.querySelector(".cap");cap.innerHTML=`<b>Step ${i+1} of ${n} · ${lab}</b>${txt}`;cap.classList.remove("in");void cap.offsetWidth;cap.classList.add("in");
