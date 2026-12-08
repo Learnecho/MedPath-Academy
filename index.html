@@ -22,7 +22,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wrap{max-width:980px;margin:0 auto;padding:0 max(4vw,16px)}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--mute)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){:where(body :not(.scene):not(.scene *):not(.vzsvg *)),:where(body :not(.scene):not(.scene *):not(.vzsvg *))::before,:where(body :not(.scene):not(.scene *):not(.vzsvg *))::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -40,7 +40,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 <header class="top"><div class="wrap">
   <div class="brand">
     <div class="logo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#13284d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
-    <div><b>MedPath Academy</b><small>Zero to mastery, one subject at a time · <span style="opacity:.7">v2026.12.08c</span></small></div>
+    <div><b>MedPath Academy</b><small>Zero to mastery, one subject at a time · <span style="opacity:.7">v2026.12.08d</span></small></div>
   </div>
   <nav class="subs" id="subs" aria-label="Subjects"></nav>
 </div></header>
@@ -121,33 +121,33 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 <script>
 window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
 </script>
-<script src="content/u1.js?v=2026.12.08c"></script>
-<script src="content/u2.js?v=2026.12.08c"></script>
-<script src="content/u3.js?v=2026.12.08c"></script>
-<script src="content/u4.js?v=2026.12.08c"></script>
-<script src="content/u5.js?v=2026.12.08c"></script>
-<script src="content/u6.js?v=2026.12.08c"></script>
-<script src="content/u7.js?v=2026.12.08c"></script>
-<script src="content/u8.js?v=2026.12.08c"></script>
-<script src="content/u9.js?v=2026.12.08c"></script>
-<script src="content/x1.js?v=2026.12.08c"></script>
-<script src="content/x2.js?v=2026.12.08c"></script>
-<script src="content/x3.js?v=2026.12.08c"></script>
-<script src="content/x4.js?v=2026.12.08c"></script>
-<script src="content/x5.js?v=2026.12.08c"></script>
-<script src="content/x6.js?v=2026.12.08c"></script>
-<script src="content/x7.js?v=2026.12.08c"></script>
-<script src="content/x8.js?v=2026.12.08c"></script>
-<script src="content/x9.js?v=2026.12.08c"></script>
-<script src="content/s1.js?v=2026.12.08c"></script>
-<script src="content/s2.js?v=2026.12.08c"></script>
-<script src="content/s3.js?v=2026.12.08c"></script>
-<script src="content/s4.js?v=2026.12.08c"></script>
-<script src="content/s5.js?v=2026.12.08c"></script>
-<script src="content/s6.js?v=2026.12.08c"></script>
-<script src="content/s7.js?v=2026.12.08c"></script>
-<script src="content/s8.js?v=2026.12.08c"></script>
-<script src="content/s9.js?v=2026.12.08c"></script>
+<script src="content/u1.js?v=2026.12.08d"></script>
+<script src="content/u2.js?v=2026.12.08d"></script>
+<script src="content/u3.js?v=2026.12.08d"></script>
+<script src="content/u4.js?v=2026.12.08d"></script>
+<script src="content/u5.js?v=2026.12.08d"></script>
+<script src="content/u6.js?v=2026.12.08d"></script>
+<script src="content/u7.js?v=2026.12.08d"></script>
+<script src="content/u8.js?v=2026.12.08d"></script>
+<script src="content/u9.js?v=2026.12.08d"></script>
+<script src="content/x1.js?v=2026.12.08d"></script>
+<script src="content/x2.js?v=2026.12.08d"></script>
+<script src="content/x3.js?v=2026.12.08d"></script>
+<script src="content/x4.js?v=2026.12.08d"></script>
+<script src="content/x5.js?v=2026.12.08d"></script>
+<script src="content/x6.js?v=2026.12.08d"></script>
+<script src="content/x7.js?v=2026.12.08d"></script>
+<script src="content/x8.js?v=2026.12.08d"></script>
+<script src="content/x9.js?v=2026.12.08d"></script>
+<script src="content/s1.js?v=2026.12.08d"></script>
+<script src="content/s2.js?v=2026.12.08d"></script>
+<script src="content/s3.js?v=2026.12.08d"></script>
+<script src="content/s4.js?v=2026.12.08d"></script>
+<script src="content/s5.js?v=2026.12.08d"></script>
+<script src="content/s6.js?v=2026.12.08d"></script>
+<script src="content/s7.js?v=2026.12.08d"></script>
+<script src="content/s8.js?v=2026.12.08d"></script>
+<script src="content/s9.js?v=2026.12.08d"></script>
 <style>
 .scene text{font:600 11px Inter,system-ui,sans-serif;fill:var(--ink)}
 .scene .s{font-size:9.5px;font-weight:500;fill:var(--mute)}
@@ -171,13 +171,12 @@ window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[
 .scene [data-show],.scene [data-op]{transition:opacity .55s}
 .scene [data-fill]{transition:fill 1s,fill-opacity 1s}
 .scene [data-move]>*{opacity:0}
-.scene [data-move].run>*{animation:mpMove var(--t,1.8s) linear infinite}
+
 .scene [data-move].run>*:nth-child(2){animation-delay:calc(var(--t,1.8s)/3)}.scene [data-move].run>*:nth-child(3){animation-delay:calc(var(--t,1.8s)*2/3)}
 .scene [data-move].run>*:nth-child(4){animation-delay:calc(var(--t,1.8s)/6)}.scene [data-move].run>*:nth-child(5){animation-delay:calc(var(--t,1.8s)/2)}
 @keyframes mpMove{0%{opacity:0;transform:translate(0,0)}12%,82%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
 .scene .pz{animation:mpPulse 1s ease-in-out infinite}
 @keyframes mpPulse{0%,100%{opacity:1}50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.scene [data-move].run>*{animation:none;opacity:1;transform:translate(calc(var(--dx)/2),calc(var(--dy)/2))}}
 </style>
 <script>
 /* Scene engine. In a scene's SVG, these attributes drive each step (i = step index from 0):
@@ -187,6 +186,8 @@ window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[
    data-move="dx,dy" data-on="0,3" [data-t="2.4s"]   children travel by dx,dy on those steps (repeating) */
 function stepIn(spec,i){return spec.split(",").some(r=>{r=r.trim();if(!r)return false;if(r.endsWith("-"))return i>=+r.slice(0,-1);const[a,b]=r.split("-");return b===undefined?i===+a:i>=+a&&i<=+b})}
 function stepVal(spec,i){let v=null,best=-1;spec.split(";").forEach(p=>{const k=p.indexOf(":");if(k<0)return;const n=+p.slice(0,k);if(n<=i&&n>best){best=n;v=p.slice(k+1)}});return v}
+const MVK={};function mvKey(m){const[dx,dy]=m.split(",").map(Number),n="mv_"+String(dx).replace("-","m")+"_"+String(dy).replace("-","m");if(!MVK[n]){MVK[n]=1;let st=document.getElementById("mvk");if(!st){st=document.createElement("style");st.id="mvk";document.head.appendChild(st)}
+  const kf=`{0%{opacity:0;transform:translate(0px,0px)}12%{opacity:1}82%{opacity:1}100%{opacity:0;transform:translate(${dx}px,${dy}px)}}`;st.appendChild(document.createTextNode(`@keyframes ${n}${kf}@-webkit-keyframes ${n}${kf}`))}return n}
 function sceneApply(root,i){
   root.querySelectorAll("[data-show]").forEach(e=>e.style.opacity=stepIn(e.dataset.show,i)?1:0);
   root.querySelectorAll("[data-op]").forEach(e=>{const v=stepVal(e.dataset.op,i);e.style.opacity=v==null?"":v});
@@ -194,10 +195,11 @@ function sceneApply(root,i){
   root.querySelectorAll("[data-fill]").forEach(e=>{const v=stepVal(e.dataset.fill,i);e.style.fill=v==null?"":v});
   root.querySelectorAll("[data-tx]").forEach(e=>{if(e.dataset.tx0==null)e.dataset.tx0=e.textContent;const v=stepVal(e.dataset.tx,i);e.textContent=v==null?e.dataset.tx0:v});
   root.querySelectorAll("[data-pulse]").forEach(e=>e.classList.toggle("pz",stepIn(e.dataset.pulse,i)));
-  root.querySelectorAll("[data-move]").forEach(e=>{const[dx,dy]=e.dataset.move.split(",");e.style.setProperty("--dx",dx+"px");e.style.setProperty("--dy",dy+"px");if(e.dataset.t)e.style.setProperty("--t",e.dataset.t);e.classList.toggle("run",stepIn(e.dataset.on||"",i))});
+  root.querySelectorAll("[data-move]").forEach(e=>{const on=stepIn(e.dataset.on||"",i);e.classList.toggle("run",on);const name=mvKey(e.dataset.move),t=e.dataset.t||"1.8s",kids=[...e.children];
+    kids.forEach((c,k)=>{c.style.animation=on?`${name} ${t} linear ${(parseFloat(t)*[0,1/3,2/3,1/6,1/2][k%5]).toFixed(2)}s infinite`:"none";c.style.webkitAnimation=c.style.animation})});
 }
 /* phone home-screen apps can hold an old copy: check for a newer version and reload once */
-(function(){const V="2026.12.08c";if(!/github\.io$/.test(location.hostname))return;try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k="mp-up-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}location.replace(location.pathname+"?v="+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})}catch(e){}})();
+(function(){const V="2026.12.08d";if(!/github\.io$/.test(location.hostname))return;try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k="mp-up-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}location.replace(location.pathname+"?v="+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})}catch(e){}})();
 </script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="mpArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs></svg>
 
@@ -250,7 +252,7 @@ function sceneApply(root,i){
 <script>
 /* ===== Animated diagrams: step-through pathways (flow) and animated curves (curve) ===== */
 const VZ={};let VZL=null;
-const vzRM=()=>window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+const vzRM=()=>false;
 function vizHTML(l){
   let h="";
   if(l.curve){const c=l.curve;h+=`<section class="viz" data-k="curve"><div class="vzh"><span class="tag vzt">▶ Animated graph</span><h3>${c.t}</h3></div>${curveSVG(c)}
