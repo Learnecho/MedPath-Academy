@@ -119,35 +119,38 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 </style>
 
 <script>
-window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
+window.MP={units:[],ext:{},scn:{},sc(id,svg){this.scn[id]=svg},x(id,o){this.ext[id]=o},unit(u){this.units.push(u)},lz:{},les(id,o){this.lz[id]=o},t(h,r){return '<table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+r.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}};
 </script>
-<script src="content/u1.js?v=2026.12.08d"></script>
-<script src="content/u2.js?v=2026.12.08d"></script>
-<script src="content/u3.js?v=2026.12.08d"></script>
-<script src="content/u4.js?v=2026.12.08d"></script>
-<script src="content/u5.js?v=2026.12.08d"></script>
-<script src="content/u6.js?v=2026.12.08d"></script>
-<script src="content/u7.js?v=2026.12.08d"></script>
-<script src="content/u8.js?v=2026.12.08d"></script>
-<script src="content/u9.js?v=2026.12.08d"></script>
-<script src="content/x1.js?v=2026.12.08d"></script>
-<script src="content/x2.js?v=2026.12.08d"></script>
-<script src="content/x3.js?v=2026.12.08d"></script>
-<script src="content/x4.js?v=2026.12.08d"></script>
-<script src="content/x5.js?v=2026.12.08d"></script>
-<script src="content/x6.js?v=2026.12.08d"></script>
-<script src="content/x7.js?v=2026.12.08d"></script>
-<script src="content/x8.js?v=2026.12.08d"></script>
-<script src="content/x9.js?v=2026.12.08d"></script>
-<script src="content/s1.js?v=2026.12.08d"></script>
-<script src="content/s2.js?v=2026.12.08d"></script>
-<script src="content/s3.js?v=2026.12.08d"></script>
-<script src="content/s4.js?v=2026.12.08d"></script>
-<script src="content/s5.js?v=2026.12.08d"></script>
-<script src="content/s6.js?v=2026.12.08d"></script>
-<script src="content/s7.js?v=2026.12.08d"></script>
-<script src="content/s8.js?v=2026.12.08d"></script>
-<script src="content/s9.js?v=2026.12.08d"></script>
+<script src="content/u1.js?v=2026.12.10a"></script>
+<script src="content/u2.js?v=2026.12.10a"></script>
+<script src="content/u3.js?v=2026.12.10a"></script>
+<script src="content/u4.js?v=2026.12.10a"></script>
+<script src="content/u5.js?v=2026.12.10a"></script>
+<script src="content/u6.js?v=2026.12.10a"></script>
+<script src="content/u7.js?v=2026.12.10a"></script>
+<script src="content/u8.js?v=2026.12.10a"></script>
+<script src="content/u9.js?v=2026.12.10a"></script>
+<script src="content/x1.js?v=2026.12.10a"></script>
+<script src="content/x2.js?v=2026.12.10a"></script>
+<script src="content/x3.js?v=2026.12.10a"></script>
+<script src="content/x4.js?v=2026.12.10a"></script>
+<script src="content/x5.js?v=2026.12.10a"></script>
+<script src="content/x6.js?v=2026.12.10a"></script>
+<script src="content/x7.js?v=2026.12.10a"></script>
+<script src="content/x8.js?v=2026.12.10a"></script>
+<script src="content/x9.js?v=2026.12.10a"></script>
+<script src="content/s1.js?v=2026.12.10a"></script>
+<script src="content/s2.js?v=2026.12.10a"></script>
+<script src="content/s3.js?v=2026.12.10a"></script>
+<script src="content/s4.js?v=2026.12.10a"></script>
+<script src="content/s5.js?v=2026.12.10a"></script>
+<script src="content/s6.js?v=2026.12.10a"></script>
+<script src="content/s7.js?v=2026.12.10a"></script>
+<script src="content/s8.js?v=2026.12.10a"></script>
+<script src="content/s9.js?v=2026.12.10a"></script>
+<script src="content/p0.js?v=2026.12.10a"></script>
+<script src="content/p1.js?v=2026.12.10a"></script>
+<script src="content/p1b.js?v=2026.12.10a"></script>
 <style>
 .scene text{font:600 11px Inter,system-ui,sans-serif;fill:var(--ink)}
 .scene .s{font-size:9.5px;font-weight:500;fill:var(--mute)}
@@ -199,7 +202,7 @@ function sceneApply(root,i){
     kids.forEach((c,k)=>{c.style.animation=on?`${name} ${t} linear ${(parseFloat(t)*[0,1/3,2/3,1/6,1/2][k%5]).toFixed(2)}s infinite`:"none";c.style.webkitAnimation=c.style.animation})});
 }
 /* phone home-screen apps can hold an old copy: check for a newer version and reload once */
-(function(){const V="2026.12.08d";if(!/github\.io$/.test(location.hostname))return;try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k="mp-up-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}location.replace(location.pathname+"?v="+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})}catch(e){}})();
+(function(){const V="2026.12.10a";if(!/github\.io$/.test(location.hostname))return;try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k="mp-up-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}location.replace(location.pathname+"?v="+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})}catch(e){}})();
 </script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="mpArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs></svg>
 
@@ -311,6 +314,25 @@ function vzAct(b){const k=b.dataset.k,v=VZ[k];if(!v)return;const a=b.dataset.vz,
 </script>
 
 <style>
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.stat b small{font-size:.55em;color:var(--mute);font-weight:600}
+.steps.n4,.steps.n5{display:flex;overflow-x:auto;scrollbar-width:none;gap:8px}
+.steps.n4 button,.steps.n5 button{flex:1 0 112px}
+.ls button.soon{opacity:.55;cursor:default}
+.obj{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:12px;padding:12px 16px;margin:0 0 18px;background:var(--card)}
+.obj b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:15px}.obj p{margin:4px 0;color:var(--mute);font-size:14px}.obj ol{margin:6px 0 0;padding-left:20px}.obj li{margin:3px 0}
+:root[data-theme=dark] .obj{border-left-color:#8fb0ec}
+.slide{margin:14px 0 6px}.slidev{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fbf4f7}
+.slidev svg{display:block;width:100%;height:auto}
+.slidev .lbl{opacity:0;transition:opacity .4s}.slidev.lab-on .lbl{opacity:1}
+.slidev .pin{fill:#13284d;stroke:#fff;stroke-width:1.5}.slidev .pint{fill:#fff;font:700 10px Inter,sans-serif}
+.slidev .lbl text{font:700 10px Inter,sans-serif;fill:#13284d;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.slide figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.marks{padding-left:0;list-style:none;margin:12px 0 18px}.marks li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.marks li>b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;margin-right:6px}
+.marks .blur{filter:blur(5px);user-select:none}
+.rounds{list-style:none;padding:0;margin:14px 0}.rounds>li{border-left:3px solid var(--acc);padding:2px 0 10px 14px;margin-bottom:16px;animation:vzin .4s ease}
+.rounds .rh{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
 .timer{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-radius:0 0 12px 12px;padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600;margin-bottom:12px}
 .qn{font-size:13px;color:var(--mute);font-weight:600;margin-top:22px}
 .res{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:6px;margin:12px 0}
@@ -318,93 +340,143 @@ function vzAct(b){const k=b.dataset.k,v=VZ[k];if(!v)return;const a=b.dataset.vz,
 </style>
 <script>
 {
-const SUBJECTS=[["Physiology",1],["Anatomy",0],["Biochemistry",0],["Pathology",0],["Pharmacology",0],["Microbiology",0],["Immunology",0],["Behavioral science",0],["Internal medicine",0]];
-const LVL={1:"Foundations",2:"Core systems I",3:"Core systems II",4:"Mastery"};
-const L={},UNIT={},ORDER=[];
-MP.units.forEach(u=>u.lessons.forEach((l,i)=>{L[l.id]=l;UNIT[l.id]={u,i};ORDER.push(l.id)}));
+/* ===== Subjects ===== */
+const SUBJ={
+  phys:{name:"Physiology",live:1,tag:"Physiology · Year 1",title:"Human physiology, from zero to mastery",
+    blurb:"Every lesson runs the same stations: learn the concept with animated, step-by-step diagrams, check it with a 10-question quiz, then apply it to three USMLE-style clinical vignettes. Switch any lesson between Foundation and USMLE depth. Finish with timed mixed exams drawn from the whole course.",
+    lv:{1:"Foundations",2:"Core systems I",3:"Core systems II",4:"Mastery"}},
+  path:{name:"Pathology",live:1,tag:"Pathology · Year 2",title:"Pathology: the mechanisms of disease",
+    blurb:"Taught the way top medical schools run their pathology course. Each session opens with learning objectives and lecture notes, then an animated mechanism, a virtual microscope lab, a case-based session on the wards, a 10-question quiz and three Step 1–style vignettes. Each block ends with a timed block exam.",
+    lv:{1:"General pathology",2:"Systemic pathology I",3:"Systemic pathology II",4:"Block exams"}},
+  anat:{name:"Anatomy"},bioc:{name:"Biochemistry"},gen:{name:"Genetics"},hist:{name:"Histology"},pharm:{name:"Pharmacology"},micro:{name:"Microbiology"},immu:{name:"Immunology"},beh:{name:"Behavioral science"},im:{name:"Internal medicine"}};
+const SORDER=["phys","path","anat","bioc","hist","gen","pharm","micro","immu","beh","im"];
+const L={},UNIT={},ORDER=[],ORD={};
+MP.units.forEach(u=>{u.subj=u.subj||"phys";u.lessons=u.lessons.map(l=>MP.lz&&MP.lz[l.id]?Object.assign({},l,MP.lz[l.id],{soon:0}):l)});
+MP.units.forEach(u=>u.lessons.forEach((l,i)=>{UNIT[l.id]={u,i};if(l.soon)return;L[l.id]=l;ORDER.push(l.id);(ORD[u.subj]=ORD[u.subj]||[]).push(l.id)}));
+const subjOf=id=>UNIT[id]?UNIT[id].u.subj:(B[id]?B[id].subj:"phys");
 /* merge extra content: animated diagrams, more quiz questions, more vignettes */
-Object.entries(MP.ext).forEach(([id,o])=>{const l=L[id];if(!l)return;if(o.quiz)l.quiz=l.quiz.concat(o.quiz);if(o.cases)l.cases=l.cases.concat(o.cases);if(o.flow)l.flow=o.flow;if(l.flow&&!l.flow.scene&&MP.scn[id])l.flow.scene={svg:MP.scn[id]};if(o.curve)l.curve=o.curve});
-/* fixed, per-case shuffle of vignette answer choices so the correct letter varies */
+Object.entries(MP.ext).forEach(([id,o])=>{const l=L[id];if(!l)return;if(o.quiz)l.quiz=l.quiz.concat(o.quiz);if(o.cases)l.cases=l.cases.concat(o.cases);if(o.flow)l.flow=o.flow;if(o.curve)l.curve=o.curve});
+ORDER.forEach(id=>{const l=L[id];if(l.flow&&!l.flow.scene&&MP.scn[id])l.flow.scene={svg:MP.scn[id]}});
+/* fixed, per-item shuffle of answer choices so the correct letter varies */
 const seed=str=>{let h=2166136261;for(const ch of str){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return ()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return ((h^=h>>>16)>>>0)/4294967296}};
-ORDER.forEach(id=>L[id].cases.forEach((c,ci)=>{const r=seed(id+ci),ix=c.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}c.o=ix.map(j=>c.o[j]);c.why=ix.map(j=>c.why[j]);c.a=ix.indexOf(c.a)}));
-ORDER.forEach(id=>L[id].quiz.forEach((q,qi)=>{if(q.o.every(x=>/^[−+\-]?\d/.test(x)))return;const r=seed(id+"q"+qi),ix=q.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}q.o=ix.map(j=>q.o[j]);q.a=ix.indexOf(q.a)}));
-const BLOCKS=[{id:"block1",title:"Mixed USMLE-style block 1",n:20},{id:"block2",title:"Mixed USMLE-style block 2",n:20},{id:"final",title:"Final physiology mastery exam",n:40}];
+const mix=(arr,key,withWhy)=>arr.forEach((c,ci)=>{if(!withWhy&&c.o.every(x=>/^[−+\-]?\d/.test(x)))return;const r=seed(key+ci),ix=c.o.map((_,j)=>j);for(let j=ix.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[ix[j],ix[k]]=[ix[k],ix[j]]}c.o=ix.map(j=>c.o[j]);if(c.why)c.why=ix.map(j=>c.why[j]);c.a=ix.indexOf(c.a)});
+ORDER.forEach(id=>{const l=L[id];mix(l.cases,id,1);mix(l.quiz,id+"q");if(l.lab)mix(l.lab.qs,id+"lab");if(l.rounds)mix(l.rounds.steps.filter(s=>s.ask).map(s=>s.ask),id+"rd")});
+/* block exams per subject */
+const BLOCKS=[{id:"block1",subj:"phys",title:"Mixed USMLE-style block 1",n:20},{id:"block2",subj:"phys",title:"Mixed USMLE-style block 2",n:20},{id:"final",subj:"phys",title:"Final physiology mastery exam",n:40},
+  {id:"pb-gen",subj:"path",lvl:1,title:"Block exam 1 · General pathology",n:40},{id:"pb-sys1",subj:"path",lvl:2,title:"Block exam 2 · Systemic pathology I",n:40},{id:"pb-sys2",subj:"path",lvl:3,title:"Block exam 3 · Systemic pathology II",n:40},{id:"pb-final",subj:"path",title:"Pathology final examination",n:50}];
 const B={};BLOCKS.forEach(b=>B[b.id]=b);
-const POOL=[];ORDER.forEach(id=>{const l=L[id];l.quiz.forEach((q,i)=>POOL.push(id+":q:"+i));l.cases.forEach((c,i)=>POOL.push(id+":c:"+i))});
-const item=ref=>{const [id,k,i]=ref.split(":"),l=L[id];if(!l)return null;const x=k==="q"?l.quiz[+i]:l.cases[+i];return {id,k,x,l}};
+const poolFor=b=>{const P_=[];(ORD[b.subj]||[]).forEach(id=>{if(b.lvl&&UNIT[id].u.level!==b.lvl)return;const l=L[id];l.quiz.forEach((q,i)=>P_.push(id+":q:"+i));l.cases.forEach((c,i)=>P_.push(id+":c:"+i))});return P_};
+const item=ref=>{const [id,k,i]=ref.split(":"),l=L[id];if(!l)return null;const x=k==="q"?l.quiz[+i]:l.cases[+i];return x?{id,k,x,l}:null};
 
 let P={};try{P=JSON.parse(localStorage.getItem("medpath-p")||"{}")}catch(e){}
 ORDER.forEach(id=>{const s=P[id];if(!s)return;const l=L[id];if(Object.keys(s.ans||{}).length<l.quiz.length)s.quiz=null;if(Object.keys(s.cans||{}).length<l.cases.length)s.case=null;else if(typeof s.case!=="number")s.case=l.cases.filter((c,k)=>s.cans[k]===c.a).length});
 const save=()=>{try{localStorage.setItem("medpath-p",JSON.stringify(P))}catch(e){}};
-const st=id=>P[id]||(P[id]={learn:0,quiz:null,ans:{},cans:{},case:null});
+const st=id=>{const s=P[id]||(P[id]={learn:0,quiz:null,ans:{},cans:{},case:null});s.lans=s.lans||{};s.rans=s.rans||{};s.rk=s.rk||0;return s};
 const app=document.getElementById("app");
-let mode="found",tab="learn",cur=null,tick=null;
+let mode="found",tab="learn",cur=null,tick=null,subj="phys",labOn=false;
+try{const k=localStorage.getItem("medpath-subj");if(SUBJ[k]&&SUBJ[k].live)subj=k}catch(e){}
 window.tabNow=()=>tab;window.curLesson=()=>cur&&L[cur];
 
-document.getElementById("subs").innerHTML=SUBJECTS.map(([s,on])=>`<button class="${on?"on":""}" ${on?'aria-current="page"':""} data-s="${s}">${s}${on?"":"<i>soon</i>"}</button>`).join("");
-document.getElementById("subs").onclick=e=>{const b=e.target.closest("button");if(b&&!b.classList.contains("on"))toast(b.dataset.s+" is planned. Physiology is the first subject.")};
+function navSubs(){document.getElementById("subs").innerHTML=SORDER.map(k=>{const s=SUBJ[k],on=k===subj;return `<button class="${on?"on":""}${s.live?" live":""}" ${on?'aria-current="page"':""} data-s="${k}">${s.name}${s.live?"":"<i>soon</i>"}</button>`}).join("")}
+document.getElementById("subs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.s;if(SUBJ[k].live){location.hash="s-"+k;return}toast(SUBJ[k].name+" is planned and will be added after Pathology.")};
 function toast(m){let t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#13284d;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;max-width:90vw;z-index:9;box-shadow:0 6px 20px #0004";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",2600)}
+function setSubj(k){if(subj!==k){subj=k;try{localStorage.setItem("medpath-subj",k)}catch(e){}}navSubs()}
 
-const pct=id=>{const s=P[id];if(!s)return 0;return Math.round(((s.learn?1:0)+(s.quiz!=null?1:0)+(s.case!=null?1:0))/3*100)};
-const mastered=id=>{if(B[id]){const s=P[id];return !!(s&&s.best!=null&&s.best>=70)}const s=P[id];return !!(s&&s.learn&&s.quiz!=null&&s.quiz>=Math.ceil(L[id].quiz.length*0.7)&&s.case!=null&&s.case>=Math.ceil(L[id].cases.length*2/3))};
+/* stations a lesson has, in teaching order */
+const stations=l=>["learn"].concat(l.lab?["lab"]:[],l.rounds?["rounds"]:[],["quiz","case"]);
+const sDone=(id,k)=>{const s=P[id];if(!s)return false;return k==="learn"?!!s.learn:k==="quiz"?s.quiz!=null:k==="case"?s.case!=null:k==="lab"?s.lab!=null:!!s.rdone};
+const pct=id=>{const l=L[id];if(!l||!P[id])return 0;const S=stations(l);return Math.round(S.filter(k=>sDone(id,k)).length/S.length*100)};
+const mastered=id=>{const s=P[id];if(B[id])return !!(s&&s.best!=null&&s.best>=70);const l=L[id];if(!s||!l)return false;
+  return !!(s.learn&&s.quiz!=null&&s.quiz>=Math.ceil(l.quiz.length*0.7)&&s.case!=null&&s.case>=Math.ceil(l.cases.length*2/3)&&(!l.lab||s.lab!=null)&&(!l.rounds||s.rdone))};
 const L4=l=>"ABCDE"[l];
 
 function home(){
-  const done=ORDER.filter(mastered).length,ex=BLOCKS.filter(b=>mastered(b.id)).length;
-  const units=MP.units.concat([{level:4,title:"Mastery exams",blocks:1}]);
-  const lv=[1,2,3,4].map(n=>({n,us:units.filter(u=>u.level===n)}));
-  app.innerHTML=`<div class="wrap"><section class="hero"><span class="tag">Physiology</span><h1 style="margin-top:10px">Human physiology, from zero to mastery</h1>
-  <p>Every lesson runs the same three stations: learn the concept with animated, step-by-step diagrams, check it with a 10-question quiz, then apply it to three USMLE-style clinical vignettes. Switch any lesson between Foundation and USMLE depth. Finish with timed mixed exams drawn from the whole course.</p>
-  <div class="stats"><div class="stat"><b>${ORDER.length}</b><span>lessons in ${MP.units.length} units</span></div><div class="stat"><b>${done}</b><span>lessons mastered</span></div><div class="stat"><b>${ex}/${BLOCKS.length}</b><span>mastery exams passed</span></div></div></section>
-  ${lv.map(L_=>`<section class="lvl"><div class="lvlh"><span class="tag">Level ${L_.n}</span><h2>${LVL[L_.n]}</h2></div>${L_.us.map(u=>u.blocks?blockUnit():unitCard(u)).join("")}</section>`).join("")}
-  <p class="note">Progress is saved in this browser only. A lesson counts as mastered when you finish the reading, score at least 70% on the 10-question quiz and get at least 2 of the 3 clinical vignettes right. An exam counts as passed at 70% or higher.</p></div>`;
+  const S=SUBJ[subj],ids=ORD[subj]||[],us=MP.units.filter(u=>u.subj===subj),bl=BLOCKS.filter(b=>b.subj===subj);
+  const all=us.reduce((a,u)=>a+u.lessons.length,0),done=ids.filter(mastered).length,ex=bl.filter(b=>mastered(b.id)).length;
+  const units=us.concat([{level:4,title:subj==="phys"?"Mastery exams":"Block examinations",blocks:1}]);
+  const lv=[1,2,3,4].map(n=>({n,us:units.filter(u=>u.level===n)})).filter(x=>x.us.length);
+  app.innerHTML=`<div class="wrap"><section class="hero"><span class="tag">${S.tag}</span><h1 style="margin-top:10px">${S.title}</h1><p>${S.blurb}</p>
+  <div class="stats"><div class="stat"><b>${ids.length}${all>ids.length?`<small>/${all}</small>`:""}</b><span>lessons ready in ${us.length} units</span></div><div class="stat"><b>${done}</b><span>lessons mastered</span></div><div class="stat"><b>${ex}/${bl.length}</b><span>exams passed</span></div></div>
+  <div class="next" style="justify-content:flex-start;margin-top:14px"><button class="btn ghost" data-go="transcript">View my transcript</button></div></section>
+  ${lv.map(L_=>`<section class="lvl"><div class="lvlh"><span class="tag">Level ${L_.n}</span><h2>${S.lv[L_.n]}</h2></div>${L_.us.map(u=>u.blocks?blockUnit(bl):unitCard(u)).join("")}</section>`).join("")}
+  <p class="note">Progress is saved in this browser only. A lesson counts as mastered when you finish every station, score at least 70% on the quiz and get at least 2 of the 3 clinical vignettes right. An exam counts as passed at 70% or higher.</p></div>`;
 }
-function unitCard(u){const p=Math.round(u.lessons.reduce((a,l)=>a+pct(l.id),0)/u.lessons.length);
-  return `<div class="unit"><div class="meta"><h3>${u.title}</h3><small style="color:var(--mute);font-size:13px">${p}% complete</small></div><div class="bar"><i style="width:${p}%"></i></div>
-  <ul class="ls">${u.lessons.map((l,i)=>{const m=mastered(l.id),c=pct(l.id);return `<li><button data-go="${l.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${l.title}</span><small>${m?"Mastered":c?c+"%":l.mins+" min"}</small></button></li>`}).join("")}</ul></div>`}
-function blockUnit(){return `<div class="unit"><div class="meta"><h3>Mastery exams</h3><small style="color:var(--mute);font-size:13px">Timed · 90 s per question</small></div>
-  <ul class="ls">${BLOCKS.map((b,i)=>{const s=P[b.id],m=mastered(b.id);return `<li><button data-go="${b.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${b.title} · ${b.n} questions</span><small>${s&&s.best!=null?"Best "+s.best+"%":"Not taken"}</small></button></li>`}).join("")}</ul></div>`}
+function unitCard(u){const ready=u.lessons.filter(l=>!l.soon),p=ready.length?Math.round(ready.reduce((a,l)=>a+pct(l.id),0)/u.lessons.length):0;
+  return `<div class="unit"><div class="meta"><h3>${u.title}</h3><small style="color:var(--mute);font-size:13px">${ready.length?p+"% complete":"Coming next"}</small></div><div class="bar"><i style="width:${p}%"></i></div>
+  <ul class="ls">${u.lessons.map((l,i)=>{if(l.soon)return `<li><button class="soon" data-soon="1" aria-disabled="true"><span class="dot">${i+1}</span><span class="t">${l.title}</span><small>Soon</small></button></li>`;const m=mastered(l.id),c=pct(l.id);return `<li><button data-go="${l.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${l.title}</span><small>${m?"Mastered":c?c+"%":l.mins+" min"}</small></button></li>`}).join("")}</ul></div>`}
+function blockUnit(bl){return `<div class="unit"><div class="meta"><h3>${subj==="phys"?"Mastery exams":"Block examinations"}</h3><small style="color:var(--mute);font-size:13px">Timed · 90 s per question</small></div>
+  <ul class="ls">${bl.map((b,i)=>{const s=P[b.id],m=mastered(b.id),n=poolFor(b).length,ok=n>=Math.min(b.n,20);return ok?`<li><button data-go="${b.id}"><span class="dot ${m?"ok":"go"}">${m?"✓":i+1}</span><span class="t">${b.title} · ${Math.min(b.n,n)} questions</span><small>${s&&s.best!=null?"Best "+s.best+"%":"Not taken"}</small></button></li>`:`<li><button class="soon" data-soon="1" aria-disabled="true"><span class="dot">${i+1}</span><span class="t">${b.title}</span><small>Opens when its lessons are ready</small></button></li>`}).join("")}</ul></div>`}
+
+function transcript(){
+  const rows=SORDER.filter(k=>SUBJ[k].live).map(k=>{const ids=ORD[k]||[],all=MP.units.filter(u=>u.subj===k).reduce((a,u)=>a+u.lessons.length,0),m=ids.filter(mastered).length,bl=BLOCKS.filter(b=>b.subj===k);
+    const qs=ids.map(id=>P[id]&&P[id].quiz!=null?P[id].quiz/L[id].quiz.length:null).filter(x=>x!=null),avg=qs.length?Math.round(qs.reduce((a,b)=>a+b,0)/qs.length*100)+"%":"—";
+    const exams=bl.map(b=>P[b.id]&&P[b.id].best!=null?`${b.title.replace(/ ·.*/,"")}: ${P[b.id].best}%`:"").filter(Boolean).join("<br>")||"—";
+    const status=m===all&&all?"Completed":m?"In progress":"Not started";
+    return `<tr><td><b>${SUBJ[k].name}</b><br><small style="color:var(--mute)">${SUBJ[k].tag}</small></td><td>${m}/${all}</td><td>${avg}</td><td>${exams}</td><td>${status}</td></tr>`}).join("");
+  app.innerHTML=`<div class="wrap"><div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">Student record</span></div><h1 class="lh">My transcript</h1>
+  <p style="color:var(--mute)">Your record across MedPath Academy courses on this device.</p><section class="panel"><div style="overflow-x:auto"><table><tr><th>Course</th><th>Lessons mastered</th><th>Average quiz</th><th>Exams (best)</th><th>Status</th></tr>${rows}</table></div></section></div>`}
 
 function opts(o,a,sel,key,dis){return o.map((x,j)=>`<button class="opt ${a==null?(sel===j?"sel":""):j===a?"right":j===sel?"wrong":""}" ${dis?"disabled":""} ${key}="${j}"><span class="l">${L4(j)}</span><span>${x}</span></button>`).join("")}
+const qblock=(q,k,a,key)=>`<div class="q"><p class="s">${k+1}. ${q.q}</p>${opts(q.o,a==null?null:q.a,a,`${key}="${k}" data-o`,a!=null)}${a!=null?`<div class="fb"><b class="${a===q.a?"ok":"no"}">${a===q.a?"Correct.":"Not quite."}</b> ${q.e}</div>`:""}</div>`;
+const ghost=`class="btn ghost"`;
 
 function lesson(id){
-  const l=L[id],s=st(id),{u,i}=UNIT[id];cur=id;
-  const ix=ORDER.indexOf(id),nx=ORDER[ix+1];
-  const stp=[["learn","Learn","Concept"],["quiz","Quiz",l.quiz.length+" questions"],["case","Vignettes",l.cases.length+" clinical cases"]];
+  const l=L[id],s=st(id),{u,i}=UNIT[id];cur=id;setSubj(u.subj);
+  const ids=ORD[u.subj],ix=ids.indexOf(id),nx=ids[ix+1],S=stations(l),nxt=k=>S[S.indexOf(k)+1];
+  const NAMES={learn:["Learn","Lecture notes"],lab:["Lab","Virtual microscope"],rounds:["Rounds","Case-based session"],quiz:["Quiz",l.quiz.length+" questions"],case:["Vignettes",l.cases.length+" clinical cases"]};
+  const go=k=>`<button class="btn" data-tab="${k}">${{lab:"Go to the lab",rounds:"Go to rounds",quiz:"Start the quiz",case:"Go to the vignettes"}[k]}</button>`;
   let body="";
   if(tab==="learn"){
-    body=`<div class="mode"><button class="${mode==="found"?"on":""}" data-mode="found">Foundation</button><button class="${mode==="usmle"?"on":""}" data-mode="usmle">USMLE</button></div>
-    ${vizHTML(l)}${l.found}${mode==="usmle"?l.usmle:`<p style="color:var(--mute);font-size:14px;margin-top:18px">Switch to USMLE for equations, high-yield tables and clinical links.</p>`}
-    <div class="next"><button class="btn" data-tab="quiz">I've got it — start the quiz</button></div>`;
+    body=`${l.obj?`<div class="obj"><b>Learning objectives</b><p>By the end of this session you should be able to:</p><ol>${l.obj.map(o=>`<li>${o}</li>`).join("")}</ol></div>`:""}
+    <div class="mode"><button class="${mode==="found"?"on":""}" data-mode="found">Foundation</button><button class="${mode==="usmle"?"on":""}" data-mode="usmle">USMLE</button></div>
+    ${vizHTML(l)}${l.found}${mode==="usmle"?l.usmle:`<p style="color:var(--mute);font-size:14px;margin-top:18px">Switch to USMLE for high-yield tables, associations and clinical links.</p>`}
+    <div class="next">${go(nxt("learn"))}</div>`;
+  }else if(tab==="lab"){
+    const lb=l.lab,n=lb.qs.filter((q,k)=>s.lans[k]!=null).length,sc=lb.qs.filter((q,k)=>s.lans[k]===q.a).length;
+    body=`<span class="tag">Virtual microscope</span><h3 style="margin-top:12px">${lb.t}</h3>${lb.intro?`<p>${lb.intro}</p>`:""}
+    <figure class="slide"><div class="slidev ${labOn?"lab-on":""}">${lb.svg}</div><figcaption>${lb.cap||"Schematic drawing for teaching. Tap “Show labels” to check yourself."}</figcaption></figure>
+    <div class="ctl"><button data-lab="1">${labOn?"Hide labels":"Show labels"}</button></div>
+    <ol class="marks">${lb.marks.map(m=>`<li><b>${m[0]}</b> <span class="${labOn?"":"blur"}">${m[1]}</span>${m[2]&&labOn?`<br><small>${m[2]}</small>`:""}</li>`).join("")}</ol>
+    <h3>Identify it</h3>${lb.qs.map((q,k)=>qblock(q,k,s.lans[k],"data-lq")).join("")}
+    ${n===lb.qs.length?`<div class="fb"><span class="score">${sc}/${lb.qs.length}</span><br>${sc===lb.qs.length?"Sharp eye.":"Look at the slide again with labels on."}</div><div class="next" style="gap:10px"><button ${ghost} data-reset="lab">Retry lab</button>${go(nxt("lab"))}</div>`:""}`;
+  }else if(tab==="rounds"){
+    const R=l.rounds;let open=true,shown=[];
+    for(let k=0;k<R.steps.length;k++){if(!open)break;shown.push(k);const stp=R.steps[k];if(stp.ask?s.rans[k]==null:k>=s.rk)open=false}
+    const fin=shown.length===R.steps.length&&(R.steps[R.steps.length-1].ask?s.rans[R.steps.length-1]!=null:s.rk>=R.steps.length);
+    if(fin&&!s.rdone){s.rdone=1;save()}
+    body=`<span class="tag">Case-based session · on the wards</span><h3 style="margin-top:12px">${R.t}</h3>${R.intro?`<p style="color:var(--mute)">${R.intro}</p>`:""}
+    <ol class="rounds">${shown.map(k=>{const stp=R.steps[k],a=s.rans[k];return `<li><span class="rh">${stp.h}</span><div>${stp.html}</div>
+      ${stp.ask?`<div class="q"><p class="s" style="font-weight:600">${stp.ask.q}</p>${opts(stp.ask.o,a==null?null:stp.ask.a,a,`data-rq="${k}" data-o`,a!=null)}${a!=null?`<div class="fb"><b class="${a===stp.ask.a?"ok":"no"}">${a===stp.ask.a?"Correct.":"Not quite."}</b> ${stp.ask.e}</div>`:""}</div>`:(k>=s.rk?`<div class="next" style="justify-content:flex-start"><button class="btn" data-rnext="${k+1}">Continue</button></div>`:"")}</li>`}).join("")}</ol>
+    ${fin?`<div class="key"><b>Attending's teaching point:</b> ${R.pearl}</div><div class="next" style="gap:10px"><button ${ghost} data-reset="rounds">Restart rounds</button>${go(nxt("rounds"))}</div>`:""}`;
   }else if(tab==="quiz"){
     const n=l.quiz.filter((q,k)=>s.ans[k]!=null).length,sc=l.quiz.filter((q,k)=>s.ans[k]===q.a).length;
-    body=l.quiz.map((q,k)=>{const a=s.ans[k];return `<div class="q"><p class="s">${k+1}. ${q.q}</p>${opts(q.o,a==null?null:q.a,a,`data-q="${k}" data-o`,a!=null)}
-    ${a!=null?`<div class="fb"><b class="${a===q.a?"ok":"no"}">${a===q.a?"Correct.":"Not quite."}</b> ${q.e}</div>`:""}</div>`}).join("")+
-    (n===l.quiz.length?`<div class="fb"><span class="score">${sc}/${l.quiz.length}</span><br>${sc===l.quiz.length?"Excellent. You're ready for the clinical case.":"Review the explanations, then try the case."}</div><div class="next" style="gap:10px"><button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-reset="quiz">Retry quiz</button><button class="btn" data-tab="case">Go to the vignette</button></div>`:"");
+    body=l.quiz.map((q,k)=>qblock(q,k,s.ans[k],"data-q")).join("")+
+    (n===l.quiz.length?`<div class="fb"><span class="score">${sc}/${l.quiz.length}</span><br>${sc===l.quiz.length?"Excellent. You're ready for the clinical cases.":"Review the explanations, then try the cases."}</div><div class="next" style="gap:10px"><button ${ghost} data-reset="quiz">Retry quiz</button>${go("case")}</div>`:"");
   }else{
     const cdone=l.cases.filter((c,k)=>s.cans[k]!=null).length,ccor=l.cases.filter((c,k)=>s.cans[k]===c.a).length;
+    const firstBlock=BLOCKS.find(b=>b.subj===u.subj&&poolFor(b).length>=20);
     body=l.cases.map((c,ci)=>{const a=s.cans[ci];return `<div class="case${ci?" sep":""}"><span class="tag">Case ${ci+1} of ${l.cases.length} · USMLE Step 1 style</span><p class="stem" style="margin-top:14px">${c.stem}</p><p style="font-weight:600">${c.q}</p>
     ${opts(c.o,a==null?null:c.a,a,`data-c="${ci}" data-o`,a!=null)}
     ${a!=null?`<div class="fb"><b class="${a===c.a?"ok":"no"}">${a===c.a?"Correct.":"Not quite — the answer is "+L4(c.a)+"."}</b><ul class="why">${c.why.map((w,j)=>`<li><b>${L4(j)}.</b> ${w}</li>`).join("")}</ul></div>
     <div class="key" style="margin-top:14px"><b>Take-home:</b> ${c.take}</div>`:""}</div>`}).join("")+
-    (s.case!=null?`<div class="fb" style="margin-top:22px"><span class="score">${ccor}/${l.cases.length}</span><br>${ccor>=Math.ceil(l.cases.length*2/3)?"Strong clinical reasoning. Lesson cases passed.":"Read each explanation, then retry the cases."}</div><div class="next" style="gap:10px;flex-wrap:wrap"><button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-reset="case">Retry cases</button>${nx?`<button class="btn" data-go="${nx}">Next: ${L[nx].title}</button>`:`<button class="btn" data-go="block1">Take mastery block 1</button>`}</div>`:`<div class="next" style="gap:10px;flex-wrap:wrap">${nx?`<button class="btn" style="background:none;color:var(--ink);border:1px solid var(--line)" data-go="${nx}">Skip to next lesson: ${L[nx].title}</button>`:""}<span style="color:var(--mute);font-size:14px;align-self:center">${cdone} of ${l.cases.length} cases answered</span></div>`);
+    (s.case!=null?`<div class="fb" style="margin-top:22px"><span class="score">${ccor}/${l.cases.length}</span><br>${ccor>=Math.ceil(l.cases.length*2/3)?"Strong clinical reasoning. Lesson cases passed.":"Read each explanation, then retry the cases."}</div><div class="next" style="gap:10px;flex-wrap:wrap"><button ${ghost} data-reset="case">Retry cases</button>${nx?`<button class="btn" data-go="${nx}">Next: ${L[nx].title}</button>`:firstBlock?`<button class="btn" data-go="${firstBlock.id}">Take ${firstBlock.title}</button>`:""}</div>`:`<div class="next" style="gap:10px;flex-wrap:wrap">${nx?`<button ${ghost} data-go="${nx}">Skip to next lesson: ${L[nx].title}</button>`:""}<span style="color:var(--mute);font-size:14px;align-self:center">${cdone} of ${l.cases.length} cases answered</span></div>`);
   }
   app.innerHTML=`<div class="wrap"><div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">${u.title} · Lesson ${i+1} of ${u.lessons.length}</span></div>
   <h1 class="lh">${l.title}</h1><p style="color:var(--mute);margin:0">${l.mins} min · ${mastered(id)?"Mastered":pct(id)+"% complete"}</p>
-  <div class="steps">${stp.map(([k,a,b])=>`<button class="${tab===k?"on":""} ${(k==="learn"&&s.learn)||(k==="quiz"&&s.quiz!=null)||(k==="case"&&s.case!=null)?"done":""}" data-tab="${k}"><b>${a}</b>${b}</button>`).join("")}</div>
+  <div class="steps n${S.length}">${S.map(k=>`<button class="${tab===k?"on":""} ${sDone(id,k)?"done":""}" data-tab="${k}"><b>${NAMES[k][0]}</b>${NAMES[k][1]}</button>`).join("")}</div>
   <section class="panel">${body}</section></div>`;
 }
 
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startBlock(id){const b=B[id],old=P[id]||{};const cases=shuffle(POOL.filter(r=>r.includes(":c:"))),qs=shuffle(POOL.filter(r=>r.includes(":q:")));
-  const nc=Math.min(cases.length,Math.round(b.n/2));const pick=shuffle(cases.slice(0,nc).concat(qs.slice(0,b.n-nc)));
+function startBlock(id){const b=B[id],old=P[id]||{},pool=poolFor(b);const cases=shuffle(pool.filter(r=>r.includes(":c:"))),qs=shuffle(pool.filter(r=>r.includes(":q:")));
+  const n=Math.min(b.n,pool.length),nc=Math.min(cases.length,Math.round(n/2));const pick=shuffle(cases.slice(0,nc).concat(qs.slice(0,n-nc)));
   P[id]={best:old.best??null,tries:(old.tries||0)+1,qs:pick,ans:{},start:Date.now(),done:false,score:null};save();}
 function finishBlock(id){const s=P[id];if(!s||s.done)return;let c=0;s.qs.forEach((r,k)=>{const it=item(r);if(it&&s.ans[k]===it.x.a)c++});s.score=Math.round(c/s.qs.length*100);s.done=true;s.best=Math.max(s.best??0,s.score);save();}
 function block(id){
-  const b=B[id],s=P[id];cur=id;clearInterval(tick);
-  const head=`<div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">Mastery exam</span></div><h1 class="lh">${b.title}</h1>`;
-  if(!s||!s.qs){app.innerHTML=`<div class="wrap">${head}<section class="panel"><p>${b.n} questions drawn at random from every lesson in the course: about half are long clinical vignettes and half are knowledge checks. You have <b>${Math.round(b.n*1.5)} minutes</b> (90 seconds per question). Answers are revealed only when you submit. Pass mark: 70%.</p><div class="next"><button class="btn" data-start="${id}">Start exam</button></div></section></div>`;return}
-  const limit=b.n*90000;
+  const b=B[id],s=P[id];cur=id;clearInterval(tick);setSubj(b.subj);const n=Math.min(b.n,poolFor(b).length);
+  const head=`<div class="crumb"><button class="back" data-home="1">← Roadmap</button><span class="tag">${b.subj==="phys"?"Mastery exam":"Block examination"}</span></div><h1 class="lh">${b.title}</h1>`;
+  if(!s||!s.qs){app.innerHTML=`<div class="wrap">${head}<section class="panel"><p>${n} questions drawn at random from ${b.lvl?"every lesson in this block":"every lesson in the course"}: about half are long clinical vignettes and half are knowledge checks. You have <b>${Math.round(n*1.5)} minutes</b> (90 seconds per question). Answers are revealed only when you submit. Pass mark: 70%.</p><div class="next"><button class="btn" data-start="${id}">Start exam</button></div></section></div>`;return}
+  const limit=s.qs.length*90000;
   if(!s.done&&Date.now()-s.start>limit)finishBlock(id);
   const answered=Object.keys(s.ans).length;
   const qhtml=s.qs.map((r,k)=>{const it=item(r);if(!it)return"";const x=it.x,a=s.ans[k],shown=s.done;
@@ -421,21 +493,31 @@ function block(id){
   }
 }
 
-function route(){clearInterval(tick);vzStop();const h=location.hash.slice(1);if(L[h]){if(cur!==h)tab="learn";lesson(h);vzMount()}else if(B[h])block(h);else{cur=null;home()}window.scrollTo(0,0)}
+function route(){clearInterval(tick);vzStop();const h=location.hash.slice(1);
+  if(L[h]){if(cur!==h){tab="learn";labOn=false}lesson(h);vzMount()}
+  else if(B[h])block(h);
+  else if(h==="transcript"){cur=null;navSubs();transcript()}
+  else{const m=/^s-(\w+)$/.exec(h);if(m&&SUBJ[m[1]]&&SUBJ[m[1]].live)setSubj(m[1]);else navSubs();cur=null;home()}
+  window.scrollTo(0,0)}
 app.addEventListener("click",e=>{const b=e.target.closest("button,a[data-jump]");if(!b)return;const d=b.dataset;
   if(d.vz){vzAct(b);return}
+  if(d.soon){toast("This lesson is being written and will appear here soon.");return}
   if(d.jump){e.preventDefault();document.getElementById("q"+d.jump)?.scrollIntoView({behavior:"smooth"});return}
   if(d.go){tab="learn";location.hash=d.go;return}
-  if(d.home){location.hash="home";return}
+  if(d.home){location.hash="s-"+subj;return}
   if(d.start){startBlock(d.start);block(d.start);window.scrollTo(0,0);return}
   if(d.submit){const s=P[d.submit],left=s.qs.length-Object.keys(s.ans).length;if(left&&!b.dataset.sure){b.dataset.sure=1;b.textContent=left+" unanswered — tap again to submit";return}finishBlock(d.submit);block(d.submit);window.scrollTo(0,0);return}
   if(d.b!=null){const s=P[cur];if(s.done)return;s.ans[d.b]=+d.o;save();const y=window.scrollY;block(cur);window.scrollTo(0,y);return}
-  const s=cur&&L[cur]&&st(cur);if(!s)return;
-  if(d.mode){mode=d.mode;lesson(cur);vzMount();return}
+  const s=cur&&L[cur]&&st(cur);if(!s)return;const l=L[cur],y=window.scrollY,re=()=>{lesson(cur);vzMount();window.scrollTo(0,y)};
+  if(d.mode){mode=d.mode;re();return}
   if(d.tab){if(tab==="learn")s.learn=1;tab=d.tab;save();vzStop();lesson(cur);vzMount();window.scrollTo(0,0);return}
-  if(d.reset){if(d.reset==="quiz"){s.ans={};s.quiz=null}else{s.cans={};s.case=null}save();lesson(cur);return}
-  if(d.q!=null){const l=L[cur];s.ans[d.q]=+d.o;s.learn=1;if(l.quiz.every((q,k)=>s.ans[k]!=null))s.quiz=l.quiz.filter((q,k)=>s.ans[k]===q.a).length;save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
-  if(d.c!=null){const l=L[cur];s.cans[d.c]=+d.o;s.learn=1;s.case=l.cases.every((c,k)=>s.cans[k]!=null)?l.cases.filter((c,k)=>s.cans[k]===c.a).length:null;save();const y=window.scrollY;lesson(cur);window.scrollTo(0,y);return}
+  if(d.lab){labOn=!labOn;re();return}
+  if(d.reset){if(d.reset==="quiz"){s.ans={};s.quiz=null}else if(d.reset==="lab"){s.lans={};s.lab=null}else if(d.reset==="rounds"){s.rans={};s.rk=0;s.rdone=0}else{s.cans={};s.case=null}save();lesson(cur);window.scrollTo(0,0);return}
+  if(d.rnext){s.rk=Math.max(s.rk,+d.rnext);save();re();return}
+  if(d.rq!=null){s.rans[d.rq]=+d.o;s.learn=1;save();re();return}
+  if(d.lq!=null){s.lans[d.lq]=+d.o;s.learn=1;if(l.lab.qs.every((q,k)=>s.lans[k]!=null))s.lab=l.lab.qs.filter((q,k)=>s.lans[k]===q.a).length;save();re();return}
+  if(d.q!=null){s.ans[d.q]=+d.o;s.learn=1;if(l.quiz.every((q,k)=>s.ans[k]!=null))s.quiz=l.quiz.filter((q,k)=>s.ans[k]===q.a).length;save();re();return}
+  if(d.c!=null){s.cans[d.c]=+d.o;s.learn=1;s.case=l.cases.every((c,k)=>s.cans[k]!=null)?l.cases.filter((c,k)=>s.cans[k]===c.a).length:null;save();re();return}
 });
 window.addEventListener("hashchange",route);
 route();
