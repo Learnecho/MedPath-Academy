@@ -22,8 +22,8 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 | Endocrine | 8 | 70 | **Done (full depth)** |
 | Breast and reproductive | 10 | 97 | **Done (full depth)** |
 | Nervous system (+ eye, peripheral nerve) | 11 | 108 | **Done (full depth)** |
-| Bone, joints, muscle, skin | 4 | 0 | **Next**: ~10 lessons |
-| New units | — | — | Head and neck; pediatric and perinatal; transplant |
+| Bone, joints, muscle, skin | 10 | 109 | **Done (full depth)** |
+| New units | — | — | **Next**: head and neck; pediatric and perinatal; transplant; general pathology cards |
 
 ## After pathology
 1. Physiology: expand to ~85 lessons (exercise, temperature, pregnancy, fetal/newborn, aging, deeper neuro).
