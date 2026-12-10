@@ -14,9 +14,9 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 |---|---|---|---|
 | General pathology (units 1–5) | 21 | — | Lessons done; cards to add |
 | Blood vessels + Heart | 14 | 87 | **Done (full depth)** |
-| Lung | 5 | 0 | Expand next: ~10 lessons (congenital/pediatric, atelectasis, COPD, asthma, bronchiectasis, ILD, pneumoconioses, sarcoid, pneumonias, TB, fungal, vascular, ARDS, tumours, pleura, head and neck/larynx) |
-| Kidney and urinary | 5 | 0 | ~10 lessons |
-| Blood and lymph nodes | 5 | 0 | ~10 lessons |
+| Lung (incl. pleura, upper airway) | 10 | 73 | **Done (full depth)** |
+| Kidney and urinary | 10 | 79 | **Done (full depth)** |
+| Blood and lymph nodes | 5 | 0 | **Next**: ~10 lessons |
 | GI tract | 4 | 0 | ~10 lessons (oral cavity, salivary glands, esophagus, stomach, small bowel, colon, appendix, anus, polyps, cancers) |
 | Liver, biliary, pancreas | 5 | 0 | ~9 lessons |
 | Endocrine | 4 | 0 | ~8 lessons |
