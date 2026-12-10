@@ -12,7 +12,7 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 ## Pathology status
 | System | Lessons | Disease cards | Status |
 |---|---|---|---|
-| General pathology (units 1–5) | 21 | — | Lessons done; cards to add |
+| General pathology (units 1–5) | 21 | 49 | **Done** |
 | Blood vessels + Heart | 14 | 87 | **Done (full depth)** |
 | Lung (incl. pleura, upper airway) | 10 | 73 | **Done (full depth)** |
 | Kidney and urinary | 10 | 79 | **Done (full depth)** |
@@ -23,7 +23,7 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 | Breast and reproductive | 10 | 97 | **Done (full depth)** |
 | Nervous system (+ eye, peripheral nerve) | 11 | 108 | **Done (full depth)** |
 | Bone, joints, muscle, skin | 10 | 109 | **Done (full depth)** |
-| New units | — | — | **Next**: head and neck; pediatric and perinatal; transplant; general pathology cards |
+| Special topics: head and neck, pediatric, transplant | 3 | 18 | **Done (full depth)** |
 
 ## After pathology
 1. Physiology: expand to ~85 lessons (exercise, temperature, pregnancy, fetal/newborn, aging, deeper neuro).
