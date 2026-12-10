@@ -19,8 +19,8 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 | Blood and lymph nodes | 10 | 78 | **Done (full depth)** |
 | GI tract (incl. oral cavity, salivary) | 10 | 74 | **Done (full depth)** |
 | Liver, biliary, pancreas | 10 | 73 | **Done (full depth)** |
-| Endocrine | 4 | 0 | **Next**: ~8 lessons |
-| Breast and reproductive | 4 | 0 | ~10 lessons |
+| Endocrine | 8 | 70 | **Done (full depth)** |
+| Breast and reproductive | 4 | 0 | **Next**: ~10 lessons |
 | Nervous system (+ eye, peripheral nerve) | 4 | 0 | ~12 lessons |
 | Bone, joints, muscle, skin | 4 | 0 | ~10 lessons |
 | New units | — | — | Head and neck; pediatric and perinatal; transplant |
