@@ -17,8 +17,8 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 | Lung (incl. pleura, upper airway) | 10 | 73 | **Done (full depth)** |
 | Kidney and urinary | 10 | 79 | **Done (full depth)** |
 | Blood and lymph nodes | 10 | 78 | **Done (full depth)** |
-| GI tract | 4 | 0 | **Next**: ~10 lessons (oral cavity, salivary glands, esophagus, stomach, small bowel, colon, appendix, anus, polyps, cancers) |
-| Liver, biliary, pancreas | 5 | 0 | ~9 lessons |
+| GI tract (incl. oral cavity, salivary) | 10 | 74 | **Done (full depth)** |
+| Liver, biliary, pancreas | 5 | 0 | **Next**: ~9 lessons |
 | Endocrine | 4 | 0 | ~8 lessons |
 | Breast and reproductive | 4 | 0 | ~10 lessons |
 | Nervous system (+ eye, peripheral nerve) | 4 | 0 | ~12 lessons |
