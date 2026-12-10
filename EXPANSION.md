@@ -26,7 +26,7 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 | Special topics: head and neck, pediatric, transplant | 3 | 18 | **Done (full depth)** |
 
 ## After pathology
-1. Physiology: expand to ~85 lessons (exercise, temperature, pregnancy, fetal/newborn, aging, deeper neuro).
-2. Year 1 foundations: Histology, Biochemistry, Genetics, Anatomy.
+1. Physiology: **done** — expanded from 43 to 77 lessons (signalling, homeostasis, blood and immunity, synapses, Guyton curves, special circulations, reflexes, PFTs, pulmonary circulation, sleep, ventilation, RAAS, water, renal acid, micturition, liver, energy, gut, GH, menstrual cycle, lactation, fetal, stress, bone, vision, hearing, pain, cerebellum/basal ganglia, limbic, CSF, ECG, lymphatics).
+2. **Next**: Year 1 foundations — Histology, Biochemistry, Genetics, Anatomy.
 3. Year 2: Pharmacology, Microbiology, Immunology, Behavioral science.
 4. Clinical years.

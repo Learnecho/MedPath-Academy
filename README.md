@@ -3,8 +3,8 @@
 A virtual medical school: each subject is taught from zero to mastery, the way top medical schools run their courses.
 
 ## Courses
-- **Physiology** (Year 1): 9 units, 43 lessons, mastery exams.
-- **Pathology** (Year 2): 15 units, 67 lessons. General pathology, Systemic pathology I (heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, reproductive, nervous system, bone and skin), with four timed block exams.
+- **Physiology** (Year 1): 10 units, 77 lessons, mastery exams.
+- **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
 - Planned: Anatomy, Biochemistry, Histology, Genetics, Pharmacology, Microbiology, Immunology, Behavioral science, Internal medicine.
 
 ## Each pathology lesson
@@ -19,6 +19,8 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 ## Files
 - `index.html`: the app.
 - `content/u*.js, x*.js, s*.js`: physiology lessons, extras and animations.
-- `content/p0.js`: pathology syllabus and drawing helpers; `content/p1.js` … `p15.js`: pathology lessons by unit.
+- `content/p0.js`: pathology syllabus and drawing helpers; `content/p1.js` … `p16.js` (and `p*b.js` expansions): pathology lessons by unit.
+- `content/d6.js` … `d16.js`: disease atlas cards by system.
+- `content/ph1.js` … `ph6.js`: physiology expansion lessons (added to the existing physiology units).
 
 Open `index.html` or visit https://learnecho.github.io/MedPath-Academy/
