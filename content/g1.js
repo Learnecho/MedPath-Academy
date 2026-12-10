@@ -45,7 +45,7 @@ flow:F("Working out a recessive risk",[["Affected child","aa","fR","","Index","B
 rounds:{t:"Genetic counselling: what are the chances?",intro:"Genetic counselling clinic.",
 steps:[{h:"Case 1",html:"<p>A healthy woman's brother has cystic fibrosis. Her partner has no family history; population carrier frequency 1/25.</p>",ask:Q("Probability their child has CF?",["2/3 × 1/25 × 1/4 = 1/150","1/4","1/100","1/625","1/2"],"Conditional probability.")},
 {h:"Case 2",html:"<p>A man with hemophilia A and an unaffected woman have children.</p>",ask:Q("Risks?",["All daughters carriers; no sons affected","50% of sons affected","All children affected","25% risk each","No risk"],"X-linked recessive.")},
-{h:"Case 3",html:"<p>A woman's maternal uncle has Duchenne; her mother is an obligate? not tested.</p>",ask:Q("Her mother's carrier risk if her uncle is the only case and grandmother is a carrier?",["1/2","1/4","2/3","1","0"],"Daughter of a carrier.")}],
+{h:"Case 3",html:"<p>A woman's maternal uncle has Duchenne muscular dystrophy, and her maternal grandmother is a proven carrier. Her mother has not been tested.</p>",ask:Q("Her mother's carrier risk if her uncle is the only case and grandmother is a carrier?",["1/2","1/4","2/3","1","0"],"Daughter of a carrier.")}],
 pearl:"Remember the 2/3: unaffected siblings of a recessive patient are carriers two times out of three."},
 quiz:[Q("Male-to-male transmission excludes:",["X-linked inheritance","Autosomal dominant","Autosomal recessive","Mitochondrial (also excluded)","None"],"Fathers give Y."),
 Q("Consanguinity mainly increases risk of:",["Autosomal recessive disease","Dominant disease","X-linked dominant","Mitochondrial","Aneuploidy"],"Shared alleles."),
