@@ -8,7 +8,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 - **Histology** (Year 1): 3 units, 19 lessons with virtual microscope slides and 4 block exams.
 - **Genetics** (Year 1): 2 units, 12 lessons (principles of inheritance; clinical genetics: chromosomal, dominant, recessive, X-linked, repeat/imprinting disorders, cancer genetics, prenatal and newborn screening, genetic testing and pharmacogenomics) and 3 block exams.
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
-- **Anatomy** (Year 1, in progress): syllabus of 4 units and 27 lessons; unit 1 (back and limbs) is live with 5 lessons, each with a labelled anatomy lab (vertebra and disc herniation, brachial plexus, humerus and nerves at risk, gluteal region and sciatic nerve, knee ligaments), and block exam 1.
+- **Anatomy** (Year 1, in progress): syllabus of 4 units and 27 lessons; unit 1 (back and limbs) is live with 5 lessons, each with a labelled anatomy lab (vertebra and disc herniation, brachial plexus, humerus and nerves at risk, gluteal region and sciatic nerve, knee ligaments), and block exam 1. Its companion **Anatomy atlas & full course** (`anatomy/`) adds 92 region-by-region lessons, a seven-region interactive atlas and lab (Gray's plates, dissection photographs, X-rays, guided dissections, movement demos, nerve and dermatome maps), 20 imaging cases and 432 USMLE-style vignettes. Lessons not yet written as full MedPath sessions link to the matching atlas lessons, and every written anatomy lesson links to them under "Go deeper in the Anatomy atlas".
 - Planned: Pharmacology, Microbiology, Immunology, Behavioral science, Internal medicine.
 
 ## First principles
@@ -32,6 +32,7 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `content/h0.js` … `h3.js`: histology syllabus, slide helpers and lessons.
 - `content/g1.js`, `g2.js`: genetics syllabus and lessons (unit 1 and unit 2).
 - `content/a0.js`: anatomy syllabus (4 units) and the course logic chain; `a1.js`: unit 1 lessons (back and limbs) with their first-principles chains.
+- `anatomy/index.html` + `anatomy/img/`: the Anatomy atlas & full course (standalone page; progress saved in the browser under `mp-anat-atlas-v1`; `#L-<id>` opens a lesson). The MedPath-to-atlas lesson map is `MP.atlas` at the end of `content/a0.js`.
 - `content/ph1.js` … `ph6.js`: physiology expansion lessons (added to the existing physiology units).
 
 Open `index.html` or visit https://learnecho.github.io/MedPath-Academy/
