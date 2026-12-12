@@ -1,0 +1,230 @@
+/* First principles: genetics, histology and biochemistry lesson chains. Block = [title, core idea, link to next (last: Putting it together), real-life example]. */
+{
+MP.fpl=MP.fpl||{};const L=(k,b)=>{MP.fpl[k]=b};
+/* Genetics */
+L("g-chrom",[
+["DNA is packed into chromosomes","46 chromosomes in 23 pairs carry all genes; each has a centromere and two arms.","Cells must copy and divide them accurately.","A library of 46 volumes in 23 matching pairs."],
+["Mitosis makes identical copies","DNA replicates, then sister chromatids separate into two identical cells; checkpoints (p53, Rb) stop damaged cells.","Sex cells need half the number, so they use meiosis.","Photocopying a book before giving one copy away."],
+["Meiosis halves and shuffles","Homologs pair, cross over and separate (meiosis I), then sister chromatids separate (meiosis II).","Errors in separation cause abnormal chromosome numbers.","Shuffling and dealing half a deck to each player."],
+["Errors and rearrangements","Nondisjunction (often maternal meiosis I, rises with age) and translocations cause aneuploidy and infertility.","Putting it together: copying → separation → errors explains karyotype abnormalities.","Pages dropped or swapped while binding books."]]);
+L("g-nonmend",[
+["Simple rules have exceptions","Not every gene follows dominant/recessive patterns cleanly.","Several mechanisms change how a gene shows itself.","Rules of a game with special cases."],
+["Penetrance and expressivity","Incomplete penetrance: some carriers show nothing; variable expressivity: different severity.","Other mechanisms involve mitochondria or mixtures of cells.","The same seed grows differently in different soil."],
+["Mitochondrial inheritance and mosaicism","Mitochondrial DNA comes only from the mother; heteroplasmy varies severity; mosaics have mixed cell lines.","Single genes can also have many effects, or many genes one effect.","A mixed batch of light bulbs, some faulty."],
+["Pleiotropy, heterogeneity, anticipation","One gene, many features (Marfan); many genes, one disease; worsening over generations (repeats).","Putting it together: knowing the exception explains why pedigrees look irregular.","One broken part affecting many machine functions."]]);
+L("g-popgen",[
+["Allele frequencies describe populations","Each allele has a frequency p or q in a population.","If mating is random and stable, genotype frequencies are predictable.","Counting colored marbles in a big jar."],
+["Hardy-Weinberg","p² + 2pq + q² = 1; p + q = 1.","For rare recessive disease, carrier frequency ≈ 2q.","Drawing two marbles at random."],
+["Calculating carrier risk","If disease frequency is q², then q = √incidence and carriers ≈ 2q.","Family history changes these risks.","Estimating how many people carry a hidden marble."],
+["Family risk","Unaffected sibling of an affected child has a 2/3 chance of being a carrier.","Putting it together: population frequency + family information gives counselling numbers.","Updating odds when you learn new facts."]]);
+L("g-aneuploid",[
+["The wrong number of chromosomes","Extra or missing chromosomes upset gene dosage.","Most aneuploidies are lethal; a few survive.","A recipe with an extra or missing page."],
+["Autosomal trisomies","Trisomy 21, 18 and 13 survive, with features linked to the chromosome involved.","Sex chromosome changes are milder.","Extra copies of the same instructions confuse the cook."],
+["Sex chromosome aneuploidy","Turner (45,X), Klinefelter (47,XXY) are milder because extra X's are inactivated.","Structural changes can also cause syndromes.","A spare page that is mostly ignored."],
+["Microdeletions and translocations","22q11, Williams, cri-du-chat; Robertsonian translocations raise risk of Down syndrome.","Putting it together: dosage change explains features; mechanism explains recurrence risk.","A missing paragraph versus a whole missing page."]]);
+L("g-ad",[
+["One faulty copy is enough","Autosomal dominant disorders show with one abnormal allele.","Often the protein is structural or a receptor, so half the normal amount fails.","One weak link breaks a chain."],
+["Pattern","Affected every generation, males and females, 50% risk to each child, father-to-son transmission.","Penetrance and new mutations complicate it.","A coin flip for each child."],
+["Examples","Familial hypercholesterolemia, Marfan, NF1, ADPKD, Huntington.","Diagnosis and screening follow the gene's function.","Different products with the same weak part."],
+["Counselling","Offer testing to relatives; consider de novo mutations with older fathers.","Putting it together: one bad copy + 50% transmission explains family risk.","Each child takes one of two cards."]]);
+L("g-ar",[
+["Both copies must be faulty","Usually enzyme defects, because half the enzyme is enough.","Carriers are healthy.","Two spare tires: you need both flat to be stuck."],
+["Pattern","Often skips generations; both parents carriers; 25% risk per child; consanguinity increases risk.","Many are metabolic or storage diseases.","One in four chance of drawing two bad cards."],
+["Examples","Cystic fibrosis, sickle cell, PKU, Tay-Sachs, hemochromatosis.","Screening identifies carriers and newborns.","Different factories missing one worker."],
+["Counselling","Carrier testing, newborn screening, prenatal diagnosis.","Putting it together: enzyme logic + 25% risk guides testing.","Checking both parents' cards."]]);
+L("g-xlinked",[
+["Males have one X","An X-linked recessive mutation shows in males; females are usually carriers.","Transmission depends on the parent's sex.","One copy only, no backup."],
+["Pattern","No father-to-son transmission; carrier mothers have 50% affected sons; affected fathers have carrier daughters.","Females may show it through X-inactivation.","Passing a book only to daughters."],
+["Examples","Duchenne, hemophilia A/B, G6PD deficiency, fragile X (X-linked with repeats).","X-linked dominant conditions affect both sexes.","Faulty copies of the same page."],
+["Counselling","Test female relatives for carrier status.","Putting it together: one X in males explains the pattern and the risk.","No spare copy in half the family."]]);
+L("g-repeat",[
+["Repeats can expand","Some genes contain short repeats that grow between generations.","Longer repeats cause earlier, more severe disease (anticipation).","A stutter that worsens with each retelling."],
+["Examples","Huntington (CAG), fragile X (CGG), myotonic dystrophy (CTG), Friedreich ataxia (GAA).","Which parent passes the gene matters.","Different stutters in different songs."],
+["Parent of origin","Huntington expands more through fathers; fragile X and myotonic dystrophy through mothers.","Imprinting also depends on parent of origin.","Copies behave differently depending on who sent them."],
+["Imprinting","Prader-Willi (paternal loss of 15q11–13), Angelman (maternal loss).","Putting it together: repeats and imprinting break simple Mendelian rules in predictable ways.","The same message, read only from one sender."]]);
+L("g-cancer",[
+["Cancer is a genetic disease of cells","Mutations in growth genes and suppressor genes drive cancer.","Inherited mutations give a head start.","Starting a race with one step already done."],
+["Two-hit hypothesis","Suppressor genes need both copies lost; inherited one hit means early, multiple cancers.","Some syndromes repair DNA poorly.","One brake already broken at birth."],
+["Hereditary syndromes","BRCA1/2, Lynch (mismatch repair), FAP (APC), Li-Fraumeni (TP53), RB.","Recognizing them changes screening.","Families with the same weak brake."],
+["Who to test","Early-onset, multiple cancers, family clusters.","Putting it together: hits + inheritance explain early cancer and guide screening.","Checking the brakes in at-risk cars."]]);
+L("g-prenatal",[
+["Screen first, diagnose if positive","Screening tests estimate risk; diagnostic tests confirm.","Different tests fit different times in pregnancy.","A smoke alarm versus checking for fire."],
+["Screening","First-trimester combined test, cell-free DNA, quad screen, anatomy ultrasound.","High-risk results lead to diagnostic sampling.","A filter catches likely cases."],
+["Diagnosis","CVS (10–13 weeks) and amniocentesis (15+ weeks) give fetal cells for karyotype or genes.","After birth, newborn screening catches treatable diseases.","Opening the box to check."],
+["Newborn screening","PKU, hypothyroidism, CF, sickle cell: early treatment prevents harm.","Putting it together: screen → confirm → treat early.","Finding a problem before it causes damage."]]);
+L("g-pharm",[
+["Tests look at different scales","Karyotype (whole chromosomes), FISH and microarray (smaller changes), sequencing (single bases).","Choose the test by the suspected change.","Maps at different zoom levels."],
+["Interpreting results","Pathogenic, benign or uncertain variants; counselling explains meaning and limits.","Genes also change how drugs work.","A spelling change that may or may not alter meaning."],
+["Pharmacogenomics","CYP2C19 (clopidogrel), CYP2D6 (codeine), TPMT (thiopurines), HLA-B*57:01 (abacavir), HLA-B*15:02 (carbamazepine).","Putting it together: pick the right test, interpret carefully, and use genetics to choose safer drugs.","Choosing a key that fits the lock."]]);
+/* Histology */
+L("h-micro",[
+["Stains color by chemistry","Hematoxylin stains acidic structures (nucleus, RNA) blue; eosin stains basic proteins pink.","So color shows what a cell is doing.","Dyes stick to fabrics they match."],
+["Organelles reflect function","Lots of rough ER: protein secretion; mitochondria: energy; smooth ER: lipid/steroid making.","Microscopes and special stains reveal more.","Tools in a workshop show the job."],
+["Special stains and microscopes","PAS (carbohydrate), trichrome (collagen), EM for fine structure.","Putting it together: stain + organelles lets you guess a cell's function.","Different lights show different details."]]);
+L("h-ct",[
+["Connective tissue supports","Cells (fibroblasts) sit in a matrix of fibers and ground substance.","Fiber type matches the mechanical need.","Concrete with steel bars."],
+["Fibers","Collagen I (tension), III (reticular, flexible), elastic fibers (recoil).","Arrangement changes strength.","Ropes, nets and rubber bands."],
+["Loose vs dense","Loose (cushions, holds vessels) vs dense regular (tendons) and irregular (dermis).","Defects in collagen cause disease.","Packing foam versus a strong rope."],
+["Collagen disorders","Scurvy (hydroxylation), Ehlers-Danlos, osteogenesis imperfecta.","Putting it together: fiber type and arrangement explain function and disease.","A weak rope fails under load."]]);
+L("h-cart",[
+["Cartilage resists compression","Chondrocytes in a firm, avascular matrix; nutrients diffuse slowly.","So cartilage heals poorly.","A gel cushion."],
+["Three types","Hyaline (joints), elastic (ear), fibrocartilage (discs).","Bone adds minerals for strength.","Different cushions for different uses."],
+["Bone structure","Osteons with central canals; osteoblasts, osteocytes, osteoclasts.","Bone forms by two routes.","A building with plumbing channels."],
+["Bone formation","Intramembranous (flat bones) and endochondral (long bones, growth plate).","Putting it together: structure explains growth, healing and fractures.","Building directly versus from a model."]]);
+L("h-blood",[
+["Blood is a fluid tissue","Plasma plus cells: red cells, white cells, platelets.","All cells come from marrow stem cells.","A river carrying boats."],
+["Recognizing cells","Neutrophils (multilobed), lymphocytes (round nucleus), monocytes (kidney shape), eosinophils (red granules), basophils.","Marrow makes them in lineages.","Identifying boats by shape."],
+["Hematopoiesis","Stem cells → myeloid and lymphoid lines; growth factors drive each.","Changes in the blood smear point to disease.","Factories with different production lines."],
+["Smear clues","Target cells, schistocytes, blasts, hypersegmented neutrophils.","Putting it together: knowing normal cells makes abnormal ones stand out.","Spotting an odd boat in the river."]]);
+L("h-muscle",[
+["Three muscle types","Skeletal (striated, voluntary), cardiac (striated, branched, intercalated discs), smooth (no striations).","Structure fits the job.","Three engines for three vehicles."],
+["Skeletal","Long multinucleated fibers with peripheral nuclei; sarcomeres give striations.","Cardiac muscle must beat as a unit.","Rowers pulling together."],
+["Cardiac","Central nucleus, branching, intercalated discs with gap junctions.","Smooth muscle works slowly and continuously.","A connected team passing signals."],
+["Smooth","Spindle cells, central nucleus, no sarcomeres.","Putting it together: striations, nuclei and junctions identify the type and its function.","A steady, slow worker."]]);
+L("h-nerve",[
+["Neurons carry signals","Cell body, dendrites, axon; Nissl bodies show protein synthesis.","Glia support neurons.","Wires and their insulation."],
+["Glia","Astrocytes (support, BBB), oligodendrocytes (CNS myelin), Schwann cells (PNS myelin), microglia.","Myelin speeds conduction.","Different technicians in a power station."],
+["Myelin and nodes","Saltatory conduction at nodes of Ranvier.","Damage patterns differ in CNS and PNS.","Hopping between stepping stones."],
+["Injury and repair","PNS axons can regrow; CNS poorly. Demyelination slows signals.","Putting it together: cell types explain diseases like MS and Guillain-Barré.","Repairing a cable outside versus inside a wall."]]);
+L("h-cvs",[
+["Vessel walls have three layers","Intima, media, adventitia.","Thickness and content match pressure.","Layers of a garden hose."],
+["Arteries vs veins","Elastic arteries (aorta) store energy; muscular arteries control distribution; veins thin with valves.","Capillaries are built for exchange.","Pressure pipes versus return pipes."],
+["Capillaries","Continuous, fenestrated, sinusoidal types match organ needs.","The heart wall has its own layers.","Fences with small or large gaps."],
+["Heart wall","Endocardium, myocardium, epicardium; Purkinje fibers pale and large.","Putting it together: wall structure explains aneurysms, varicose veins and edema.","A pump with its own strong wall."]]);
+L("h-lymph",[
+["Lymphoid organs host immune cells","Primary organs make cells (marrow, thymus); secondary organs meet antigen (nodes, spleen).","Each has zones for T and B cells.","Training camps and battlefields."],
+["Lymph nodes","Cortex (B-cell follicles), paracortex (T cells), medulla.","The spleen filters blood instead of lymph.","Sorting rooms for different staff."],
+["Spleen","White pulp (immune), red pulp (filters old red cells).","The thymus trains T cells.","A blood filter and inspector."],
+["Thymus","Cortex and medulla, Hassall corpuscles; selects self-tolerant T cells.","Putting it together: zones explain where infections and lymphomas appear.","A school that graduates trustworthy guards."]]);
+L("h-skin",[
+["Skin is a barrier","Epidermis (keratinized stratified squamous) over dermis.","Layers show cell maturation.","A brick wall with mortar."],
+["Epidermal layers","Basale, spinosum, granulosum, lucidum, corneum.","Other cells protect and sense.","Bricks maturing as they rise."],
+["Other cells","Melanocytes (pigment), Langerhans (immune), Merkel (touch).","Appendages add functions.","Security and sensors in the wall."],
+["Appendages","Hair, sebaceous, eccrine and apocrine glands.","Putting it together: layers and cells explain blistering diseases and skin cancers.","Each part of the wall has a job."]]);
+L("h-resp",[
+["Airways condition air","Respiratory epithelium (pseudostratified ciliated with goblet cells) warms and cleans air.","Structure changes down the airway.","An air filter."],
+["Conducting zone","Cartilage and glands in bronchi; smooth muscle and no cartilage in bronchioles.","Gas exchange needs thin walls.","Large pipes become small tubes."],
+["Respiratory zone","Alveoli with type I (thin, exchange) and type II (surfactant) cells, macrophages.","Disease damages specific cells.","Thin balloons for gas swapping."],
+["Clinical links","Smoking causes squamous metaplasia; preterm lack of type II function causes RDS.","Putting it together: structure by level explains lung disease locations.","Each section of the filter has a weakness."]]);
+L("h-gi1",[
+["The gut wall has four layers","Mucosa, submucosa, muscularis, serosa/adventitia.","Mucosa changes with the job of each region.","The same tube with different linings."],
+["Oral cavity and esophagus","Stratified squamous epithelium protects against abrasion.","The stomach needs acid production.","Tough lining for rough traffic."],
+["Stomach","Gastric pits; parietal cells (acid, intrinsic factor) and chief cells (pepsinogen).","Junctions are where metaplasia occurs.","Chemical factory."],
+["Clinical links","Barrett esophagus, gastritis, ulcers.","Putting it together: epithelium matches function and explains disease sites.","Wrong lining in the wrong place."]]);
+L("h-gi2",[
+["The small intestine absorbs","Villi and microvilli increase area; enterocytes absorb.","Each region has special features.","A fluffy towel soaks more water."],
+["Regional features","Duodenum (Brunner glands), jejunum (plicae), ileum (Peyer patches).","The large intestine absorbs water.","Same towel, different patterns."],
+["Large intestine","No villi, many goblet cells, crypts.","Disease changes villi or crypts.","A drying rack."],
+["Clinical links","Celiac (villous atrophy), Crohn, colorectal adenomas.","Putting it together: surface structure explains malabsorption and cancer sites.","A flattened towel cannot absorb well."]]);
+L("h-liver",[
+["The liver is arranged around blood flow","Portal triads bring blood; it flows through sinusoids to central veins.","Zones get different oxygen.","Water flowing from pipes to a drain."],
+["Zones","Zone 1 (periportal, most oxygen), zone 3 (centrilobular, least oxygen, most CYP450).","So injuries hit specific zones.","Houses near or far from the water source."],
+["Biliary and pancreas","Bile flows opposite to blood; pancreas has exocrine acini and endocrine islets.","Damage patterns follow structure.","Two-way traffic on different roads."],
+["Clinical links","Zone 3 necrosis in shock and acetaminophen; zone 1 in viral hepatitis.","Putting it together: flow direction explains injury patterns.","The farthest house loses water first."]]);
+L("h-kidney",[
+["Nephrons filter and process","Glomerulus filters; tubules modify.","Structure matches each step.","A filter followed by a processing line."],
+["Glomerulus","Fenestrated endothelium, basement membrane, podocytes form the filter.","Tubule cells reflect their work.","A three-layer sieve."],
+["Tubules","Proximal tubule with brush border; thin loop; distal tubule; collecting duct.","Juxtaglomerular apparatus senses flow.","Workers with tools for their job."],
+["Clinical links","Podocyte damage (nephrotic), acute tubular necrosis.","Putting it together: structure explains filter and tubule diseases.","A broken sieve leaks protein."]]);
+L("h-endo",[
+["Endocrine glands secrete into blood","No ducts; rich capillaries.","Each gland's structure matches its hormone.","Broadcasting instead of piping."],
+["Pituitary and thyroid","Anterior pituitary (glandular), posterior (nerve endings); thyroid follicles with colloid.","Adrenal zones make different hormones.","Factories with storage tanks."],
+["Adrenal and pancreas","Cortex zones and medulla; islets with α, β and δ cells.","Disease changes structure and hormone level.","Departments in one building."],
+["Clinical links","Graves (tall follicles), Hashimoto (lymphocytes), adenomas.","Putting it together: structure predicts hormone output.","A busy factory looks different from a quiet one."]]);
+L("h-male",[
+["Testis makes sperm and testosterone","Seminiferous tubules (sperm) and Leydig cells (testosterone).","Sertoli cells support sperm development.","A factory with a separate power station."],
+["Spermatogenesis","Spermatogonia → spermatocytes → spermatids → sperm; blood–testis barrier.","Ducts and glands complete the process.","An assembly line."],
+["Ducts and glands","Epididymis, vas deferens, seminal vesicles, prostate.","Disease affects specific parts.","Packaging and delivery."],
+["Clinical links","Cryptorchidism, BPH (transition zone), prostate cancer (peripheral zone).","Putting it together: structure explains fertility and disease sites.","Knowing which station fails."]]);
+L("h-female",[
+["The ovary cycles","Follicles mature and ovulate; corpus luteum forms.","The uterus changes in step.","A monthly production cycle."],
+["Uterus","Proliferative and secretory endometrium; shed during menstruation.","Placenta forms in pregnancy.","Preparing and clearing a nursery."],
+["Placenta and breast","Chorionic villi exchange nutrients; breast ducts and lobules make milk.","Changes reflect hormones.","A border crossing and a milk factory."],
+["Clinical links","Endometrial hyperplasia, breast carcinoma sites.","Putting it together: hormone-driven structure explains cycle and disease.","Too much stimulation causes overgrowth."]]);
+L("h-eye",[
+["The eye is a camera","Cornea and lens focus; retina detects.","The retina is layered.","A camera with film."],
+["Retina","Photoreceptors at the back, ganglion cells at front; fovea for detail.","The ear converts sound and motion.","Film layers."],
+["Ear","Cochlea with organ of Corti; vestibular hair cells.","Damage patterns differ.","A microphone and a balance sensor."],
+["Clinical links","Retinal detachment, glaucoma, sensorineural hearing loss.","Putting it together: layers explain vision and hearing loss.","Damaged film or microphone."]]);
+/* Biochemistry */
+L("b-protein",[
+["Amino acids build proteins","Twenty amino acids with different side chains.","Their sequence decides how the protein folds.","Beads of different shapes on a string."],
+["Folding levels","Primary, secondary (helix, sheet), tertiary, quaternary.","Shape determines function.","Folding paper into a shape."],
+["Shape = function","Enzymes, channels and receptors depend on correct shape; chaperones assist folding.","Misfolding causes disease.","A key must have the right shape."],
+["Misfolding diseases","Amyloidosis, prion diseases, CF (ΔF508).","Putting it together: sequence → shape → function explains protein disorders.","A badly folded key fails to open."]]);
+L("b-dna",[
+["DNA stores information","Two antiparallel strands with base pairing (A–T, G–C).","Cells must copy it accurately.","A recipe book with two matching copies."],
+["Replication","Helicase, primase, DNA polymerases, ligase; leading and lagging strands.","Mistakes and damage need repair.","Copying text letter by letter."],
+["Repair systems","Mismatch, base excision, nucleotide excision, double-strand break repair.","Failure of repair causes disease and cancer.","Proofreaders checking copies."],
+["Repair diseases","Lynch syndrome, xeroderma pigmentosum, BRCA mutations.","Putting it together: copying → checking → repair explains cancer predisposition.","No proofreader means errors pile up."]]);
+L("b-gene",[
+["DNA → RNA → protein","Transcription makes mRNA; translation makes protein.","Each step can be regulated.","A recipe copied, then cooked."],
+["Transcription","RNA polymerase with promoters and enhancers; splicing removes introns.","mRNA is then translated by ribosomes.","Copying only the needed recipe."],
+["Translation","Codons read by tRNA; ribosomes link amino acids.","Many antibiotics target bacterial ribosomes.","A kitchen following instructions."],
+["Regulation and errors","Mutations (silent, missense, nonsense, frameshift); splicing errors.","Putting it together: each step explains disease and drug targets.","A typo in the recipe changes the dish."]]);
+L("b-lab",[
+["Detect DNA, RNA or protein","Different techniques find different molecules.","Choosing depends on what you need to know.","Choosing the right tool."],
+["DNA and RNA tests","PCR amplifies; sequencing reads; Southern (DNA) and Northern (RNA) blots.","Proteins need different methods.","Copying and reading text."],
+["Protein tests","Western blot, ELISA, flow cytometry.","Results must be interpreted with care.","Using antibodies as detectors."],
+["Clinical uses","HIV testing, mutation detection, CRISPR and microarrays.","Putting it together: molecule + question decides the test.","The right test answers the right question."]]);
+L("b-tca",[
+["The TCA cycle harvests electrons","Acetyl-CoA is oxidized, producing NADH and FADH₂.","Those electrons make ATP in mitochondria.","Burning fuel to charge batteries."],
+["Electron transport chain","Electrons flow to oxygen, pumping protons across the membrane.","The proton gradient drives ATP synthase.","Water behind a dam."],
+["ATP synthase","Protons flow back through ATP synthase, making ATP.","Poisons block the chain or uncouple it.","Water turning a turbine."],
+["Inhibitors and uncouplers","Cyanide, CO block; uncouplers (2,4-DNP) make heat instead of ATP.","Putting it together: oxidation → gradient → ATP explains poisons and fever.","A broken dam or a leaky turbine."]]);
+L("b-glycogen",[
+["Glucose must be stored and made","Glycogen stores glucose; gluconeogenesis makes new glucose in fasting.","Hormones switch between them.","Savings and new income."],
+["Glycogen","Glycogen synthase builds; glycogen phosphorylase breaks down; controlled by insulin and glucagon.","Fasting beyond a day needs gluconeogenesis.","A pantry stocked and emptied."],
+["Gluconeogenesis","Uses lactate, alanine and glycerol; bypasses irreversible glycolysis steps.","Enzyme defects cause storage diseases.","Making food from leftovers."],
+["Storage diseases","Von Gierke (hypoglycemia), Pompe (heart), McArdle (muscle).","Putting it together: missing enzyme explains which organ and symptoms.","A locked pantry in one room."]]);
+L("b-hmp",[
+["Glucose has side pathways","The pentose phosphate pathway makes NADPH and ribose.","NADPH protects red cells.","A side road with a special purpose."],
+["G6PD and oxidant stress","Without NADPH, red cells cannot reduce glutathione and hemolyze.","Other sugars have their own pathways.","No cleaner for rust."],
+["Fructose and galactose","Defects trap phosphorylated sugars (fructose intolerance, galactosemia).","Polyol pathway causes diabetic complications.","A jam on a side road."],
+["Polyol pathway","Aldose reductase makes sorbitol in lens and nerves.","Putting it together: missing enzymes explain hemolysis, cataracts and neuropathy.","Trapped water swelling a room."]]);
+L("b-fat",[
+["Fat is stored energy","Fatty acids are made when fed and burned when fasting.","Hormones and location decide which.","A savings account."],
+["Synthesis","Acetyl-CoA carboxylase (rate-limiting), in the cytosol, needs NADPH.","Breakdown happens in mitochondria.","Building a stockpile."],
+["Oxidation","Carnitine shuttle into mitochondria, then β-oxidation.","Prolonged fasting makes ketones.","Withdrawing savings."],
+["Ketones and defects","Liver makes ketones for brain and muscle; MCAD and carnitine deficiency cause hypoketotic hypoglycemia.","Putting it together: fed vs fasting explains fat use and its disorders.","A locked bank vault."]]);
+L("b-chol",[
+["Cholesterol is essential","Membranes, steroid hormones and bile acids.","HMG-CoA reductase controls synthesis.","Building material."],
+["Lipoproteins carry fats","Chylomicrons (diet), VLDL (liver), LDL (to tissues), HDL (back to liver).","LDL receptor clears LDL.","Delivery trucks of different sizes."],
+["LDL receptor","Familial hypercholesterolemia from receptor defects.","Drugs target synthesis and clearance.","Missing unloading dock."],
+["Drugs","Statins, ezetimibe, PCSK9 inhibitors, fibrates.","Putting it together: transport and clearance explain dyslipidemia and drug choice.","Faster unloading clears traffic."]]);
+L("b-amino",[
+["Amino acids carry nitrogen","Nitrogen must be removed safely as urea.","The urea cycle in the liver does this.","Disposing of toxic waste."],
+["Urea cycle","Carbamoyl phosphate synthetase I (rate-limiting), ornithine transcarbamylase.","Defects cause high ammonia.","A waste processing line."],
+["Hyperammonemia","Confusion and vomiting; treated by limiting protein and removing ammonia.","Amino acid breakdown defects cause other diseases.","Waste building up in the house."],
+["Inborn errors","PKU, maple syrup urine disease, homocystinuria, alkaptonuria.","Putting it together: missing enzyme → buildup → symptoms.","A blocked drain backs up."]]);
+L("b-nucleo",[
+["Nucleotides build DNA and RNA","Purines and pyrimidines are made and recycled.","Drugs target these pathways.","Bricks for building DNA."],
+["Synthesis","De novo pathways; ribonucleotide reductase makes deoxynucleotides.","Recycling saves energy.","Making bricks from scratch."],
+["Salvage","HGPRT recycles purines; deficiency causes Lesch-Nyhan.","Breakdown makes uric acid.","Reusing old bricks."],
+["Uric acid and drugs","Gout; allopurinol, methotrexate, 5-FU, hydroxyurea.","Putting it together: making, recycling and breaking down explain gout and chemotherapy.","Too much rubble causes problems."]]);
+L("b-vitw",[
+["Vitamins are cofactors","Water-soluble vitamins help enzymes; most are not stored.","Deficiencies show where the enzyme matters most.","Tools workers need."],
+["B vitamins","B1 (pyruvate DH), B3 (NAD), B6 (transamination), B12 and folate (DNA synthesis).","Deficiency signs follow the enzyme's role.","Missing tools stop a job."],
+["Vitamin C","Collagen hydroxylation; deficiency causes scurvy.","Excess is rarely harmful except B6.","Missing rivets weaken a structure."],
+["Clinical links","Wernicke (B1), pellagra (B3), megaloblastic anemia (B12/folate).","Putting it together: cofactor role explains each deficiency.","Each missing tool stops a different machine."]]);
+L("b-vitf",[
+["Fat-soluble vitamins are stored","A, D, E, K are absorbed with fat and stored.","Malabsorption causes deficiency; excess can be toxic.","Stored in a warehouse."],
+["Roles","A (vision, epithelium), D (calcium), E (antioxidant), K (clotting factors).","Minerals have equally specific roles.","Specialist supplies."],
+["Minerals","Iron, zinc, copper, selenium, iodine.","Deficiencies and toxicities follow function.","Small but essential parts."],
+["Clinical links","Night blindness, rickets, bleeding in newborns, Wilson disease.","Putting it together: function predicts deficiency and toxicity.","Too little or too much of a part."]]);
+L("b-heme",[
+["Heme carries oxygen","Heme is made in mitochondria and cytosol.","Each enzyme step can fail.","An assembly line for oxygen carriers."],
+["Synthesis","ALA synthase (rate-limiting), then several steps to heme.","Enzyme defects cause porphyrias.","Steps in assembly."],
+["Porphyrias","Acute intermittent porphyria (neuro symptoms), porphyria cutanea tarda (skin).","Iron metabolism links to heme.","Stalled assembly with leftover parts."],
+["Iron","Absorption, transport (transferrin), storage (ferritin); hepcidin controls it.","Putting it together: synthesis steps and iron balance explain anemias and porphyrias.","Supplies and assembly together."]]);
+L("b-storage",[
+["Cells must recycle","Lysosomes, peroxisomes and mitochondria break down and process molecules.","Missing enzymes cause storage diseases.","Recycling centers."],
+["Lysosomal diseases","Gaucher, Niemann-Pick, Tay-Sachs, Fabry, Hurler.","Peroxisomes handle very long fatty acids.","Rooms filling with unrecycled trash."],
+["Peroxisomal","Zellweger, adrenoleukodystrophy.","Mitochondrial DNA disorders affect energy.","A special recycling plant."],
+["Mitochondrial","MELAS, Leber optic neuropathy; maternal inheritance, variable severity.","Putting it together: missing processing step explains buildup and organ damage.","Without recycling, waste piles up."]]);
+L("b-integ",[
+["Metabolism follows feeding state","Fed, fasting and starvation use different fuels.","Hormones coordinate the switch.","A household budget through the month."],
+["Hormone control","Insulin stores; glucagon, cortisol and epinephrine release fuel.","Emergencies arise when this fails.","Managers deciding to save or spend."],
+["Emergencies","DKA, hypoglycemia, hyperammonemia, lactic acidosis.","Each has a clear metabolic cause.","Running out of money or spending too fast."],
+["Approach","Check glucose, ketones, ammonia, lactate, pH.","Putting it together: fuel state + hormones explain metabolic emergencies.","Reading the account statements."]]);
+}
