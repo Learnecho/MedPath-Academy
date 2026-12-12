@@ -34,7 +34,7 @@ cases:[W(`A 7-year-old is below the 1st centile for height with growth velocity 
 W(`A 14-year-old boy is 2.05 m tall and still growing; IGF-1 is very high.`,"Diagnosis?",["Pituitary gigantism","Marfan syndrome","Klinefelter","Familial tall stature","Homocystinuria"],["Correct.","IGF-1 normal.","No.","No.","No."],"GH excess before fusion."),
 W(`A 30-year-old man has tall stature, open epiphyses, osteoporosis and very high estrogen levels from an estrogen receptor mutation.`,"Why is he tall?",["Estrogen action is needed to close the growth plates","GH excess","Thyroid excess","Androgen excess","Cortisol deficiency"],["Correct.","No.","No.","No.","No."],"Estrogen signalling closes epiphyses in men too.")]});
 
-MP.les("cycle",{title:"The menstrual cycle, ovulation and contraception",mins:40,
+MP.les("mcycle",{title:"The menstrual cycle, ovulation and contraception",mins:40,
 obj:["Describe the hypothalamic–pituitary–ovarian axis and GnRH pulsatility.","Describe the follicular phase, ovulation (LH surge) and luteal phase.","Describe the two-cell, two-gonadotropin model of estrogen synthesis.","Describe endometrial and cervical changes through the cycle.","Explain how hormonal contraceptives and fertility drugs work."],
 found:`<h3>Axis</h3><p><b>Pulsatile GnRH</b> (every 60–90 min) stimulates LH and FSH; continuous GnRH paradoxically suppresses them (GnRH agonists for prostate cancer, endometriosis, central precocious puberty). Fast pulses favour LH; slow pulses favour FSH.</p>
 <h3>Two-cell, two-gonadotropin model</h3><p><b>Theca cells</b> (LH) make androgens from cholesterol → diffuse to <b>granulosa cells</b> (FSH) which aromatise them to estradiol. Granulosa cells also make inhibin B (suppresses FSH) and AMH (ovarian reserve).</p>
@@ -145,6 +145,6 @@ cases:[W(`A 30-year-old with 40% burns has a metabolic rate twice normal, muscle
 W(`A septic patient has warm peripheries, MAP 55 despite 3 L fluid, lactate 6.`,"Next step?",["Start noradrenaline","More fluid only","Diuretics","Steroids alone first","Stop antibiotics"],["Correct.","Fluid-refractory.","No.","Add if refractory.","No."],"Septic shock: vasopressors target MAP ≥ 65."),
 W(`A trauma patient's CRP rises to 250, ferritin rises and serum iron falls while hemoglobin drops slowly over a week.`,"Iron change mechanism?",["IL-6-induced hepcidin traps iron","Iron deficiency from bleeding only","Hemolysis","Lab artefact","Liver failure"],["Correct.","Partly.","No.","No.","No."],"Anemia of inflammation.")]});
 
-add("Endocrine and reproductive physiology",[{id:"growth",title:"Growth hormone, IGF-1 and growth",soon:1},{id:"cycle",title:"The menstrual cycle, ovulation and contraception",soon:1},{id:"lactation",title:"Pregnancy hormones, parturition and lactation",soon:1}]);
+add("Endocrine and reproductive physiology",[{id:"growth",title:"Growth hormone, IGF-1 and growth",soon:1},{id:"mcycle",title:"The menstrual cycle, ovulation and contraception",soon:1},{id:"lactation",title:"Pregnancy hormones, parturition and lactation",soon:1}]);
 add("Integrated physiology",[{id:"fetal",title:"Fetal and neonatal physiology",soon:1},{id:"stress",title:"The stress response and physiology of critical illness",soon:1}]);
 }

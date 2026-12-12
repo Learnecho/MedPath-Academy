@@ -10,6 +10,9 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
 - Planned: Anatomy, Pharmacology, Microbiology, Immunology, Behavioral science, Internal medicine.
 
+## First principles
+Every course page opens with "The logic of <course>" and cornerstone lessons open with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js`).
+
 ## Each pathology lesson
 1. **Learn**: learning objectives, lecture notes (Foundation or USMLE depth) and an animated mechanism.
 2. **Lab**: a virtual microscope slide with labels to test yourself, plus identification questions.

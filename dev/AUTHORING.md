@@ -36,6 +36,13 @@ MP.les("id",{mins:40,
 });
 ```
 Optional `lab:{t,intro,svg,cap,marks,qs}` for image labs (see histology h1.js; uses MP.H drawing kit).
+**First principles (required for every new lesson and course):** in the same lesson file add
+`MP.fpl["lesson-id"]=[[block title, core idea, how it leads to the next block, one simple real-life example], …]` (4–5 blocks;
+the last block's third field starts "Putting it together:" and shows how the blocks rebuild the whole topic), and for a new
+course `MP.fps["subj"]={t:"The logic of <course>",b:[…same block format…]}`. Use `MP.fpl=MP.fpl||{}` first. Start from the most
+basic idea, connect each block to the next, and aim for understanding the logic rather than memorizing facts.
+It renders at the top of the Learn tab (lesson) and on the course page (course). Examples: content/pfp.js.
+Lesson ids must be unique across all subjects (a duplicate 'cycle' once overwrote the cardiac cycle lesson).
 Teaching level: "Harvard/Yale"-style, zero to mastery, USMLE-oriented. Content must be accurate; write original wording.
 
 ## Checks (all must pass before pushing)
