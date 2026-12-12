@@ -11,7 +11,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 - Planned: Anatomy, Pharmacology, Microbiology, Immunology, Behavioral science, Internal medicine.
 
 ## First principles
-Every course page opens with "The logic of <course>" and cornerstone lessons open with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js`).
+Every course page opens with "The logic of <course>" and every lesson (253 across Physiology, Pathology, Biochemistry, Histology and Genetics) opens with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js` … `pfp5.js`).
 
 ## Each pathology lesson
 1. **Learn**: learning objectives, lecture notes (Foundation or USMLE depth) and an animated mechanism.

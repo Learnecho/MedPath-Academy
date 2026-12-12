@@ -30,3 +30,6 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 2. Year 1 foundations: **Histology done** (19 lessons), **Biochemistry done** (18 lessons), **Genetics done** (12 lessons, 3 block exams). **Next**: Anatomy.
 3. Year 2: Pharmacology, Microbiology, Immunology, Behavioral science.
 4. Clinical years.
+
+## First principles
+Done (Dec 12, 2026): course logic chains for all live courses and a first-principles chain for every written lesson (content/pfp.js–pfp5.js). Every new lesson and course must add its own chain (see dev/AUTHORING.md).
