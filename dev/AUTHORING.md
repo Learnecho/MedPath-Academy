@@ -7,6 +7,7 @@ The owner, Sanaullah Safi, was a physician in Afghanistan. He is **not** a US ph
 - `index.html` holds the app. Content lives in `content/*.js` and registers on the global `window.MP`.
 - Subjects: the `SUBJ` map in index.html (keys phys, path, anat, bioc, hist, gen, pharm, micro, immu, beh, im). To make one live, set
   `{name,live:1,tag,title,blurb,lv:{1:"Unit 1 name",2:"Unit 2 name",3:"...",4:"Block exams"}}`.
+  Block exams sit in level 4 by default. A subject that needs four unit levels (anatomy) sets `bx:5` and `lv[5]:"Block exams"`.
 - Block exams: the `BLOCKS` array, entries `{id,subj,lvl,title,n}` (a final exam has no `lvl`). A block needs at least min(n,20) questions,
   so only add a block once its lessons are written. A final exam opens only when no lesson in the subject is `soon`.
 - File-name prefixes loaded by `dev/tags.py`: p (pathology + physiology), d (pathology atlas), h (histology), b (biochemistry),
