@@ -27,8 +27,8 @@ Goal: a complete virtual medical school course, "zero to mastery". Every disease
 
 ## After pathology
 1. Physiology: **done** — expanded from 43 to 77 lessons (signalling, homeostasis, blood and immunity, synapses, Guyton curves, special circulations, reflexes, PFTs, pulmonary circulation, sleep, ventilation, RAAS, water, renal acid, micturition, liver, energy, gut, GH, menstrual cycle, lactation, fetal, stress, bone, vision, hearing, pain, cerebellum/basal ganglia, limbic, CSF, ECG, lymphatics).
-2. Year 1 foundations: **Histology done** (19 lessons), **Biochemistry done** (18 lessons), **Genetics done** (12 lessons, 3 block exams). **Anatomy started** (Dec 12): 4-unit syllabus (27 lessons), unit 1 back and limbs live (5 lessons with anatomy labs) + block exam ab-1. Anatomy atlas & full course added at `anatomy/` (92 lessons, interactive atlas, imaging, 432 vignettes), linked from the anatomy course page and every anatomy lesson. **Next** (Dec 13): anatomy units 2–4 and the remaining block exams.
-3. Year 2: Pharmacology, Microbiology, Immunology, Behavioral science.
+2. Year 1 foundations: **Histology done** (19 lessons), **Biochemistry done** (18 lessons), **Genetics done** (12 lessons, 3 block exams). **Anatomy done** (Dec 12–13): 27 lessons in 4 units (back and limbs; thorax, abdomen and pelvis; head and neck; neuroanatomy and embryology), each with a labelled anatomy lab and first-principles chain, block exams ab-1 to ab-4 and ab-final. Anatomy atlas & full course at `anatomy/` (92 lessons, interactive atlas, imaging, 432 vignettes), linked from every anatomy lesson.
+3. Year 2: **Next** (Dec 14): Pharmacology part 1 (principles, autonomic, CVS, CNS); then part 2, Microbiology, Immunology, Behavioral science.
 4. Clinical years.
 
 ## First principles
