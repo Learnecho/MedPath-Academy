@@ -11,8 +11,8 @@ The owner, Sanaullah Safi, was a physician in Afghanistan. He is **not** a US ph
 - Block exams: the `BLOCKS` array, entries `{id,subj,lvl,title,n}` (a final exam has no `lvl`). A block needs at least min(n,20) questions,
   so only add a block once its lessons are written. A final exam opens only when no lesson in the subject is `soon`.
 - File-name prefixes loaded by `dev/tags.py`: p (pathology + physiology), d (pathology atlas), h (histology), b (biochemistry),
-  g (genetics), a (anatomy). **For a new subject prefix, add the letter to both globs in `dev/tags.py`** (e.g. `pdhbgaxmiv`),
-  e.g. x = pharmacology, m = microbiology, i = immunology, v = behavioral science, c = internal medicine.
+  g (genetics), a (anatomy), r (pharmacology, files rx*.js; lesson ids x-…). **For a new subject prefix, add the letter to both globs in `dev/tags.py`** (e.g. `pdhbgaxmiv`),
+  e.g. m = microbiology, i = immunology, v = behavioral science, c = internal medicine.
   `p0.js` loads first because it defines the shared helpers (MP.H, MP.chain, MP.flowOf).
 
 ## Syllabus (in the subject's first file)

@@ -1,8 +1,8 @@
 import re,glob,os,sys
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));t=open('index.html').read()
 v=sys.argv[1]
-t=re.sub(r'<script src="content/[pdhbga][^"]*"></script>\n','',t)
-ps=sorted(os.path.basename(f) for g in 'pdhbga' for f in glob.glob(f'content/{g}*.js'))
+t=re.sub(r'<script src="content/[pdhbgar][^"]*"></script>\n','',t)
+ps=sorted(os.path.basename(f) for g in 'pdhbgar' for f in glob.glob(f'content/{g}*.js'))
 ps.remove('p0.js');ps.insert(0,'p0.js')
 tags=''.join(f'<script src="content/{p}?v={v}"></script>\n' for p in ps)
 k=t.index('<script src="content/s9.js');k=t.index('\n',k)+1
