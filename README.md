@@ -12,6 +12,9 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 - **Pharmacology** (Year 2, complete): 30 lessons in 4 units — principles and autonomic drugs; cardiovascular, renal and CNS drugs; antimicrobials and oncology; endocrine, respiratory, GI drugs and toxicology. Each class is taught from its target (mechanism tables, adverse effects, interactions, clinical use, reversal) with a first-principles chain, a prescribing ward round, a 10-question quiz and three vignettes; block exams px-1 to px-4 and the pharmacology final.
 - Planned: Microbiology, Immunology, Behavioral science, Internal medicine.
 
+## Animated lessons
+Every concept is being rebuilt as a narrated, step-by-step animation (`anim/`, linked from each lesson's Learn tab and the course home page). Each animated lesson has animated scenes with captions, narration (device voice), light sound effects, interactive pieces where useful, a recap, a 10-question quiz and 3 USMLE-style vignettes. All wording, examples and drawings are original. Live so far: **Pathology → Blood and lymph nodes**: Normocytic anemia and hemolysis; Microcytic anemias.
+
 ## First principles
 Every course page opens with "The logic of <course>" and every lesson (310 across Physiology, Pathology, Biochemistry, Histology, Genetics, Anatomy and Pharmacology) opens with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js` … `pfp5.js`).
 
@@ -36,6 +39,7 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `content/rx0.js`: pharmacology syllabus (4 units) and course logic chain; `rx1.js`–`rx10.js`: the 30 lessons (ids `x-…`), three per file, each with its first-principles chain. (Prefix `r` because `x1`–`x9.js` are physiology extras.)
 - `anatomy/index.html` + `anatomy/img/`: the Anatomy atlas & full course (standalone page; progress saved in the browser under `mp-anat-atlas-v1`; `#L-<id>` opens a lesson). The MedPath-to-atlas lesson map is `MP.atlas` at the end of `content/a0.js`.
 - `content/ph1.js` … `ph6.js`: physiology expansion lessons (added to the existing physiology units).
+- `anim/index.html`, `anim/engine.js`, `anim/engine.css`: the animated lesson player (`anim/#<slug>`; no hash shows the library). `anim/lessons/<slug>.js`: one file per animated lesson. `content/ran.js`: the catalog (`MP.anims`), which links each animated lesson to its MedPath lesson ids. Scores saved under `mp-anim-v1`.
 - `content/rv.js` + `videos/`: the **Video library** (`#videos`, `#vid-<id>`; button on every course home page). `MP.vids` lists each animated video (Rapid Review and Deep Dive series, narrated by the mascot Neura) with its poster and a quiz (answer = option 0, shuffled). Best scores and watched flags are saved in the browser under `mp-vid-v1`. Add a video: put `mp-<id>.mp4` (H.264, faststart) and a poster `.jpg` in `videos/`, append a row to `MP.vids`.
 
 Open `index.html` or visit https://learnecho.github.io/MedPath-Academy/

@@ -1,0 +1,7 @@
+// MedPath animated lessons catalog. Each row is a lesson page at anim/#<slug> (file anim/lessons/<slug>.js).
+// les: MedPath lesson ids that link to it from their Learn tab. Best scores saved in localStorage "mp-anim-v1".
+window.MP=window.MP||{};
+MP.anims=[
+ {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
+ {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11}
+];

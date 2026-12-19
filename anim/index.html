@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animated lessons · MedPath Academy</title>
+<meta name="theme-color" content="#13284d">
+<link rel="stylesheet" href="engine.css?v=2026.12.19b">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="gR"><stop offset="0" stop-color="#f6c7cb"/><stop offset=".38" stop-color="#f0a9b0"/><stop offset=".72" stop-color="#d84f5c"/><stop offset="1" stop-color="#b02c3a"/></radialGradient>
+<radialGradient id="gH"><stop offset="0" stop-color="#fdf0f1"/><stop offset=".6" stop-color="#f8d3d7"/><stop offset=".86" stop-color="#e17985"/><stop offset="1" stop-color="#c2414f"/></radialGradient>
+<radialGradient id="gB"><stop offset="0" stop-color="#ddd5f2"/><stop offset=".45" stop-color="#c0b0e2"/><stop offset=".8" stop-color="#9a86cc"/><stop offset="1" stop-color="#7562ae"/></radialGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a9b3c4"/></marker>
+</defs></svg>
+<header>
+  <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 13h4l2-6 4 12 2-6h6" fill="none" stroke="#ff8a9b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="brand">MedPath Academy<small id="crumb">Animated lessons</small></div>
+  <a class="backlink" id="back" href="../">← <span id="backTxt">MedPath Academy</span></a>
+</header>
+<main>
+  <div class="libonly lib"><h1>Animated lessons</h1><p class="lede">Every concept as a narrated, step-by-step animation, followed by a quiz and clinical vignettes.</p><div id="lib"></div></div>
+  <div class="lessononly">
+  <h1 id="ttl"></h1>
+  <p class="lede" id="lede"></p>
+  <div class="chapters" id="chapters"></div>
+  <div class="stagewrap">
+    <div class="scenetag" id="tag"></div>
+    <div id="stage"></div>
+    <button id="startbtn" aria-label="Start lesson"><span>▶ Start lesson</span></button>
+  </div>
+  <div class="capbox"><div class="capnum" id="capnum">1.1</div><div id="cap"></div></div>
+  <div class="controls">
+    <button class="btn" id="prev" aria-label="Previous step">‹</button>
+    <button class="btn primary" id="play" aria-label="Play or pause">▶</button>
+    <button class="btn" id="next" aria-label="Next step">›</button>
+    <div class="prog" id="prog"><i></i></div>
+    <button class="btn" id="sfxb" aria-label="Sound effects" title="Sound effects">♪</button>
+    <button class="btn" id="voice" aria-label="Narration" title="Read captions aloud">🔈</button>
+  </div>
+  <div id="vnote" style="font-size:.85rem;color:var(--muted);min-height:1.2em;margin-top:6px"></div>
+  <div id="panel"></div>
+  <section><h2>Recap</h2><div id="recap"></div></section>
+  <section><h2>Quiz: <span id="qn">10</span> questions</h2><div id="quizBox"></div></section>
+  <section><h2>Clinical vignettes</h2><div id="caseBox"></div><p id="score"></p></section>
+  </div>
+</main>
+<footer>MedPath Academy · Original educational content for exam preparation, not clinical advice.</footer>
+<script>window.ANIM_V="2026.12.19b";</script>
+<script src="../content/ran.js?v=2026.12.19b"></script>
+<script src="engine.js?v=2026.12.19b"></script>
+<script>
+{const b=document.getElementById('sfxb');const u=()=>{b.classList.toggle('on',sfxOn);b.title=sfxOn?'Sound effects on':'Sound effects off'};u();
+ b.onclick=()=>{sfxOn=!sfxOn;try{localStorage.setItem('mp-anim-sfx',sfxOn?'1':'0')}catch(e){}ac();u();sfx('pop')}}
+</script>
+</body>
+</html>

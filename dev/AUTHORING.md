@@ -46,6 +46,15 @@ It renders at the top of the Learn tab (lesson) and on the course page (course).
 Lesson ids must be unique across all subjects (a duplicate 'cycle' once overwrote the cardiac cycle lesson).
 Teaching level: "Harvard/Yale"-style, zero to mastery, USMLE-oriented. Content must be accurate; write original wording.
 
+## Animated lessons (anim/)
+- One file per lesson: `anim/lessons/<slug>.js`. It pushes scenes into `SC`, then calls
+  `ANIM.lesson({slug,les:[MedPath lesson ids],title,crumb,lede,recap:`html`,quiz:Q,cases:V})`.
+- Scene: `{title, steps:[caption,…], html:()=>svg (viewBox 0 0 800 450), on:{step:fn}, fx:{step:'pop'|'burst'|'lock'|'right'|'wrong'}, panel:{from,html,init,update}}`.
+  Elements with `data-s="n"` appear at step n (classes `up`, `pop tb`, `draw` with pathLength=1, `d1`–`d3`, `popc`). Never put a `data-s` attribute on page HTML outside the stage.
+- Helpers in `anim/engine.js`: RBC, RET, HYP, MAC, node, ARR, T, card, truck, star, grid; runtime `later`, `every`, `loop`, `$s`, `instantFlag`.
+- Quiz rows `{q,o,a,w}` (10 per lesson); vignettes `{t,s,q,o,a,w:[why for each option]}` (3–4 per lesson). Original wording, examples and drawings only.
+- Add a row to `MP.anims` in `content/ran.js` so the lesson's Learn tab shows the "Animated lesson" card. Test every scene at 900px and 390px wide.
+
 ## Checks (all must pass before pushing)
 ```
 node --check content/NEW.js
