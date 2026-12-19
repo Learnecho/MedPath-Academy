@@ -102,6 +102,9 @@ function prev(){const idx=flat.findIndex(([a,b])=>a===si&&b===st);if(idx>0){cons
 let TTS=null,speakTok=0;
 (async()=>{try{TTS=await window.claude?.use?.("tts")}catch(e){TTS=null}})();
 function vnote(t){$('#vnote').textContent=t||''}
+let VOICE=null;function pickVoice(){try{if(VOICE)return VOICE;const vs=speechSynthesis.getVoices();VOICE=vs.find(v=>/^en(-|_)US/i.test(v.lang)&&/samantha|google us|aria|jenny|natural/i.test(v.name))||vs.find(v=>/^en(-|_)US/i.test(v.lang)&&v.localService)||vs.find(v=>/^en/i.test(v.lang))||null;return VOICE}catch(e){return null}}
+try{speechSynthesis.onvoiceschanged=()=>{VOICE=null}}catch(e){}
+let ssUnlocked=false,ssFresh=false;function unlockSpeech(){if(ssUnlocked||!('speechSynthesis' in window))return;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);ssUnlocked=true;ssFresh=true}catch(e){}}
 function stopSpeech(){speakTok++;try{TTS&&TTS.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 function speakAndSchedule(){
   clearTimeout(autoT);const text=SC[si].steps[st],dur=Math.max(4200,text.length*62);
@@ -113,17 +116,18 @@ function speakAndSchedule(){
       if(e&&e.code==='not_granted'){voice=false;updVoiceBtn();vnote('Narration is turned off for this page in your Claude settings.')}
       else if(e&&e.code==='rate_limited')vnote('Narration is busy. Try again in a moment.');
       fin=true;if(playing)autoT=setTimeout(next,dur)});return}
-  if('speechSynthesis' in window){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=1;
-      u.onend=done;u.onerror=()=>{vnote('Your browser blocked narration. On iPhone, check that the silent switch is off.')};
-      speechSynthesis.speak(u);if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){vnote('Narration is not available on this device.')}return}
+  if('speechSynthesis' in window){try{const SS=speechSynthesis;const say=()=>{if(my!==speakTok)return;const u=new SpeechSynthesisUtterance(text);window._mpU=u;u.lang='en-US';u.rate=1;u.volume=1;const vv=pickVoice();if(vv)u.voice=vv;
+      u.onend=done;u.onerror=ev=>{if(ev&&(ev.error==='interrupted'||ev.error==='canceled'))return;vnote('Narration was blocked. On iPhone, turn the silent switch off and turn up the volume.')};SS.speak(u);if(SS.paused)SS.resume()};
+      if((SS.speaking||SS.pending)&&!ssFresh){SS.cancel();setTimeout(say,120)}else say();ssFresh=false}catch(e){vnote('Narration is not available on this device.')}return}
   vnote('Narration is not available on this device.');
 }
 function updVoiceBtn(){$('#voice').classList.toggle('on',voice);$('#voice').textContent=voice?'🔊':'🔈'}
 function setPlay(p){playing=p;$('#play').textContent=p?'❚❚':'▶';if(p)speakAndSchedule();else{clearTimeout(autoT);stopSpeech()}}
 $('#play').onclick=()=>setPlay(!playing);
 $('#next').onclick=()=>{next()};$('#prev').onclick=()=>{prev()};
-$('#voice').onclick=()=>{voice=!voice;updVoiceBtn();vnote(voice?'Narration on: each caption is read aloud.':'');if(voice)speakAndSchedule();else{stopSpeech();if(playing)speakAndSchedule()}};
-$('#startbtn').onclick=()=>{ac();$('#startbtn').remove();go(0,0);setPlay(true)};
+$('#voice').onclick=()=>{voice=!voice;updVoiceBtn();vnote(voice?'Narration on: each caption is read aloud. No sound? Turn off the silent switch and raise the volume.':'');if(voice){if(!TTS)unlockSpeech();speakAndSchedule()}else{stopSpeech();if(playing)speakAndSchedule()}};
+document.addEventListener('pointerdown',()=>{if(voice&&!TTS)unlockSpeech()},{capture:true});
+$('#startbtn').onclick=()=>{ac();if(!TTS)unlockSpeech();$('#startbtn').remove();go(0,0);setPlay(true)};
 $('#prog').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();const i=Math.min(flat.length-1,Math.floor((e.clientX-r.left)/r.width*flat.length));go(...flat[i])};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key===' '){e.preventDefault();setPlay(!playing)}});
 // swipe
