@@ -36,5 +36,6 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `content/rx0.js`: pharmacology syllabus (4 units) and course logic chain; `rx1.js`–`rx10.js`: the 30 lessons (ids `x-…`), three per file, each with its first-principles chain. (Prefix `r` because `x1`–`x9.js` are physiology extras.)
 - `anatomy/index.html` + `anatomy/img/`: the Anatomy atlas & full course (standalone page; progress saved in the browser under `mp-anat-atlas-v1`; `#L-<id>` opens a lesson). The MedPath-to-atlas lesson map is `MP.atlas` at the end of `content/a0.js`.
 - `content/ph1.js` … `ph6.js`: physiology expansion lessons (added to the existing physiology units).
+- `content/rv.js` + `videos/`: the **Video library** (`#videos`, `#vid-<id>`; button on every course home page). `MP.vids` lists each animated video (Rapid Review and Deep Dive series, narrated by the mascot Neura) with its poster and a quiz (answer = option 0, shuffled). Best scores and watched flags are saved in the browser under `mp-vid-v1`. Add a video: put `mp-<id>.mp4` (H.264, faststart) and a poster `.jpg` in `videos/`, append a row to `MP.vids`.
 
 Open `index.html` or visit https://learnecho.github.io/MedPath-Academy/
