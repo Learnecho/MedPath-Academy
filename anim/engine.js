@@ -72,6 +72,7 @@ function library(msg){document.body.classList.add('is-lib');const A=(window.MP&&
  $('#lib').innerHTML=(msg?`<p class="lede">${msg}</p>`:'')+Object.entries(groups).map(([g,ls])=>`<h2>${g}</h2><div class="libgrid">${ls.map(a=>`<a class="libcard" href="#${a.slug}"><b>${a.title}</b><span>${a.scenes} scenes · ${a.mins} min · quiz + vignettes</span>${best[a.slug]&&best[a.slug].best!=null?`<em>Best ${best[a.slug].best}%</em>`:best[a.slug]?'<em>Started</em>':''}</a>`).join('')}</div>`).join('')}
 addEventListener('hashchange',()=>location.reload());
 try{history.scrollRestoration='manual'}catch(e){}
+(function(){if(!/github\.io$/.test(location.hostname))return;fetch('../version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===window.ANIM_V)return;const k='mp-aup-'+j.v;try{const r=JSON.parse(localStorage.getItem(k)||'{}'),n=Date.now();if((r.n||0)>=4||(r.t&&n-r.t<60000))return;localStorage.setItem(k,JSON.stringify({n:(r.n||0)+1,t:n}))}catch(e){}location.replace(location.pathname+'?v='+encodeURIComponent(j.v)+location.hash)}).catch(()=>{})})();
 (function boot(){window.scrollTo(0,0);const slug=location.hash.slice(1).replace(/[^a-z0-9-]/g,'');if(!slug){library();return}
  const s=document.createElement('script');s.src='lessons/'+slug+'.js?v='+(window.ANIM_V||'1');s.onerror=()=>library('That lesson isn\'t available yet. Choose one below.');document.body.appendChild(s)})();
 function startPlayer(){
@@ -105,13 +106,15 @@ function vnote(t){$('#vnote').textContent=t||''}
 let VOICE=null;function pickVoice(){try{if(VOICE)return VOICE;const vs=speechSynthesis.getVoices();VOICE=vs.find(v=>/^en(-|_)US/i.test(v.lang)&&/samantha|google us|aria|jenny|natural/i.test(v.name))||vs.find(v=>/^en(-|_)US/i.test(v.lang)&&v.localService)||vs.find(v=>/^en/i.test(v.lang))||null;return VOICE}catch(e){return null}}
 try{speechSynthesis.onvoiceschanged=()=>{VOICE=null}}catch(e){}
 let ssUnlocked=false,ssFresh=false;function unlockSpeech(){if(ssUnlocked||!('speechSynthesis' in window))return;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);ssUnlocked=true;ssFresh=true}catch(e){}}
-function stopSpeech(){speakTok++;try{TTS&&TTS.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
+const AUD=new Audio();AUD.preload='auto';window._aud=AUD;let audioBroken=false;
+function stopSpeech(){speakTok++;try{AUD.pause()}catch(e){}try{TTS&&TTS.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 function speakAndSchedule(){
   clearTimeout(autoT);const text=SC[si].steps[st],dur=Math.max(4200,text.length*62);
   if(!voice){if(playing)autoT=setTimeout(next,dur);return}
   const my=++speakTok;let fin=false;
   const done=()=>{if(fin||my!==speakTok)return;fin=true;if(playing)autoT=setTimeout(next,900)};
   if(playing)autoT=setTimeout(()=>{if(!fin&&my===speakTok){fin=true;next()}},dur*2.5);
+  if(LES&&LES.audio&&!audioBroken){try{AUD.onended=done;AUD.onerror=()=>{if(my!==speakTok)return;audioBroken=true;speakAndSchedule()};AUD.src='audio/'+LES.slug+'/'+si+'-'+st+'.mp3?v='+(window.ANIM_V||'1');const pr=AUD.play();if(pr&&pr.catch)pr.catch(e=>{if(my!==speakTok)return;vnote('Tap ▶ or 🔊 to hear the narration.')})}catch(e){}return}
   if(TTS){TTS.speak(text,{rate:1}).then(done).catch(e=>{if(my!==speakTok)return;
       if(e&&e.code==='not_granted'){voice=false;updVoiceBtn();vnote('Narration is turned off for this page in your Claude settings.')}
       else if(e&&e.code==='rate_limited')vnote('Narration is busy. Try again in a moment.');
@@ -127,7 +130,7 @@ $('#play').onclick=()=>setPlay(!playing);
 $('#next').onclick=()=>{next()};$('#prev').onclick=()=>{prev()};
 $('#voice').onclick=()=>{voice=!voice;updVoiceBtn();vnote(voice?'Narration on: each caption is read aloud. No sound? Turn off the silent switch and raise the volume.':'');if(voice){if(!TTS)unlockSpeech();speakAndSchedule()}else{stopSpeech();if(playing)speakAndSchedule()}};
 document.addEventListener('pointerdown',()=>{if(voice&&!TTS)unlockSpeech()},{capture:true});
-$('#startbtn').onclick=()=>{ac();if(!TTS)unlockSpeech();$('#startbtn').remove();go(0,0);setPlay(true)};
+$('#startbtn').onclick=()=>{ac();if(LES&&LES.audio){voice=true;updVoiceBtn()}if(!TTS)unlockSpeech();$('#startbtn').remove();go(0,0);setPlay(true)};
 $('#prog').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();const i=Math.min(flat.length-1,Math.floor((e.clientX-r.left)/r.width*flat.length));go(...flat[i])};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key===' '){e.preventDefault();setPlay(!playing)}});
 // swipe

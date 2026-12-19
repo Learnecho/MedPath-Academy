@@ -212,7 +212,7 @@ const V=[
  {t:"An incidental low MCV",s:"A 24-year-old man of Mediterranean descent has routine labs before surgery. He feels well. Hb 12.1 g/dL, MCV 63 fL, RBC count 6.2 million/µL (high). Iron studies are normal. The smear shows target cells.",q:"What is the best next step?",o:["Hemoglobin electrophoresis","Start oral iron","Colonoscopy","Bone marrow biopsy with Prussian blue stain"],a:0,w:["A very low MCV with a high red cell count and normal iron studies suggests β-thalassemia minor; electrophoresis shows a raised HbA₂.","His iron is normal, so iron won't help and may add to iron loading.","Nothing suggests blood loss: his iron studies are normal.","Ring sideroblasts aren't suspected: there's no iron overload."]}];
 
 SC[6].fx={1:'lock'};SC[7].fx={1:'wrong'};SC[8].fx={0:'pop'};
-ANIM.lesson({slug:"microcytic-anemias",les:["p-anemia1"],title:"Microcytic anemias",crumb:"Pathology · Blood and lymph nodes",
+ANIM.lesson({slug:"microcytic-anemias",audio:1,les:["p-anemia1"],title:"Microcytic anemias",crumb:"Pathology · Blood and lymph nodes",
  lede:"Why red cells get small, and how iron studies separate iron deficiency, chronic disease, sideroblastic anemia and thalassemia.",
  recap:`<table class="tbl">
       <thead><tr><th></th><th>Ferritin</th><th>TIBC</th><th>Iron</th><th>Sat.</th></tr></thead>
