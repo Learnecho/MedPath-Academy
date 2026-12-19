@@ -2,6 +2,7 @@
 // les: MedPath lesson ids that link to it from their Learn tab. Best scores saved in localStorage "mp-anim-v1".
 window.MP=window.MP||{};
 MP.anims=[
+ {slug:"cellular-adaptations",les:["p-adapt"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Cellular adaptations",mins:16,scenes:12},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
  {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11}
 ];
