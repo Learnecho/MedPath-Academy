@@ -9,6 +9,7 @@ Status: ✓ done · ◐ in progress · blank = not started.
 |---|---|---|---|
 | Pathoma 1.1 Growth adaptations | Cellular adaptations (`cellular-adaptations`) | p-adapt | ✓ |
 | Pathoma 1.2 Cellular injury | Cellular injury (`cellular-injury`) | p-injury | ✓ |
+| Pathoma 1.3 Cell death | Cell death: necrosis and apoptosis (`cell-death`) | p-injury, p-apop | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -50,3 +51,21 @@ Status: ✓ done · ◐ in progress · blank = not started.
 - [x] Mitochondrial membrane: loss of the electron transport chain (inner membrane); cytochrome c leaks → apoptosis
 - [x] Lysosomal membrane: hydrolytic enzymes leak into the cytosol and are activated by Ca²⁺
 - [x] End result of irreversible injury is cell death (next lesson)
+
+### Checklist: Pathoma 1.3 Cell death → Cell death: necrosis and apoptosis
+- [x] Hallmark of cell death: loss of the nucleus (pyknosis → karyorrhexis → karyolysis); eosinophilic cytoplasm
+- [x] Two mechanisms: necrosis (groups, no ATP, inflammation, always pathologic) vs apoptosis (single cells, ATP-dependent, no inflammation)
+- [x] Coagulative necrosis: ghost cells, ischemic infarction of any organ except brain; wedge-shaped infarct
+- [x] Pale vs red (hemorrhagic) infarcts: loose tissue with returning blood (lung, small bowel, torsion, reperfusion)
+- [x] Liquefactive necrosis: brain infarct (microglia), abscess (neutrophils), pancreatitis
+- [x] Gangrenous necrosis: limb or bowel, dry (coagulative) vs wet (+ infection, liquefactive); diabetes, PAD
+- [x] Caseous necrosis: granulomas, TB and systemic fungi
+- [x] Fat necrosis: pancreatitis, breast trauma; saponification
+- [x] Dystrophic vs metastatic calcification; psammoma bodies (papillary thyroid, serous ovarian, meningioma); hyperparathyroidism, kidney failure, vitamin D
+- [x] Fibrinoid necrosis: malignant hypertension, vasculitis, preeclampsia
+- [x] Apoptosis morphology: shrinkage, eosinophilia, chromatin condensation and fragmentation, apoptotic bodies, phosphatidylserine "eat me", macrophages
+- [x] Physiologic apoptosis: endometrium, embryo (syndactyly if it fails), thymic negative selection
+- [x] Caspases: initiators 8 and 9, executioner 3
+- [x] Intrinsic pathway: BCL-2, BAX/BAK, cytochrome c, apoptosome; p53, injury, loss of growth signals; follicular lymphoma t(14;18); venetoclax (MedPath addition)
+- [x] Extrinsic pathway: FasL–Fas (CD95), FADD, caspase 8; TNF; thymic negative selection; ALPS
+- [x] CD8 T cells and NK cells: perforin and granzyme B
