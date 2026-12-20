@@ -10,6 +10,7 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 1.1 Growth adaptations | Cellular adaptations (`cellular-adaptations`) | p-adapt | ✓ |
 | Pathoma 1.2 Cellular injury | Cellular injury (`cellular-injury`) | p-injury | ✓ |
 | Pathoma 1.3 Cell death | Cell death: necrosis and apoptosis (`cell-death`) | p-injury, p-apop | ✓ |
+| Pathoma 1.4 Free radical injury | Free radical injury (`free-radicals`) | p-accum | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -69,3 +70,14 @@ Status: ✓ done · ◐ in progress · blank = not started.
 - [x] Intrinsic pathway: BCL-2, BAX/BAK, cytochrome c, apoptosome; p53, injury, loss of growth signals; follicular lymphoma t(14;18); venetoclax (MedPath addition)
 - [x] Extrinsic pathway: FasL–Fas (CD95), FADD, caspase 8; TNF; thymic negative selection; ALPS
 - [x] CD8 T cells and NK cells: perforin and granzyme B
+
+### Checklist: Pathoma 1.4 Free radical injury → Free radical injury
+- [x] Free radical: unpaired electron in outer orbit
+- [x] Physiologic generation in oxidative phosphorylation: cytochrome c oxidase; partial reduction → O₂•⁻, H₂O₂, •OH
+- [x] Pathologic generation: ionizing radiation (water → •OH), inflammation (NADPH oxidase, oxidative burst), metals Cu and Fe (Fenton), drugs (acetaminophen → NAPQI, glutathione)
+- [x] Damage: lipid peroxidation; oxidation of DNA and proteins (DNA damage → aging, cancer)
+- [x] Elimination: antioxidants (glutathione, vitamins A, C, E); enzymes SOD, catalase, glutathione peroxidase; metal carriers (transferrin, ferritin, ceruloplasmin)
+- [x] Hemochromatosis and Wilson disease (MedPath link to metals)
+- [x] CCl₄ → CCl₃• via liver P450; swollen RER, ↓ apolipoproteins → fatty change
+- [x] Reperfusion injury: return of O₂ and inflammatory cells; cardiac enzymes keep rising after reperfusion
+- [x] MedPath additions: N-acetylcysteine; SOD1 and familial ALS
