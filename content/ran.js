@@ -7,6 +7,7 @@ MP.anims=[
  {slug:"cellular-injury",les:["p-injury"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Cellular injury",mins:18,scenes:14},
  {slug:"cell-death",les:["p-injury","p-apop"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Cell death: necrosis and apoptosis",mins:16,scenes:20},
  {slug:"free-radicals",les:["p-accum"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Free radical injury",mins:12,scenes:12},
+ {slug:"amyloidosis",les:["p-accum"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Amyloidosis",mins:12,scenes:14},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
  {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11}
 ];

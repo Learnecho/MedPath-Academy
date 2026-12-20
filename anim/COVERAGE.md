@@ -11,6 +11,7 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 1.2 Cellular injury | Cellular injury (`cellular-injury`) | p-injury | ✓ |
 | Pathoma 1.3 Cell death | Cell death: necrosis and apoptosis (`cell-death`) | p-injury, p-apop | ✓ |
 | Pathoma 1.4 Free radical injury | Free radical injury (`free-radicals`) | p-accum | ✓ |
+| Pathoma 1.5 Amyloidosis | Amyloidosis (`amyloidosis`) | p-accum | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -81,3 +82,19 @@ Status: ✓ done · ◐ in progress · blank = not started.
 - [x] CCl₄ → CCl₃• via liver P450; swollen RER, ↓ apolipoproteins → fatty change
 - [x] Reperfusion injury: return of O₂ and inflammatory cells; cardiac enzymes keep rising after reperfusion
 - [x] MedPath additions: N-acetylcysteine; SOD1 and familial ALS
+
+### Checklist: Pathoma 1.5 Amyloidosis → Amyloidosis
+- [x] Amyloid: misfolded protein, β-pleated sheets, deposits in extracellular space, damages tissue
+- [x] Congo red stain; apple-green birefringence under polarized light; often around vessels
+- [x] Systemic vs localized deposition
+- [x] Primary (AL): Ig light chains; plasma cell dyscrasias (multiple myeloma); Bence Jones / M protein (MedPath addition)
+- [x] Secondary (AA): serum amyloid A, acute phase reactant; chronic inflammation, malignancy, FMF
+- [x] Familial Mediterranean fever: AR neutrophil dysfunction, Mediterranean origin, fever + serosal inflammation, mimics appendicitis, AA in kidneys; MEFV, colchicine (MedPath addition)
+- [x] Clinical: nephrotic syndrome (kidney most common), restrictive cardiomyopathy or arrhythmia, tongue enlargement, malabsorption, hepatosplenomegaly
+- [x] Diagnosis: tissue biopsy, abdominal fat pad and rectum; deposits not removable, transplant for damaged organs
+- [x] Localized: senile cardiac (non-mutated TTR, usually asymptomatic); familial amyloid cardiomyopathy (mutated TTR, restrictive, 5% of African Americans)
+- [x] Type 2 diabetes: amylin in islets
+- [x] Alzheimer disease: Aβ from APP on chromosome 21; Down syndrome
+- [x] Dialysis-associated: β2-microglobulin in joints
+- [x] Medullary thyroid carcinoma: calcitonin within tumor
+- [x] MedPath additions: raccoon eyes, carpal tunnel, V122I, tafamidis, isolated atrial (ANP) amyloid
