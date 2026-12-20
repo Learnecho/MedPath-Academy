@@ -11,7 +11,13 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 1.2 Cellular injury | Cellular injury (`cellular-injury`) | p-injury | ✓ |
 | Pathoma 1.3 Cell death | Cell death: necrosis and apoptosis (`cell-death`) | p-injury, p-apop | ✓ |
 | Pathoma 1.4 Free radical injury | Free radical injury (`free-radicals`) | p-accum | ✓ |
-| Pathoma 1.5 Amyloidosis | Amyloidosis (`amyloidosis`) | p-accum | ✓ |
+| Pathoma 1.5 Amyloidosis | Amyloidosis (`amyloidosis`) | p-amyloid, p-accum | ✓ |
+| Pathoma 2.1 Acute inflammation (part 1) | Acute inflammation 1: triggers and mediators (`acute-inflammation-1`) | p-acute, p-mediators | ✓ |
+| Pathoma 2.1 Acute inflammation (part 2) | Acute inflammation 2: neutrophils at work (`acute-inflammation-2`) | p-acute | ✓ |
+| Pathoma 2.1 Acute inflammation (part 3) | Acute inflammation 3: macrophages and outcomes (`acute-inflammation-3`) | p-acute, p-mediators | ✓ |
+| Pathoma 2.2 Chronic inflammation | (video not yet uploaded) | p-chronic | |
+| Pathoma 2.3 Primary immunodeficiency | Primary immunodeficiency (`primary-immunodeficiency`) | p-hyper | ✓ |
+| Pathoma 2.4 Autoimmune disorders | Autoimmune disorders (`autoimmune-disorders`) | p-hyper | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -98,3 +104,37 @@ Status: ✓ done · ◐ in progress · blank = not started.
 - [x] Dialysis-associated: β2-microglobulin in joints
 - [x] Medullary thyroid carcinoma: calcitonin within tumor
 - [x] MedPath additions: raccoon eyes, carpal tunnel, V122I, tafamidis, isolated atrial (ANP) amyloid
+
+_Chapter 2 lessons were built from the section titles and the standard Pathoma topic list (videos stored in Google Drive, not reviewed frame by frame)._
+
+### Checklist: Pathoma 2.1 Acute inflammation → three lessons
+- [x] Hallmarks edema and neutrophils; infection or necrosis; innate, immediate, limited specificity
+- [x] TLRs on macrophages, dendritic cells; CD14 + LPS; NF-κB
+- [x] Arachidonic acid: PLA2; COX → PGI2, PGD2, PGE2 (vasodilation, permeability; PGE2 pain, fever); 5-LO → LTB4 (neutrophils), LTC4/D4/E4 (vasoconstriction, bronchospasm, permeability)
+- [x] Mast cells: trauma, C3a/C5a, IgE cross-linking; histamine immediate, leukotrienes delayed
+- [x] Complement: classical (C1, IgG/IgM), alternative, MBL; C3/C5 convertases; C3a, C5a, C3b, MAC
+- [x] Hageman factor: liver, activated by collagen; coagulation, fibrinolysis, complement, kinin (bradykinin); DIC in gram-negative sepsis
+- [x] Cardinal signs and fever (IL-1, TNF → COX → PGE2 in hypothalamus)
+- [x] Margination, rolling (P-selectin from Weibel–Palade via histamine; E-selectin via TNF, IL-1; sialyl Lewis X)
+- [x] Tight adhesion (ICAM, VCAM via TNF, IL-1; integrins via C5a, LTB4); LAD (CD18): cord, neutrophilia, no pus
+- [x] Transmigration at postcapillary venules; chemotaxis (bacterial products, IL-8, C5a, LTB4)
+- [x] Phagocytosis, opsonins IgG and C3b, phagolysosome; Chediak–Higashi
+- [x] O₂-dependent killing (NADPH oxidase, SOD, MPO, HOCl); CGD with catalase-positive organisms, NBT; MPO deficiency (Candida); O₂-independent killing
+- [x] Neutrophil apoptosis within ~24 h; macrophages peak 2–3 days; outcomes: resolution (IL-10, TGF-β), more acute (IL-8), abscess (fibrosis), chronic (CD4 T cells)
+
+### Checklist: Pathoma 2.3 Primary immunodeficiency → Primary immunodeficiency
+- [x] DiGeorge (22q11, 3rd/4th pouches; T cells, hypocalcemia, heart, face)
+- [x] SCID (IL-2R γ chain, ADA, MHC II; all infections, live vaccines; isolation, stem cell transplant)
+- [x] X-linked agammaglobulinemia (BTK; after 6 months; bacteria, enterovirus, Giardia)
+- [x] CVID (later onset; autoimmunity, lymphoma); IgA deficiency (most common; anaphylaxis to blood products)
+- [x] Hyper-IgM (CD40L or CD40; no class switching; pyogenic infections)
+- [x] Wiskott–Aldrich (WAS; thrombocytopenia, eczema, infections)
+- [x] Complement: C5–C9 (Neisseria); C1 inhibitor (hereditary angioedema; avoid ACE inhibitors)
+
+### Checklist: Pathoma 2.4 Autoimmune disorders → Autoimmune disorders
+- [x] Central and peripheral tolerance (AIRE, anergy, Fas, Tregs); women, HLA, molecular mimicry
+- [x] SLE: mechanism (types II and III), clinical features, Libman–Sacks, diffuse proliferative GN, causes of death, ANA, anti-dsDNA, anti-Sm, drug-induced (anti-histone)
+- [x] Antiphospholipid syndrome: anticardiolipin (false + VDRL), lupus anticoagulant (↑ PTT), anti-β2-GP I; thrombosis, pregnancy loss; anticoagulation
+- [x] Sjögren: dry eyes, dry mouth, anti-Ro/La, fetal heart block, lip biopsy, B-cell lymphoma
+- [x] Scleroderma: limited (CREST, anti-centromere) vs diffuse (anti-Scl-70, early organs, renal crisis)
+- [x] Mixed connective tissue disease: anti-U1 RNP

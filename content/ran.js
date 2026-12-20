@@ -7,7 +7,12 @@ MP.anims=[
  {slug:"cellular-injury",les:["p-injury"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Cellular injury",mins:18,scenes:14},
  {slug:"cell-death",les:["p-injury","p-apop"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Cell death: necrosis and apoptosis",mins:16,scenes:20},
  {slug:"free-radicals",les:["p-accum"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Free radical injury",mins:12,scenes:12},
- {slug:"amyloidosis",les:["p-accum"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Amyloidosis",mins:12,scenes:14},
+ {slug:"amyloidosis",les:["p-amyloid","p-accum"],course:"Pathology",unit:"Cell injury, adaptation and death",title:"Amyloidosis",mins:12,scenes:14},
+ {slug:"acute-inflammation-1",les:["p-acute","p-mediators"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 1: triggers and mediators",mins:12,scenes:10},
+ {slug:"acute-inflammation-2",les:["p-acute"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 2: neutrophils at work",mins:12,scenes:12},
+ {slug:"acute-inflammation-3",les:["p-acute","p-mediators"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 3: macrophages and outcomes",mins:7,scenes:7},
+ {slug:"primary-immunodeficiency",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Primary immunodeficiency",mins:11,scenes:10},
+ {slug:"autoimmune-disorders",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Autoimmune disorders",mins:13,scenes:12},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
  {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11}
 ];
