@@ -33,5 +33,10 @@ MP.anims=[
  {slug:"acute-leukemias",les:["p-leuk"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.2 Acute leukemias: ALL and AML",mins:14,scenes:16},
  {slug:"chronic-leukemias-mpn-mds",les:["p-leuk","p-mpn","p-marrow"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.3 Chronic leukemias, MPN and MDS",mins:14,scenes:16},
  {slug:"lymphomas",les:["p-lymph"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.4 Lymphomas: Hodgkin and non-Hodgkin",mins:14,scenes:16},
- {slug:"plasma-cell-disorders-lch",les:["p-lymph","p-marrow"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.5 Plasma cell disorders and Langerhans cell histiocytosis",mins:14,scenes:16}
+ {slug:"plasma-cell-disorders-lch",les:["p-lymph","p-marrow"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.5 Plasma cell disorders and Langerhans cell histiocytosis",mins:14,scenes:16},
+ {slug:"atherosclerosis",les:["p-athero"],course:"Pathology",unit:"Blood vessels and heart",title:"7.1 Atherosclerosis and arteriosclerosis",mins:14,scenes:16},
+ {slug:"hypertension-aneurysm-dissection",les:["p-htn"],course:"Pathology",unit:"Blood vessels and heart",title:"7.2 Hypertension, aneurysm and aortic dissection",mins:14,scenes:16},
+ {slug:"large-medium-vessel-vasculitis",les:["p-vasc"],course:"Pathology",unit:"Blood vessels and heart",title:"7.3 Large and medium vessel vasculitis",mins:14,scenes:16},
+ {slug:"small-vessel-vasculitis",les:["p-vasc"],course:"Pathology",unit:"Blood vessels and heart",title:"7.4 Small vessel vasculitis: ANCA and immune complex",mins:14,scenes:16},
+ {slug:"veins-vascular-tumors",les:["p-veins"],course:"Pathology",unit:"Blood vessels and heart",title:"7.5 Veins, lymphatics and vascular tumors",mins:14,scenes:16}
 ];

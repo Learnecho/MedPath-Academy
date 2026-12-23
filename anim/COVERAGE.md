@@ -38,6 +38,11 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 6.3 Chronic leukemias, MPN, MDS | Chronic leukemias, MPN and MDS (`chronic-leukemias-mpn-mds`) | p-leuk, p-mpn, p-marrow | ✓ |
 | Pathoma 6.4 Lymphomas | Lymphomas (`lymphomas`) | p-lymph | ✓ |
 | Pathoma 6.5 Plasma cell disorders + LCH | Plasma cell disorders and LCH (`plasma-cell-disorders-lch`) | p-lymph, p-marrow | ✓ |
+| Pathoma 7.1 Atherosclerosis | Atherosclerosis and arteriosclerosis (`atherosclerosis`) | p-athero | ✓ |
+| Pathoma 7.2 Hypertension, aneurysm, dissection | Hypertension, aneurysm and aortic dissection (`hypertension-aneurysm-dissection`) | p-htn | ✓ |
+| Pathoma 7.3 Large/medium vasculitis | Large and medium vessel vasculitis (`large-medium-vessel-vasculitis`) | p-vasc | ✓ |
+| Pathoma 7.4 Small vessel vasculitis | Small vessel vasculitis (`small-vessel-vasculitis`) | p-vasc | ✓ |
+| Pathoma 7.5 Veins and vascular tumors | Veins, lymphatics and vascular tumors (`veins-vascular-tumors`) | p-veins | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death
