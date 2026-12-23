@@ -25,5 +25,8 @@ MP.anims=[
  {slug:"primary-immunodeficiency",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Primary immunodeficiency",mins:11,scenes:10},
  {slug:"autoimmune-disorders",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Autoimmune disorders",mins:13,scenes:12},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
- {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11}
+ {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11},
+ {slug:"macrocytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Macrocytic anemias: B12, folate and beyond",mins:14,scenes:16},
+ {slug:"intrinsic-hemolysis",les:["p-anemia2"],course:"Pathology",unit:"Blood and lymph nodes",title:"Intrinsic hemolysis: membrane, enzyme and hemoglobin defects",mins:15,scenes:16},
+ {slug:"extrinsic-hemolysis-polycythemia",les:["p-anemia2"],course:"Pathology",unit:"Blood and lymph nodes",title:"Extrinsic hemolysis and polycythemia",mins:15,scenes:16}
 ];
