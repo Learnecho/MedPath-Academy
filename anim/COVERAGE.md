@@ -43,6 +43,11 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 7.3 Large/medium vasculitis | Large and medium vessel vasculitis (`large-medium-vessel-vasculitis`) | p-vasc | ✓ |
 | Pathoma 7.4 Small vessel vasculitis | Small vessel vasculitis (`small-vessel-vasculitis`) | p-vasc | ✓ |
 | Pathoma 7.5 Veins and vascular tumors | Veins, lymphatics and vascular tumors (`veins-vascular-tumors`) | p-veins | ✓ |
+| Pathoma 8.1 Congenital heart defects | Congenital heart defects (`congenital-heart-defects`) | p-chd1, p-chd2 | ✓ |
+| Pathoma 8.2 Ischemic heart disease | Ischemic heart disease and MI (`ischemic-heart-disease`) | p-ihd | ✓ |
+| Pathoma 8.3 Valvular / rheumatic disease | Valvular and rheumatic heart disease (`valvular-rheumatic-disease`) | p-valve | ✓ |
+| Pathoma 8.4 Endocarditis | Infective and noninfective endocarditis (`endocarditis`) | p-ie | ✓ |
+| Pathoma 8.5 Cardiomyopathy, myocarditis, pericardium | Cardiomyopathies, myocarditis and pericardial disease (`cardiomyopathy-myocarditis-pericardium`) | p-cmp, p-myoperi, p-hf | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death

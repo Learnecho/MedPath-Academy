@@ -38,5 +38,10 @@ MP.anims=[
  {slug:"hypertension-aneurysm-dissection",les:["p-htn"],course:"Pathology",unit:"Blood vessels and heart",title:"7.2 Hypertension, aneurysm and aortic dissection",mins:14,scenes:16},
  {slug:"large-medium-vessel-vasculitis",les:["p-vasc"],course:"Pathology",unit:"Blood vessels and heart",title:"7.3 Large and medium vessel vasculitis",mins:14,scenes:16},
  {slug:"small-vessel-vasculitis",les:["p-vasc"],course:"Pathology",unit:"Blood vessels and heart",title:"7.4 Small vessel vasculitis: ANCA and immune complex",mins:14,scenes:16},
- {slug:"veins-vascular-tumors",les:["p-veins"],course:"Pathology",unit:"Blood vessels and heart",title:"7.5 Veins, lymphatics and vascular tumors",mins:14,scenes:16}
+ {slug:"veins-vascular-tumors",les:["p-veins"],course:"Pathology",unit:"Blood vessels and heart",title:"7.5 Veins, lymphatics and vascular tumors",mins:14,scenes:16},
+ {slug:"congenital-heart-defects",les:["p-chd1","p-chd2"],course:"Pathology",unit:"Blood vessels and heart",title:"8.1 Congenital heart defects",mins:14,scenes:16},
+ {slug:"ischemic-heart-disease",les:["p-ihd"],course:"Pathology",unit:"Blood vessels and heart",title:"8.2 Ischemic heart disease and myocardial infarction",mins:14,scenes:16},
+ {slug:"valvular-rheumatic-disease",les:["p-valve"],course:"Pathology",unit:"Blood vessels and heart",title:"8.3 Valvular and rheumatic heart disease",mins:14,scenes:16},
+ {slug:"endocarditis",les:["p-ie"],course:"Pathology",unit:"Blood vessels and heart",title:"8.4 Infective and noninfective endocarditis",mins:14,scenes:16},
+ {slug:"cardiomyopathy-myocarditis-pericardium",les:["p-cmp","p-myoperi","p-hf"],course:"Pathology",unit:"Blood vessels and heart",title:"8.5 Cardiomyopathies, myocarditis and pericardial disease",mins:14,scenes:16}
 ];
