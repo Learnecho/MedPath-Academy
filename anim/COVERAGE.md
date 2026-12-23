@@ -15,9 +15,10 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 2.1 Acute inflammation (part 1) | Acute inflammation 1: triggers and mediators (`acute-inflammation-1`) | p-acute, p-mediators | ✓ |
 | Pathoma 2.1 Acute inflammation (part 2) | Acute inflammation 2: neutrophils at work (`acute-inflammation-2`) | p-acute | ✓ |
 | Pathoma 2.1 Acute inflammation (part 3) | Acute inflammation 3: macrophages and outcomes (`acute-inflammation-3`) | p-acute, p-mediators | ✓ |
-| Pathoma 2.2 Chronic inflammation | (video not yet uploaded) | p-chronic | |
+| Pathoma 2.2 Chronic inflammation | Chronic inflammation (`chronic-inflammation`) | p-chronic | ✓ |
 | Pathoma 2.3 Primary immunodeficiency | Primary immunodeficiency (`primary-immunodeficiency`) | p-hyper | ✓ |
 | Pathoma 2.4 Autoimmune disorders | Autoimmune disorders (`autoimmune-disorders`) | p-hyper | ✓ |
+| Pathoma 2.5 Wound healing | (not started) | p-repair | |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -121,6 +122,22 @@ _Chapter 2 lessons were built from the section titles and the standard Pathoma t
 - [x] Phagocytosis, opsonins IgG and C3b, phagolysosome; Chediak–Higashi
 - [x] O₂-dependent killing (NADPH oxidase, SOD, MPO, HOCl); CGD with catalase-positive organisms, NBT; MPO deficiency (Candida); O₂-independent killing
 - [x] Neutrophil apoptosis within ~24 h; macrophages peak 2–3 days; outcomes: resolution (IL-10, TGF-β), more acute (IL-8), abscess (fibrosis), chronic (CD4 T cells)
+
+### Checklist: Pathoma 2.2 Chronic inflammation → Chronic inflammation
+- [x] Definition: weeks to years; macrophages, lymphocytes, plasma cells; inflammation, destruction and repair at the same time; angiogenesis and fibrosis
+- [x] Causes: persistent infection (TB, fungi, syphilis, viruses), prolonged toxin exposure (silica, asbestos, plaque lipid), autoimmunity/hypersensitivity (RA, IBD, asthma)
+- [x] Cells: macrophage central; T lymphocytes direct; plasma cells (clock-face nucleus, antibody); eosinophils (parasites, allergy); mast cells (acute and chronic)
+- [x] Macrophage origins: blood monocytes recruited (CCL2), long-lived, local division; contrast neutrophil lifespan ~1 day (MedPath addition)
+- [x] M1 classical activation (IFN-γ, microbial products; killing, ROS/RNS) vs M2 alternative activation (IL-4, IL-13; repair, fibrosis, TGF-β); spectrum in real tissue
+- [x] Macrophage products: TNF, IL-1, IL-6, IL-8, IL-12; reactive oxygen species and lysosomal enzymes (tissue destruction); growth factors (VEGF, PDGF, TGF-β)
+- [x] T-cell/macrophage loop: antigen on MHC II, IL-12 → Th1, IFN-γ back to macrophage; Th2 → eosinophils, Th17 → neutrophils
+- [x] Granulomatous inflammation: epithelioid histiocytes (activated macrophages, pink cytoplasm), lymphocyte cuff, containment without elimination
+- [x] Giant cells: Langhans (horseshoe nuclei; TB, sarcoid) vs foreign-body (scattered nuclei; sutures, talc, splinters)
+- [x] Caseating granulomas: TB, systemic fungi (histoplasmosis, coccidioidomycosis, blastomycosis)
+- [x] Non-caseating: sarcoidosis, Crohn disease, foreign body, berylliosis, CGD; cat-scratch stellate granulomas with neutrophils
+- [x] IFN-γ activates macrophages, TNF maintains granuloma; anti-TNF drugs reactivate latent TB (screen first); IL-12/IFN-γ receptor defects and CGD (MedPath addition)
+- [x] Repair link: angiogenesis (VEGF), fibroblasts and collagen (TGF-β), scar; cirrhosis, silicosis, Crohn stricture
+- [x] Systemic effects: fever and cachexia (TNF, IL-1), acute phase proteins and hepcidin → anemia of chronic disease (IL-6), AA amyloidosis from serum amyloid A
 
 ### Checklist: Pathoma 2.3 Primary immunodeficiency → Primary immunodeficiency
 - [x] DiGeorge (22q11, 3rd/4th pouches; T cells, hypocalcemia, heart, face)

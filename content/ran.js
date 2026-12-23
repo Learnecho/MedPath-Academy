@@ -11,6 +11,7 @@ MP.anims=[
  {slug:"acute-inflammation-1",les:["p-acute","p-mediators"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 1: triggers and mediators",mins:12,scenes:10},
  {slug:"acute-inflammation-2",les:["p-acute"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 2: neutrophils at work",mins:12,scenes:12},
  {slug:"acute-inflammation-3",les:["p-acute","p-mediators"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 3: macrophages and outcomes",mins:7,scenes:7},
+ {slug:"chronic-inflammation",les:["p-chronic"],course:"Pathology",unit:"Inflammation and repair",title:"Chronic inflammation",mins:13,scenes:16},
  {slug:"primary-immunodeficiency",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Primary immunodeficiency",mins:11,scenes:10},
  {slug:"autoimmune-disorders",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Autoimmune disorders",mins:13,scenes:12},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
