@@ -25,6 +25,9 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 3.4 Clinical characteristics | Neoplasia 4: clinical characteristics (`tumor-clinical-characteristics`) | p-neo | ✓ |
 | Pathoma 4.1 Primary hemostasis | Primary hemostasis (`primary-hemostasis`) | p-hemostasis | ✓ |
 | Pathoma 4.2 Secondary hemostasis | Secondary hemostasis (`secondary-hemostasis`) | p-hemostasis | ✓ |
+| Pathoma 4.3 Other hemostasis disorders | Other hemostasis disorders (`other-hemostasis-disorders`) | p-hemostasis | ✓ |
+| Pathoma 4.4 Thrombosis | Thrombosis (`thrombosis`) | p-hemostasis | ✓ |
+| Pathoma 4.5 Embolism | Embolism (`embolism`) | p-hemostasis | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
