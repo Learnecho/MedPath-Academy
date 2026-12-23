@@ -43,5 +43,10 @@ MP.anims=[
  {slug:"ischemic-heart-disease",les:["p-ihd"],course:"Pathology",unit:"Blood vessels and heart",title:"8.2 Ischemic heart disease and myocardial infarction",mins:14,scenes:16},
  {slug:"valvular-rheumatic-disease",les:["p-valve"],course:"Pathology",unit:"Blood vessels and heart",title:"8.3 Valvular and rheumatic heart disease",mins:14,scenes:16},
  {slug:"endocarditis",les:["p-ie"],course:"Pathology",unit:"Blood vessels and heart",title:"8.4 Infective and noninfective endocarditis",mins:14,scenes:16},
- {slug:"cardiomyopathy-myocarditis-pericardium",les:["p-cmp","p-myoperi","p-hf"],course:"Pathology",unit:"Blood vessels and heart",title:"8.5 Cardiomyopathies, myocarditis and pericardial disease",mins:14,scenes:16}
+ {slug:"cardiomyopathy-myocarditis-pericardium",les:["p-cmp","p-myoperi","p-hf"],course:"Pathology",unit:"Blood vessels and heart",title:"8.5 Cardiomyopathies, myocarditis and pericardial disease",mins:14,scenes:16},
+ {slug:"obstructive-airway-disease",les:["p-uaw"],course:"Pathology",unit:"Respiratory",title:"9.1 Obstructive airway disease: asthma, COPD and bronchiectasis",mins:14,scenes:16},
+ {slug:"restrictive-lung-disease",les:["p-restr","p-granlung"],course:"Pathology",unit:"Respiratory",title:"9.2 Restrictive lung disease: fibrosis, sarcoid and pneumoconioses",mins:14,scenes:16},
+ {slug:"pneumonia-and-tuberculosis",les:["p-pneum","p-lunginf2"],course:"Pathology",unit:"Respiratory",title:"9.3 Pneumonia and tuberculosis",mins:14,scenes:16},
+ {slug:"pulmonary-vascular-ards",les:["p-pulvasc","p-embol"],course:"Pathology",unit:"Respiratory",title:"9.4 Pulmonary vascular disease, edema and ARDS",mins:14,scenes:16},
+ {slug:"lung-tumors-and-pleura",les:["p-lungca","p-pleura"],course:"Pathology",unit:"Respiratory",title:"9.5 Lung tumors and pleural disease",mins:14,scenes:16}
 ];

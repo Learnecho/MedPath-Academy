@@ -48,6 +48,11 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 8.3 Valvular / rheumatic disease | Valvular and rheumatic heart disease (`valvular-rheumatic-disease`) | p-valve | ✓ |
 | Pathoma 8.4 Endocarditis | Infective and noninfective endocarditis (`endocarditis`) | p-ie | ✓ |
 | Pathoma 8.5 Cardiomyopathy, myocarditis, pericardium | Cardiomyopathies, myocarditis and pericardial disease (`cardiomyopathy-myocarditis-pericardium`) | p-cmp, p-myoperi, p-hf | ✓ |
+| Pathoma 9.1 Obstructive airway disease | Obstructive airway disease (`obstructive-airway-disease`) | p-uaw | ✓ |
+| Pathoma 9.2 Restrictive lung disease | Restrictive lung disease (`restrictive-lung-disease`) | p-restr, p-granlung | ✓ |
+| Pathoma 9.3 Pneumonia and tuberculosis | Pneumonia and tuberculosis (`pneumonia-and-tuberculosis`) | p-pneum, p-lunginf2 | ✓ |
+| Pathoma 9.4 Pulmonary vascular, edema, ARDS | Pulmonary vascular disease, edema and ARDS (`pulmonary-vascular-ards`) | p-pulvasc, p-embol | ✓ |
+| Pathoma 9.5 Lung tumors and pleura | Lung tumors and pleural disease (`lung-tumors-and-pleura`) | p-lungca, p-pleura | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death
