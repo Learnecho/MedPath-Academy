@@ -13,6 +13,8 @@ MP.anims=[
  {slug:"acute-inflammation-3",les:["p-acute","p-mediators"],course:"Pathology",unit:"Inflammation and repair",title:"Acute inflammation 3: macrophages and outcomes",mins:7,scenes:7},
  {slug:"chronic-inflammation",les:["p-chronic"],course:"Pathology",unit:"Inflammation and repair",title:"Chronic inflammation",mins:13,scenes:16},
  {slug:"wound-healing",les:["p-repair"],course:"Pathology",unit:"Inflammation and repair",title:"Wound healing",mins:13,scenes:16},
+ {slug:"neoplasia-definitions",les:["p-neo"],course:"Pathology",unit:"Neoplasia",title:"Neoplasia 1: definitions and naming",mins:13,scenes:16},
+ {slug:"carcinogenesis",les:["p-neo"],course:"Pathology",unit:"Neoplasia",title:"Neoplasia 2: carcinogenesis",mins:13,scenes:16},
  {slug:"primary-immunodeficiency",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Primary immunodeficiency",mins:11,scenes:10},
  {slug:"autoimmune-disorders",les:["p-hyper"],course:"Pathology",unit:"Immune, genetic and environmental disease",title:"Autoimmune disorders",mins:13,scenes:12},
  {slug:"normocytic-anemia",les:["p-anemia2","p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Normocytic anemia and hemolysis",mins:15,scenes:12},
