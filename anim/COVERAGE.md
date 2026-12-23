@@ -21,6 +21,10 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 2.5 Wound healing | Wound healing (`wound-healing`) | p-repair | ✓ |
 | Pathoma 3.1 Neoplasia definitions and naming | Neoplasia 1: definitions and naming (`neoplasia-definitions`) | p-neo | ✓ |
 | Pathoma 3.2 Carcinogenesis | Neoplasia 2: carcinogenesis (`carcinogenesis`) | p-neo | ✓ |
+| Pathoma 3.3 Tumor progression | Neoplasia 3: tumor progression (`tumor-progression`) | p-neo | ✓ |
+| Pathoma 3.4 Clinical characteristics | Neoplasia 4: clinical characteristics (`tumor-clinical-characteristics`) | p-neo | ✓ |
+| Pathoma 4.1 Primary hemostasis | Primary hemostasis (`primary-hemostasis`) | p-hemostasis | ✓ |
+| Pathoma 4.2 Secondary hemostasis | Secondary hemostasis (`secondary-hemostasis`) | p-hemostasis | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
