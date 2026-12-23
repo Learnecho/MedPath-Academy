@@ -18,7 +18,7 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 2.2 Chronic inflammation | Chronic inflammation (`chronic-inflammation`) | p-chronic | ✓ |
 | Pathoma 2.3 Primary immunodeficiency | Primary immunodeficiency (`primary-immunodeficiency`) | p-hyper | ✓ |
 | Pathoma 2.4 Autoimmune disorders | Autoimmune disorders (`autoimmune-disorders`) | p-hyper | ✓ |
-| Pathoma 2.5 Wound healing | (not started) | p-repair | |
+| Pathoma 2.5 Wound healing | Wound healing (`wound-healing`) | p-repair | ✓ |
 | Pathoma 5 Microcytic anemias | Microcytic anemias (`microcytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5.4 Normocytic anemia | Normocytic anemia and hemolysis (`normocytic-anemia`) | p-anemia2, p-anemia1 | ✓ |
 
@@ -155,3 +155,17 @@ _Chapter 2 lessons were built from the section titles and the standard Pathoma t
 - [x] Sjögren: dry eyes, dry mouth, anti-Ro/La, fetal heart block, lip biopsy, B-cell lymphoma
 - [x] Scleroderma: limited (CREST, anti-centromere) vs diffuse (anti-Scl-70, early organs, renal crisis)
 - [x] Mixed connective tissue disease: anti-U1 RNP
+
+### Checklist: Pathoma 2.5 Wound healing → Wound healing
+- [x] Regeneration (same cells, intact scaffold) vs repair by scar (fibrous, no original function); most wounds mix both
+- [x] Labile (skin, gut, marrow), stable (liver, kidney tubules), permanent (neurons, cardiac muscle → scar)
+- [x] Three phases: inflammation (clot, neutrophils day 1, macrophages day 2–3), proliferation, remodeling; phases overlap
+- [x] Granulation tissue: new capillaries, fibroblasts, loose matrix; pink, bleeds easily; not a granuloma
+- [x] Angiogenesis by sprouting; VEGF master signal, FGF, angiopoietins; no blood supply, no healing
+- [x] Collagen type III early → type I late; myofibroblast contraction; TGF-β drives fibroblasts/scar
+- [x] Growth factors: PDGF attracts, FGF, TGF-β collagen, VEGF vessels, EGF family surface cover
+- [x] Primary intention (small clean gap, thin scar) vs secondary (large open, more granulation + contraction)
+- [x] Scar strength rises over months, best ≈ 70–80% of original, never 100%
+- [x] Impaired healing: infection first; ischemia, diabetes triad, malnutrition, vitamin C/zinc, steroids, smoking, age
+- [x] Vitamin C hydroxylates proline/lysine; scurvy (bleeding gums, scars reopen); copper/lysyl oxidase, zinc
+- [x] Hypertrophic scar within borders vs keloid beyond borders; contracture, adhesions, dehiscence, chronic ulcers
