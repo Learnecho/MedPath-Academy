@@ -33,6 +33,11 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 5 Macrocytic anemias | Macrocytic anemias (`macrocytic-anemias`) | p-anemia1 | ✓ |
 | Pathoma 5 Intrinsic hemolysis | Intrinsic hemolysis (`intrinsic-hemolysis`) | p-anemia2 | ✓ |
 | Pathoma 5 Extrinsic hemolysis + polycythemia | Extrinsic hemolysis and polycythemia (`extrinsic-hemolysis-polycythemia`) | p-anemia2 | ✓ |
+| Pathoma 6.1 WBC basics / leukocytosis / mono | WBC basics (`wbc-basics-leukocytosis`) | p-leuk | ✓ |
+| Pathoma 6.2 Acute leukemias | Acute leukemias (`acute-leukemias`) | p-leuk | ✓ |
+| Pathoma 6.3 Chronic leukemias, MPN, MDS | Chronic leukemias, MPN and MDS (`chronic-leukemias-mpn-mds`) | p-leuk, p-mpn, p-marrow | ✓ |
+| Pathoma 6.4 Lymphomas | Lymphomas (`lymphomas`) | p-lymph | ✓ |
+| Pathoma 6.5 Plasma cell disorders + LCH | Plasma cell disorders and LCH (`plasma-cell-disorders-lch`) | p-lymph, p-marrow | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death

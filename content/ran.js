@@ -28,5 +28,10 @@ MP.anims=[
  {slug:"microcytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Microcytic anemias",mins:18,scenes:11},
  {slug:"macrocytic-anemias",les:["p-anemia1"],course:"Pathology",unit:"Blood and lymph nodes",title:"Macrocytic anemias: B12, folate and beyond",mins:14,scenes:16},
  {slug:"intrinsic-hemolysis",les:["p-anemia2"],course:"Pathology",unit:"Blood and lymph nodes",title:"Intrinsic hemolysis: membrane, enzyme and hemoglobin defects",mins:15,scenes:16},
- {slug:"extrinsic-hemolysis-polycythemia",les:["p-anemia2"],course:"Pathology",unit:"Blood and lymph nodes",title:"Extrinsic hemolysis and polycythemia",mins:15,scenes:16}
+ {slug:"extrinsic-hemolysis-polycythemia",les:["p-anemia2"],course:"Pathology",unit:"Blood and lymph nodes",title:"Extrinsic hemolysis and polycythemia",mins:15,scenes:16},
+ {slug:"wbc-basics-leukocytosis",les:["p-leuk"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.1 WBC basics: leukopenia, leukocytosis and mono",mins:14,scenes:16},
+ {slug:"acute-leukemias",les:["p-leuk"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.2 Acute leukemias: ALL and AML",mins:14,scenes:16},
+ {slug:"chronic-leukemias-mpn-mds",les:["p-leuk","p-mpn","p-marrow"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.3 Chronic leukemias, MPN and MDS",mins:14,scenes:16},
+ {slug:"lymphomas",les:["p-lymph"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.4 Lymphomas: Hodgkin and non-Hodgkin",mins:14,scenes:16},
+ {slug:"plasma-cell-disorders-lch",les:["p-lymph","p-marrow"],course:"Pathology",unit:"Blood and lymph nodes",title:"6.5 Plasma cell disorders and Langerhans cell histiocytosis",mins:14,scenes:16}
 ];
