@@ -36,3 +36,5 @@ Done (Dec 12, 2026): course logic chains for all live courses and a first-princi
 
 ## Animated lessons (started Dec 19, 2026)
 Goal: an original animated lesson for every topic in every course, benchmarked against the major review resources so nothing is missing (coverage map: anim/COVERAGE.md). Done: Pathology › Cell injury: cellular adaptations, cellular injury, cell death, free radical injury, amyloidosis; Pathology › Inflammation and repair: acute inflammation 1–3, chronic inflammation; Pathology › Immune: primary immunodeficiency, autoimmune disorders; Pathology › Blood and lymph nodes: normocytic anemia and hemolysis, microcytic anemias. Next: the rest of Blood and lymph nodes (macrocytic, hemolytic anemias, marrow failure, white cells, bleeding, leukemias, lymphomas), then the other pathology units, then physiology and the remaining courses.
+
+Update Dec 23, 2026: 51 animated lessons live, benchmark chapters 1–10 complete (cell injury through gastrointestinal). Next: chapter 11 onward (liver, biliary and pancreas; kidney; reproductive; breast; endocrine; bone and muscle; skin; nervous system).

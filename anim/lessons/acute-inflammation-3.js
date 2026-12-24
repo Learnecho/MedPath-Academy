@@ -76,7 +76,7 @@ ${T(400,50,'The handoff to chronic inflammation','t-h2','data-s="0"')}
 <g transform="translate(400 212)"><circle r="44" fill="#a7c4ec" stroke="#5a86c4" stroke-width="3"/><circle r="26" fill="#3d5aa8"/></g>${T(400,286,'CD4 helper T cell','t-s','style="font-size:14px;font-weight:700"')}
 ${[0,1,2,3].map(i=>`<circle class="tb popc" style="animation-delay:${(i*.2).toFixed(1)}s" cx="${470+i*24}" cy="${190+(i%2)*30}" r="6" fill="#e0a526"/>`).join('')}</g>
 <g data-s="1" class="up">${[0,1,2,3,4].map(i=>`<g transform="translate(${600+(i%3)*50} ${170+Math.floor(i/3)*60})"><circle r="16" fill="#a7c4ec" stroke="#5a86c4" stroke-width="2"/><circle r="10" fill="#3d5aa8"/></g>`).join('')}${T(650,300,'lymphocytes + plasma cells','t-s','style="font-size:14px;font-weight:700"')}
-${BAR(160,350,480,'chronic inflammation','next section: Pathoma 2.2')}</g>
+${BAR(160,350,480,'chronic inflammation','next lesson')}</g>
 </svg>`});
 
 SC.push(CHECK(1,[
