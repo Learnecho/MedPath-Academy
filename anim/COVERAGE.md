@@ -83,6 +83,26 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | MedPath Endocrine | Parathyroid and calcium disorders (`parathyroid-calcium`) | p-calcium, p-pitpara | ✓ |
 | MedPath Endocrine | Adrenal cortex (`adrenal-cortex`) | p-adrenal | ✓ |
 | MedPath Endocrine | Adrenal medulla, diabetes and MEN syndromes (`adrenal-medulla-diabetes-men`) | p-adrenal, p-diabetes, p-men | ✓ |
+| MedPath Breast | Breast basics, inflammation and fibrocystic change (`breast-basics-fibrocystic`) | p-breast | ✓ |
+| MedPath Breast | Benign breast tumors (`benign-breast-tumors`) | p-breast | ✓ |
+| MedPath Breast | Breast carcinoma in situ: DCIS and LCIS (`breast-carcinoma-in-situ`) | p-breast | ✓ |
+| MedPath Breast | Invasive breast cancer (`invasive-breast-cancer`) | p-breast, p-breast2 | ✓ |
+| MedPath Breast | Breast cancer genetics, markers and prognosis (`breast-cancer-genetics-prognosis`) | p-breast2 | ✓ |
+| MedPath Central nervous system | CNS development, hydrocephalus and spinal cord lesions (`cns-development-hydrocephalus`) | p-cnsdev | ✓ |
+| MedPath Central nervous system | Meningitis and CNS infections (`meningitis-cns-infections`) | p-cnsinf, p-cnsinf2 | ✓ |
+| MedPath Central nervous system | Cerebrovascular disease and head trauma (`cerebrovascular-disease-trauma`) | p-cnsvasc, p-cnstrauma | ✓ |
+| MedPath Central nervous system | Demyelinating and degenerative disease, dementia (`demyelinating-degenerative-dementia`) | p-demyel, p-neurodeg | ✓ |
+| MedPath Central nervous system | CNS tumors (`cns-tumors`) | p-cnstumor | ✓ |
+| MedPath Musculoskeletal | Metabolic bone disease and fractures (`metabolic-bone-disease-fractures`) | p-bone, p-calcium | ✓ |
+| MedPath Musculoskeletal | Bone tumors (`bone-tumors`) | p-bonetumor | ✓ |
+| MedPath Musculoskeletal | Joint disease and arthritis (`joint-disease-arthritis`) | p-joint | ✓ |
+| MedPath Musculoskeletal | Skeletal muscle and neuromuscular junction (`skeletal-muscle-neuromuscular`) | p-muscle, p-nerve | ✓ |
+| MedPath Musculoskeletal | Soft-tissue tumors (`soft-tissue-tumors`) | p-softtissue | ✓ |
+| MedPath Skin | Inflammatory dermatoses (`inflammatory-dermatoses`) | p-skin | ✓ |
+| MedPath Skin | Blistering dermatoses (`blistering-dermatoses`) | p-skin, p-skin2 | ✓ |
+| MedPath Skin | Epithelial skin tumors (`epithelial-skin-tumors`) | p-skin | ✓ |
+| MedPath Skin | Pigmentation and melanocytic lesions (`pigmentation-melanocytic-lesions`) | p-skin2 | ✓ |
+| MedPath Skin | Infectious skin disorders (`infectious-skin-disorders`) | p-skininf | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death
