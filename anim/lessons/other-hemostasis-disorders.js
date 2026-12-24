@@ -369,7 +369,7 @@ const V=[
  }
 ];
 
-ANIM.lesson({slug:"other-hemostasis-disorders",audio:1,les:["p-hemostasis"],title:"4.3 Other hemostasis disorders: DIC and hypercoagulable states",crumb:"Pathology · Hemostasis",
+ANIM.lesson({slug:"other-hemostasis-disorders",audio:1,les:["p-hemostasis"],title:"Other hemostasis disorders: DIC and hypercoagulable states",crumb:"Pathology · Hemostasis",
  lede:"When clotting and bleeding collide: DIC in full (triggers, tissue-factor mechanism, consumption labs, schistocytes, treatment), TTP versus DIC, and the hypercoagulable states — factor V Leiden, prothrombin mutation, protein C/S and antithrombin deficiency, antiphospholipid syndrome, homocysteine, acquired risks, and heparin/warfarin basics.",
  recap:`<table class="tbl"><thead><tr><th>Disorder</th><th>Mechanism</th><th>Signature</th></tr></thead><tbody>
 <tr><td>DIC</td><td>Tissue factor flood → microthrombi, consumption, fibrinolysis; triggers: sepsis, obstetric catastrophe, trauma, APL</td><td>Platelets ↓, fibrinogen ↓, PT/PTT ↑, D-dimer ↑↑, schistocytes; bleeding + organ ischemia; treat trigger, replace if bleeding</td></tr>

@@ -374,7 +374,7 @@ const V=[
  }
 ];
 
-ANIM.lesson({slug:"thrombosis",audio:1,les:["p-hemostasis"],title:"4.4 Thrombosis: Virchow triad and the fate of a clot",crumb:"Pathology · Hemostasis",
+ANIM.lesson({slug:"thrombosis",audio:1,les:["p-hemostasis"],title:"Thrombosis: Virchow triad and the fate of a clot",crumb:"Pathology · Hemostasis",
  lede:"Why clots form inside living vessels: Virchow triad (endothelial injury, stasis and turbulence, hypercoagulability recap), arterial white versus venous red thrombi, lines of Zahn versus postmortem clot, the four fates (dissolution, organization, recanalization, embolization), DVT and pulmonary embolism, plaque thrombosis in heart attack and stroke, and prevention matched to the clot.",
  recap:`<table class="tbl"><thead><tr><th>Piece</th><th>Key point</th></tr></thead><tbody>
 <tr><td>Virchow triad</td><td>Endothelial injury · abnormal flow (stasis/turbulence) · hypercoagulability; usually two legs combine</td></tr>
