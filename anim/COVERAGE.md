@@ -58,6 +58,31 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 10.3 Small bowel | Small bowel: malabsorption, infections and obstruction (`small-bowel-malabsorption-infections`) | p-giinf, p-ibd, p-gidev | ✓ |
 | Pathoma 10.4 Inflammatory bowel disease and colon | Inflammatory bowel disease and colonic inflammation (`inflammatory-bowel-disease-colon`) | p-ibd, p-vascgi | ✓ |
 | Pathoma 10.5 Polyps and colorectal cancer | Colonic polyps and colorectal cancer (`colon-polyps-colorectal-cancer`) | p-colon, p-gitumor | ✓ |
+| MedPath Pancreas, gallbladder and liver | Acute and chronic pancreatitis (`pancreas-pancreatitis`) | p-pancreas | ✓ |
+| MedPath Pancreas, gallbladder and liver | Pancreatic cysts and tumors (`pancreatic-cysts-tumors`) | p-pancneo | ✓ |
+| MedPath Pancreas, gallbladder and liver | Gallbladder and biliary tract (`gallbladder-biliary-tract`) | p-biliary | ✓ |
+| MedPath Pancreas, gallbladder and liver | Jaundice and hepatitis (`jaundice-hepatitis`) | p-jaundice, p-hepatitis | ✓ |
+| MedPath Pancreas, gallbladder and liver | Fatty liver, cirrhosis and liver tumors (`fatty-liver-cirrhosis-liver-tumors`) | p-cirrhosis, p-livertumor | ✓ |
+| MedPath Kidney and urinary tract | Congenital and cystic kidney disease (`congenital-cystic-kidney`) | p-renaldev | ✓ |
+| MedPath Kidney and urinary tract | Nephritic syndromes (`nephritic-syndromes`) | p-nephritic | ✓ |
+| MedPath Kidney and urinary tract | Nephrotic syndromes (`nephrotic-syndromes`) | p-nephrotic | ✓ |
+| MedPath Kidney and urinary tract | Acute kidney injury and tubular disorders (`aki-tubulointerstitial`) | p-aki, p-tubule | ✓ |
+| MedPath Kidney and urinary tract | Chronic kidney disease, stones and urinary tumors (`ckd-stones-renal-tumors-bladder`) | p-ckd, p-stones, p-renalca, p-uro | ✓ |
+| MedPath Female genital and gestational | Vulva, vagina and cervix (`vulva-vagina-cervix`) | p-vulva | ✓ |
+| MedPath Female genital and gestational | Endometrium and myometrium (`endometrium-myometrium`) | p-uterus, p-menstrual | ✓ |
+| MedPath Female genital and gestational | Ovarian cysts and tumors (`ovarian-cysts-tumors`) | p-ovary | ✓ |
+| MedPath Female genital and gestational | Gestational and placental pathology (`gestational-placental`) | p-pregnancy, p-obst | ✓ |
+| MedPath Female genital and gestational | Sexually transmitted and pelvic infections (`sti-pelvic-infections`) | p-pelvicinf | ✓ |
+| MedPath Male genital system | Penis and scrotum (`penis-scrotum`) | p-male | ✓ |
+| MedPath Male genital system | Testis: non-neoplastic disease (`testis-nonneplastic`) | p-male | ✓ |
+| MedPath Male genital system | Testicular tumors (`testicular-tumors`) | p-male, p-malegu2 | ✓ |
+| MedPath Male genital system | Prostate: inflammation and benign enlargement (`prostate-benign`) | p-malegu2 | ✓ |
+| MedPath Male genital system | Prostate cancer (`prostate-cancer`) | p-malegu2 | ✓ |
+| MedPath Endocrine | Pituitary gland (`pituitary`) | p-pitpara | ✓ |
+| MedPath Endocrine | Thyroid gland (`thyroid`) | p-thyroid, p-thyroid2 | ✓ |
+| MedPath Endocrine | Parathyroid and calcium disorders (`parathyroid-calcium`) | p-calcium, p-pitpara | ✓ |
+| MedPath Endocrine | Adrenal cortex (`adrenal-cortex`) | p-adrenal | ✓ |
+| MedPath Endocrine | Adrenal medulla, diabetes and MEN syndromes (`adrenal-medulla-diabetes-men`) | p-adrenal, p-diabetes, p-men | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death
