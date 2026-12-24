@@ -48,5 +48,10 @@ MP.anims=[
  {slug:"restrictive-lung-disease",les:["p-restr","p-granlung"],course:"Pathology",unit:"Respiratory",title:"9.2 Restrictive lung disease: fibrosis, sarcoid and pneumoconioses",mins:14,scenes:16},
  {slug:"pneumonia-and-tuberculosis",les:["p-pneum","p-lunginf2"],course:"Pathology",unit:"Respiratory",title:"9.3 Pneumonia and tuberculosis",mins:14,scenes:16},
  {slug:"pulmonary-vascular-ards",les:["p-pulvasc","p-embol"],course:"Pathology",unit:"Respiratory",title:"9.4 Pulmonary vascular disease, edema and ARDS",mins:14,scenes:16},
- {slug:"lung-tumors-and-pleura",les:["p-lungca","p-pleura"],course:"Pathology",unit:"Respiratory",title:"9.5 Lung tumors and pleural disease",mins:14,scenes:16}
+ {slug:"lung-tumors-and-pleura",les:["p-lungca","p-pleura"],course:"Pathology",unit:"Respiratory",title:"9.5 Lung tumors and pleural disease",mins:14,scenes:16},
+ {slug:"oral-salivary-esophagus",les:["p-oral","p-esoph"],course:"Pathology",unit:"Gastrointestinal",title:"10.1 Oral cavity, salivary glands and esophagus",mins:14,scenes:16},
+ {slug:"stomach-gastritis-ulcer-cancer",les:["p-stomach"],course:"Pathology",unit:"Gastrointestinal",title:"10.2 Stomach: gastritis, peptic ulcer and gastric cancer",mins:14,scenes:16},
+ {slug:"small-bowel-malabsorption-infections",les:["p-giinf","p-ibd","p-gidev"],course:"Pathology",unit:"Gastrointestinal",title:"10.3 Small bowel: malabsorption, infections and obstruction",mins:14,scenes:16},
+ {slug:"inflammatory-bowel-disease-colon",les:["p-ibd","p-vascgi"],course:"Pathology",unit:"Gastrointestinal",title:"10.4 Inflammatory bowel disease and colonic inflammation",mins:14,scenes:16},
+ {slug:"colon-polyps-colorectal-cancer",les:["p-colon","p-gitumor"],course:"Pathology",unit:"Gastrointestinal",title:"10.5 Colonic polyps and colorectal cancer",mins:14,scenes:16}
 ];

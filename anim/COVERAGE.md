@@ -53,6 +53,11 @@ Status: ✓ done · ◐ in progress · blank = not started.
 | Pathoma 9.3 Pneumonia and tuberculosis | Pneumonia and tuberculosis (`pneumonia-and-tuberculosis`) | p-pneum, p-lunginf2 | ✓ |
 | Pathoma 9.4 Pulmonary vascular, edema, ARDS | Pulmonary vascular disease, edema and ARDS (`pulmonary-vascular-ards`) | p-pulvasc, p-embol | ✓ |
 | Pathoma 9.5 Lung tumors and pleura | Lung tumors and pleural disease (`lung-tumors-and-pleura`) | p-lungca, p-pleura | ✓ |
+| Pathoma 10.1 Oral cavity, salivary glands, esophagus | Oral cavity, salivary glands and esophagus (`oral-salivary-esophagus`) | p-oral, p-esoph | ✓ |
+| Pathoma 10.2 Stomach | Stomach: gastritis, peptic ulcer and gastric cancer (`stomach-gastritis-ulcer-cancer`) | p-stomach | ✓ |
+| Pathoma 10.3 Small bowel | Small bowel: malabsorption, infections and obstruction (`small-bowel-malabsorption-infections`) | p-giinf, p-ibd, p-gidev | ✓ |
+| Pathoma 10.4 Inflammatory bowel disease and colon | Inflammatory bowel disease and colonic inflammation (`inflammatory-bowel-disease-colon`) | p-ibd, p-vascgi | ✓ |
+| Pathoma 10.5 Polyps and colorectal cancer | Colonic polyps and colorectal cancer (`colon-polyps-colorectal-cancer`) | p-colon, p-gitumor | ✓ |
 
 ### Checklist: Pathoma 1.1 Growth adaptations → Cellular adaptations
 - [x] Organs adapt to changes in workload; adaptation sits on the spectrum normal → adaptation → injury → death
