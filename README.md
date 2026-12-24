@@ -42,4 +42,6 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `anim/index.html`, `anim/engine.js`, `anim/engine.css`: the animated lesson player (`anim/#<slug>`; no hash shows the library). `anim/lessons/<slug>.js`: one file per animated lesson. `content/ran.js`: the catalog (`MP.anims`), which links each animated lesson to its MedPath lesson ids. Scores saved under `mp-anim-v1`.
 - `content/rv.js` + `videos/`: the **Video library** (`#videos`, `#vid-<id>`; button on every course home page). `MP.vids` lists each animated video (Rapid Review and Deep Dive series, narrated by the mascot Neura) with its poster and a quiz (answer = option 0, shuffled). Best scores and watched flags are saved in the browser under `mp-vid-v1`. The `Anime lessons` series (hero Neo; kit in `dev/video/neo`) holds full character lessons plus a vertical Short. Add a video: put `mp-<id>.mp4` (H.264, faststart) and a poster `.jpg` in `videos/`, append a row to `MP.vids`.
 
+- `upload/`: the owner's page of videos to upload to YouTube by hand (`upload/list.js`; not linked from the app).
+
 Open `index.html` or visit https://learnecho.github.io/MedPath-Academy/
