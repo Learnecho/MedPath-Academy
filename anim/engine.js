@@ -114,7 +114,7 @@ function speakAndSchedule(){
   const my=++speakTok;let fin=false;
   const done=()=>{if(fin||my!==speakTok)return;fin=true;if(playing)autoT=setTimeout(next,900)};
   if(playing)autoT=setTimeout(()=>{if(!fin&&my===speakTok){fin=true;next()}},dur*2.5);
-  if(LES&&LES.audio&&!audioBroken){try{AUD.onended=done;AUD.onerror=()=>{if(my!==speakTok)return;audioBroken=true;speakAndSchedule()};AUD.src='audio/'+LES.slug+'/'+si+'-'+st+'.mp3?v='+(window.ANIM_V||'1');const pr=AUD.play();if(pr&&pr.catch)pr.catch(e=>{if(my!==speakTok)return;vnote('Tap ▶ or 🔊 to hear the narration.')})}catch(e){}return}
+  if(LES&&LES.audio&&!audioBroken){try{AUD.onended=done;AUD.onerror=()=>{if(my!==speakTok)return;if(!AUD._retried){AUD._retried=1;AUD.src='audio/'+LES.slug+'/'+si+'-'+st+'.mp3?v='+(window.ANIM_V||'1')+'&r='+Date.now();AUD.play().catch(()=>{})}else{vnote('Narration file could not load. Check connection and tap 🔊 again.')}};AUD._retried=0;AUD.src='audio/'+LES.slug+'/'+si+'-'+st+'.mp3?v='+(window.ANIM_V||'1');const pr=AUD.play();if(pr&&pr.catch)pr.catch(e=>{if(my!==speakTok)return;vnote('Tap ▶ or 🔊 to hear the narration.')})}catch(e){}return}
   if(TTS){TTS.speak(text,{rate:1}).then(done).catch(e=>{if(my!==speakTok)return;
       if(e&&e.code==='not_granted'){voice=false;updVoiceBtn();vnote('Narration is turned off for this page in your Claude settings.')}
       else if(e&&e.code==='rate_limited')vnote('Narration is busy. Try again in a moment.');
@@ -130,7 +130,7 @@ $('#play').onclick=()=>setPlay(!playing);
 $('#next').onclick=()=>{next()};$('#prev').onclick=()=>{prev()};
 $('#voice').onclick=()=>{voice=!voice;updVoiceBtn();vnote(voice?'Narration on: each caption is read aloud. No sound? Turn off the silent switch and raise the volume.':'');if(voice){if(!TTS)unlockSpeech();speakAndSchedule()}else{stopSpeech();if(playing)speakAndSchedule()}};
 document.addEventListener('pointerdown',()=>{if(voice&&!TTS)unlockSpeech()},{capture:true});
-$('#startbtn').onclick=()=>{ac();if(LES&&LES.audio){voice=true;updVoiceBtn()}if(!TTS)unlockSpeech();$('#startbtn').remove();go(0,0);setPlay(true)};
+$('#startbtn').onclick=()=>{ac();audioBroken=false;if(LES&&LES.audio){voice=true;updVoiceBtn();try{AUD.src='audio/'+LES.slug+'/0-0.mp3?v='+(window.ANIM_V||'1');AUD.load()}catch(e){}}if(!TTS)unlockSpeech();$('#startbtn').remove();go(0,0);setPlay(true)};
 $('#prog').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();const i=Math.min(flat.length-1,Math.floor((e.clientX-r.left)/r.width*flat.length));go(...flat[i])};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key===' '){e.preventDefault();setPlay(!playing)}});
 // swipe
