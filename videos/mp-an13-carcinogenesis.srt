@@ -1,0 +1,471 @@
+1
+00:00:00,450 --> 00:00:03,723
+A car races through the night. The gas pedal is stuck.
+
+2
+00:00:03,723 --> 00:00:06,389
+The brakes are gone. And nobody can stop it.
+
+3
+00:00:06,389 --> 00:00:07,722
+This is a cancer cell.
+
+4
+00:00:08,222 --> 00:00:10,830
+But it didn't happen in one night. It took years.
+
+5
+00:00:10,830 --> 00:00:13,544
+One part broke, and then another, and then another.
+
+6
+00:00:14,045 --> 00:00:16,682
+This is Percy. He's p53, the last guard.
+
+7
+00:00:16,682 --> 00:00:21,493
+He will show us what broke, and why one small pill can sometimes stop the
+
+8
+00:00:21,493 --> 00:00:21,757
+car.
+
+9
+00:00:22,907 --> 00:00:27,136
+Cancer is a disease of genes. The DNA of one cell is damaged.
+
+10
+00:00:27,136 --> 00:00:30,880
+When it divides, all its children get the same damage.
+
+11
+00:00:30,880 --> 00:00:35,179
+But one hit is rarely enough. The hits add up over many years.
+
+12
+00:00:35,179 --> 00:00:38,992
+That's one reason why cancer is more common in old age.
+
+13
+00:00:39,492 --> 00:00:44,807
+The classic road is in the colon. Lose APC, and a small polyp starts.
+
+14
+00:00:44,807 --> 00:00:47,811
+Then KRAS mutates, and the polyp grows.
+
+15
+00:00:47,811 --> 00:00:51,047
+Then p53 is lost, and it becomes a cancer.
+
+16
+00:00:51,047 --> 00:00:53,127
+Normal, adenoma, carcinoma.
+
+17
+00:00:54,277 --> 00:00:57,188
+Now sort the genes. First, the gas pedals.
+
+18
+00:00:57,188 --> 00:01:01,208
+Proto-oncogenes are normal genes that tell a cell to grow.
+
+19
+00:01:01,208 --> 00:01:03,911
+If one mutates, it becomes an oncogene.
+
+20
+00:01:03,911 --> 00:01:07,516
+The pedal is stuck down. And one bad copy is enough.
+
+21
+00:01:08,016 --> 00:01:10,790
+Second, the brakes: tumor suppressor genes.
+
+22
+00:01:10,790 --> 00:01:13,565
+Every cell has two copies, like two brakes.
+
+23
+00:01:13,565 --> 00:01:17,501
+If one fails, the other still works. Usually, both must fail.
+
+24
+00:01:18,651 --> 00:01:21,766
+Quick check. For which kind of gene is one bad copy enough?
+
+25
+00:01:26,767 --> 00:01:29,193
+An oncogene. One stuck pedal is enough.
+
+26
+00:01:29,193 --> 00:01:31,557
+For the brakes, both copies must fail.
+
+27
+00:01:33,706 --> 00:01:36,605
+How does a pedal get stuck? Three ways.
+
+28
+00:01:36,605 --> 00:01:40,693
+One: a point mutation. One letter is wrong, as in KRAS.
+
+29
+00:01:40,693 --> 00:01:45,897
+Two: amplification. There are far too many copies, like HER2 in breast
+
+30
+00:01:45,897 --> 00:01:48,944
+cancer, or N-MYC in neuroblastoma. Three:
+
+31
+00:01:48,944 --> 00:01:52,141
+translocation. A gene moves to a new place.
+
+32
+00:01:53,291 --> 00:01:56,728
+Follow the signal, from the outside to the inside.
+
+33
+00:01:56,728 --> 00:02:00,165
+At the surface, receptors catch the growth signal.
+
+34
+00:02:00,165 --> 00:02:03,327
+With too much HER2, a whisper becomes a shout.
+
+35
+00:02:03,327 --> 00:02:08,208
+The drug trastuzumab blocks HER2. EGFR plays the same role in some lung
+
+36
+00:02:08,208 --> 00:02:08,757
+cancers.
+
+37
+00:02:09,258 --> 00:02:12,531
+Inside, RAS is a switch. With GTP, it's on.
+
+38
+00:02:12,531 --> 00:02:16,032
+Then it cuts GTP to GDP, and turns itself off.
+
+39
+00:02:16,032 --> 00:02:20,675
+Mutant KRAS can't cut. So it stays on, all day and all night.
+
+40
+00:02:20,675 --> 00:02:24,252
+Think of the pancreas, the colon, and the lung.
+
+41
+00:02:24,752 --> 00:02:30,144
+In chronic myeloid leukemia, chromosomes nine and twenty-two swap pieces.
+
+42
+00:02:30,144 --> 00:02:34,355
+Two genes join: BCR-ABL. It's a kinase that never sleeps.
+
+43
+00:02:34,355 --> 00:02:37,826
+And here is the small pill. Imatinib blocks it.
+
+44
+00:02:38,327 --> 00:02:41,576
+In the nucleus, MYC turns on the growth genes.
+
+45
+00:02:41,576 --> 00:02:46,592
+In Burkitt lymphoma, chromosomes eight and fourteen swap, and MYC lands
+
+46
+00:02:46,592 --> 00:02:51,679
+next to a very busy antibody gene. And cyclin D1 pushes the cell from G1
+
+47
+00:02:51,679 --> 00:02:54,787
+into S phase. Think of mantle cell lymphoma.
+
+48
+00:02:55,937 --> 00:02:58,473
+Quick check. Why does mutant RAS never turn off?
+
+49
+00:03:03,473 --> 00:03:06,344
+It can't cut GTP. So the switch stays on.
+
+50
+00:03:08,494 --> 00:03:12,765
+Now, the brakes. Retinoblastoma is an eye tumor in children.
+
+51
+00:03:12,765 --> 00:03:16,750
+Some children inherit one broken RB gene, in every cell.
+
+52
+00:03:16,750 --> 00:03:21,733
+One more hit, and a tumor starts. So it comes early, and often in both
+
+53
+00:03:21,733 --> 00:03:22,089
+eyes.
+
+54
+00:03:22,589 --> 00:03:25,376
+Other children are born with two good copies.
+
+55
+00:03:25,376 --> 00:03:28,348
+Two hits must strike the same cell. That's rare.
+
+56
+00:03:28,348 --> 00:03:32,064
+So it comes later, and in one eye. This is the two-hit rule.
+
+57
+00:03:33,214 --> 00:03:38,421
+What does RB do? It guards the gate from G1 to S phase, and it holds a
+
+58
+00:03:38,421 --> 00:03:43,925
+protein called E2F. When it's time to divide, RB gets phosphates, and lets
+
+59
+00:03:43,925 --> 00:03:47,496
+E2F go. But without RB, the gate is always open.
+
+60
+00:03:48,646 --> 00:03:52,439
+And Percy? When DNA is damaged, p53 stops the cycle.
+
+61
+00:03:52,439 --> 00:03:56,962
+Time to repair! If the damage is too bad, he orders apoptosis.
+
+62
+00:03:56,962 --> 00:04:00,318
+Without him, broken cells live on, and divide.
+
+63
+00:04:00,318 --> 00:04:04,403
+People born with one bad copy have Li-Fraumeni syndrome:
+
+64
+00:04:04,403 --> 00:04:06,518
+many cancers, at a young age.
+
+65
+00:04:07,668 --> 00:04:13,288
+Now meet a thief. Human papillomavirus, HPV, attacks both guards.
+
+66
+00:04:13,288 --> 00:04:18,215
+Its protein E6 destroys p53. Its protein E7 turns off RB.
+
+67
+00:04:18,215 --> 00:04:22,106
+That's how a virus can cause cervical cancer.
+
+68
+00:04:23,256 --> 00:04:26,228
+Quick check. HPV makes a protein called E6.
+
+69
+00:04:26,228 --> 00:04:28,163
+Which guard does it destroy?
+
+70
+00:04:33,164 --> 00:04:39,676
+p53. And E7 turns off RB. Six comes before seven, and P comes before R.
+
+71
+00:04:41,826 --> 00:04:47,118
+Four more brakes. APC helps to destroy beta-catenin, a growth signal.
+
+72
+00:04:47,118 --> 00:04:50,263
+Lose APC, and you see hundreds of polyps.
+
+73
+00:04:50,263 --> 00:04:54,635
+That's familial adenomatous polyposis. NF1 turns RAS off.
+
+74
+00:04:54,635 --> 00:04:57,320
+Lose it, and you get neurofibromas.
+
+75
+00:04:57,820 --> 00:05:03,396
+PTEN slows down the PI3K road. Think of the endometrium, and the prostate.
+
+76
+00:05:03,396 --> 00:05:06,711
+And VHL destroys HIF, the low-oxygen signal.
+
+77
+00:05:06,711 --> 00:05:11,157
+Lose it, and the cell calls for blood vessels all the time.
+
+78
+00:05:11,157 --> 00:05:13,719
+Think of clear cell kidney cancer.
+
+79
+00:05:14,869 --> 00:05:18,191
+The third group: the mechanics. They repair DNA.
+
+80
+00:05:18,191 --> 00:05:21,029
+BRCA1 and BRCA2 fix double-strand breaks.
+
+81
+00:05:21,029 --> 00:05:25,250
+Lose them, and the risk of breast and ovarian cancer goes up.
+
+82
+00:05:25,250 --> 00:05:27,950
+Mismatch repair fixes copying mistakes.
+
+83
+00:05:27,950 --> 00:05:32,794
+If it fails, that's Lynch syndrome, with colon and endometrial cancer.
+
+84
+00:05:33,295 --> 00:05:37,710
+And nucleotide excision repair cuts out the damage from sunlight.
+
+85
+00:05:37,710 --> 00:05:40,563
+If it fails, that's xeroderma pigmentosum:
+
+86
+00:05:40,563 --> 00:05:43,824
+terrible sunburns, and skin cancer in childhood.
+
+87
+00:05:44,974 --> 00:05:47,991
+In the end, all cancers learn the same skills.
+
+88
+00:05:47,991 --> 00:05:50,680
+Grow without a signal. Ignore the brakes.
+
+89
+00:05:50,680 --> 00:05:53,959
+Refuse to die. Never get old. Build blood vessels.
+
+90
+00:05:53,959 --> 00:05:56,517
+Invade, and spread. And two newer ones:
+
+91
+00:05:56,517 --> 00:05:59,731
+change the fuel, and hide from the immune system.
+
+92
+00:06:00,231 --> 00:06:05,104
+Two examples. In follicular lymphoma, too much BCL2 blocks apoptosis.
+
+93
+00:06:05,104 --> 00:06:08,424
+The cells aren't fast. They just refuse to die.
+
+94
+00:06:08,424 --> 00:06:12,238
+And telomerase keeps the ends of the chromosomes long.
+
+95
+00:06:12,238 --> 00:06:14,993
+So the cell can divide again and again.
+
+96
+00:06:16,143 --> 00:06:20,837
+Now, three patients. Case one. A baby girl has a white pupil in a photo.
+
+97
+00:06:20,837 --> 00:06:25,140
+There's a tumor in her left eye, and a small one in her right eye.
+
+98
+00:06:25,140 --> 00:06:29,964
+Her father lost an eye as a child. Why did she get tumors in both eyes, so
+
+99
+00:06:29,964 --> 00:06:30,355
+early?
+
+100
+00:06:35,355 --> 00:06:40,129
+She inherited the first hit in RB. Every cell in her eyes needed only one
+
+101
+00:06:40,129 --> 00:06:40,456
+more.
+
+102
+00:06:42,606 --> 00:06:45,660
+Case two. A man is tired. His spleen is huge.
+
+103
+00:06:45,660 --> 00:06:50,208
+His white cell count is very high, with myeloid cells of every age.
+
+104
+00:06:50,208 --> 00:06:53,738
+Chromosomes nine and twenty-two have swapped pieces.
+
+105
+00:06:53,738 --> 00:06:55,503
+Which drug hits the cause?
+
+106
+00:07:00,503 --> 00:07:03,522
+Imatinib. It blocks the BCR-ABL kinase.
+
+107
+00:07:03,522 --> 00:07:06,076
+This is chronic myeloid leukemia.
+
+108
+00:07:08,226 --> 00:07:11,765
+Case three. A girl burns after a few minutes in the sun.
+
+109
+00:07:11,765 --> 00:07:16,189
+She has many freckles, and already two skin cancers at the age of six.
+
+110
+00:07:16,189 --> 00:07:19,854
+Her cells can't cut out the damage from ultraviolet light.
+
+111
+00:07:19,854 --> 00:07:21,308
+Which repair is broken?
+
+112
+00:07:26,307 --> 00:07:30,462
+Nucleotide excision repair. This is xeroderma pigmentosum.
+
+113
+00:07:32,612 --> 00:07:37,661
+So, ask one question for every gene. Is it a pedal, a brake, or a mechanic?
+
+114
+00:07:37,661 --> 00:07:40,488
+A stuck pedal: one hit. A brake: two hits.
+
+115
+00:07:40,488 --> 00:07:43,383
+A lost mechanic: more mistakes, everywhere.
+
+116
+00:07:43,383 --> 00:07:46,412
+And cancer needs several of them, over years.
+
+117
+00:07:46,912 --> 00:07:50,119
+This is MedPath Academy. Next: tumor progression.
+
+118
+00:07:50,119 --> 00:07:52,736
+How does a cancer break out, and travel?
