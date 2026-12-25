@@ -1,0 +1,471 @@
+1
+00:00:00,450 --> 00:00:04,099
+She is only nineteen. Her leg is swollen, and it hurts.
+
+2
+00:00:04,099 --> 00:00:07,150
+There is a clot inside a healthy vein. No cut.
+
+3
+00:00:07,150 --> 00:00:09,737
+No injury. So why did her blood freeze?
+
+4
+00:00:10,237 --> 00:00:13,054
+Blood must do two things. It must stop at a cut.
+
+5
+00:00:13,054 --> 00:00:17,103
+And it must flow everywhere else. Too little clotting, and you bleed.
+
+6
+00:00:17,103 --> 00:00:20,565
+Too much, and the river freezes. And one disease does both.
+
+7
+00:00:21,065 --> 00:00:24,722
+This is Cici. She's protein C, and she keeps the river open.
+
+8
+00:00:24,722 --> 00:00:29,171
+She cuts the ice before it spreads. Tonight, we see what happens when she
+
+9
+00:00:29,171 --> 00:00:29,536
+can't.
+
+10
+00:00:30,686 --> 00:00:33,116
+First, the disease that does both: DIC.
+
+11
+00:00:33,116 --> 00:00:36,169
+It never comes alone. Something always starts it.
+
+12
+00:00:36,169 --> 00:00:38,972
+Something pours tissue factor into the blood.
+
+13
+00:00:39,472 --> 00:00:44,837
+Learn four triggers. One: sepsis, most of all with gram-negative bacteria.
+
+14
+00:00:44,837 --> 00:00:50,130
+Two: emergencies at birth, like placental abruption, or amniotic fluid in
+
+15
+00:00:50,130 --> 00:00:54,408
+the blood. Three: big injuries, burns, or bad pancreatitis.
+
+16
+00:00:54,408 --> 00:00:58,250
+Four: cancer, above all acute promyelocytic leukemia.
+
+17
+00:00:59,400 --> 00:01:02,894
+Then, three things happen. One: thrombin is everywhere.
+
+18
+00:01:02,894 --> 00:01:07,468
+Small clots fill the vessels of the kidney, the lung, the brain, and the
+
+19
+00:01:07,468 --> 00:01:12,232
+skin. Two: the clots use up the platelets, the fibrinogen, and the factors.
+
+20
+00:01:12,232 --> 00:01:16,552
+The store is empty. Three: plasmin cuts the fibrin into pieces, like
+
+21
+00:01:16,552 --> 00:01:19,982
+D-dimer. And these pieces make it even harder to clot.
+
+22
+00:01:21,132 --> 00:01:24,131
+So the tests are easy. Platelets, down.
+
+23
+00:01:24,131 --> 00:01:27,823
+Fibrinogen, down. PT and PTT, long. D-dimer, up.
+
+24
+00:01:27,823 --> 00:01:30,976
+And red cells tear on the fibrin threads.
+
+25
+00:01:30,976 --> 00:01:33,668
+The broken pieces are schistocytes.
+
+26
+00:01:34,168 --> 00:01:38,442
+The patient bleeds from needle holes, from the gums, and from wounds.
+
+27
+00:01:38,442 --> 00:01:41,725
+And at the same time, the small clots stop the blood.
+
+28
+00:01:41,725 --> 00:01:45,627
+The kidneys fail. Breathing gets hard. The patient is confused.
+
+29
+00:01:46,777 --> 00:01:50,711
+What do you do? First, the trigger. Give antibiotics for sepsis.
+
+30
+00:01:50,711 --> 00:01:55,075
+Deliver the baby. Treat the leukemia. Then, if the patient bleeds, give
+
+31
+00:01:55,075 --> 00:01:59,254
+back what is missing: platelets, plasma, and cryoprecipitate for the
+
+32
+00:01:59,254 --> 00:02:02,389
+fibrinogen. Don't treat only a number. And heparin?
+
+33
+00:02:02,389 --> 00:02:06,815
+Only when clots are the main problem, and the bleeding is under control.
+
+34
+00:02:07,965 --> 00:02:10,557
+Quick check. In DIC, most tests go down.
+
+35
+00:02:10,557 --> 00:02:11,788
+Which test goes up?
+
+36
+00:02:16,788 --> 00:02:19,617
+D-dimer. It's the broken pieces of fibrin.
+
+37
+00:02:21,767 --> 00:02:25,285
+DIC has a look-alike: TTP. Also low platelets.
+
+38
+00:02:25,285 --> 00:02:30,408
+Also schistocytes. But look at the PT, the PTT, and the fibrinogen.
+
+39
+00:02:30,408 --> 00:02:35,989
+In TTP, they are normal. Why? TTP uses up platelets, but not the factors.
+
+40
+00:02:35,989 --> 00:02:40,195
+The scissors that cut von Willebrand factor don't work.
+
+41
+00:02:40,195 --> 00:02:42,871
+And it needs plasma exchange, fast.
+
+42
+00:02:44,021 --> 00:02:47,934
+Quick check. Broken red cells, and very low platelets.
+
+43
+00:02:47,934 --> 00:02:50,760
+But PT, PTT, and fibrinogen are normal.
+
+44
+00:02:50,760 --> 00:02:51,557
+What is it?
+
+45
+00:02:56,557 --> 00:02:59,989
+TTP. In DIC, the factors would be used up.
+
+46
+00:03:02,139 --> 00:03:05,661
+Now, the frozen side: blood that clots too easily.
+
+47
+00:03:05,661 --> 00:03:09,888
+This is a hypercoagulable state. Often, it takes two things:
+
+48
+00:03:09,888 --> 00:03:14,748
+a weak gene, and a push. The push can be surgery, a long time in bed,
+
+49
+00:03:14,748 --> 00:03:18,200
+cancer, estrogen, pregnancy, obesity, or smoking.
+
+50
+00:03:18,700 --> 00:03:22,048
+When do you think of a gene? A clot with no reason.
+
+51
+00:03:22,048 --> 00:03:25,003
+A clot at a young age. Clots again and again.
+
+52
+00:03:25,003 --> 00:03:28,285
+A clot in a strange place. Or clots in the family.
+
+53
+00:03:29,435 --> 00:03:34,036
+Number one: factor five Leiden. It's the most common inherited one.
+
+54
+00:03:34,036 --> 00:03:37,881
+Normally, Cici cuts factor five, and the clotting stops.
+
+55
+00:03:37,881 --> 00:03:41,727
+But this factor five is changed, exactly where she cuts.
+
+56
+00:03:41,727 --> 00:03:46,328
+Her blade slips. Factor five stays on. This is called resistance to
+
+57
+00:03:46,328 --> 00:03:47,701
+activated protein C.
+
+58
+00:03:48,201 --> 00:03:51,415
+One changed copy raises the risk a few times.
+
+59
+00:03:51,415 --> 00:03:56,771
+Two copies, much more. Add estrogen, or pregnancy, and it goes even higher.
+
+60
+00:03:56,771 --> 00:04:01,556
+The clots are mainly in veins. And the usual PT and PTT are normal.
+
+61
+00:04:02,706 --> 00:04:07,363
+Number two: the prothrombin mutation. The body makes too much prothrombin.
+
+62
+00:04:07,363 --> 00:04:11,013
+So it can make too much thrombin. More thrombin, more ice.
+
+63
+00:04:12,163 --> 00:04:16,042
+Number three: too little protein C, or too little protein S.
+
+64
+00:04:16,042 --> 00:04:20,050
+S is Cici's helper. Together, they cut factors five and eight.
+
+65
+00:04:20,050 --> 00:04:23,218
+If one of them is low, clots come at a young age.
+
+66
+00:04:23,218 --> 00:04:27,226
+And a newborn with almost no protein C gets purpura fulminans.
+
+67
+00:04:27,226 --> 00:04:31,169
+The small vessels of the skin close, and the skin turns dark.
+
+68
+00:04:31,669 --> 00:04:36,483
+Now, the famous trap. Warfarin lowers protein C first, before most of the
+
+69
+00:04:36,483 --> 00:04:40,110
+clotting factors. So for a few days, the brake is gone.
+
+70
+00:04:40,110 --> 00:04:44,396
+In some people, the vessels of the skin close, and the skin dies.
+
+71
+00:04:44,396 --> 00:04:47,957
+This is warfarin skin necrosis. So give heparin first.
+
+72
+00:04:49,108 --> 00:04:52,917
+Number four: antithrombin. He stops thrombin, and factor ten.
+
+73
+00:04:52,917 --> 00:04:57,538
+And heparin works only through him. So if he is missing, you give heparin,
+
+74
+00:04:57,538 --> 00:05:00,910
+and almost nothing happens. That's heparin resistance.
+
+75
+00:05:00,910 --> 00:05:04,470
+He can also get lost in the urine, in nephrotic syndrome.
+
+76
+00:05:05,620 --> 00:05:09,738
+Quick check. You give the usual dose of heparin, but the PTT doesn't
+
+77
+00:05:09,738 --> 00:05:11,615
+change. Which brake is missing?
+
+78
+00:05:16,615 --> 00:05:20,213
+Antithrombin. Without him, heparin has nobody to help.
+
+79
+00:05:22,363 --> 00:05:26,494
+Now one that people are not born with: antiphospholipid syndrome.
+
+80
+00:05:26,494 --> 00:05:29,545
+Here, clots come in veins, and also in arteries.
+
+81
+00:05:29,545 --> 00:05:34,057
+Think of a stroke in a young woman. And pregnancies are lost, again and
+
+82
+00:05:34,057 --> 00:05:37,426
+again, because the placenta doesn't get enough blood.
+
+83
+00:05:37,926 --> 00:05:43,111
+Three antibodies belong to it: lupus anticoagulant, anticardiolipin, and
+
+84
+00:05:43,111 --> 00:05:47,937
+anti-beta-two glycoprotein one. The first one has a confusing name.
+
+85
+00:05:47,937 --> 00:05:50,817
+In the test tube, it makes the PTT long.
+
+86
+00:05:50,817 --> 00:05:56,219
+But in the body, it makes clots. And an old syphilis test, the VDRL, can be
+
+87
+00:05:56,219 --> 00:05:57,443
+falsely positive.
+
+88
+00:05:58,594 --> 00:06:02,618
+One more: homocysteine. Too much of it hurts the vessel wall.
+
+89
+00:06:02,618 --> 00:06:07,103
+Clots come in veins, and in arteries. Think of too little folate, or
+
+90
+00:06:07,103 --> 00:06:11,985
+vitamin B12. In children with a strong inherited form, the lens of the eye
+
+91
+00:06:11,985 --> 00:06:14,557
+slips, and the arms and legs grow long.
+
+92
+00:06:15,707 --> 00:06:20,619
+How do we open the river? Heparin works at once, through antithrombin.
+
+93
+00:06:20,619 --> 00:06:25,741
+Watch the PTT. Protamine stops it. Warfarin works slowly, through vitamin
+
+94
+00:06:25,741 --> 00:06:30,652
+K. Watch the INR. Vitamin K stops it. And on heparin, always watch the
+
+95
+00:06:30,652 --> 00:06:34,371
+platelets. If they fall, think of HIT, and new clots.
+
+96
+00:06:35,521 --> 00:06:40,605
+Now, three patients. Case one. The placenta tears away too early, and a
+
+97
+00:06:40,605 --> 00:06:44,831
+baby is born. Now the mother bleeds from every needle hole.
+
+98
+00:06:44,831 --> 00:06:48,698
+Platelets and fibrinogen are low. PT and PTT are long.
+
+99
+00:06:48,698 --> 00:06:51,061
+D-dimer is very high. What is it?
+
+100
+00:06:56,062 --> 00:06:59,364
+DIC. The placenta poured tissue factor into her blood.
+
+101
+00:06:59,364 --> 00:07:02,115
+Treat the cause, and replace what is missing.
+
+102
+00:07:04,265 --> 00:07:08,057
+Case two. A woman of nineteen starts the pill with estrogen.
+
+103
+00:07:08,057 --> 00:07:10,837
+Two months later, she has a clot in her leg.
+
+104
+00:07:10,837 --> 00:07:15,072
+Her mother and her aunt had clots too. The test shows resistance to
+
+105
+00:07:15,072 --> 00:07:18,042
+activated protein C. Which factor can't be cut?
+
+106
+00:07:23,042 --> 00:07:25,431
+Factor five. This is factor five Leiden.
+
+107
+00:07:25,431 --> 00:07:27,520
+She's the woman from the beginning.
+
+108
+00:07:29,670 --> 00:07:33,837
+Case three. A woman of thirty-four has lost three pregnancies.
+
+109
+00:07:33,837 --> 00:07:38,676
+Now she has a stroke. Her PTT is long, and normal plasma doesn't correct
+
+110
+00:07:38,676 --> 00:07:41,499
+it. Her syphilis test is falsely positive.
+
+111
+00:07:41,499 --> 00:07:42,238
+What is it?
+
+112
+00:07:47,238 --> 00:07:52,373
+Antiphospholipid syndrome. Long PTT in the tube, but clots in the body.
+
+113
+00:07:54,523 --> 00:07:58,394
+So, DIC clots and bleeds, and the factors are used up.
+
+114
+00:07:58,394 --> 00:08:02,479
+In TTP, they are normal. Factor five Leiden can't be cut.
+
+115
+00:08:02,479 --> 00:08:07,424
+Without antithrombin, heparin fails. And clots in arteries, with lost
+
+116
+00:08:07,424 --> 00:08:10,219
+pregnancies: think of antiphospholipid.
+
+117
+00:08:10,719 --> 00:08:13,388
+This is MedPath Academy. Next: thrombosis.
+
+118
+00:08:13,388 --> 00:08:16,375
+Where does a clot begin, and where does it end?
