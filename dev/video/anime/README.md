@@ -2,6 +2,7 @@
 kit.js: drawing helpers, Neo/bug, `cell(style,x,y,w,h,t,opts)` characters with anime faces, `card`, `pill`, `shout`, `speed`, `dusk`, quick-check and case screens (ASK rows + askAll()). Only add to kit.js things that several episodes need; never break older episodes.
 episodes/<slug>/script.py: S = (scene, beat, text) rows, SAY = spelling for the voice, POPS/HITS = sounds. episodes/<slug>/scenes.js: one D.<scene>=t=>{} per scene, HERO, ASK, THUMB(). Model to copy the structure from (not the characters or layouts): episodes/cellular-adaptations.
 
+0. Several runs a day work on this list. Start with `python3 dev/video/anime/claim.py next 5`, then `claim.py take <slugs>`; free a slug after publishing it. Take the anN number only when you publish (after git pull).
 1. Once per session: in /home/claude/w run `npm init -y; npm i @fontsource/bricolage-grotesque @fontsource/figtree`, pip install kokoro-onnx soundfile faster-whisper, and download kokoro-v1.0.onnx + voices-v1.0.bin from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ into /home/claude/w.
 2. ./setup.sh <slug> makes /home/claude/w/<slug> (links). Work there; files are edited in the repo's episodes folder. Create script.py and scenes.js before running setup.
 3. python3 tts.py (about 5 min of computing for 8 min of speech; run it in the background while you draw) ; python3 check_voice.py (speech recognition: ignore spelling differences, fix wrong words through SAY).
@@ -14,4 +15,7 @@ stills.py also prints TEXT OVERLAP / OFF EDGE faults. Kit extras: P() timed pill
 Voice: set MED=1 in script.py and the words in say.py are spoken from exact phonemes (add new ones there); use SAY only for abbreviations.
 Shorts: episodes/short-co is the model (own film.html at 1080x1920; the file "base" names the lesson whose characters it borrows). OFF EDGE messages below y 1076 do not matter there.
 Pages: push only when the last "pages build and deployment" run has finished; a deploy that times out blocks the next ones for about 30 minutes, then a new push works.
+Quick tools: text.js (`node dev/video/anime/text.js anim/lessons/SLUG.js` prints every caption, quiz and case as plain text), make.sh EP (the whole build), live.sh ID VERSION (waits for the live site). Keep about 1 hour 40 minutes for 5 lessons: write and draw the next lesson while one renders.
+Faults found by looking (the checker does not see them): a drawing under a pill or title, a shape that sets g.globalAlpha directly and stays visible after a fade (use g.globalAlpha*=), a nucleus under the mouth, a round enzyme with a wedge mouth (looks like a known game character: use scissors), pictures leaving their card. Thumbnail words must be about cells ("CELL DEATH"), never a phrase like "ways to die".
+Run setup.sh again after creating scenes.js. Do not run two stills.py or thumb.py at the same time.
 N = next free number after the last anN in content/rv.js + content/rvx.js.
