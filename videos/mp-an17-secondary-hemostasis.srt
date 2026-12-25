@@ -1,0 +1,487 @@
+1
+00:00:00,450 --> 00:00:04,813
+A boy falls. It looks like nothing. But hours later, his knee is full of
+
+2
+00:00:04,813 --> 00:00:08,025
+blood. His platelets are perfect. So what is missing?
+
+3
+00:00:08,525 --> 00:00:11,320
+The plug was there, but nobody made it strong.
+
+4
+00:00:11,320 --> 00:00:14,115
+The net is missing. This net is called fibrin.
+
+5
+00:00:14,615 --> 00:00:18,549
+This is Rin. He's thrombin, a little flame, and he can make the net.
+
+6
+00:00:18,549 --> 00:00:22,251
+But first, somebody has to light him. Let's follow the lanterns.
+
+7
+00:00:23,401 --> 00:00:27,702
+The lanterns are the clotting factors. Most of them come from the liver,
+
+8
+00:00:27,702 --> 00:00:31,943
+and they sleep in the blood. One wakes the next, and that one wakes the
+
+9
+00:00:31,943 --> 00:00:34,393
+next. So a tiny spark becomes a big fire.
+
+10
+00:00:34,393 --> 00:00:38,276
+They need two helpers: calcium, and the surface of the platelets.
+
+11
+00:00:39,426 --> 00:00:43,015
+First, the spark. Damaged tissue shows tissue factor.
+
+12
+00:00:43,015 --> 00:00:46,741
+It grabs factor seven. Together, they light factor ten.
+
+13
+00:00:46,741 --> 00:00:51,482
+This is the extrinsic pathway. But a guard puts the spark out quickly.
+
+14
+00:00:51,482 --> 00:00:53,310
+So we need a stronger fire.
+
+15
+00:00:54,460 --> 00:00:57,615
+Now, the strong fire. Factor eleven lights nine.
+
+16
+00:00:57,615 --> 00:01:00,769
+Nine works together with eight, on the platelet.
+
+17
+00:01:00,769 --> 00:01:03,463
+This team lights ten, much more strongly.
+
+18
+00:01:03,463 --> 00:01:08,194
+This is the intrinsic pathway. Take away eight, or nine, and the fire is
+
+19
+00:01:08,194 --> 00:01:10,034
+too weak. That's hemophilia.
+
+20
+00:01:10,534 --> 00:01:13,865
+And factor twelve? It starts this road in a glass tube.
+
+21
+00:01:13,865 --> 00:01:16,591
+But people without factor twelve don't bleed.
+
+22
+00:01:16,591 --> 00:01:18,226
+That's a classic exam trap.
+
+23
+00:01:19,376 --> 00:01:23,316
+Both roads meet at factor ten. Ten works together with five.
+
+24
+00:01:23,316 --> 00:01:26,599
+They turn prothrombin into thrombin. Rin is awake!
+
+25
+00:01:26,599 --> 00:01:30,538
+He cuts fibrinogen, and makes fibrin. He wakes up platelets.
+
+26
+00:01:30,538 --> 00:01:33,428
+And he lights five, eight, and eleven again.
+
+27
+00:01:33,428 --> 00:01:35,069
+So the fire feeds itself.
+
+28
+00:01:35,569 --> 00:01:38,697
+Then factor thirteen ties the threads together.
+
+29
+00:01:38,697 --> 00:01:41,492
+Now the net is strong. Say it in one line.
+
+30
+00:01:41,492 --> 00:01:44,221
+Seven starts. Nine and eight make it big.
+
+31
+00:01:44,221 --> 00:01:47,814
+Ten and five make thrombin. And thrombin makes fibrin.
+
+32
+00:01:48,964 --> 00:01:52,248
+Quick check. The fibrin threads are there, but they are loose.
+
+33
+00:01:52,248 --> 00:01:53,943
+Which factor ties them together?
+
+34
+00:01:58,943 --> 00:02:01,546
+Factor thirteen. It's the last knot in the net.
+
+35
+00:02:03,696 --> 00:02:07,363
+Two tests read the two roads. PT adds tissue factor.
+
+36
+00:02:07,363 --> 00:02:10,466
+So it tests seven, and then the common road.
+
+37
+00:02:10,466 --> 00:02:15,050
+The INR is the PT in one common unit, and we use it for warfarin.
+
+38
+00:02:15,050 --> 00:02:20,127
+PTT tests the longer road: twelve, eleven, nine, and eight, and then the
+
+39
+00:02:20,127 --> 00:02:22,948
+same common road. We use it for heparin.
+
+40
+00:02:23,448 --> 00:02:28,348
+Only the PT is long? Think of factor seven, early warfarin, or early
+
+41
+00:02:28,348 --> 00:02:31,446
+vitamin K deficiency. Only the PTT is long?
+
+42
+00:02:31,446 --> 00:02:36,561
+Think of eight, nine, or eleven, of heparin, or von Willebrand disease.
+
+43
+00:02:36,561 --> 00:02:41,100
+Both are long? Think of the common road, liver disease, or DIC.
+
+44
+00:02:42,250 --> 00:02:45,246
+Quick check. The PTT is long. The PT is normal.
+
+45
+00:02:45,246 --> 00:02:47,159
+Which factor could be missing?
+
+46
+00:02:52,160 --> 00:02:54,980
+Factor eight. It's only on the PTT road.
+
+47
+00:02:57,129 --> 00:03:00,598
+Four lanterns need vitamin K: two, seven, nine, and ten.
+
+48
+00:03:00,598 --> 00:03:03,633
+Two brakes need it too: protein C, and protein S.
+
+49
+00:03:03,633 --> 00:03:07,721
+Vitamin K gives them hands for calcium, so they can hold on to the
+
+50
+00:03:07,721 --> 00:03:11,003
+platelets. It comes from food, and from gut bacteria.
+
+51
+00:03:11,003 --> 00:03:14,100
+You need bile to absorb it. So who has too little?
+
+52
+00:03:14,100 --> 00:03:18,436
+People who can't absorb fat, people on long antibiotics, and newborns.
+
+53
+00:03:18,436 --> 00:03:20,852
+That's why babies get a vitamin K shot.
+
+54
+00:03:21,351 --> 00:03:24,736
+Factor seven has the shortest life. So it falls first.
+
+55
+00:03:24,736 --> 00:03:27,117
+And that's why the PT gets long first.
+
+56
+00:03:28,268 --> 00:03:33,038
+Hemophilia A means no factor eight. Hemophilia B means no factor nine.
+
+57
+00:03:33,038 --> 00:03:37,945
+The gene is on the X chromosome. So boys get ill, and girls usually only
+
+58
+00:03:37,945 --> 00:03:42,784
+carry it. The blood goes deep: into knees, elbows, ankles, and muscles.
+
+59
+00:03:42,784 --> 00:03:45,919
+Again and again, until the joint is destroyed.
+
+60
+00:03:45,919 --> 00:03:47,554
+But you see no red dots.
+
+61
+00:03:48,055 --> 00:03:52,552
+The PTT is long. The PT is normal, and the platelets are normal.
+
+62
+00:03:52,552 --> 00:03:55,995
+The treatment is simple: give the missing factor.
+
+63
+00:03:55,995 --> 00:03:59,087
+In mild hemophilia A, desmopressin can help.
+
+64
+00:04:00,237 --> 00:04:04,981
+Von Willebrand disease can also make the PTT long, because von Willebrand
+
+65
+00:04:04,981 --> 00:04:08,620
+factor carries factor eight. How do you tell them apart?
+
+66
+00:04:08,620 --> 00:04:12,909
+Ask: where is the blood? Skin, nose, and heavy periods, with a low
+
+67
+00:04:12,909 --> 00:04:15,964
+ristocetin test: that's von Willebrand disease.
+
+68
+00:04:15,964 --> 00:04:19,343
+Men and women have it. Joints and muscles, in a boy:
+
+69
+00:04:19,343 --> 00:04:20,513
+that's hemophilia.
+
+70
+00:04:21,663 --> 00:04:26,352
+Now, the worst night: DIC. In bad sepsis, big injuries, emergencies at
+
+71
+00:04:26,352 --> 00:04:29,836
+birth, or some cancers, tissue factor is everywhere.
+
+72
+00:04:29,836 --> 00:04:34,257
+All the lanterns burn at once. Small clots fill the small vessels.
+
+73
+00:04:34,257 --> 00:04:39,081
+And soon, nothing is left. So the patient clots, and bleeds, at the same
+
+74
+00:04:39,081 --> 00:04:39,416
+time.
+
+75
+00:04:39,915 --> 00:04:42,670
+Platelets are low. PT and PTT are long.
+
+76
+00:04:42,670 --> 00:04:45,425
+Fibrinogen is low. And D-dimer is high:
+
+77
+00:04:45,425 --> 00:04:49,734
+these are the broken pieces of fibrin. Treat the cause first.
+
+78
+00:04:49,734 --> 00:04:53,478
+And if the patient bleeds, give back what is missing.
+
+79
+00:04:54,629 --> 00:04:58,431
+A sick liver can't make lanterns. The PT gets long first.
+
+80
+00:04:58,431 --> 00:05:01,899
+Platelets fall too, because a big spleen holds them.
+
+81
+00:05:01,899 --> 00:05:04,701
+But one factor stays normal, or even high:
+
+82
+00:05:04,701 --> 00:05:07,703
+factor eight. It comes from the vessel walls.
+
+83
+00:05:07,703 --> 00:05:11,971
+In DIC, factor eight is used up. That's how you tell them apart.
+
+84
+00:05:12,472 --> 00:05:15,079
+And the sick liver also makes fewer brakes.
+
+85
+00:05:15,079 --> 00:05:19,627
+So the balance is weak on both sides. A high INR alone doesn't tell you who
+
+86
+00:05:19,627 --> 00:05:20,294
+will bleed.
+
+87
+00:05:21,443 --> 00:05:25,751
+Two famous drugs. Warfarin blocks the recycling of vitamin K.
+
+88
+00:05:25,751 --> 00:05:28,717
+It works slowly, over days. Watch the INR.
+
+89
+00:05:28,717 --> 00:05:31,824
+At first, it also lowers protein C, a brake.
+
+90
+00:05:31,824 --> 00:05:35,496
+So for a short time, the blood can clot more easily.
+
+91
+00:05:35,496 --> 00:05:38,250
+That's why we often start with heparin.
+
+92
+00:05:38,250 --> 00:05:41,992
+To reverse warfarin, give vitamin K. But that's slow.
+
+93
+00:05:41,992 --> 00:05:45,311
+In serious bleeding, add PCC. It works at once.
+
+94
+00:05:45,811 --> 00:05:50,796
+Heparin makes antithrombin much stronger, and antithrombin puts Rin out.
+
+95
+00:05:50,796 --> 00:05:54,881
+It works at once. Watch the PTT. The antidote is protamine.
+
+96
+00:05:56,030 --> 00:06:00,396
+One last trick: the mixing test. Mix the patient's plasma with normal
+
+97
+00:06:00,396 --> 00:06:04,002
+plasma. If the time becomes normal, a factor was missing.
+
+98
+00:06:04,002 --> 00:06:06,786
+If it stays long, something blocks a factor.
+
+99
+00:06:06,786 --> 00:06:11,531
+That's an inhibitor. Think of an older adult with new, deep bruises, and an
+
+100
+00:06:11,531 --> 00:06:13,429
+antibody against factor eight.
+
+101
+00:06:14,579 --> 00:06:19,139
+Quick check. The PTT is long. You add normal plasma, but it stays long.
+
+102
+00:06:19,139 --> 00:06:20,423
+What does that mean?
+
+103
+00:06:25,424 --> 00:06:28,462
+An inhibitor. Something is blocking the new factor too.
+
+104
+00:06:30,611 --> 00:06:35,579
+Now, three patients. Case one. A boy of two has a swollen, painful knee
+
+105
+00:06:35,579 --> 00:06:39,916
+after a small fall. His mother's brother had the same problem.
+
+106
+00:06:39,916 --> 00:06:43,065
+Platelets and PT are normal. The PTT is long.
+
+107
+00:06:43,065 --> 00:06:45,583
+Which factor is most likely missing?
+
+108
+00:06:50,583 --> 00:06:54,437
+Factor eight. This is hemophilia A. He's the boy from the beginning.
+
+109
+00:06:56,587 --> 00:07:00,935
+Case two. A woman with sepsis bleeds from every needle hole.
+
+110
+00:07:00,935 --> 00:07:06,371
+Her toes turn purple. Platelets are low, PT and PTT are long, fibrinogen is
+
+111
+00:07:06,371 --> 00:07:09,487
+low, and D-dimer is high. What comes first?
+
+112
+00:07:14,487 --> 00:07:19,435
+Treat the sepsis. This is DIC. The fire stops only when the spark stops.
+
+113
+00:07:21,585 --> 00:07:25,019
+Case three. A man takes warfarin for his heart rhythm.
+
+114
+00:07:25,019 --> 00:07:29,025
+Now he has a big bleed in his side. His INR is six point eight.
+
+115
+00:07:29,025 --> 00:07:30,423
+What does he need now?
+
+116
+00:07:35,423 --> 00:07:41,123
+PCC, and vitamin K. PCC works at once, and vitamin K keeps it going.
+
+117
+00:07:43,273 --> 00:07:47,116
+So, seven is the spark. Eight and nine are the big fire.
+
+118
+00:07:47,116 --> 00:07:50,958
+Ten and five light thrombin, and thrombin makes the net.
+
+119
+00:07:50,958 --> 00:07:54,320
+PT reads the short road. PTT reads the long road.
+
+120
+00:07:54,320 --> 00:07:58,094
+And deep bleeding, into joints, means a missing factor.
+
+121
+00:07:58,594 --> 00:08:03,138
+This is MedPath Academy. Next: what if the blood clots, when nobody asked
+
+122
+00:08:03,138 --> 00:08:03,573
+for it?
