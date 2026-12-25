@@ -1,0 +1,507 @@
+1
+00:00:00,450 --> 00:00:05,181
+One cell escapes. It breaks a wall, swims through a deadly river, and hides
+
+2
+00:00:05,181 --> 00:00:08,146
+in a bone. And twelve years later, it wakes up.
+
+3
+00:00:08,146 --> 00:00:09,850
+This is how cancer travels.
+
+4
+00:00:10,350 --> 00:00:13,607
+A tumor that stays in one place can often be cut out.
+
+5
+00:00:13,607 --> 00:00:16,311
+A tumor that travels is much harder to stop.
+
+6
+00:00:16,311 --> 00:00:19,752
+Most people who die of cancer die because it has spread.
+
+7
+00:00:20,252 --> 00:00:24,694
+This is Captain Nika. She's a natural killer cell, and she hunts tumor
+
+8
+00:00:24,694 --> 00:00:28,756
+cells. Her enemy tonight is Vex. Let's follow him, step by step.
+
+9
+00:00:29,906 --> 00:00:32,653
+First, how does Vex become so dangerous?
+
+10
+00:00:32,653 --> 00:00:37,117
+A tumor keeps changing. New mutations make small families, called
+
+11
+00:00:37,117 --> 00:00:41,992
+subclones. The strongest ones win. They grow faster, refuse to die, and
+
+12
+00:00:41,992 --> 00:00:45,906
+survive treatment. This is evolution, inside one patient.
+
+13
+00:00:46,406 --> 00:00:49,893
+So the road has steps. Sometimes a benign growth.
+
+14
+00:00:49,893 --> 00:00:53,096
+Then carcinoma in situ. Then invasive cancer.
+
+15
+00:00:53,096 --> 00:00:55,017
+And at the end, metastasis.
+
+16
+00:00:56,167 --> 00:01:00,587
+Here is the border. Epithelial cells sit on a thin sheet, the basement
+
+17
+00:01:00,587 --> 00:01:04,059
+membrane. It's made of type four collagen, and laminin.
+
+18
+00:01:04,059 --> 00:01:07,595
+In carcinoma in situ, cancer cells fill the whole layer.
+
+19
+00:01:07,595 --> 00:01:11,509
+But the sheet is not broken, and there are no vessels up here.
+
+20
+00:01:11,509 --> 00:01:12,835
+So they can't spread.
+
+21
+00:01:13,335 --> 00:01:16,753
+Now Vex breaks the sheet. And everything changes.
+
+22
+00:01:16,753 --> 00:01:20,589
+This is invasive carcinoma. A benign tumor only pushes.
+
+23
+00:01:20,589 --> 00:01:24,982
+A cancer breaks the border. So invasion matters more than size.
+
+24
+00:01:26,132 --> 00:01:29,844
+Quick check. Why can't carcinoma in situ spread to other organs?
+
+25
+00:01:34,844 --> 00:01:38,734
+The basement membrane is not broken. The cells can't reach a vessel.
+
+26
+00:01:40,884 --> 00:01:43,800
+How does he escape? Learn four verbs. Detach.
+
+27
+00:01:43,800 --> 00:01:45,356
+Degrade. Migrate. Enter.
+
+28
+00:01:46,506 --> 00:01:51,729
+One: detach. Epithelial cells hold hands, with a protein called E-cadherin.
+
+29
+00:01:51,729 --> 00:01:56,813
+Two switches, Snail and Twist, turn E-cadherin off, and turn vimentin on.
+
+30
+00:01:56,813 --> 00:02:01,549
+Now Vex is long, and he can crawl. This is epithelial to mesenchymal
+
+31
+00:02:01,549 --> 00:02:06,355
+transition, or EMT. It's often partial, and he can switch back later.
+
+32
+00:02:06,855 --> 00:02:12,178
+Two cancers show this well. In lobular breast cancer, E-cadherin is lost,
+
+33
+00:02:12,178 --> 00:02:16,917
+and the cells walk in single files. And people born with a broken
+
+34
+00:02:16,917 --> 00:02:22,094
+E-cadherin gene, CDH1, can get diffuse stomach cancer, with signet ring
+
+35
+00:02:22,094 --> 00:02:22,532
+cells.
+
+36
+00:02:23,682 --> 00:02:28,563
+Two: degrade. Vex cuts the sheet with special scissors, the matrix
+
+37
+00:02:28,563 --> 00:02:33,370
+metalloproteinases, MMP-2 and MMP-9. They cut type four collagen.
+
+38
+00:02:33,370 --> 00:02:38,768
+Cathepsins and plasmin help. And the cut tissue sets free growth factors.
+
+39
+00:02:38,768 --> 00:02:41,135
+So cutting also feeds the tumor.
+
+40
+00:02:42,285 --> 00:02:46,752
+Three: migrate. And he has helpers. Fibroblasts build tracks for him.
+
+41
+00:02:46,752 --> 00:02:50,119
+Some macrophages bring scissors, and growth factors.
+
+42
+00:02:50,119 --> 00:02:52,838
+Chemical signals pull him toward a vessel.
+
+43
+00:02:53,988 --> 00:02:58,278
+Quick check. MMP-2 and MMP-9 cut the basement membrane.
+
+44
+00:02:58,278 --> 00:03:00,306
+Which protein do they cut?
+
+45
+00:03:05,306 --> 00:03:08,839
+Type four collagen. Remember: type four makes the floor.
+
+46
+00:03:10,990 --> 00:03:15,968
+But a tumor also needs food. When it grows beyond one or two millimeters,
+
+47
+00:03:15,968 --> 00:03:20,673
+oxygen can't reach the middle. Low oxygen saves a protein called HIF.
+
+48
+00:03:20,673 --> 00:03:24,560
+HIF turns on VEGF. And new vessels grow toward the tumor.
+
+49
+00:03:25,060 --> 00:03:28,927
+These vessels are badly built. They are twisted, and leaky.
+
+50
+00:03:28,927 --> 00:03:32,073
+They bring food, and they are also an open door.
+
+51
+00:03:32,073 --> 00:03:36,005
+Four: enter! Vex slips into the blood. That's intravasation.
+
+52
+00:03:36,005 --> 00:03:39,676
+Drugs can block VEGF, but tumors often find another way.
+
+53
+00:03:40,826 --> 00:03:45,095
+Now the river. And it's deadly. The current tears cells apart.
+
+54
+00:03:45,095 --> 00:03:47,919
+A cell that loses its floor kills itself.
+
+55
+00:03:47,919 --> 00:03:50,948
+That's anoikis. And Captain Nika is waiting.
+
+56
+00:03:50,948 --> 00:03:54,322
+Millions of cells go in. Very few come out alive.
+
+57
+00:03:54,822 --> 00:03:57,878
+But Vex has tricks. He ignores the signal to die.
+
+58
+00:03:57,878 --> 00:04:01,371
+He travels in a group. And he wears a coat of platelets.
+
+59
+00:04:01,371 --> 00:04:02,557
+Nika can't see him.
+
+60
+00:04:03,707 --> 00:04:06,642
+Far away, he gets stuck in a small capillary.
+
+61
+00:04:06,642 --> 00:04:11,470
+He holds on to the wall with selectins and integrins, and he squeezes out.
+
+62
+00:04:11,470 --> 00:04:15,383
+That's extravasation. But now comes the hardest step of all:
+
+63
+00:04:15,383 --> 00:04:18,449
+to grow in a foreign land. That's colonization.
+
+64
+00:04:18,449 --> 00:04:19,885
+Many arrive. Few grow.
+
+65
+00:04:21,034 --> 00:04:23,871
+There are three ways to travel. One: lymph.
+
+66
+00:04:23,871 --> 00:04:27,895
+Carcinomas usually take it first, to the nearest lymph nodes.
+
+67
+00:04:27,895 --> 00:04:30,995
+The first node on the way is the sentinel node.
+
+68
+00:04:30,995 --> 00:04:34,293
+Doctors test it in breast cancer, and in melanoma.
+
+69
+00:04:34,793 --> 00:04:39,508
+Two: blood. Sarcomas love this way. Veins are easier to enter than
+
+70
+00:04:39,508 --> 00:04:42,295
+arteries, because their walls are thin.
+
+71
+00:04:42,295 --> 00:04:46,938
+Three: body cavities. Ovarian cancer spreads over the peritoneum.
+
+72
+00:04:46,938 --> 00:04:50,081
+And stomach cancer can land in both ovaries.
+
+73
+00:04:50,081 --> 00:04:52,082
+Those are Krukenberg tumors.
+
+74
+00:04:53,231 --> 00:04:57,604
+Where do they land? Follow the blood. From the colon, the stomach, and the
+
+75
+00:04:57,604 --> 00:05:00,913
+pancreas, it flows through the portal vein to the liver.
+
+76
+00:05:00,913 --> 00:05:05,344
+So the liver is first. From most other organs, the veins lead to the lungs.
+
+77
+00:05:05,344 --> 00:05:09,244
+So the lungs are first. Think of kidney cancer, and many sarcomas.
+
+78
+00:05:09,744 --> 00:05:13,604
+For bone, think of breast, prostate, lung, kidney, and thyroid.
+
+79
+00:05:13,604 --> 00:05:17,647
+For the brain, think of lung, breast, melanoma, kidney, and colon.
+
+80
+00:05:18,797 --> 00:05:21,938
+Quick check. A colon cancer sends cells into the blood.
+
+81
+00:05:21,938 --> 00:05:24,221
+Which organ do they usually reach first?
+
+82
+00:05:29,221 --> 00:05:32,382
+The liver. Blood from the colon goes into the portal vein.
+
+83
+00:05:34,532 --> 00:05:37,900
+But blood flow isn't everything. An old idea says:
+
+84
+00:05:37,900 --> 00:05:41,740
+the tumor cell is a seed, and it grows only in good soil.
+
+85
+00:05:41,740 --> 00:05:45,985
+The tumor even sends small packages ahead, to prepare the soil.
+
+86
+00:05:45,985 --> 00:05:48,073
+That's the premetastatic niche.
+
+87
+00:05:48,573 --> 00:05:53,473
+In bone, breast cancer cells wake up the osteoclasts, through RANK ligand.
+
+88
+00:05:53,473 --> 00:05:58,372
+The osteoclasts eat bone. The bone sets free growth factors, and they feed
+
+89
+00:05:58,372 --> 00:06:01,948
+the tumor. It's a vicious circle, and it leaves holes.
+
+90
+00:06:01,948 --> 00:06:04,729
+Prostate cancer usually does the opposite:
+
+91
+00:06:04,729 --> 00:06:05,920
+extra, dense bone.
+
+92
+00:06:07,071 --> 00:06:10,305
+And the immune system? There are three phases.
+
+93
+00:06:10,305 --> 00:06:13,891
+Elimination: Nika and the T cells win. Equilibrium:
+
+94
+00:06:13,891 --> 00:06:16,351
+nobody wins. Escape: Vex gets away.
+
+95
+00:06:16,852 --> 00:06:22,274
+How does he hide? He stops showing MHC class one, so killer T cells can't
+
+96
+00:06:22,274 --> 00:06:26,880
+see him. Or he shows PD-L1, a stop sign, and the T cell stops.
+
+97
+00:06:26,880 --> 00:06:30,594
+And he sends out TGF-beta, which calms the others.
+
+98
+00:06:30,594 --> 00:06:35,868
+Checkpoint drugs block PD-1, or PD-L1. The stop sign is gone, and the T
+
+99
+00:06:35,868 --> 00:06:37,279
+cell attacks again.
+
+100
+00:06:38,429 --> 00:06:41,076
+One more problem. A tumor is like a tree.
+
+101
+00:06:41,076 --> 00:06:43,982
+The mutations in the trunk are in every cell.
+
+102
+00:06:43,982 --> 00:06:48,631
+But each branch has its own. So a drug kills one branch, and another one
+
+103
+00:06:48,631 --> 00:06:52,053
+grows back. And one biopsy can miss the worst branch.
+
+104
+00:06:52,553 --> 00:06:55,848
+And some cells just sleep, for years. That's dormancy.
+
+105
+00:06:55,848 --> 00:07:00,364
+Then something wakes them up. Think of breast cancer, prostate cancer, and
+
+106
+00:07:00,364 --> 00:07:00,914
+melanoma.
+
+107
+00:07:02,064 --> 00:07:05,531
+Now, three patients. Case one. A woman is fifty-eight.
+
+108
+00:07:05,531 --> 00:07:08,742
+Her breast feels thick, but there is no firm lump.
+
+109
+00:07:08,742 --> 00:07:12,273
+Under the microscope, tumor cells walk in single files.
+
+110
+00:07:12,273 --> 00:07:13,686
+Which protein is lost?
+
+111
+00:07:18,686 --> 00:07:22,118
+E-cadherin. This is invasive lobular carcinoma.
+
+112
+00:07:22,118 --> 00:07:24,382
+The cells no longer hold hands.
+
+113
+00:07:26,532 --> 00:07:29,583
+Case two. A man of seventy-two has back pain.
+
+114
+00:07:29,583 --> 00:07:33,855
+The scan shows many dense, white spots in his spine and pelvis.
+
+115
+00:07:33,855 --> 00:07:35,754
+Which cancer is most likely?
+
+116
+00:07:40,754 --> 00:07:44,661
+Prostate cancer. It reaches the spine through the veins around the
+
+117
+00:07:44,661 --> 00:07:46,792
+vertebrae, and it builds extra bone.
+
+118
+00:07:48,942 --> 00:07:52,397
+Case three. A woman had breast cancer twelve years ago.
+
+119
+00:07:52,397 --> 00:07:56,982
+She was well, for all these years. Now her bones hurt, and a biopsy shows
+
+120
+00:07:56,982 --> 00:07:59,809
+breast cancer cells. Why did it take so long?
+
+121
+00:08:04,809 --> 00:08:07,268
+Dormancy. The cells were asleep in her bone.
+
+122
+00:08:07,268 --> 00:08:10,007
+This is the cell from the beginning of our story.
+
+123
+00:08:12,157 --> 00:08:15,847
+So, remember the road. Detach, degrade, migrate, enter.
+
+124
+00:08:15,847 --> 00:08:18,665
+Survive the river. Then get out, and grow.
+
+125
+00:08:18,665 --> 00:08:22,624
+The sheet is the border. The drainage picks the first stop.
+
+126
+00:08:22,624 --> 00:08:24,704
+And the soil decides who grows.
+
+127
+00:08:25,204 --> 00:08:29,385
+This is MedPath Academy. Next: how does a cancer make people ill?
