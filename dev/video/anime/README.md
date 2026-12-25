@@ -12,4 +12,6 @@ episodes/<slug>/script.py: S = (scene, beat, text) rows, SAY = spelling for the 
    A long lesson can be split: same SLUG, two numbers, two episode folders, and --quiz=FILE.json for each part (example: cell-death, cell-death-2).
 stills.py also prints TEXT OVERLAP / OFF EDGE faults. Kit extras: P() timed pill that stays in the frame, sky(), ball(), mito(). script.py may set KEY (semitones) and BPM for the music.
 Voice: set MED=1 in script.py and the words in say.py are spoken from exact phonemes (add new ones there); use SAY only for abbreviations.
+Shorts: episodes/short-co is the model (own film.html at 1080x1920; the file "base" names the lesson whose characters it borrows). OFF EDGE messages below y 1076 do not matter there.
+Pages: push only when the last "pages build and deployment" run has finished; a deploy that times out blocks the next ones for about 30 minutes, then a new push works.
 N = next free number after the last anN in content/rv.js + content/rvx.js.
