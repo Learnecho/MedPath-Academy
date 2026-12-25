@@ -21,6 +21,12 @@ cyclooxygenase sˌaɪkloʊˈɑːksɪdʒənˌeɪs
 lipoxygenase lɪpˈɑːksɪdʒənˌeɪs
 bradykinin bɹˌeɪdikˈaɪnɪn
 kinin kˈaɪnɪn
+transferrin tɹænsfˈɛɹɪn
+reperfusion ɹˌiːpɚfjˈuːʒən
+kinins kˈaɪnɪnz
+macrophage mˈækɹəfˌeɪdʒ
+macrophages mˈækɹəfˌeɪdʒᵻz
+venules vˈɛnjuːlz
 calcitonin kˌælsɪtˈoʊnɪn
 apoptosome ɐpˈɑːptəsˌoʊm
 apoptotic ˌæpəptˈɑːɾɪk
@@ -43,7 +49,11 @@ proteinuria pɹˌoʊtiːnˈʊɹiə
 spondylitis spˌɑːndəlˈaɪɾɪs
 tafamidis təfˈæmɪdɪs
 birefringence bˌaɪɹɪfɹˈɪndʒəns
-caz kˈæz""".splitlines())}
+caz kˈæz
+cytochrome sˈaɪɾoʊkɹˌoʊm""".splitlines())}
+try:
+    import script;MED.update({k.lower():v for k,v in getattr(script,"IPA",{}).items()}) # per-episode words: IPA={"AA":"..."}
+except ImportError:pass
 RX=re.compile(r"(?<![\w-])("+"|".join(sorted(map(re.escape,MED),key=len,reverse=True))+r")(?![\w])",re.I)
 def phon(tok,s):
     """text -> phonemes, with MED words replaced"""
