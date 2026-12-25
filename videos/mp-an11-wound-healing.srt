@@ -1,0 +1,455 @@
+1
+00:00:00,450 --> 00:00:03,770
+A deep cut. The skin is open, and blood is running out.
+
+2
+00:00:03,770 --> 00:00:06,970
+The body has to close this hole, and it has to hurry.
+
+3
+00:00:07,470 --> 00:00:11,349
+But even years later, the scar will be weaker than the skin around it.
+
+4
+00:00:11,349 --> 00:00:13,621
+And in the heart, a scar will never beat.
+
+5
+00:00:14,121 --> 00:00:17,743
+So who builds it? And why can't the body just make everything new?
+
+6
+00:00:18,893 --> 00:00:22,131
+There are two ways to close a gap. Regeneration:
+
+7
+00:00:22,131 --> 00:00:25,842
+the same cells grow back, and their job comes back too.
+
+8
+00:00:25,842 --> 00:00:28,473
+Or a scar: strong fibers fill the hole.
+
+9
+00:00:28,473 --> 00:00:30,632
+But fibers can't do the old job.
+
+10
+00:00:31,132 --> 00:00:34,320
+What decides? Two questions. Can the cells divide?
+
+11
+00:00:34,320 --> 00:00:39,101
+And is their frame still there? The frame is the basement membrane, and the
+
+12
+00:00:39,101 --> 00:00:42,926
+support below it. Cells need it, like a plant needs a fence.
+
+13
+00:00:42,926 --> 00:00:45,413
+No frame, no order. So a scar fills in.
+
+14
+00:00:46,562 --> 00:00:51,135
+Labile cells divide all the time: the skin surface, the gut lining, the
+
+15
+00:00:51,135 --> 00:00:54,548
+bone marrow. Stable cells rest, but they can wake up:
+
+16
+00:00:54,548 --> 00:00:59,120
+liver cells, and kidney tubule cells. That's why a liver can grow again
+
+17
+00:00:59,120 --> 00:01:01,503
+after a surgeon removes a part of it.
+
+18
+00:01:02,003 --> 00:01:04,696
+And permanent cells have stopped dividing:
+
+19
+00:01:04,696 --> 00:01:07,389
+neurons, and heart muscle, like Milo here.
+
+20
+00:01:07,389 --> 00:01:10,979
+If he dies in a heart attack, nobody can take his place.
+
+21
+00:01:10,979 --> 00:01:11,748
+Only a scar.
+
+22
+00:01:12,898 --> 00:01:16,701
+Quick check. After a heart attack, the dead muscle becomes a scar.
+
+23
+00:01:16,701 --> 00:01:18,315
+Why doesn't new muscle grow?
+
+24
+00:01:23,316 --> 00:01:26,760
+Heart muscle cells are permanent. They have left the cell cycle.
+
+25
+00:01:28,909 --> 00:01:33,194
+Now, meet Fia. She's a fibroblast, and this is her building site.
+
+26
+00:01:33,194 --> 00:01:36,095
+Her plan has three stages, and they overlap.
+
+27
+00:01:36,095 --> 00:01:39,457
+One: clean up. Two: build. Three: make it stronger.
+
+28
+00:01:40,607 --> 00:01:44,540
+Stage one: inflammation. Platelets and fibrin make a clot.
+
+29
+00:01:44,540 --> 00:01:48,678
+It plugs the hole, and it's the first ladder for the workers.
+
+30
+00:01:48,678 --> 00:01:52,476
+Platelets also call the crew, with a signal called PDGF.
+
+31
+00:01:52,976 --> 00:01:55,764
+Neutrophils come on day one, and kill the germs.
+
+32
+00:01:55,764 --> 00:01:58,203
+Macrophages take over on day two to three.
+
+33
+00:01:58,203 --> 00:02:01,339
+They finish the cleanup, and then they give the order:
+
+34
+00:02:01,339 --> 00:02:02,210
+start building!
+
+35
+00:02:03,360 --> 00:02:08,323
+Stage two: proliferation. The wound fills with soft, pink, bumpy tissue.
+
+36
+00:02:08,323 --> 00:02:11,080
+This is granulation tissue. Look inside:
+
+37
+00:02:11,080 --> 00:02:14,457
+new capillaries, fibroblasts, and a loose matrix.
+
+38
+00:02:14,957 --> 00:02:18,214
+It bleeds easily, because the new vessels are thin.
+
+39
+00:02:18,214 --> 00:02:23,004
+And don't mix it up with a granuloma. A granuloma is a ball of macrophages.
+
+40
+00:02:23,004 --> 00:02:27,091
+The names sound alike, but they are completely different things.
+
+41
+00:02:28,241 --> 00:02:33,174
+How do new vessels know where to grow? Tissue without enough oxygen calls
+
+42
+00:02:33,174 --> 00:02:38,243
+for help, with VEGF. A cell at the tip of an old vessel follows the signal,
+
+43
+00:02:38,243 --> 00:02:40,946
+and the cells behind her build the tube.
+
+44
+00:02:40,946 --> 00:02:43,446
+FGF helps too. No blood, no building.
+
+45
+00:02:44,596 --> 00:02:47,976
+Now Fia lays down collagen. First comes type three.
+
+46
+00:02:47,976 --> 00:02:52,881
+It's thin and weak, but it's fast. Later, it's replaced by type one, thick
+
+47
+00:02:52,881 --> 00:02:55,798
+and strong. Remember: three first, one last.
+
+48
+00:02:56,298 --> 00:02:59,693
+TGF beta is her boss. It says: more collagen!
+
+49
+00:02:59,693 --> 00:03:02,787
+Some fibroblasts even grow muscle fibers.
+
+50
+00:03:02,787 --> 00:03:07,239
+These are myofibroblasts, and they pull the edges together.
+
+51
+00:03:07,239 --> 00:03:12,294
+On top, EGF tells the surface cells to divide, and to slide across.
+
+52
+00:03:13,444 --> 00:03:17,259
+Quick check. A healing wound is pink and bumpy, and it bleeds when you
+
+53
+00:03:17,259 --> 00:03:19,275
+touch it. What is this tissue called?
+
+54
+00:03:24,276 --> 00:03:28,492
+Granulation tissue. New capillaries, fibroblasts, and loose matrix.
+
+55
+00:03:28,492 --> 00:03:29,688
+That's a good sign.
+
+56
+00:03:31,837 --> 00:03:34,343
+How long does it take? Look at the gap.
+
+57
+00:03:34,343 --> 00:03:37,107
+A clean cut with stitches: the edges touch.
+
+58
+00:03:37,107 --> 00:03:40,576
+That's primary intention. It's fast, with a thin scar.
+
+59
+00:03:40,576 --> 00:03:43,468
+A big open wound has to fill from the bottom.
+
+60
+00:03:43,468 --> 00:03:48,094
+That's secondary intention: more granulation tissue, more pulling, and a
+
+61
+00:03:48,094 --> 00:03:48,866
+bigger scar.
+
+62
+00:03:50,016 --> 00:03:52,673
+Stage three: remodeling. It takes months.
+
+63
+00:03:52,673 --> 00:03:56,951
+So how strong is the scar? After one week, only about ten percent.
+
+64
+00:03:56,951 --> 00:04:00,321
+After three months, about seventy to eighty percent.
+
+65
+00:04:00,321 --> 00:04:03,822
+And there it stops. It never gets back to one hundred.
+
+66
+00:04:04,972 --> 00:04:07,737
+Why does the body need vitamin C for this?
+
+67
+00:04:07,737 --> 00:04:10,370
+Collagen is a rope made of three chains.
+
+68
+00:04:10,370 --> 00:04:15,242
+Vitamin C helps to add small hooks, called hydroxyl groups, to proline and
+
+69
+00:04:15,242 --> 00:04:17,941
+lysine. The hooks hold the rope together.
+
+70
+00:04:18,441 --> 00:04:21,906
+Without vitamin C, the rope is weak. That's scurvy:
+
+71
+00:04:21,906 --> 00:04:24,963
+the gums bleed, and old scars can open again.
+
+72
+00:04:24,963 --> 00:04:28,156
+Copper helps too. It ties one rope to the next.
+
+73
+00:04:28,156 --> 00:04:30,466
+And zinc helps the repair enzymes.
+
+74
+00:04:31,616 --> 00:04:35,881
+What stops the work? The most common local problem is infection.
+
+75
+00:04:35,881 --> 00:04:39,212
+The fight never ends, so the building can't go on.
+
+76
+00:04:39,212 --> 00:04:42,210
+Next: poor blood flow. Dead tissue. Steroids.
+
+77
+00:04:42,210 --> 00:04:44,076
+Poor nutrition. And smoking.
+
+78
+00:04:44,575 --> 00:04:47,560
+Diabetes hits three times. Less blood arrives.
+
+79
+00:04:47,560 --> 00:04:51,389
+The feeling is gone, so the foot gets hurt again and again.
+
+80
+00:04:51,389 --> 00:04:55,931
+And the white blood cells work badly. That's the classic diabetic foot
+
+81
+00:04:55,931 --> 00:04:56,321
+ulcer.
+
+82
+00:04:57,471 --> 00:05:00,720
+Quick check. A man eats no fruit and no vegetables.
+
+83
+00:05:00,720 --> 00:05:03,459
+His gums bleed, and an old scar is opening.
+
+84
+00:05:03,459 --> 00:05:04,861
+Which step has failed?
+
+85
+00:05:09,861 --> 00:05:13,791
+The hooks on the collagen rope. Without vitamin C, there's no
+
+86
+00:05:13,791 --> 00:05:15,724
+hydroxylation. This is scurvy.
+
+87
+00:05:17,874 --> 00:05:22,481
+Too much building is also a problem. A hypertrophic scar is thick, but it
+
+88
+00:05:22,481 --> 00:05:27,089
+stays inside the wound. A keloid grows past the edges, and it often comes
+
+89
+00:05:27,089 --> 00:05:31,507
+back after it's cut out. And if a burn pulls too tight across a joint,
+
+90
+00:05:31,507 --> 00:05:32,833
+that's a contracture.
+
+91
+00:05:33,333 --> 00:05:38,012
+Too little building is dangerous. After surgery, the wound can open again.
+
+92
+00:05:38,012 --> 00:05:42,248
+That's dehiscence. The warning sign is a sudden gush of pink fluid.
+
+93
+00:05:43,398 --> 00:05:47,941
+Now, three patients. Case one. A man has had diabetes for twenty years.
+
+94
+00:05:47,941 --> 00:05:51,268
+For four months, he has had an ulcer under his foot.
+
+95
+00:05:51,268 --> 00:05:55,107
+It doesn't hurt. His pulses are weak, and the wound is pale.
+
+96
+00:05:55,107 --> 00:05:56,387
+Why doesn't it heal?
+
+97
+00:06:01,387 --> 00:06:04,484
+Poor blood flow, no feeling, and weak white cells.
+
+98
+00:06:04,484 --> 00:06:07,272
+A pale wound means little granulation tissue.
+
+99
+00:06:09,421 --> 00:06:13,374
+Case two. A woman had her ear pierced. Now there's a firm lump.
+
+100
+00:06:13,374 --> 00:06:18,017
+It has grown far past the hole. A doctor cut it out, and it came back even
+
+101
+00:06:18,017 --> 00:06:19,209
+bigger. What is it?
+
+102
+00:06:24,209 --> 00:06:27,419
+A keloid. It grows past the edges of the wound.
+
+103
+00:06:27,419 --> 00:06:29,672
+A hypertrophic scar stays inside.
+
+104
+00:06:31,822 --> 00:06:36,320
+Case three. Six days after belly surgery, a thin patient on steroids
+
+105
+00:06:36,320 --> 00:06:40,091
+coughs. He feels a pop, and pink fluid runs from the cut.
+
+106
+00:06:40,091 --> 00:06:41,282
+What has happened?
+
+107
+00:06:46,282 --> 00:06:50,791
+Dehiscence. Steroids and poor nutrition made his collagen weak, and the
+
+108
+00:06:50,791 --> 00:06:52,633
+wound opened. This is urgent.
+
+109
+00:06:54,783 --> 00:06:58,392
+So: can the cells divide, and is the frame there?
+
+110
+00:06:58,392 --> 00:07:01,926
+If not, scar. Clean up, build, make it stronger.
+
+111
+00:07:01,926 --> 00:07:05,167
+VEGF grows vessels. TGF beta makes collagen.
+
+112
+00:07:05,167 --> 00:07:10,101
+Type three first, type one last. And at best, about eighty percent.
+
+113
+00:07:10,600 --> 00:07:13,437
+This is MedPath Academy. Next: neoplasia.
+
+114
+00:07:13,437 --> 00:07:15,719
+What if the building never stops?
