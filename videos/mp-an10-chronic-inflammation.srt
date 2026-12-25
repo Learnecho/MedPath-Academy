@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:03,442
+This man coughs all night. He sweats through his shirt.
+
+2
+00:00:03,442 --> 00:00:06,488
+He's losing weight. And it has gone on for three months.
+
+3
+00:00:06,988 --> 00:00:10,058
+Deep in his lung, two cells are guarding a prison.
+
+4
+00:00:10,058 --> 00:00:14,664
+Inside, the enemy is still alive. If the guards stop talking to each other,
+
+5
+00:00:14,664 --> 00:00:15,585
+the wall falls.
+
+6
+00:00:16,085 --> 00:00:20,089
+Why can't the body win? And why does the fight itself do so much damage?
+
+7
+00:00:21,239 --> 00:00:24,858
+Chronic inflammation lasts for weeks, months, or years.
+
+8
+00:00:24,858 --> 00:00:27,555
+And it's not just old acute inflammation.
+
+9
+00:00:27,555 --> 00:00:31,437
+The cells are different. Acute means fluid and neutrophils.
+
+10
+00:00:31,437 --> 00:00:35,187
+Chronic means macrophages, lymphocytes, and plasma cells.
+
+11
+00:00:35,687 --> 00:00:38,242
+And three things happen at the same time.
+
+12
+00:00:38,242 --> 00:00:42,790
+Fighting. Breaking. And rebuilding. Imagine you repair a house while it's
+
+13
+00:00:42,790 --> 00:00:46,280
+still on fire. That's why organs slowly fill with scars.
+
+14
+00:00:47,430 --> 00:00:51,412
+So what keeps the fire burning? Something that won't go away.
+
+15
+00:00:51,412 --> 00:00:56,112
+One: an infection the body can't finish, like tuberculosis, syphilis, or
+
+16
+00:00:56,112 --> 00:01:00,943
+some fungi. Two: something it can't digest, like silica dust, asbestos, or
+
+17
+00:01:00,943 --> 00:01:02,640
+the fat in an artery wall.
+
+18
+00:01:03,140 --> 00:01:08,113
+Three: a target that is always there. In autoimmune disease, it's your own
+
+19
+00:01:08,113 --> 00:01:12,482
+tissue, as in rheumatoid arthritis or inflammatory bowel disease.
+
+20
+00:01:12,482 --> 00:01:16,245
+In asthma, it's harmless dust that comes back every day.
+
+21
+00:01:17,395 --> 00:01:21,740
+Who does the work? In the center is Inspector Mac, the macrophage.
+
+22
+00:01:21,740 --> 00:01:26,676
+He came from a blood monocyte. He lives long, and he can even divide in the
+
+23
+00:01:26,676 --> 00:01:30,033
+tissue. And this is Tia. She's a CD4 helper T cell.
+
+24
+00:01:30,033 --> 00:01:31,415
+She gives the orders.
+
+25
+00:01:31,915 --> 00:01:36,687
+Plasma cells make antibodies. The nucleus sits on one side, and it looks
+
+26
+00:01:36,687 --> 00:01:40,796
+like a clock face. Eosinophils come for parasites and allergy.
+
+27
+00:01:40,796 --> 00:01:43,911
+And mast cells work in both, acute and chronic.
+
+28
+00:01:45,061 --> 00:01:49,347
+Quick check. Under the microscope, you see a cell with its nucleus pushed
+
+29
+00:01:49,347 --> 00:01:52,223
+to one side, like a clock face. Which cell is it?
+
+30
+00:01:57,223 --> 00:02:01,005
+A plasma cell. It makes antibodies, and it's a sign of chronic
+
+31
+00:02:01,005 --> 00:02:01,798
+inflammation.
+
+32
+00:02:03,949 --> 00:02:09,765
+Now, the engine. Mac shows Tia a piece of the enemy, and he releases IL-12.
+
+33
+00:02:09,765 --> 00:02:12,480
+IL-12 tells her: become a Th1 cell.
+
+34
+00:02:12,980 --> 00:02:16,905
+Tia answers with interferon gamma. Now Mac gets stronger.
+
+35
+00:02:16,905 --> 00:02:21,244
+He kills better, he shows more pieces, and he makes more IL-12.
+
+36
+00:02:21,244 --> 00:02:25,444
+So Tia sends more interferon. Each one switches the other on.
+
+37
+00:02:25,444 --> 00:02:26,546
+That's the loop.
+
+38
+00:02:27,047 --> 00:02:30,206
+Other helper T cells call other guests.
+
+39
+00:02:30,206 --> 00:02:34,581
+Th2 calls the eosinophils. Th17 calls the neutrophils.
+
+40
+00:02:35,731 --> 00:02:40,761
+Mac has two modes. Interferon gamma and pieces of germs make M1, the
+
+41
+00:02:40,761 --> 00:02:44,016
+killer. IL-4 and IL-13 make M2, the builder.
+
+42
+00:02:44,016 --> 00:02:46,900
+He calms things down, and helps repair.
+
+43
+00:02:46,900 --> 00:02:51,191
+In real tissue, most macrophages are somewhere in between.
+
+44
+00:02:52,341 --> 00:02:57,542
+So he carries three toolkits. Signals: TNF, IL-1, and IL-6 bring fever.
+
+45
+00:02:57,542 --> 00:03:02,011
+IL-8 calls neutrophils. Weapons: oxygen radicals and enzymes.
+
+46
+00:03:02,011 --> 00:03:06,919
+They kill germs, but they also leak, and destroy the tissue nearby.
+
+47
+00:03:06,919 --> 00:03:11,681
+And building tools: growth factors, for new vessels and collagen.
+
+48
+00:03:12,831 --> 00:03:16,885
+Quick check. Which signal from the T cell turns Mac into M1, the killer?
+
+49
+00:03:21,884 --> 00:03:26,413
+Interferon gamma. IL-4 and IL-13 make M2, the builder.
+
+50
+00:03:28,563 --> 00:03:31,882
+But what if they can't kill the enemy, even together?
+
+51
+00:03:31,882 --> 00:03:36,328
+Then they lock it in. The macrophages press together into a tight ball.
+
+52
+00:03:36,328 --> 00:03:38,332
+This ball is called a granuloma.
+
+53
+00:03:38,832 --> 00:03:42,551
+These macrophages become big and pink, and pack like tiles.
+
+54
+00:03:42,551 --> 00:03:45,009
+They're called epithelioid histiocytes.
+
+55
+00:03:45,009 --> 00:03:47,719
+They look like epithelium, but they aren't.
+
+56
+00:03:47,719 --> 00:03:50,303
+Around them stands a ring of lymphocytes.
+
+57
+00:03:50,303 --> 00:03:52,951
+The enemy is trapped, but not always dead.
+
+58
+00:03:54,101 --> 00:03:57,447
+Some macrophages melt together into one giant cell.
+
+59
+00:03:57,447 --> 00:04:02,367
+If the nuclei stand along the edge, like a horseshoe, it's a Langhans giant
+
+60
+00:04:02,367 --> 00:04:05,647
+cell. Think of tuberculosis, and also sarcoidosis.
+
+61
+00:04:05,647 --> 00:04:09,583
+If the nuclei are scattered, it's a foreign body giant cell.
+
+62
+00:04:09,583 --> 00:04:11,748
+Think of a stitch, or a splinter.
+
+63
+00:04:12,898 --> 00:04:17,402
+Now look at the center. Is it dead, soft, and crumbly, like cheese?
+
+64
+00:04:17,402 --> 00:04:22,108
+That's a caseating granuloma. Think of tuberculosis first, and then of
+
+65
+00:04:22,108 --> 00:04:23,722
+fungi, like histoplasma.
+
+66
+00:04:24,222 --> 00:04:29,141
+No dead center? That's non-caseating. Think of sarcoidosis, Crohn disease,
+
+67
+00:04:29,141 --> 00:04:33,063
+a foreign body, or beryllium. But rule out infection first.
+
+68
+00:04:33,063 --> 00:04:37,850
+Cat scratch disease has its own look: a star shape, full of neutrophils.
+
+69
+00:04:38,999 --> 00:04:42,045
+What holds this prison together? Two signals.
+
+70
+00:04:42,045 --> 00:04:46,308
+Interferon gamma keeps Mac active. TNF keeps the wall standing.
+
+71
+00:04:46,308 --> 00:04:50,978
+Now a patient with rheumatoid arthritis takes a drug that blocks TNF.
+
+72
+00:04:50,978 --> 00:04:54,632
+The wall can fall, and sleeping tuberculosis wakes up.
+
+73
+00:04:54,632 --> 00:04:56,663
+So test before the first dose.
+
+74
+00:04:57,162 --> 00:05:02,000
+And some children are born with a broken IL-12 or interferon signal.
+
+75
+00:05:02,000 --> 00:05:07,265
+Their wall is weak from the start. Even the BCG vaccine, a weakened living
+
+76
+00:05:07,265 --> 00:05:09,683
+germ, can spread through the body.
+
+77
+00:05:10,834 --> 00:05:15,191
+Quick check. A patient will start infliximab, a drug that blocks TNF.
+
+78
+00:05:15,191 --> 00:05:18,159
+Which hidden infection must you look for first?
+
+79
+00:05:23,159 --> 00:05:26,607
+Tuberculosis. TNF holds the granuloma together.
+
+80
+00:05:26,607 --> 00:05:29,101
+Block it, and the germ can escape.
+
+81
+00:05:31,252 --> 00:05:36,364
+While they fight, others rebuild. A signal called VEGF grows new vessels.
+
+82
+00:05:36,364 --> 00:05:40,006
+TGF beta tells the fibroblasts to lay down collagen.
+
+83
+00:05:40,006 --> 00:05:43,718
+The scar is strong, but it can't do the organ's work.
+
+84
+00:05:43,718 --> 00:05:48,970
+That's how you get liver cirrhosis, a stiff lung after silica, and a narrow
+
+85
+00:05:48,970 --> 00:05:50,581
+bowel in Crohn disease.
+
+86
+00:05:51,731 --> 00:05:57,093
+And the whole body feels it. TNF and IL-1 bring fever, and take the hunger
+
+87
+00:05:57,093 --> 00:06:00,136
+away. TNF also breaks down muscle and fat.
+
+88
+00:06:00,136 --> 00:06:02,454
+This wasting is called cachexia.
+
+89
+00:06:02,954 --> 00:06:07,775
+IL-6 makes the liver release hepcidin. Hepcidin locks iron inside Mac.
+
+90
+00:06:07,775 --> 00:06:11,426
+So iron in the blood is low, but the stores are full.
+
+91
+00:06:11,426 --> 00:06:16,592
+That's anemia of chronic disease. And after many years, AA amyloid can fill
+
+92
+00:06:16,592 --> 00:06:17,418
+the kidneys.
+
+93
+00:06:18,568 --> 00:06:22,525
+Now, three patients. Case one. It's the man from the beginning.
+
+94
+00:06:22,525 --> 00:06:25,853
+Three months of cough, night sweats, and weight loss.
+
+95
+00:06:25,853 --> 00:06:30,438
+There's a hole in the top of his lung. The biopsy shows granulomas with a
+
+96
+00:06:30,438 --> 00:06:34,081
+cheesy center, and giant cells with a horseshoe of nuclei.
+
+97
+00:06:34,081 --> 00:06:35,211
+What does he have?
+
+98
+00:06:40,211 --> 00:06:45,249
+Tuberculosis. A cheesy center and Langhans giant cells, in the upper lung,
+
+99
+00:06:45,249 --> 00:06:46,066
+are classic.
+
+100
+00:06:48,216 --> 00:06:52,893
+Case two. A young woman has a dry cough, painful red bumps on her shins,
+
+101
+00:06:52,893 --> 00:06:57,765
+and blurred vision. The lymph nodes on both sides of her chest are big, and
+
+102
+00:06:57,765 --> 00:07:02,507
+her calcium is high. The granulomas have no dead center, and no germs are
+
+103
+00:07:02,507 --> 00:07:03,676
+found. What is it?
+
+104
+00:07:08,676 --> 00:07:13,437
+Sarcoidosis. Non-caseating granulomas, and infection was ruled out.
+
+105
+00:07:15,587 --> 00:07:19,645
+Case three. A man has had rheumatoid arthritis for many years.
+
+106
+00:07:19,645 --> 00:07:24,488
+Now he's anemic. His blood iron is low, but his ferritin is high, and iron
+
+107
+00:07:24,488 --> 00:07:26,844
+pills don't help. Where is his iron?
+
+108
+00:07:31,843 --> 00:07:36,075
+Locked inside his macrophages. IL-6 raised his hepcidin.
+
+109
+00:07:36,075 --> 00:07:38,645
+This is anemia of chronic disease.
+
+110
+00:07:40,795 --> 00:07:44,691
+So, chronic means it lasts, because the trigger stays.
+
+111
+00:07:44,691 --> 00:07:48,371
+IL-12 goes to Tia, and interferon gamma comes back.
+
+112
+00:07:48,371 --> 00:07:52,701
+TNF holds the wall. A cheesy center: tuberculosis and fungi.
+
+113
+00:07:52,701 --> 00:07:56,381
+No dead center: sarcoid, Crohn, and foreign bodies.
+
+114
+00:07:56,881 --> 00:07:59,860
+This is MedPath Academy. Next: wound healing.
+
+115
+00:07:59,860 --> 00:08:01,912
+How does the body close a hole?
