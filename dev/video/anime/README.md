@@ -1,0 +1,11 @@
+# Anime lesson kit (used for every MedPath pathology lesson)
+kit.js: drawing helpers, Neo/bug, `cell(style,x,y,w,h,t,opts)` characters with anime faces, `card`, `pill`, `shout`, `speed`, `dusk`, quick-check and case screens (ASK rows + askAll()). Only add to kit.js things that several episodes need; never break older episodes.
+episodes/<slug>/script.py: S = (scene, beat, text) rows, SAY = spelling for the voice, POPS/HITS = sounds. episodes/<slug>/scenes.js: one D.<scene>=t=>{} per scene, HERO, ASK, THUMB(). Model to copy the structure from (not the characters or layouts): episodes/cellular-adaptations.
+
+1. Once per session: in /home/claude/w run `npm init -y; npm i @fontsource/bricolage-grotesque @fontsource/figtree`, pip install kokoro-onnx soundfile faster-whisper, and download kokoro-v1.0.onnx + voices-v1.0.bin from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ into /home/claude/w.
+2. ./setup.sh <slug> makes /home/claude/w/<slug> (links). Work there; files are edited in the repo's episodes folder. Create script.py and scenes.js before running setup.
+3. python3 tts.py (about 5 min of computing for 8 min of speech; run it in the background while you draw) ; python3 check_voice.py (speech recognition: ignore spelling differences, fix wrong words through SAY).
+4. python3 stills.py [scene ...] -> /tmp/s0.jpg ... LOOK at every sheet. Usual faults: labels over drawings, text off the edge, a nucleus that looks like a mouth, ghost shapes (globalAlpha), at() phrase not in the text.
+5. python3 audio.py ; python3 render.py out.mp4 ; python3 thumb.py
+6. From the repo: python3 dev/video/anime/add.py N SLUG out.mp4 thumb.jpg cap.srt "Title" "Subtitle" "p-ids" ; bump the version; test; commit; push.
+N = next free number after the last anN in content/rv.js + content/rvx.js.

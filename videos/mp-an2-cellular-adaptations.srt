@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:04,746
+This heart has a problem. The blood pressure is high, and it stays high.
+
+2
+00:00:04,746 --> 00:00:06,059
+Every beat. Every day.
+
+3
+00:00:06,559 --> 00:00:09,786
+The heart cells can't run away. They have to change, or die.
+
+4
+00:00:10,286 --> 00:00:12,623
+There are only a few ways a cell can change.
+
+5
+00:00:12,623 --> 00:00:15,385
+Learn them once, and you'll see them in every organ.
+
+6
+00:00:16,535 --> 00:00:21,044
+Meet Milo. He's a heart muscle cell. He works all day, and he can never
+
+7
+00:00:21,044 --> 00:00:24,284
+divide. Remember that. It explains his whole story.
+
+8
+00:00:24,784 --> 00:00:28,949
+Come with him through the body. When I ask a question, pause, and answer
+
+9
+00:00:28,949 --> 00:00:30,221
+before the timer ends.
+
+10
+00:00:31,371 --> 00:00:34,697
+When the work changes, cells adapt in four ways.
+
+11
+00:00:34,697 --> 00:00:37,400
+Bigger: hypertrophy. More: hyperplasia.
+
+12
+00:00:37,400 --> 00:00:40,380
+Smaller: atrophy. Or different: metaplasia.
+
+13
+00:00:40,880 --> 00:00:45,192
+If the stress is too strong, or lasts too long, the cell can't adapt.
+
+14
+00:00:45,192 --> 00:00:48,255
+It is injured. At first the injury is reversible.
+
+15
+00:00:48,255 --> 00:00:50,880
+Then it's irreversible, and the cell dies.
+
+16
+00:00:52,030 --> 00:00:56,472
+First: bigger. Hypertrophy. Think of a worker who has too many boxes to
+
+17
+00:00:56,472 --> 00:00:59,476
+lift. One answer is to make the worker stronger.
+
+18
+00:00:59,976 --> 00:01:04,046
+Milo switches on genes, makes more structural proteins, and adds
+
+19
+00:01:04,046 --> 00:01:08,244
+organelles, like mitochondria. The number of cells stays the same.
+
+20
+00:01:08,244 --> 00:01:09,452
+Each one is bigger.
+
+21
+00:01:10,602 --> 00:01:15,485
+Now look at the whole heart. In long-term hypertension, or aortic stenosis,
+
+22
+00:01:15,485 --> 00:01:20,173
+the left ventricle pushes against high pressure, so its wall gets thick.
+
+23
+00:01:20,173 --> 00:01:23,949
+The right ventricle has no extra work, so it stays normal.
+
+24
+00:01:25,099 --> 00:01:29,476
+Second: more. Hyperplasia. The other answer is to hire more workers.
+
+25
+00:01:29,476 --> 00:01:34,046
+This is Liv, a liver cell. Remove part of the liver, and cells like Liv
+
+26
+00:01:34,046 --> 00:01:36,170
+divide until the work is covered.
+
+27
+00:01:36,670 --> 00:01:41,385
+Often, both happen together. In pregnancy, the smooth muscle cells of the
+
+28
+00:01:41,385 --> 00:01:44,097
+uterus get bigger, and they also multiply.
+
+29
+00:01:45,247 --> 00:01:48,727
+So who can divide? Labile cells divide all the time:
+
+30
+00:01:48,727 --> 00:01:53,547
+skin, gut lining, and bone marrow. Stable cells rest, but they can start
+
+31
+00:01:53,547 --> 00:01:55,019
+again, like the liver.
+
+32
+00:01:55,519 --> 00:01:59,874
+Permanent cells can't divide: heart muscle, skeletal muscle, and neurons.
+
+33
+00:02:01,024 --> 00:02:03,521
+Quick check. A man lifts weights for a year.
+
+34
+00:02:03,521 --> 00:02:04,883
+How do his muscles grow?
+
+35
+00:02:09,883 --> 00:02:13,309
+Hypertrophy only. Skeletal muscle cells are permanent.
+
+36
+00:02:13,309 --> 00:02:15,719
+They can't divide, so they get bigger.
+
+37
+00:02:17,869 --> 00:02:21,797
+Hyperplasia can be healthy. At puberty, breast tissue grows.
+
+38
+00:02:21,797 --> 00:02:26,510
+After surgery, the liver grows back. This is physiologic, and it doesn't
+
+39
+00:02:26,510 --> 00:02:27,688
+raise cancer risk.
+
+40
+00:02:28,188 --> 00:02:31,456
+But when the signal is abnormal, it's pathologic.
+
+41
+00:02:31,456 --> 00:02:35,992
+Estrogen without progesterone keeps pushing the endometrium to grow.
+
+42
+00:02:35,992 --> 00:02:40,928
+First comes hyperplasia, then abnormal cells, and it can end in carcinoma.
+
+43
+00:02:41,428 --> 00:02:46,259
+There is one famous exception. Benign prostatic hyperplasia is pathologic,
+
+44
+00:02:46,259 --> 00:02:49,457
+but it doesn't raise the risk of prostate cancer.
+
+45
+00:02:50,607 --> 00:02:54,930
+Third: smaller. Atrophy. Put a leg in a cast for six weeks, and the muscle
+
+46
+00:02:54,930 --> 00:02:58,084
+shrinks. The body doesn't pay for what it doesn't use.
+
+47
+00:02:58,584 --> 00:03:03,448
+The causes are easy to guess. No use, no nerve, less blood, poor nutrition,
+
+48
+00:03:03,448 --> 00:03:05,523
+lost hormones, or long pressure.
+
+49
+00:03:06,023 --> 00:03:09,885
+How does tissue shrink? To lose whole cells, it uses apoptosis:
+
+50
+00:03:09,885 --> 00:03:11,295
+a quiet, planned death.
+
+51
+00:03:11,795 --> 00:03:16,702
+To shrink a cell, proteins get a tag called ubiquitin, and the proteasome
+
+52
+00:03:16,702 --> 00:03:21,677
+cuts them up. Old organelles are wrapped in a bubble, and lysosomes digest
+
+53
+00:03:21,677 --> 00:03:25,576
+them. That is autophagy. The brown leftover is lipofuscin.
+
+54
+00:03:26,727 --> 00:03:29,941
+Quick check. Which tag sends a protein to the proteasome?
+
+55
+00:03:34,942 --> 00:03:39,014
+Ubiquitin. Lipofuscin is the brown leftover of autophagy.
+
+56
+00:03:41,163 --> 00:03:44,076
+Fourth: different. Metaplasia. This is Cilla.
+
+57
+00:03:44,076 --> 00:03:48,866
+She lives in the airway, and she sweeps out dust and mucus with her cilia.
+
+58
+00:03:48,866 --> 00:03:51,520
+Then smoke arrives. Every day, for years.
+
+59
+00:03:52,020 --> 00:03:55,546
+Cilla can't take it. But she doesn't turn into another cell.
+
+60
+00:03:55,546 --> 00:03:59,894
+The stem cells below her are reprogrammed, and they start making a tougher
+
+61
+00:03:59,894 --> 00:04:00,188
+cell.
+
+62
+00:04:00,687 --> 00:04:04,193
+This is Rocky, a squamous cell. He can take the smoke.
+
+63
+00:04:04,193 --> 00:04:08,088
+But he has no cilia, so mucus stays. Protection has a price.
+
+64
+00:04:09,239 --> 00:04:12,416
+In the esophagus, the change goes the other way.
+
+65
+00:04:12,416 --> 00:04:17,315
+The normal lining is squamous. When acid keeps coming up, it can change to
+
+66
+00:04:17,315 --> 00:04:20,890
+columnar cells, with goblet cells, like the intestine.
+
+67
+00:04:20,890 --> 00:04:22,612
+This is Barrett esophagus.
+
+68
+00:04:23,112 --> 00:04:26,077
+Metaplasia can reverse, if the stress stops.
+
+69
+00:04:26,077 --> 00:04:30,120
+If it doesn't, it can move on to dysplasia, and then cancer.
+
+70
+00:04:30,120 --> 00:04:33,086
+Barrett esophagus can become adenocarcinoma.
+
+71
+00:04:33,086 --> 00:04:38,140
+One exception: apocrine metaplasia of the breast doesn't raise cancer risk.
+
+72
+00:04:39,290 --> 00:04:44,241
+A missing vitamin can do it too. Vitamin A keeps special linings special.
+
+73
+00:04:44,241 --> 00:04:48,582
+Without it, the surface of the eye turns dry, thick, and cloudy.
+
+74
+00:04:48,582 --> 00:04:53,126
+That can end in keratomalacia. Night blindness usually comes first.
+
+75
+00:04:53,626 --> 00:04:56,450
+Vitamin A also helps white cells mature.
+
+76
+00:04:56,450 --> 00:05:01,743
+In acute promyelocytic leukemia, the fifteen seventeen translocation breaks
+
+77
+00:05:01,743 --> 00:05:06,684
+its receptor, so the cells get stuck. A drug form of vitamin A, called
+
+78
+00:05:06,684 --> 00:05:08,307
+ATRA, lets them mature.
+
+79
+00:05:09,457 --> 00:05:14,646
+Connective tissue can change too. After an injury, bone can form inside a
+
+80
+00:05:14,646 --> 00:05:19,835
+muscle. This is myositis ossificans. On the X-ray, it sits apart from the
+
+81
+00:05:19,835 --> 00:05:23,318
+bone. An osteosarcoma grows from the bone itself.
+
+82
+00:05:24,468 --> 00:05:28,721
+Quick check. A smoker's airway changes from columnar cells to squamous
+
+83
+00:05:28,721 --> 00:05:31,211
+cells. Where did the new cells come from?
+
+84
+00:05:36,211 --> 00:05:39,287
+Reprogrammed stem cells. The old cells are replaced.
+
+85
+00:05:39,287 --> 00:05:40,529
+They don't transform.
+
+86
+00:05:42,679 --> 00:05:46,493
+Now, the warning stage. Dysplasia means disordered growth.
+
+87
+00:05:46,493 --> 00:05:49,979
+The nuclei are large and dark. The sizes don't match.
+
+88
+00:05:49,979 --> 00:05:51,623
+The neat layers are lost.
+
+89
+00:05:52,123 --> 00:05:56,545
+It usually grows out of long-standing hyperplasia or metaplasia.
+
+90
+00:05:56,545 --> 00:05:58,687
+In the cervix, it's called CIN.
+
+91
+00:05:59,187 --> 00:06:02,424
+If the stress is removed, dysplasia can still reverse.
+
+92
+00:06:02,424 --> 00:06:06,561
+But when the cells break through the basement membrane, it's invasive
+
+93
+00:06:06,561 --> 00:06:08,719
+carcinoma, and that doesn't reverse.
+
+94
+00:06:09,869 --> 00:06:13,570
+Two more words. These are about development, not stress.
+
+95
+00:06:13,570 --> 00:06:17,140
+Aplasia: the organ never forms, like a missing kidney.
+
+96
+00:06:17,140 --> 00:06:21,965
+Hypoplasia: it forms too small, like the streak ovary in Turner syndrome.
+
+97
+00:06:23,115 --> 00:06:27,901
+Now, three patients. Case one. A man has had high blood pressure for twenty
+
+98
+00:06:27,901 --> 00:06:32,304
+years. His left ventricle is thick. What happened to his heart muscle
+
+99
+00:06:32,304 --> 00:06:32,687
+cells?
+
+100
+00:06:37,687 --> 00:06:41,952
+Hypertrophy. Heart muscle cells are permanent, so they got bigger, just
+
+101
+00:06:41,952 --> 00:06:42,553
+like Milo.
+
+102
+00:06:44,703 --> 00:06:48,128
+Case two. A woman of fifty-five still has her uterus.
+
+103
+00:06:48,128 --> 00:06:52,392
+She takes estrogen, with no progesterone, and now she is bleeding.
+
+104
+00:06:52,392 --> 00:06:55,235
+Which change do you fear in her endometrium?
+
+105
+00:07:00,235 --> 00:07:04,923
+Endometrial hyperplasia. Estrogen keeps pushing, and nothing says stop.
+
+106
+00:07:04,923 --> 00:07:09,083
+It can become carcinoma, so this bleeding must be investigated.
+
+107
+00:07:11,232 --> 00:07:14,893
+Case three. A man has had heartburn for fifteen years.
+
+108
+00:07:14,893 --> 00:07:19,705
+A biopsy of his lower esophagus shows columnar cells with goblet cells.
+
+109
+00:07:19,705 --> 00:07:21,739
+What cancer is he at risk for?
+
+110
+00:07:26,739 --> 00:07:31,494
+Adenocarcinoma. This is Barrett esophagus, a metaplasia, and the new gland
+
+111
+00:07:31,494 --> 00:07:33,550
+cells can become a gland cancer.
+
+112
+00:07:35,700 --> 00:07:38,848
+Bigger. More. Smaller. Different. And then the warning:
+
+113
+00:07:38,848 --> 00:07:42,797
+disordered. If you know the stress, and you know whether the cell can
+
+114
+00:07:42,797 --> 00:07:44,800
+divide, you can predict the answer.
+
+115
+00:07:45,300 --> 00:07:49,587
+This is MedPath Academy. Next: what happens when a cell can't adapt.
