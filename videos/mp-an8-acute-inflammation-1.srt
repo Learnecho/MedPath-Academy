@@ -1,0 +1,391 @@
+1
+00:00:00,450 --> 00:00:04,389
+A splinter. It's tiny. But watch what happens in the next few minutes.
+
+2
+00:00:04,889 --> 00:00:07,620
+The finger turns red. It gets hot. It swells.
+
+3
+00:00:07,620 --> 00:00:11,018
+It hurts. But that's not the damage. That's the defense.
+
+4
+00:00:11,518 --> 00:00:15,641
+So who rang the alarm? And how can one small cell open the blood vessels
+
+5
+00:00:15,641 --> 00:00:16,214
+around it?
+
+6
+00:00:17,364 --> 00:00:20,363
+This is acute inflammation. Two things mark it.
+
+7
+00:00:20,363 --> 00:00:25,021
+Fluid in the tissue, called edema. And neutrophils, the first white blood
+
+8
+00:00:25,021 --> 00:00:27,126
+cells to arrive in large numbers.
+
+9
+00:00:27,626 --> 00:00:30,718
+Two things start it: infection, and dead tissue.
+
+10
+00:00:30,718 --> 00:00:35,484
+It begins within minutes. It's part of innate immunity, so it treats every
+
+11
+00:00:35,484 --> 00:00:39,541
+enemy in much the same way. If it can't finish the job, chronic
+
+12
+00:00:39,541 --> 00:00:41,087
+inflammation takes over.
+
+13
+00:00:42,237 --> 00:00:46,668
+Meet Boomer. He's a mast cell. He waits beside the blood vessels, full of
+
+14
+00:00:46,668 --> 00:00:51,159
+little bombs. Near him are Inspector Mac the macrophage, and the dendritic
+
+15
+00:00:51,159 --> 00:00:53,587
+cell. They are the guards of the tissue.
+
+16
+00:00:54,087 --> 00:00:57,105
+How do they know an enemy? By its pattern.
+
+17
+00:00:57,105 --> 00:01:00,985
+Toll-like receptors read shapes that many germs share.
+
+18
+00:01:00,985 --> 00:01:05,944
+For example, LPS from gram-negative bacteria is caught by CD14 on the
+
+19
+00:01:05,944 --> 00:01:09,321
+macrophage, together with a Toll-like receptor.
+
+20
+00:01:09,820 --> 00:01:12,894
+That flips a master switch, called NF kappa B.
+
+21
+00:01:12,894 --> 00:01:17,104
+It goes to the nucleus, and turns on the genes of inflammation.
+
+22
+00:01:17,104 --> 00:01:20,245
+Dead and damaged cells can ring the same alarm.
+
+23
+00:01:21,395 --> 00:01:24,818
+Quick check. LPS is a piece of a gram-negative germ.
+
+24
+00:01:24,818 --> 00:01:27,714
+Which molecule on the macrophage catches it?
+
+25
+00:01:32,714 --> 00:01:36,030
+CD14, together with a Toll-like receptor.
+
+26
+00:01:36,030 --> 00:01:39,345
+Then NF kappa B turns on the alarm genes.
+
+27
+00:01:41,495 --> 00:01:44,883
+Three things make Boomer go off. An injury.
+
+28
+00:01:44,883 --> 00:01:50,555
+The complement pieces, C3a and C5a. Or an allergen that links the IgE on
+
+29
+00:01:50,555 --> 00:01:51,500
+his surface.
+
+30
+00:01:52,001 --> 00:01:54,794
+First, within seconds, out comes histamine.
+
+31
+00:01:54,794 --> 00:01:57,457
+It was ready and waiting in his granules.
+
+32
+00:01:57,457 --> 00:02:01,224
+It opens the arterioles, and makes the small venules leak.
+
+33
+00:02:01,723 --> 00:02:05,764
+Hours later comes the second wave. Newly made leukotrienes keep the
+
+34
+00:02:05,764 --> 00:02:06,669
+reaction going.
+
+35
+00:02:07,819 --> 00:02:11,340
+Cells can also make an alarm from their own membrane.
+
+36
+00:02:11,340 --> 00:02:15,127
+Phospholipase A2 cuts out a fat, called arachidonic acid.
+
+37
+00:02:15,127 --> 00:02:17,187
+From here, there are two roads.
+
+38
+00:02:17,687 --> 00:02:21,984
+Road one: cyclooxygenase, or COX, makes prostaglandins.
+
+39
+00:02:21,984 --> 00:02:26,827
+I2, D2, and E2 open the arterioles, and make the venules leak.
+
+40
+00:02:26,827 --> 00:02:31,983
+E2 also brings pain and fever. Aspirin and other NSAIDs block COX.
+
+41
+00:02:32,483 --> 00:02:35,955
+Road two: five lipoxygenase makes leukotrienes.
+
+42
+00:02:35,955 --> 00:02:41,347
+B4 calls the neutrophils. C4, D4, and E4 squeeze the vessels, squeeze the
+
+43
+00:02:41,347 --> 00:02:45,189
+airways, and make the venules leak. Think of asthma.
+
+44
+00:02:46,338 --> 00:02:49,222
+Quick check. Which leukotriene calls the neutrophils?
+
+45
+00:02:54,221 --> 00:02:58,380
+B4. The others, C4, D4, and E4, squeeze and leak.
+
+46
+00:03:00,530 --> 00:03:03,331
+The blood carries sleeping weapons too.
+
+47
+00:03:03,331 --> 00:03:07,209
+They're called complement. Three alarms can wake them.
+
+48
+00:03:07,209 --> 00:03:10,369
+Classical: C1 binds an antibody, IgG or IgM.
+
+49
+00:03:10,369 --> 00:03:13,744
+Alternative: the surface of the microbe itself.
+
+50
+00:03:13,744 --> 00:03:18,197
+Lectin: a protein that grabs the sugar mannose on the microbe.
+
+51
+00:03:18,696 --> 00:03:24,843
+All three roads meet at one step. C3 is cut into C3a and C3b.
+
+52
+00:03:24,843 --> 00:03:28,068
+Then C5 is cut into C5a and C5b.
+
+53
+00:03:28,568 --> 00:03:33,465
+Every piece has a job. C3a and C5a set off the mast cells.
+
+54
+00:03:33,465 --> 00:03:39,543
+C5a also calls the neutrophils. C3b coats the germ, so it's easy to eat.
+
+55
+00:03:39,543 --> 00:03:43,173
+And C5b joins C6 to C9, and builds a drill:
+
+56
+00:03:43,173 --> 00:03:45,536
+the membrane attack complex.
+
+57
+00:03:46,686 --> 00:03:50,655
+Quick check. Which complement piece coats a germ, so that phagocytes can
+
+58
+00:03:50,655 --> 00:03:51,041
+eat it?
+
+59
+00:03:56,040 --> 00:04:01,806
+C3b. That's called an opsonin. C5a calls the neutrophils, and C5b starts
+
+60
+00:04:01,806 --> 00:04:02,607
+the drill.
+
+61
+00:04:04,758 --> 00:04:08,408
+One more sleeper: Hageman factor, also called factor twelve.
+
+62
+00:04:08,408 --> 00:04:11,572
+It's made in the liver, and it travels in the blood.
+
+63
+00:04:11,572 --> 00:04:15,223
+When a vessel is injured, it touches collagen, and wakes up.
+
+64
+00:04:15,723 --> 00:04:20,443
+It can start four systems: clotting, clot breaking, complement, and the
+
+65
+00:04:20,443 --> 00:04:25,163
+kinins. The kinins give us bradykinin: wide vessels, leaky venules, and
+
+66
+00:04:25,163 --> 00:04:25,496
+pain.
+
+67
+00:04:25,996 --> 00:04:29,999
+In severe gram-negative sepsis, this can run out of control.
+
+68
+00:04:29,999 --> 00:04:33,603
+The patient makes clots, and bleeds, at the same time.
+
+69
+00:04:33,603 --> 00:04:34,337
+That's DIC.
+
+70
+00:04:35,487 --> 00:04:38,635
+Now you can explain every sign. Red and hot:
+
+71
+00:04:38,635 --> 00:04:43,786
+the arterioles are open, from histamine, prostaglandins, and bradykinin.
+
+72
+00:04:43,786 --> 00:04:47,721
+Swollen: the venules leak, mostly because of histamine.
+
+73
+00:04:47,721 --> 00:04:52,014
+Painful: bradykinin and PGE2. And the part may stop working.
+
+74
+00:04:52,514 --> 00:04:57,395
+And fever? Macrophages meet LPS, and release IL-1 and TNF.
+
+75
+00:04:57,395 --> 00:05:03,624
+Near the hypothalamus, COX makes more PGE2, and the body's thermostat goes
+
+76
+00:05:03,624 --> 00:05:03,876
+up.
+
+77
+00:05:05,026 --> 00:05:09,269
+Now, three patients. Case one. A bee stings a woman on the arm.
+
+78
+00:05:09,269 --> 00:05:12,906
+Within one minute, the skin is red, warm, and swollen.
+
+79
+00:05:12,906 --> 00:05:15,061
+Which mediator did this so fast?
+
+80
+00:05:20,062 --> 00:05:23,709
+Histamine. It was already stored in the mast cell granules.
+
+81
+00:05:23,709 --> 00:05:25,193
+Leukotrienes come later.
+
+82
+00:05:27,343 --> 00:05:32,402
+Case two. A man has pneumonia from a gram-negative germ, and a high fever.
+
+83
+00:05:32,402 --> 00:05:35,137
+He takes ibuprofen, and the fever falls.
+
+84
+00:05:35,137 --> 00:05:36,915
+How did ibuprofen do that?
+
+85
+00:05:41,915 --> 00:05:47,387
+It blocked COX. Less PGE2 in the hypothalamus, so the thermostat goes down.
+
+86
+00:05:47,387 --> 00:05:49,503
+The bacteria are still there.
+
+87
+00:05:51,653 --> 00:05:55,007
+Case three. A woman has severe gram-negative sepsis.
+
+88
+00:05:55,007 --> 00:05:59,456
+Now she bleeds from every needle site. Her platelets are low, and her
+
+89
+00:05:59,456 --> 00:06:04,293
+clotting tests are slow. Which protein links the infection to the clotting?
+
+90
+00:06:09,292 --> 00:06:13,973
+Hageman factor, factor twelve. It can start clotting and clot breaking.
+
+91
+00:06:13,973 --> 00:06:14,765
+This is DIC.
+
+92
+00:06:16,915 --> 00:06:20,218
+Histamine: first and fast. Prostaglandins:
+
+93
+00:06:20,218 --> 00:06:23,521
+open vessels, and with E2, pain and fever.
+
+94
+00:06:23,521 --> 00:06:27,768
+B4 and C5a: call the neutrophils. C3b: coats the germ.
+
+95
+00:06:27,768 --> 00:06:30,835
+The attack complex: drills. Bradykinin:
+
+96
+00:06:30,835 --> 00:06:32,015
+pain and leaks.
+
+97
+00:06:32,515 --> 00:06:35,569
+The alarm is ringing. This is MedPath Academy.
+
+98
+00:06:35,569 --> 00:06:38,690
+Next: how Neo the neutrophil gets to the scene.

@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright as P
 import numpy as np,cv2
 for f in glob.glob('/tmp/s?.jpg'):os.remove(f)
 tl=json.load(open('timeline.json'));A=sys.argv[1:];T=[(s['id']+'.'+k,s['start']+b['s']+b['d']*f) for s in tl for k,b in s['b'].items() if not A or s['id'] in A for f in(.55,.97)]
-s=subprocess.Popen([sys.executable,'-m','http.server','8151'],stdout=-3,stderr=-3);time.sleep(.8);F=[]
+s=subprocess.Popen([sys.executable,'-m','http.server','8151'],stdout=-3,stderr=-3);__import__('atexit').register(s.kill);time.sleep(.8);F=[]
 with P() as p:
     w=p.chromium.launch(channel='chrome');g=w.new_page();g.on('pageerror',lambda e:print('ERR',e));g.goto('http://localhost:8151/film.html');g.evaluate('init()')
     for n,t in T:
