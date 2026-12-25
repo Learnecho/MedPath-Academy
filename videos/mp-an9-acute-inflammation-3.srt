@@ -1,0 +1,363 @@
+1
+00:00:00,450 --> 00:00:04,704
+Day three. The battle is almost quiet. Neo and the other neutrophils came
+
+2
+00:00:04,704 --> 00:00:07,210
+first, and fought hard. Now they are dying.
+
+3
+00:00:07,710 --> 00:00:10,511
+And somebody big is coming. He eats the dead.
+
+4
+00:00:10,511 --> 00:00:15,054
+Then he has to choose: heal, fight on, build a wall, or start a long war.
+
+5
+00:00:15,554 --> 00:00:20,110
+One cell. Four roads. If he can't finish the job, a small infection can
+
+6
+00:00:20,110 --> 00:00:21,137
+last for months.
+
+7
+00:00:22,287 --> 00:00:25,274
+First, the clock. Fluid leaks out within minutes.
+
+8
+00:00:25,274 --> 00:00:29,723
+Neutrophils peak in the first day. And two to three days after the start,
+
+9
+00:00:29,723 --> 00:00:31,003
+the macrophages peak.
+
+10
+00:00:31,503 --> 00:00:33,866
+Meet Inspector Mac. He is a macrophage.
+
+11
+00:00:33,866 --> 00:00:38,228
+But he didn't start like this. In the blood, he was smaller and rounder,
+
+12
+00:00:38,228 --> 00:00:41,923
+and he had another name: monocyte. In the tissue, he grew up.
+
+13
+00:00:43,073 --> 00:00:46,638
+How did he get out of the blood? By the same steps as Neo.
+
+14
+00:00:46,638 --> 00:00:50,510
+Selectins slow him down, so he rolls. Integrins hold him tight.
+
+15
+00:00:50,510 --> 00:00:55,058
+He squeezes out between the cells. Then he follows chemical signals to the
+
+16
+00:00:55,058 --> 00:00:55,427
+fight.
+
+17
+00:00:56,577 --> 00:01:00,490
+Now he eats. He reaches around the germ, and pulls it in.
+
+18
+00:01:00,490 --> 00:01:05,226
+The germ sits in a bubble. The bubble joins a lysosome, a bag full of
+
+19
+00:01:05,226 --> 00:01:08,316
+enzymes. And the enzymes take the germ apart.
+
+20
+00:01:08,816 --> 00:01:11,650
+Neo works for a day or two, and then he dies.
+
+21
+00:01:11,650 --> 00:01:15,682
+Mac can stay for weeks, even months. So he has time to clean up.
+
+22
+00:01:15,682 --> 00:01:19,083
+And he has a bigger job: he decides what happens next.
+
+23
+00:01:20,233 --> 00:01:23,920
+Quick check. Before he entered the tissue, Mac traveled in the blood.
+
+24
+00:01:23,920 --> 00:01:25,256
+What is that cell called?
+
+25
+00:01:30,256 --> 00:01:34,369
+A monocyte. In the blood, monocyte. In the tissue, macrophage.
+
+26
+00:01:36,519 --> 00:01:39,612
+Here are the four roads. One: stop, and heal.
+
+27
+00:01:39,612 --> 00:01:42,912
+Two: call more neutrophils. Three: build a wall.
+
+28
+00:01:42,912 --> 00:01:48,068
+Four: call the lymphocytes. Mac gives the orders with small signals, called
+
+29
+00:01:48,068 --> 00:01:48,756
+cytokines.
+
+30
+00:01:49,256 --> 00:01:52,961
+How can you remember them? Ask what a good inspector would ask.
+
+31
+00:01:52,961 --> 00:01:56,373
+Is the enemy gone? If not, can more neutrophils finish it?
+
+32
+00:01:56,373 --> 00:02:00,726
+If not, can we lock it in? And if it still won't leave, who else can help?
+
+33
+00:02:01,876 --> 00:02:04,958
+Road one: resolution. The enemy is gone.
+
+34
+00:02:04,958 --> 00:02:09,890
+So Mac releases IL-10 and TGF beta. Think of them as the brakes.
+
+35
+00:02:09,890 --> 00:02:11,508
+The alarm gets quiet.
+
+36
+00:02:12,007 --> 00:02:14,523
+The old neutrophils switch themselves off.
+
+37
+00:02:14,523 --> 00:02:18,956
+That's apoptosis. Mac eats them before they can burst and hurt the tissue.
+
+38
+00:02:18,956 --> 00:02:22,430
+And the extra fluid drains away through the lymph vessels.
+
+39
+00:02:22,930 --> 00:02:27,248
+Then the tissue is repaired. If the cells can divide, and their frame is
+
+40
+00:02:27,248 --> 00:02:29,647
+still there, the same tissue grows back.
+
+41
+00:02:29,647 --> 00:02:31,926
+If not, the gap is filled with a scar.
+
+42
+00:02:33,076 --> 00:02:36,527
+Road two: keep fighting. Some germs are still alive.
+
+43
+00:02:36,527 --> 00:02:41,438
+So Mac releases IL-8. It's a strong call for neutrophils, and a fresh team
+
+44
+00:02:41,438 --> 00:02:45,022
+comes in from the blood. Acute inflammation continues.
+
+45
+00:02:46,172 --> 00:02:49,249
+Quick check. Mac wants to switch the inflammation off.
+
+46
+00:02:49,249 --> 00:02:51,016
+Which two signals does he send?
+
+47
+00:02:56,016 --> 00:02:59,624
+IL-10 and TGF beta. IL-8 does the opposite.
+
+48
+00:02:59,624 --> 00:03:01,806
+It calls more neutrophils.
+
+49
+00:03:03,957 --> 00:03:08,419
+Road three: the abscess. Think of Staphylococcus aureus in the skin.
+
+50
+00:03:08,419 --> 00:03:12,028
+Neutrophils pour in, and their enzymes melt the tissue.
+
+51
+00:03:12,028 --> 00:03:16,491
+The thick mix is pus: dead neutrophils, melted tissue, and bacteria.
+
+52
+00:03:16,991 --> 00:03:21,158
+Mac can't clear it. So he sends growth factors to the fibroblasts, the
+
+53
+00:03:21,158 --> 00:03:25,385
+builders of the body. They put a wall of fibrous tissue around the pus.
+
+54
+00:03:25,385 --> 00:03:26,457
+That's an abscess.
+
+55
+00:03:26,957 --> 00:03:30,953
+The wall keeps the germs in. But it also keeps the medicine out.
+
+56
+00:03:30,953 --> 00:03:35,449
+There is no blood flow inside the pus, so antibiotics can't get in well.
+
+57
+00:03:35,449 --> 00:03:38,945
+That's why most abscesses have to be opened and drained.
+
+58
+00:03:40,095 --> 00:03:44,889
+Quick check. A patient has an abscess. Why do antibiotics alone often fail?
+
+59
+00:03:49,888 --> 00:03:54,055
+They can't get in well. The wall blocks them, and pus has no blood flow.
+
+60
+00:03:54,055 --> 00:03:54,750
+So drain it.
+
+61
+00:03:56,901 --> 00:04:00,251
+Road four: the long war. The enemy won't leave.
+
+62
+00:04:00,251 --> 00:04:04,672
+So Mac cuts it into pieces, and holds up one piece on a plate.
+
+63
+00:04:04,672 --> 00:04:09,734
+The plate is MHC class two. And the CD4 helper T cell comes to read it.
+
+64
+00:04:10,234 --> 00:04:13,381
+Now the helper T cell sends its own cytokines.
+
+65
+00:04:13,381 --> 00:04:18,172
+Lymphocytes and plasma cells move in. Often, scar tissue and new blood
+
+66
+00:04:18,172 --> 00:04:21,388
+vessels come too. This is chronic inflammation.
+
+67
+00:04:22,538 --> 00:04:25,986
+So look at the cells, and you can tell where you are.
+
+68
+00:04:25,986 --> 00:04:29,628
+Neutrophils and fluid: acute. A pool of pus with a wall:
+
+69
+00:04:29,628 --> 00:04:32,685
+abscess. Lymphocytes and plasma cells: chronic.
+
+70
+00:04:33,835 --> 00:04:38,835
+Now, three patients. Case one. A man has a hot, painful lump on his thigh.
+
+71
+00:04:38,835 --> 00:04:42,957
+It has grown for five days, and antibiotic pills didn't help.
+
+72
+00:04:42,957 --> 00:04:45,659
+Ultrasound shows fluid with a thick rim.
+
+73
+00:04:45,659 --> 00:04:47,484
+What is the best next step?
+
+74
+00:04:52,484 --> 00:04:56,769
+Open it and drain it. This is an abscess, and the wall keeps the medicine
+
+75
+00:04:56,769 --> 00:04:57,004
+out.
+
+76
+00:04:59,154 --> 00:05:02,386
+Case two. A woman is in the hospital with pneumonia.
+
+77
+00:05:02,386 --> 00:05:05,307
+On day one, her sample was full of neutrophils.
+
+78
+00:05:05,307 --> 00:05:09,534
+Today is day three. Now it's full of big cells, stuffed with debris.
+
+79
+00:05:09,534 --> 00:05:10,902
+Which cells are these?
+
+80
+00:05:15,902 --> 00:05:20,168
+Macrophages. They come from blood monocytes, and they peak at two to three
+
+81
+00:05:20,168 --> 00:05:20,456
+days.
+
+82
+00:05:22,606 --> 00:05:27,417
+Case three. A man broke his shin bone. Three months later, the wound still
+
+83
+00:05:27,417 --> 00:05:31,968
+drains. A biopsy shows lymphocytes, plasma cells, scar tissue, and new
+
+84
+00:05:31,968 --> 00:05:35,414
+blood vessels. What kind of inflammation is this now?
+
+85
+00:05:40,413 --> 00:05:44,816
+Chronic inflammation. The trigger stayed, so the helper T cells took over.
+
+86
+00:05:46,967 --> 00:05:51,586
+So, Mac arrives at two to three days. IL-10 and TGF beta:
+
+87
+00:05:51,586 --> 00:05:55,233
+heal. IL-8: more neutrophils. Growth factors:
+
+88
+00:05:55,233 --> 00:05:59,448
+a wall around the pus. And a piece on MHC class two:
+
+89
+00:05:59,448 --> 00:06:00,501
+the long war.
+
+90
+00:06:01,001 --> 00:06:04,489
+This is MedPath Academy. Next: chronic inflammation.
+
+91
+00:06:04,489 --> 00:06:07,038
+What happens when the war doesn't end?
