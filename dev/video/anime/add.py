@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Put a finished anime lesson into MedPath.
-add.py N SLUG VIDEO.mp4 THUMB.jpg CAP.srt "Title" "Subtitle" "p-les1,p-les2" [--short]
+add.py N SLUG VIDEO.mp4 THUMB.jpg CAP.srt "Title" "Subtitle" "p-les1,p-les2" [--short] [--quiz=FILE.json]   (quiz file only when a lesson is split into parts)
 Small files that must load fast (thumb, captions) stay on GitHub in videos/. The video goes to Cloudflare R2 through the
 'video-inbox' branch (see dev/cloud/README.md); if R2 is not live yet it goes to videos/, but only while the site stays under 930 MB."""
 import sys,os,json,subprocess as sp,shutil,time,urllib.request as U,re
-A=[a for a in sys.argv[1:] if a!='--short'];short='--short' in sys.argv;N,slug,mp4,jpg,srt,title,sub,les=A
+A=[a for a in sys.argv[1:] if a!='--short'];short='--short' in sys.argv;QF=[a[7:] for a in A if a.startswith('--quiz=')];A=[a for a in A if not a.startswith('--quiz=')];N,slug,mp4,jpg,srt,title,sub,les=A
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))));os.chdir(R)
 BASE='https://medpath-videos.sanaullahsafi.workers.dev';name=f"mp-an{N}-{'short-' if short else ''}{slug}";vid=f"an{N}-{'short-' if short else ''}{slug}";size=os.path.getsize(mp4)
 def get(p):
@@ -28,7 +28,7 @@ else:
     tot=sum(os.path.getsize(f) for f in sp.check_output(['git','ls-files','-z'],text=True).split('\0') if f and os.path.exists(f))
     if tot+size>930e6:sys.exit(f'GitHub site would be {(tot+size)/1e6:.0f} MB (limit 1,000) and R2 is not live. Not added.')
     file=f'videos/{name}.mp4';shutil.copy(mp4,file)
-quiz=json.loads(sp.check_output(['node',os.path.join(R,'dev/video/anime/quiz.js'),slug]))
+quiz=json.load(open(QF[0])) if QF else json.loads(sp.check_output(['node',os.path.join(R,'dev/video/anime/quiz.js'),slug]))
 if short:quiz=quiz[:5]
 row=dict(id=vid,slug=slug,series='Anime lessons',title=('Short: ' if short else '')+title,sub=sub,file=file,poster=f'videos/{name}.jpg',mins=round(dur/60,1),quiz=quiz)
 row['les']=[] if short else les.split(',')

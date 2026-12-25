@@ -16,12 +16,14 @@ for s in tl:
             d=b['d']*len(c)/L;srt.append(f"{n}\n{ts(u)} --> {ts(u+d)}\n{c}\n");n+=1;u+=d
 open('cap.srt','w').write('\n'.join(srt))
 # music: soft plucked pad, original
-rng=np.random.default_rng(3);m=np.zeros((N,2));bpm=84;bt=60/bpm;pr=[[57,60,64,69],[53,57,60,65],[48,55,60,64],[55,59,62,67]];hz=lambda q:440*2**((q-69)/12)
+import script as _s
+rng=np.random.default_rng(3);m=np.zeros((N,2));bpm=getattr(_s,'BPM',84);KEY=getattr(_s,'KEY',0);bt=60/bpm;pr=[[57,60,64,69],[53,57,60,65],[48,55,60,64],[55,59,62,67]];hz=lambda q:440*2**((q-69)/12)
 def add(buf,t,x,pan=.5):
     i=int(t*R);x=x[:max(0,N-i)];buf[i:i+len(x),0]+=x*(1-pan);buf[i:i+len(x),1]+=x*pan
 bar=0;t=0
 while t<N/R:
     c=pr[bar%4];n1=int(bt*4.6*R);q=np.arange(n1)/R;env=np.minimum(1,q/.9)*np.minimum(1,(q[-1]-q)/.9)
+    c=[z+KEY for z in c]
     for z in c:add(m,t,sum(np.sin(2*np.pi*hz(z)*d*q) for d in(1,1.003,.997))*env*.02,.5)
     add(m,t,np.sin(2*np.pi*hz(c[0]-12)*q)*env*.05)
     for j in range(8):

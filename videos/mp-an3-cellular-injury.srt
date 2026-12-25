@@ -1,0 +1,511 @@
+1
+00:00:00,450 --> 00:00:03,323
+The blood has stopped. No blood means no oxygen.
+
+2
+00:00:03,323 --> 00:00:05,418
+And this cell is starting to swell.
+
+3
+00:00:05,918 --> 00:00:09,393
+He can still be saved. But somewhere ahead, there is a line.
+
+4
+00:00:09,393 --> 00:00:11,246
+Cross it, and nobody comes back.
+
+5
+00:00:11,746 --> 00:00:15,750
+Find that line, and you can understand a heart attack, a gas leak, and a
+
+6
+00:00:15,750 --> 00:00:16,584
+failing kidney.
+
+7
+00:00:17,735 --> 00:00:22,164
+Meet Toby. He's a kidney tubule cell. Think of him as a small boat.
+
+8
+00:00:22,164 --> 00:00:25,933
+Sodium always leaks in, and his pumps always push it out.
+
+9
+00:00:26,433 --> 00:00:30,573
+The pumps run on ATP. And most of his ATP needs oxygen.
+
+10
+00:00:30,573 --> 00:00:35,692
+No oxygen, no pump. Keep that picture. It explains the whole lesson.
+
+11
+00:00:36,842 --> 00:00:40,616
+Stress doesn't always injure a cell. Three things decide.
+
+12
+00:00:40,616 --> 00:00:45,382
+First, the type of stress. Mild inflammation may only make a cell adapt.
+
+13
+00:00:45,882 --> 00:00:50,541
+Second, how strong, and how fast. If the kidney's artery narrows slowly,
+
+14
+00:00:50,541 --> 00:00:55,006
+the kidney shrinks. That's atrophy. If a clot blocks it suddenly, the
+
+15
+00:00:55,006 --> 00:00:57,012
+tissue dies. That's an infarct.
+
+16
+00:00:57,512 --> 00:01:02,375
+Third, the type of cell. A neuron lasts only three to five minutes without
+
+17
+00:01:02,375 --> 00:01:05,398
+oxygen. Skeletal muscle can hold on for hours.
+
+18
+00:01:06,548 --> 00:01:10,510
+Quick check. Two patients lose blood flow in the same kidney artery.
+
+19
+00:01:10,510 --> 00:01:14,064
+One kidney shrinks. The other dies. What made the difference?
+
+20
+00:01:19,064 --> 00:01:23,528
+Speed and severity. A slow, partial loss gives cells time to adapt.
+
+21
+00:01:23,528 --> 00:01:25,726
+A sudden, complete loss does not.
+
+22
+00:01:27,876 --> 00:01:32,866
+Many things can injure a cell: infection, poor nutrition, trauma, or a
+
+23
+00:01:32,866 --> 00:01:36,145
+broken gene. But the best model is low oxygen.
+
+24
+00:01:36,145 --> 00:01:37,571
+It's called hypoxia.
+
+25
+00:01:38,071 --> 00:01:43,002
+Why does oxygen matter so much? In the mitochondria, electrons run down a
+
+26
+00:01:43,002 --> 00:01:47,934
+chain, and the cell makes ATP. Oxygen waits at the end, and catches them.
+
+27
+00:01:47,934 --> 00:01:50,433
+No catcher, and the whole line stops.
+
+28
+00:01:51,583 --> 00:01:55,234
+Oxygen reaches Toby in three steps. The lungs load it.
+
+29
+00:01:55,234 --> 00:01:58,142
+Red cells carry it. Blood flow delivers it.
+
+30
+00:01:58,142 --> 00:02:00,577
+Break any step, and you get hypoxia.
+
+31
+00:02:01,727 --> 00:02:04,845
+First road: ischemia. The blood doesn't flow.
+
+32
+00:02:04,845 --> 00:02:09,072
+Usually an artery is blocked, as in coronary atherosclerosis.
+
+33
+00:02:09,572 --> 00:02:14,222
+But here is the trick. Block the way out, and fresh blood can't come in.
+
+34
+00:02:14,222 --> 00:02:17,516
+A clot in the hepatic veins does this to the liver.
+
+35
+00:02:17,516 --> 00:02:22,038
+It's Budd-Chiari syndrome. The most common cause is polycythemia vera:
+
+36
+00:02:22,038 --> 00:02:25,074
+too many red cells, and thick blood that clots.
+
+37
+00:02:25,574 --> 00:02:28,477
+And in shock, flow falls in the whole body.
+
+38
+00:02:28,477 --> 00:02:33,541
+The heart fails, blood is lost, or the vessels open too wide, as in sepsis,
+
+39
+00:02:33,541 --> 00:02:35,499
+anaphylaxis, or nerve injury.
+
+40
+00:02:36,649 --> 00:02:40,876
+Second road: hypoxemia. The blood itself is low in oxygen.
+
+41
+00:02:40,876 --> 00:02:45,540
+Think of a relay race. Air, alveoli, arterial blood, hemoglobin.
+
+42
+00:02:45,540 --> 00:02:49,549
+If an early runner is weak, everyone after him is weak.
+
+43
+00:02:50,048 --> 00:02:53,746
+On a high mountain, each breath brings less oxygen.
+
+44
+00:02:53,746 --> 00:02:59,184
+In hypoventilation and COPD, carbon dioxide builds up, and takes the space.
+
+45
+00:02:59,184 --> 00:03:02,374
+In fibrosis, the wall is too thick to cross.
+
+46
+00:03:02,874 --> 00:03:06,494
+And very often, air flow and blood flow just don't match.
+
+47
+00:03:06,494 --> 00:03:10,749
+That's a V Q mismatch. In a shunt, blood passes with no air at all.
+
+48
+00:03:11,898 --> 00:03:15,527
+Third road: the carriers. This is Ruby, a red blood cell.
+
+49
+00:03:15,527 --> 00:03:18,329
+Picture her as a bus, with seats for oxygen.
+
+50
+00:03:18,828 --> 00:03:23,183
+In anemia, there are fewer buses. But each one is still full.
+
+51
+00:03:23,183 --> 00:03:26,895
+So the PaO₂ is normal, and the saturation is normal.
+
+52
+00:03:26,895 --> 00:03:28,465
+Only the total is low.
+
+53
+00:03:29,615 --> 00:03:32,508
+Now a thief gets on the bus. Carbon monoxide.
+
+54
+00:03:32,508 --> 00:03:37,072
+You can't see it. You can't smell it. It holds hemoglobin more than two
+
+55
+00:03:37,072 --> 00:03:41,828
+hundred times tighter than oxygen. It takes the seats, and it won't leave.
+
+56
+00:03:42,328 --> 00:03:45,329
+The lungs are fine, so the PaO₂ is normal.
+
+57
+00:03:45,329 --> 00:03:50,472
+But the true saturation is low. And a standard pulse oximeter is fooled.
+
+58
+00:03:50,472 --> 00:03:53,187
+It can still read ninety-nine percent.
+
+59
+00:03:53,687 --> 00:03:57,302
+Think of fires, car exhaust, and old heaters in winter.
+
+60
+00:03:57,302 --> 00:04:00,918
+Headache comes first. Cherry-red skin often comes late.
+
+61
+00:04:00,918 --> 00:04:05,519
+Give one hundred percent oxygen, and hyperbaric oxygen if it's severe.
+
+62
+00:04:06,668 --> 00:04:12,849
+Sometimes the seat itself is broken. Iron must be Fe²⁺ to hold oxygen.
+
+63
+00:04:12,849 --> 00:04:16,910
+Oxidize it to Fe³⁺, and oxygen can't sit down.
+
+64
+00:04:16,910 --> 00:04:18,852
+This is methemoglobin.
+
+65
+00:04:19,352 --> 00:04:24,188
+The causes are oxidants: sulfa drugs, nitrates, dapsone, and throat sprays
+
+66
+00:04:24,188 --> 00:04:29,089
+like benzocaine. Newborns are at risk too, because their repair enzymes are
+
+67
+00:04:29,089 --> 00:04:30,004
+not ready yet.
+
+68
+00:04:30,503 --> 00:04:35,306
+The skin turns blue, the blood looks like chocolate, and extra oxygen
+
+69
+00:04:35,306 --> 00:04:38,646
+doesn't fix it. The treatment is methylene blue.
+
+70
+00:04:38,646 --> 00:04:41,152
+It helps turn the iron back to Fe²⁺.
+
+71
+00:04:42,302 --> 00:04:47,109
+Put the numbers side by side. Only hypoxemia lowers PaO₂.
+
+72
+00:04:47,109 --> 00:04:53,012
+Anemia leaves both normal. Carbon monoxide and methemoglobin keep PaO₂
+
+73
+00:04:53,012 --> 00:04:56,217
+normal, but the true saturation falls.
+
+74
+00:04:57,367 --> 00:05:01,598
+Quick check. A patient has severe anemia, and healthy lungs.
+
+75
+00:05:01,598 --> 00:05:04,701
+What happens to his PaO₂ and his saturation?
+
+76
+00:05:09,702 --> 00:05:12,858
+Both are normal. The lungs work, and every bus is full.
+
+77
+00:05:12,858 --> 00:05:14,523
+There are just too few buses.
+
+78
+00:05:16,672 --> 00:05:21,637
+Back to Toby. Every road ends here: no oxygen, so very little ATP.
+
+79
+00:05:21,637 --> 00:05:25,399
+Three things go wrong. One: the sodium pump stops.
+
+80
+00:05:25,399 --> 00:05:29,010
+Sodium stays in, water follows, and Toby swells.
+
+81
+00:05:29,509 --> 00:05:34,334
+Two: the calcium pumps fail. Calcium rises inside the cell, and switches on
+
+82
+00:05:34,334 --> 00:05:36,778
+enzymes that cut the cell from within.
+
+83
+00:05:37,278 --> 00:05:42,518
+Three: he burns sugar without oxygen. That makes a little ATP, and lactic
+
+84
+00:05:42,518 --> 00:05:46,538
+acid. The pH falls, and proteins and DNA start to clump.
+
+85
+00:05:47,688 --> 00:05:51,229
+This early stage is reversible. The hallmark is swelling.
+
+86
+00:05:51,229 --> 00:05:55,640
+His microvilli flatten out, like the folds of a paper bag when you blow
+
+87
+00:05:55,640 --> 00:05:56,137
+into it.
+
+88
+00:05:56,636 --> 00:05:59,893
+Bubbles push out of the membrane. These are blebs.
+
+89
+00:05:59,893 --> 00:06:04,779
+Inside, the rough ER swells, its ribosomes fall off, and protein production
+
+90
+00:06:04,779 --> 00:06:05,169
+drops.
+
+91
+00:06:05,669 --> 00:06:09,936
+But look. If the blood returns now, the pumps restart, the water leaves,
+
+92
+00:06:09,936 --> 00:06:10,825
+and Toby lives.
+
+93
+00:06:11,975 --> 00:06:15,113
+His neighbor waited too long. He crossed the line.
+
+94
+00:06:15,113 --> 00:06:18,565
+The hallmark of irreversible injury is membrane damage.
+
+95
+00:06:18,565 --> 00:06:20,008
+Three membranes matter.
+
+96
+00:06:20,508 --> 00:06:25,243
+The outer membrane breaks. Calcium floods in, and the cell's own enzymes
+
+97
+00:06:25,243 --> 00:06:30,044
+leak into the blood. That's why we measure troponin after a heart attack,
+
+98
+00:06:30,044 --> 00:06:32,083
+and liver enzymes in hepatitis.
+
+99
+00:06:32,582 --> 00:06:37,711
+The mitochondrial membrane breaks. Now there is no ATP, even if oxygen
+
+100
+00:06:37,711 --> 00:06:40,568
+comes back. And cytochrome c leaks out.
+
+101
+00:06:40,568 --> 00:06:42,839
+That is a signal for apoptosis.
+
+102
+00:06:43,339 --> 00:06:47,664
+And the lysosome breaks. Its enzymes digest the cell from inside.
+
+103
+00:06:47,664 --> 00:06:49,062
+There is no way back.
+
+104
+00:06:50,212 --> 00:06:53,809
+Quick check. Which finding tells you that the injury is irreversible?
+
+105
+00:06:58,809 --> 00:07:03,138
+Troponin in the blood. It leaks out when the heart cell's membrane is
+
+106
+00:07:03,138 --> 00:07:05,961
+broken. Swelling and blebs can still reverse.
+
+107
+00:07:08,111 --> 00:07:13,087
+Now, three patients. Case one. On a winter night, a mother and two children
+
+108
+00:07:13,087 --> 00:07:17,399
+have headache, nausea, and confusion. They use an old gas heater.
+
+109
+00:07:17,399 --> 00:07:21,976
+The PaO₂ is normal, and the pulse oximeter reads ninety-nine percent.
+
+110
+00:07:21,976 --> 00:07:23,436
+What is the diagnosis?
+
+111
+00:07:28,436 --> 00:07:33,042
+Carbon monoxide. The whole family is sick, and the oximeter is fooled.
+
+112
+00:07:33,042 --> 00:07:36,989
+Check with co-oximetry, and give one hundred percent oxygen.
+
+113
+00:07:39,139 --> 00:07:42,761
+Case two. A man's throat is sprayed with benzocaine.
+
+114
+00:07:42,761 --> 00:07:46,244
+Minutes later, he turns blue. Oxygen doesn't help.
+
+115
+00:07:46,244 --> 00:07:50,076
+His PaO₂ is normal, and his blood looks like chocolate.
+
+116
+00:07:50,076 --> 00:07:51,957
+What is the best treatment?
+
+117
+00:07:56,957 --> 00:08:00,227
+Methylene blue. This is methemoglobinemia.
+
+118
+00:08:00,227 --> 00:08:04,042
+The iron is Fe³⁺, and it needs help to turn back.
+
+119
+00:08:06,192 --> 00:08:10,923
+Case three. A man with a very high red cell count has a painful, swollen
+
+120
+00:08:10,923 --> 00:08:15,523
+liver, and fluid in his belly. Ultrasound shows no flow in the hepatic
+
+121
+00:08:15,523 --> 00:08:18,086
+veins. Why are his liver cells injured?
+
+122
+00:08:23,086 --> 00:08:25,833
+Ischemia, because the way out is blocked.
+
+123
+00:08:25,833 --> 00:08:29,384
+This is Budd-Chiari syndrome, from polycythemia vera.
+
+124
+00:08:31,534 --> 00:08:35,577
+So first, find the broken step: loading, carrying, or flow.
+
+125
+00:08:35,577 --> 00:08:38,456
+Then find the stage. Swelling can reverse.
+
+126
+00:08:38,456 --> 00:08:40,032
+Broken membranes can't.
+
+127
+00:08:40,533 --> 00:08:44,060
+This is MedPath Academy. Next: how cells die.
+
+128
+00:08:44,060 --> 00:08:45,942
+Necrosis, and apoptosis.

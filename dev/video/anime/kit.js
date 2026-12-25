@@ -5,13 +5,13 @@ const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),mix=(a,b,k)=>a+(b-a)*k,io=x=>{x=
 const pop=x=>{x=cl(x);if(x<=0)return 0;const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const R=(n,s)=>{let r=s;return Array.from({length:n},()=>{r=(r*16807)%2147483647;return r/2147483647})};
 const T=6.28318;
-function txt(s,x,y,sz,col,o={}){g.save();g.globalAlpha*=o.a??1;g.font=`${o.w||800} ${sz}px ${o.f||'B'}`;g.textAlign=o.al||'center';g.textBaseline='middle';if(o.sc!=null){g.translate(x,y);g.scale(o.sc,o.sc);x=y=0}if(o.st){g.lineJoin='round';g.strokeStyle=o.st;g.lineWidth=o.sw||12;g.strokeText(s,x,y)}g.fillStyle=col;g.fillText(s,x,y);g.restore()}
+function txt(s,x,y,sz,col,o={}){if(window.LINT&&g.globalAlpha*(o.a??1)>.5&&(o.sc??1)>.9){g.save();g.font=`${o.w||800} ${sz}px ${o.f||'B'}`;const w=g.measureText(s).width,m=g.getTransform(),l=o.al==='left'?0:-w/2,sx=m.a/KS;if(sx>.9)LINT.push([s,m.e/KS+(x+l)*sx,m.f/KS+(y-sz*.42)*sx,m.e/KS+(x+l+w)*sx,m.f/KS+(y+sz*.42)*sx]);g.restore()}g.save();g.globalAlpha*=o.a??1;g.font=`${o.w||800} ${sz}px ${o.f||'B'}`;g.textAlign=o.al||'center';g.textBaseline='middle';if(o.sc!=null){g.translate(x,y);g.scale(o.sc,o.sc);x=y=0}if(o.st){g.lineJoin='round';g.strokeStyle=o.st;g.lineWidth=o.sw||12;g.strokeText(s,x,y)}g.fillStyle=col;g.fillText(s,x,y);g.restore()}
 function rr(x,y,w,h,r,f,s,lw){g.beginPath();g.roundRect(x,y,w,h,r);if(f){g.fillStyle=f;g.fill()}if(s){g.strokeStyle=s;g.lineWidth=lw||4;g.stroke()}}
 function circ(x,y,r,f,s,lw){g.beginPath();g.arc(x,y,Math.max(0,r),0,T);if(f){g.fillStyle=f;g.fill()}if(s){g.strokeStyle=s;g.lineWidth=lw||4;g.stroke()}}
 // pill label that pops in; k=progress 0..1
-function pill(s,x,y,sz,bg,fg,k){if(k<=0)return;g.save();g.translate(x,y);const p=pop(k);g.scale(p,p);g.font=`700 ${sz}px F`;const w=g.measureText(s).width+sz*1.3;rr(-w/2,-sz*.85,w,sz*1.7,sz*.85,bg);txt(s,0,sz*.04,sz,fg,{w:700,f:'F'});g.restore()}
+function pill(s,x,y,sz,bg,fg,k){if(k<=0)return;g.save();g.translate(x,y);const p=pop(k);g.scale(p,p);g.font=`700 ${sz}px F`;const w=g.measureText(s).width+sz*1.3;if(window.LINT&&k>=1&&g.globalAlpha>.5)LINT.push([s+' ',x-w/2+6,y-sz*.8,x+w/2-6,y+sz*.8]);rr(-w/2,-sz*.85,w,sz*1.7,sz*.85,bg);txt(s,0,sz*.04,sz,fg,{w:700,f:'F'});g.restore()}
 function line(x1,y1,x2,y2,col,lw,dash){g.save();g.strokeStyle=col;g.lineWidth=lw;g.lineCap='round';if(dash)g.setLineDash(dash);g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();g.restore()}
-function arrow(x1,y1,x2,y2,col,lw,k=1){if(k<=0)return;const x=mix(x1,x2,k),y=mix(y1,y2,k),a=Math.atan2(y2-y1,x2-x1);line(x1,y1,x-Math.cos(a)*lw*2,y-Math.sin(a)*lw*2,col,lw);g.save();g.translate(x,y);g.rotate(a);g.fillStyle=col;g.beginPath();g.moveTo(0,0);g.lineTo(-lw*3.2,-lw*2);g.lineTo(-lw*3.2,lw*2);g.fill();g.restore()}
+function arrow(x1,y1,x2,y2,col,lw,k=1){if(k<=0)return;k=cl(k);const x=mix(x1,x2,k),y=mix(y1,y2,k),a=Math.atan2(y2-y1,x2-x1);line(x1,y1,x-Math.cos(a)*lw*2,y-Math.sin(a)*lw*2,col,lw);g.save();g.translate(x,y);g.rotate(a);g.fillStyle=col;g.beginPath();g.moveTo(0,0);g.lineTo(-lw*3.2,-lw*2);g.lineTo(-lw*3.2,lw*2);g.fill();g.restore()}
 function cross(x,y,r,k){if(k<=0)return;g.save();g.translate(x,y);const p=pop(k);g.scale(p,p);line(-r,-r,r,r,'#fff',r*.62);line(r,-r,-r,r,'#fff',r*.62);line(-r,-r,r,r,C.red,r*.38);line(r,-r,-r,r,C.red,r*.38);g.restore()}
 // ---- actors
 function rbc(x,y,r,a,al=1){g.save();g.globalAlpha*=al;g.translate(x,y);g.rotate(a);g.scale(1,.72+.2*Math.sin(a*2));circ(0,0,r,C.rbc);circ(0,r*.05,r*.62,'#a82633');circ(0,-r*.02,r*.44,'#b92d39');g.restore()}
@@ -106,6 +106,13 @@ function cell(st,x,y,w,h,t,o={}){const[f,s,n]=LOOK[st],q=Math.min(w,h),sd=o.sd||
  g.restore()}
 // plain card with a title
 function card(x,y,w,h,k,ttl,col=C.ink){if(k<=0)return false;g.save();g.translate(x+w/2,y+h/2);const p=pop(k);g.scale(p,p);rr(-w/2,-h/2,w,h,38,'#fff8ef','#e3b98f',6);if(ttl)txt(ttl,0,-h/2+58,56,col);g.restore();return k>=1}
+// P = pill timed to a phrase, text colour chosen by itself, kept inside the frame. sky = plain gradient background. ball = labelled particle
+const lum=c=>{const n=parseInt(c.slice(1),16);return((n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11)};
+function P(s,x,y,sz,bg,b,ph,o={}){const k=typeof b==='number'?b:K(b,ph);if(k<=0)return;g.save();for(;;){g.font=`700 ${sz}px F`;if(g.measureText(s).width+sz*1.3<(o.mw||1860)||sz<24)break;sz--}const w=g.measureText(s).width+sz*1.3;g.restore();x=cl(x,w/2+24,W-w/2-24);pill(s,x,y,sz,bg,o.fg||(lum(bg)>150?C.ink:'#fff'),k)}
+function sky(a,b){const G=g.createLinearGradient(0,0,0,H);G.addColorStop(0,a);G.addColorStop(1,b);g.fillStyle=G;g.fillRect(0,0,W,H)}
+function ball(s,x,y,r,col,o={}){if(r<=0)return;g.save();g.globalAlpha*=o.al??1;circ(x,y,r,col,o.st||C.ink,Math.max(2,r*.09));circ(x-r*.42,y-r*.62,r*.13,'rgba(255,255,255,.6)');if(s){let z=r*(s.length>3?.62:s.length>2?.75:.95);g.font=`800 ${z}px B`;g.fillStyle=o.fg||(lum(col)>150?C.ink:'#fff');g.textAlign='center';g.textBaseline='middle';g.fillText(s,x,y+r*.06)}g.restore()}
+// mitochondrion; o.dead grey, o.burst 0..1 breaks the outer line
+function mito(x,y,s,t,o={}){g.save();g.globalAlpha*=o.al??1;g.translate(x,y);g.rotate((o.rot||0)+.04*Math.sin(t*2+x));g.scale(s,s);g.beginPath();g.ellipse(0,0,100,58,0,0,T);g.fillStyle=o.dead?'#b9b0a6':'#ffb347';g.fill();g.save();g.setLineDash(o.burst?[40-22*o.burst,22*o.burst+.1]:[]);g.strokeStyle=o.dead?'#6d645b':'#a65a00';g.lineWidth=9;g.stroke();g.restore();g.beginPath();for(let i=0;i<=60;i++){const u=i/60,X=-76+152*u,Y=30*Math.sin(u*T*3.5)*Math.sin(u*3.14);i?g.lineTo(X,Y):g.moveTo(X,Y)}g.strokeStyle=o.dead?'#857b70':'#d9782a';g.lineWidth=9;g.lineJoin='round';g.stroke();g.restore()}
 // quick checks and cases. ASK[id]={h,q,qp:phrase where the question starts,c?:[[chip,phrase]],o:[..],a:index,r:recap}
 const ASK={};let HERO=(x,y,r,t,o)=>neut(x,y,r,t,o);
 function askAll(){for(const id in ASK)D[id]=t=>{const Z=ASK[id],b=at('b'),qe=cur.b.a.s+cur.b.a.d,w=t<b,cs=!!Z.c,qa=at('a',Z.qp);dusk(t,cs?'#2b1650':'#24104d',cs?'#7a2c6b':'#0c5872');if(!w)speed(t,430,640,360,.35*cl(1.2-(t-b)));

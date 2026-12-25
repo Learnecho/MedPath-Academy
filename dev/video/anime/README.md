@@ -8,4 +8,7 @@ episodes/<slug>/script.py: S = (scene, beat, text) rows, SAY = spelling for the 
 4. python3 stills.py [scene ...] -> /tmp/s0.jpg ... LOOK at every sheet. Usual faults: labels over drawings, text off the edge, a nucleus that looks like a mouth, ghost shapes (globalAlpha), at() phrase not in the text.
 5. python3 audio.py ; python3 render.py out.mp4 ; python3 thumb.py
 6. From the repo: python3 dev/video/anime/add.py N SLUG out.mp4 thumb.jpg cap.srt "Title" "Subtitle" "p-ids" ; bump the version; test; commit; push.
+   dev/video/anime/publish.py VERSION info.json does the upload list, the version bump and the browser test (info format is in its header).
+   A long lesson can be split: same SLUG, two numbers, two episode folders, and --quiz=FILE.json for each part (example: cell-death, cell-death-2).
+stills.py also prints TEXT OVERLAP / OFF EDGE faults. Kit extras: P() timed pill that stays in the frame, sky(), ball(), mito(). script.py may set KEY (semitones) and BPM for the music.
 N = next free number after the last anN in content/rv.js + content/rvx.js.
