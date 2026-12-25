@@ -11,4 +11,5 @@ episodes/<slug>/script.py: S = (scene, beat, text) rows, SAY = spelling for the 
    dev/video/anime/publish.py VERSION info.json does the upload list, the version bump and the browser test (info format is in its header).
    A long lesson can be split: same SLUG, two numbers, two episode folders, and --quiz=FILE.json for each part (example: cell-death, cell-death-2).
 stills.py also prints TEXT OVERLAP / OFF EDGE faults. Kit extras: P() timed pill that stays in the frame, sky(), ball(), mito(). script.py may set KEY (semitones) and BPM for the music.
+Voice: set MED=1 in script.py and the words in say.py are spoken from exact phonemes (add new ones there); use SAY only for abbreviations.
 N = next free number after the last anN in content/rv.js + content/rvx.js.

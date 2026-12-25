@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:03,921
+Six organs. Six dead tissues. Something killed them all.
+
+2
+00:00:03,921 --> 00:00:05,966
+But each one died in its own way.
+
+3
+00:00:06,466 --> 00:00:10,103
+One left ghosts. One turned to liquid. One turned to cheese.
+
+4
+00:00:10,103 --> 00:00:11,254
+One turned to soap.
+
+5
+00:00:11,754 --> 00:00:14,204
+Learn to read the clue, and you can name the killer.
+
+6
+00:00:15,354 --> 00:00:17,833
+This is Inspector Mac. He's a macrophage.
+
+7
+00:00:17,833 --> 00:00:20,978
+When cells die, he comes to look. Then he cleans up.
+
+8
+00:00:21,477 --> 00:00:26,280
+His first question is always the same. Was it an accident, or a plan?
+
+9
+00:00:26,280 --> 00:00:30,457
+Necrosis is an accident. Many cells swell, burst, and spill.
+
+10
+00:00:30,457 --> 00:00:32,197
+That brings inflammation.
+
+11
+00:00:32,698 --> 00:00:37,147
+Apoptosis is a plan. One cell shrinks, and packs itself away, with no
+
+12
+00:00:37,147 --> 00:00:39,726
+inflammation. We'll meet it in part two.
+
+13
+00:00:40,876 --> 00:00:44,472
+First, is the cell really dead? Look at the nucleus.
+
+14
+00:00:44,472 --> 00:00:47,930
+It goes in three steps. It shrinks and turns dark:
+
+15
+00:00:47,930 --> 00:00:51,111
+pyknosis. It breaks into pieces: karyorrhexis.
+
+16
+00:00:51,111 --> 00:00:53,255
+Then it fades away: karyolysis.
+
+17
+00:00:53,755 --> 00:00:58,202
+Shrink, shatter, vanish. The cytoplasm also turns a deeper pink, because
+
+18
+00:00:58,202 --> 00:01:00,364
+its proteins have lost their shape.
+
+19
+00:01:01,514 --> 00:01:05,199
+Quick check. A dead cell's nucleus has just broken into pieces.
+
+20
+00:01:05,199 --> 00:01:06,661
+What is this step called?
+
+21
+00:01:11,661 --> 00:01:14,922
+Karyorrhexis. The order is shrink, shatter, vanish.
+
+22
+00:01:17,072 --> 00:01:19,993
+Scene one: a kidney. A clot blocked its artery.
+
+23
+00:01:19,993 --> 00:01:23,350
+The cells are dead, but you can still see their shape.
+
+24
+00:01:23,350 --> 00:01:26,333
+Only the nuclei are gone. These are ghost cells.
+
+25
+00:01:26,833 --> 00:01:30,369
+Why? The proteins set, like the white of a boiled egg.
+
+26
+00:01:30,369 --> 00:01:33,970
+So the tissue stays firm. This is coagulative necrosis.
+
+27
+00:01:33,970 --> 00:01:37,702
+It's what ischemia does in every organ, except the brain.
+
+28
+00:01:38,202 --> 00:01:42,484
+Arteries branch like a tree. Block one branch, and everything it feeds
+
+29
+00:01:42,484 --> 00:01:46,949
+dies. That makes a wedge. The point is at the blockage, and the wide side
+
+30
+00:01:46,949 --> 00:01:48,050
+is at the surface.
+
+31
+00:01:49,199 --> 00:01:53,683
+What color is the wedge? In the heart, the kidney, and the spleen, no blood
+
+32
+00:01:53,683 --> 00:01:55,775
+comes back. So the infarct is pale.
+
+33
+00:01:56,275 --> 00:02:00,804
+A red infarct needs blood that returns, and loose tissue to soak it up.
+
+34
+00:02:00,804 --> 00:02:05,524
+Think of the lung, with its two blood supplies, the small bowel, a twisted
+
+35
+00:02:05,524 --> 00:02:08,585
+testis or ovary, or any artery that opens again.
+
+36
+00:02:09,735 --> 00:02:13,184
+Scene two: a brain, after a stroke. No ghosts here.
+
+37
+00:02:13,184 --> 00:02:17,783
+Only liquid. Microglia, the brain's own immune cells, released their
+
+38
+00:02:17,783 --> 00:02:20,420
+enzymes, and dissolved the dead tissue.
+
+39
+00:02:20,420 --> 00:02:22,314
+Weeks later, a cyst is left.
+
+40
+00:02:22,813 --> 00:02:27,470
+This is liquefactive necrosis. You also find it in an abscess, where
+
+41
+00:02:27,470 --> 00:02:32,538
+neutrophil enzymes make pus. And in acute pancreatitis, where the pancreas
+
+42
+00:02:32,538 --> 00:02:33,565
+digests itself.
+
+43
+00:02:34,715 --> 00:02:39,353
+Scene three: a foot. The patient has diabetes, and narrow arteries.
+
+44
+00:02:39,353 --> 00:02:42,190
+The toes are black and dry, like a mummy.
+
+45
+00:02:42,190 --> 00:02:46,412
+This is dry gangrene: coagulative necrosis of a whole region.
+
+46
+00:02:46,912 --> 00:02:51,632
+Then bacteria move in. Their enzymes, and the neutrophils that follow, turn
+
+47
+00:02:51,632 --> 00:02:56,225
+it to liquid. This is wet gangrene. It's swollen, it smells bad, and it's
+
+48
+00:02:56,225 --> 00:02:57,043
+an emergency.
+
+49
+00:02:58,193 --> 00:03:02,434
+Scene four: a lung. The dead tissue looks like soft white cheese.
+
+50
+00:03:02,434 --> 00:03:07,328
+It's called caseous necrosis. Macrophages built a wall around an enemy they
+
+51
+00:03:07,328 --> 00:03:11,308
+couldn't kill, and the center died. That wall is a granuloma.
+
+52
+00:03:11,808 --> 00:03:16,290
+The classic killers are tuberculosis, and fungi, such as histoplasma.
+
+53
+00:03:17,439 --> 00:03:21,544
+Quick check. Ischemia kills a part of the heart, and a part of the brain.
+
+54
+00:03:21,544 --> 00:03:23,400
+Which two patterns do you expect?
+
+55
+00:03:28,400 --> 00:03:31,142
+Heart: coagulative. Brain: liquefactive.
+
+56
+00:03:31,142 --> 00:03:33,267
+The brain is the big exception.
+
+57
+00:03:35,417 --> 00:03:38,717
+Scene five: the fat around an inflamed pancreas.
+
+58
+00:03:38,717 --> 00:03:41,467
+Lipase leaks out, and cuts the fat open.
+
+59
+00:03:41,467 --> 00:03:45,799
+Fatty acids pour out, grab calcium, and make chalky white soap.
+
+60
+00:03:45,799 --> 00:03:47,312
+That's saponification.
+
+61
+00:03:47,812 --> 00:03:51,745
+It's called fat necrosis. An injury to the breast can cause it too.
+
+62
+00:03:52,895 --> 00:03:57,503
+So dead tissue collects calcium, even when the calcium in the blood is
+
+63
+00:03:57,503 --> 00:04:00,136
+normal. That's dystrophic calcification.
+
+64
+00:04:00,136 --> 00:04:04,613
+You also see it in artery plaques, and in old, damaged heart valves.
+
+65
+00:04:05,113 --> 00:04:09,972
+And in psammoma bodies. These are tiny stones with layers, like an onion.
+
+66
+00:04:09,972 --> 00:04:14,565
+Look for them in papillary thyroid cancer, serous ovarian cancer, and
+
+67
+00:04:14,565 --> 00:04:15,297
+meningioma.
+
+68
+00:04:15,797 --> 00:04:20,996
+Now flip it. If calcium or phosphate in the blood is high, calcium settles
+
+69
+00:04:20,996 --> 00:04:24,509
+in healthy tissue, like the lungs and the kidneys.
+
+70
+00:04:24,509 --> 00:04:29,356
+That's metastatic calcification. Think of hyperparathyroidism, kidney
+
+71
+00:04:29,356 --> 00:04:31,534
+failure, or too much vitamin D.
+
+72
+00:04:32,685 --> 00:04:35,502
+The last scene: the wall of a blood vessel.
+
+73
+00:04:35,502 --> 00:04:39,302
+Very high pressure, or an immune attack, damages the wall.
+
+74
+00:04:39,302 --> 00:04:43,036
+Plasma proteins leak in, and fibrin makes it bright pink.
+
+75
+00:04:43,036 --> 00:04:44,805
+This is fibrinoid necrosis.
+
+76
+00:04:45,305 --> 00:04:49,478
+Look for it in malignant hypertension, vasculitis, and preeclampsia.
+
+77
+00:04:50,628 --> 00:04:54,813
+Quick check. On a slide, the wall of a small artery is bright pink and
+
+78
+00:04:54,813 --> 00:04:56,606
+smudgy. Which pattern is this?
+
+79
+00:05:01,606 --> 00:05:06,317
+Fibrinoid necrosis. Fibrin and other plasma proteins have leaked into the
+
+80
+00:05:06,317 --> 00:05:06,640
+wall.
+
+81
+00:05:08,790 --> 00:05:13,921
+Now, three patients. Case one. After a weekend of heavy drinking, a man has
+
+82
+00:05:13,921 --> 00:05:16,862
+severe belly pain. His lipase is very high.
+
+83
+00:05:16,862 --> 00:05:21,172
+A scan shows chalky white spots in the fat around his pancreas.
+
+84
+00:05:21,172 --> 00:05:22,540
+What made the spots?
+
+85
+00:05:27,540 --> 00:05:32,376
+Fat necrosis, with saponification. The calcium went into the soap, so his
+
+86
+00:05:32,376 --> 00:05:34,364
+blood calcium can even be low.
+
+87
+00:05:36,514 --> 00:05:39,272
+Case two. A woman had a stroke six weeks ago.
+
+88
+00:05:39,272 --> 00:05:43,746
+Now her scan shows a hole full of fluid, where the dead brain tissue was.
+
+89
+00:05:43,746 --> 00:05:44,972
+What made this hole?
+
+90
+00:05:49,973 --> 00:05:54,854
+Enzymes from microglia. This is liquefactive necrosis, the pattern of the
+
+91
+00:05:54,854 --> 00:05:55,256
+brain.
+
+92
+00:05:57,405 --> 00:06:02,154
+Case three. A woman has a parathyroid tumor, and her blood calcium is very
+
+93
+00:06:02,154 --> 00:06:05,426
+high. Calcium has settled in her lungs and kidneys.
+
+94
+00:06:05,426 --> 00:06:09,662
+The tissue there was healthy. Which type of calcification is this?
+
+95
+00:06:14,661 --> 00:06:19,003
+Metastatic. The blood calcium is high, and the tissue was healthy.
+
+96
+00:06:19,003 --> 00:06:22,819
+Dystrophic means damaged tissue, and normal blood calcium.
+
+97
+00:06:24,969 --> 00:06:28,231
+Six scenes, six clues. Coagulative: ghosts.
+
+98
+00:06:28,231 --> 00:06:31,947
+Liquefactive: liquid. Gangrenous: a whole region.
+
+99
+00:06:31,947 --> 00:06:36,347
+Caseous: cheese. Fat: soap. Fibrinoid: a pink vessel wall.
+
+100
+00:06:36,847 --> 00:06:39,771
+This is MedPath Academy. Next, part two:
+
+101
+00:06:39,771 --> 00:06:41,598
+apoptosis, the tidy plan.
