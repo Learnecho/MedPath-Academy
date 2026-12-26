@@ -1,0 +1,431 @@
+1
+00:00:00,450 --> 00:00:03,172
+A man lost a lot of blood in an accident.
+
+2
+00:00:03,172 --> 00:00:06,957
+Now, he gets a bag of blood. Minutes later, he's shaking.
+
+3
+00:00:06,957 --> 00:00:09,679
+His back hurts. His urine turns dark red.
+
+4
+00:00:09,679 --> 00:00:14,659
+The bag was type A. But he is type O. And the difference between these two?
+
+5
+00:00:14,659 --> 00:00:18,045
+One small sugar. How can one sugar be so dangerous?
+
+6
+00:00:18,545 --> 00:00:21,464
+This is Suri. She's glucose, a simple sugar.
+
+7
+00:00:21,464 --> 00:00:24,251
+Most people think that sugar is only fuel.
+
+8
+00:00:24,251 --> 00:00:28,032
+But sugars are also walls, name tags, and water cushions.
+
+9
+00:00:28,032 --> 00:00:29,757
+Welcome to her candy shop!
+
+10
+00:00:30,907 --> 00:00:36,033
+Start small. A sugar is a short chain of carbons, with many OH groups, and
+
+11
+00:00:36,033 --> 00:00:40,051
+one carbonyl group: a carbon with a double bond to oxygen.
+
+12
+00:00:40,051 --> 00:00:44,277
+Three carbons: a triose. Five: a pentose, like ribose in RNA.
+
+13
+00:00:44,277 --> 00:00:49,057
+Six: a hexose, like glucose. If the carbonyl sits at the end, it's an
+
+14
+00:00:49,057 --> 00:00:52,936
+aldose. If it sits inside, it's a ketose, like fructose.
+
+15
+00:00:54,086 --> 00:00:58,976
+Suri has close relatives. Turn just one OH, at carbon four, and she becomes
+
+16
+00:00:58,976 --> 00:01:03,605
+galactose. Turn the one at carbon two instead, and she becomes mannose.
+
+17
+00:01:03,605 --> 00:01:06,539
+Same atoms, another shape. These are epimers.
+
+18
+00:01:06,539 --> 00:01:11,299
+And your enzymes see the difference at once, because enzymes read shapes.
+
+19
+00:01:12,449 --> 00:01:15,090
+In water, the chain closes into a ring.
+
+20
+00:01:15,090 --> 00:01:19,492
+Now carbon one has a new OH group. If it points down, it's alpha.
+
+21
+00:01:19,492 --> 00:01:22,879
+If it points up, it's beta. It looks like nothing.
+
+22
+00:01:22,879 --> 00:01:26,942
+But remember it! This tiny detail decides if you can eat it.
+
+23
+00:01:28,092 --> 00:01:31,072
+Two sugars join hands, and one water leaves.
+
+24
+00:01:31,072 --> 00:01:35,069
+That's a glycosidic bond. Glucose and glucose make maltose.
+
+25
+00:01:35,069 --> 00:01:38,726
+Glucose and galactose make lactose, the sugar in milk.
+
+26
+00:01:38,726 --> 00:01:42,722
+Glucose and fructose make sucrose, the sugar on your table.
+
+27
+00:01:42,722 --> 00:01:47,802
+Only single sugars can enter the body. So enzymes in the gut must cut every
+
+28
+00:01:47,802 --> 00:01:48,141
+pair.
+
+29
+00:01:49,291 --> 00:01:52,866
+Now build a long chain. Alpha bonds make a loose spiral.
+
+30
+00:01:52,866 --> 00:01:56,952
+That's starch in plants, and glycogen in your liver and muscles.
+
+31
+00:01:56,952 --> 00:02:01,420
+Glycogen has many branches, so many enzymes can work at the same time.
+
+32
+00:02:01,420 --> 00:02:04,229
+But beta bonds make a straight, hard thread:
+
+33
+00:02:04,229 --> 00:02:06,719
+cellulose. We have no enzyme to cut it.
+
+34
+00:02:06,719 --> 00:02:09,975
+So we can't live on wood. We call it dietary fiber.
+
+35
+00:02:11,125 --> 00:02:14,904
+Quick check. Starch and cellulose are both made of glucose.
+
+36
+00:02:14,904 --> 00:02:17,723
+Why can we digest starch, but not cellulose?
+
+37
+00:02:22,723 --> 00:02:27,174
+Because of the bond. We can cut alpha bonds, but not the beta bonds of
+
+38
+00:02:27,174 --> 00:02:27,810
+cellulose.
+
+39
+00:02:29,959 --> 00:02:33,768
+When the ring opens, its free end can give electrons away.
+
+40
+00:02:33,768 --> 00:02:37,774
+That's a reducing sugar. An old urine test finds all of them.
+
+41
+00:02:37,774 --> 00:02:40,861
+But the modern glucose strip sees only glucose.
+
+42
+00:02:40,861 --> 00:02:45,786
+So imagine a sick newborn. The strip is negative, but the test for reducing
+
+43
+00:02:45,786 --> 00:02:48,676
+sugars is positive. Then it's another sugar.
+
+44
+00:02:48,676 --> 00:02:51,105
+Think of galactose, and galactosemia.
+
+45
+00:02:52,255 --> 00:02:56,897
+The same free end can also stick to proteins, with no enzyme at all.
+
+46
+00:02:56,897 --> 00:03:01,744
+This is glycation. When glucose sticks to hemoglobin, we call it HbA1c.
+
+47
+00:03:01,744 --> 00:03:05,498
+A red cell lives for about one hundred and twenty days.
+
+48
+00:03:05,498 --> 00:03:09,935
+So HbA1c shows the average sugar of the last two to three months.
+
+49
+00:03:09,935 --> 00:03:12,938
+But if red cells die early, the number lies.
+
+50
+00:03:12,938 --> 00:03:13,825
+It's too low.
+
+51
+00:03:14,975 --> 00:03:20,192
+Now, the name tags. Every cell wears a coat of sugars, on its proteins and
+
+52
+00:03:20,192 --> 00:03:25,267
+on its lipids. On red cells, the coat ends with the same base, called H.
+
+53
+00:03:25,267 --> 00:03:29,496
+Type O has only this base. Type A has one more sugar on top:
+
+54
+00:03:29,496 --> 00:03:33,584
+N-acetylgalactosamine. Type B has galactose there instead.
+
+55
+00:03:33,584 --> 00:03:35,065
+And type AB has both.
+
+56
+00:03:35,564 --> 00:03:40,265
+And here is the danger. Your blood already contains antibodies against the
+
+57
+00:03:40,265 --> 00:03:43,823
+tag you don't have. The man is type O. So he has anti-A.
+
+58
+00:03:43,823 --> 00:03:48,523
+His antibodies grab the new red cells. Complement makes holes in them, and
+
+59
+00:03:48,523 --> 00:03:53,288
+hemoglobin floods his blood. So stop the transfusion at once, keep the vein
+
+60
+00:03:53,288 --> 00:03:54,622
+open, and give fluid.
+
+61
+00:03:55,772 --> 00:03:59,977
+Quick check. A patient is bleeding heavily, and nobody knows her blood
+
+62
+00:03:59,977 --> 00:04:02,199
+type. Which red cells are the safest?
+
+63
+00:04:07,200 --> 00:04:11,425
+O negative. No A, no B, and no D. There's no tag to attack.
+
+64
+00:04:13,574 --> 00:04:16,897
+Who hangs sugars on proteins? The ER and the Golgi.
+
+65
+00:04:16,897 --> 00:04:20,806
+N-linked sugars go on asparagine, and this starts in the ER.
+
+66
+00:04:20,806 --> 00:04:24,454
+O-linked sugars go on serine or threonine, in the Golgi.
+
+67
+00:04:24,454 --> 00:04:29,079
+Sugars help a protein to fold, to live longer, and to find its address.
+
+68
+00:04:29,079 --> 00:04:32,858
+The tag mannose-6-phosphate says: send me to the lysosome.
+
+69
+00:04:32,858 --> 00:04:36,115
+Without it, the enzymes get lost outside the cell.
+
+70
+00:04:36,115 --> 00:04:37,548
+That's I-cell disease.
+
+71
+00:04:38,698 --> 00:04:43,302
+And now, the cushion. Imagine a very long sugar chain, full of negative
+
+72
+00:04:43,302 --> 00:04:47,257
+charges. The charges push each other away, and pull in water.
+
+73
+00:04:47,257 --> 00:04:50,629
+These chains are called glycosaminoglycans, or GAGs.
+
+74
+00:04:50,629 --> 00:04:55,038
+When you press, the water moves out. When you let go, it comes back.
+
+75
+00:04:55,038 --> 00:04:57,696
+That's how cartilage carries your weight.
+
+76
+00:04:58,196 --> 00:05:01,051
+Meet the family. Hyaluronate is the longest.
+
+77
+00:05:01,051 --> 00:05:05,398
+It makes the joint slippery, and it's the only one without sulfate.
+
+78
+00:05:05,398 --> 00:05:09,745
+Chondroitin sulfate is in cartilage. Heparan sulfate is in basement
+
+79
+00:05:09,745 --> 00:05:14,612
+membranes. And heparin, from mast cells, has the strongest negative charge.
+
+80
+00:05:14,612 --> 00:05:18,180
+It wakes up antithrombin, and stops clots from growing.
+
+81
+00:05:19,330 --> 00:05:22,173
+Quick check. How does the drug heparin slow down clotting?
+
+82
+00:05:27,172 --> 00:05:31,643
+It makes antithrombin much faster. And antithrombin blocks thrombin and
+
+83
+00:05:31,643 --> 00:05:32,462
+factor ten A.
+
+84
+00:05:34,612 --> 00:05:37,556
+Old GAGs must be broken down in the lysosome.
+
+85
+00:05:37,556 --> 00:05:40,108
+If one enzyme is missing, they pile up.
+
+86
+00:05:40,108 --> 00:05:44,753
+A child with Hurler syndrome slowly gets a coarse face, a big liver and
+
+87
+00:05:44,753 --> 00:05:48,613
+spleen, and cloudy eyes. Hunter syndrome is usually milder.
+
+88
+00:05:48,613 --> 00:05:51,165
+It's X-linked, and the eyes stay clear.
+
+89
+00:05:51,165 --> 00:05:55,091
+Remember: a hunter needs clear eyes, and X marks the target.
+
+90
+00:05:56,241 --> 00:06:00,592
+Now, three patients. Case one. A woman drinks a big glass of milk.
+
+91
+00:06:00,592 --> 00:06:04,350
+One hour later, she has gas, cramps, and watery diarrhea.
+
+92
+00:06:04,350 --> 00:06:06,064
+Which sugar can't she cut?
+
+93
+00:06:11,065 --> 00:06:13,538
+Lactose. Her gut has too little lactase.
+
+94
+00:06:13,538 --> 00:06:16,753
+Bacteria eat the sugar, and the rest pulls in water.
+
+95
+00:06:18,902 --> 00:06:24,717
+Case two. A man has diabetes. At home, his blood sugar is always high.
+
+96
+00:06:24,717 --> 00:06:30,200
+But his HbA1c is surprisingly low. He also has a hemolytic anemia.
+
+97
+00:06:30,200 --> 00:06:31,945
+Why is the HbA1c low?
+
+98
+00:06:36,945 --> 00:06:40,648
+His red cells die too young. They have less time to collect sugar.
+
+99
+00:06:42,798 --> 00:06:47,013
+Case three. A three-year-old boy has a coarse face, a big liver, and
+
+100
+00:06:47,013 --> 00:06:51,166
+hearing loss. His eyes are clear. His mother's brother had the same
+
+101
+00:06:51,166 --> 00:06:52,964
+disease. Which disease is it?
+
+102
+00:06:57,964 --> 00:07:01,525
+Hunter syndrome. It's X-linked, and the corneas stay clear.
+
+103
+00:07:03,675 --> 00:07:07,149
+So remember the candy shop. Alpha bonds are food.
+
+104
+00:07:07,149 --> 00:07:12,183
+Beta bonds are fiber, except lactose. A free end reduces, and glycates:
+
+105
+00:07:12,183 --> 00:07:15,586
+that's HbA1c. One sugar decides your blood type.
+
+106
+00:07:15,586 --> 00:07:19,202
+Mannose-6-phosphate is the address of the lysosome.
+
+107
+00:07:19,202 --> 00:07:22,606
+And GAGs hold water with their negative charges.
+
+108
+00:07:23,106 --> 00:07:27,521
+This is MedPath Academy. Next: lipids, and a baby's first breath.

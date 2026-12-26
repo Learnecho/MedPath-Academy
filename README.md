@@ -4,7 +4,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 
 ## Courses
 - **Physiology** (Year 1): 10 units, 77 lessons, mastery exams.
-- **Biochemistry** (Year 1): 3 units, 20 lessons and 4 block exams.
+- **Biochemistry** (Year 1): 3 units, 21 lessons and 4 block exams.
 - **Histology** (Year 1): 3 units, 19 lessons with virtual microscope slides and 4 block exams.
 - **Genetics** (Year 1): 2 units, 12 lessons (principles of inheritance; clinical genetics: chromosomal, dominant, recessive, X-linked, repeat/imprinting disorders, cancer genetics, prenatal and newborn screening, genetic testing and pharmacogenomics) and 3 block exams.
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
@@ -16,7 +16,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 Every concept is being rebuilt as a narrated, step-by-step animation (`anim/`, linked from each lesson's Learn tab and the course home page). Each animated lesson has animated scenes with captions, narration (device voice), light sound effects, interactive pieces where useful, a recap, a 10-question quiz and 3 USMLE-style vignettes. All wording, examples and drawings are original. Narration: pre-recorded audio per caption in `anim/audio/<slug>/<scene>-<step>.mp3` (Kokoro-82M voice, Apache-2.0); device speech is the fallback. Live so far (see `anim/COVERAGE.md`): **Pathology** → Cellular adaptations; Cellular injury; Cell death; Free radical injury; Amyloidosis; Acute inflammation 1–3; Chronic inflammation; Primary immunodeficiency; Autoimmune disorders; Normocytic anemia and hemolysis; Microcytic anemias.
 
 ## First principles
-Every course page opens with "The logic of <course>" and every lesson (312 across Physiology, Pathology, Biochemistry, Histology, Genetics, Anatomy and Pharmacology) opens with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js` … `pfp5.js`).
+Every course page opens with "The logic of <course>" and every lesson (313 across Physiology, Pathology, Biochemistry, Histology, Genetics, Anatomy and Pharmacology) opens with a First principles chain: the topic rebuilt from its most basic ideas, each block linked to the next with a real-life example (`content/pfp.js` … `pfp5.js`).
 
 ## Each pathology lesson
 1. **Learn**: learning objectives, lecture notes (Foundation or USMLE depth) and an animated mechanism.
