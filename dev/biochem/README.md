@@ -13,3 +13,4 @@ When all 58 are done: physiology next (its written lessons already exist, 77, in
 Phone check: put &shy; inside long enzyme names in 4-column tables (Phospho&shy;fructo&shy;kinase) and look at the lesson at 390 px wide. Tables scroll inside .tw.
 Model for biochemistry, written and film: b-glyco (content/b2.js, episodes/b-glyco: a six-wagon train = six carbons, stations = enzymes, coins = ATP).
 Keep phosphates on the right carbon in drawings and thumbnails.
+Progress: done = lessons with a film in content/rvx.js (`claim.py next 5 --bioc` prints how many are left). Dec 25: b-glyco. Dec 26: b-water, b-energy, b-carb, b-lipid (new, content/b5.js) and b-protein (deepened in b1.js). Next new lessons: content/b6.js.

@@ -148,10 +148,11 @@ L("h-eye",[
 ["Clinical links","Retinal detachment, glaucoma, sensorineural hearing loss.","Putting it together: layers explain vision and hearing loss.","Damaged film or microphone."]]);
 /* Biochemistry */
 L("b-protein",[
-["Amino acids build proteins","Twenty amino acids with different side chains.","Their sequence decides how the protein folds.","Beads of different shapes on a string."],
-["Folding levels","Primary, secondary (helix, sheet), tertiary, quaternary.","Shape determines function.","Folding paper into a shape."],
-["Shape = function","Enzymes, channels and receptors depend on correct shape; chaperones assist folding.","Misfolding causes disease.","A key must have the right shape."],
-["Misfolding diseases","Amyloidosis, prion diseases, CF (ΔF508).","Putting it together: sequence → shape → function explains protein disorders.","A badly folded key fails to open."]]);
+["Twenty beads, one backbone","Every amino acid has the same backbone. Only the side chain differs: oily, polar, acidic or basic.","If the beads have different characters, the order of the beads matters.","The same letters can make very different words."],
+["The order contains the shape","Oily side chains move inside, away from water. Hydrogen bonds, charges and disulfide clips fix the result.","The folding chain is sticky and the cell is crowded, so it needs help.","A folded paper boat: the folds were already planned on the flat sheet."],
+["Shape is function","A channel, an enzyme or an antibody works only in the right shape. Heat or acid destroys the shape but not the chain.","So the cell must check every shape before a protein goes to work.","A bent key is still metal, but it opens nothing."],
+["Check, repair, shred","Chaperones give a second chance. What still fails is marked with ubiquitin and cut by the proteasome.","What if the check is too strict, or a bad protein escapes?","A bakery throws away burnt bread before it reaches the shop."],
+["Two ways to be sick","Lost function: the protein is destroyed (CFTR in cystic fibrosis). Sticky protein: it stays and clumps (α1-antitrypsin, amyloid, prions, sickle hemoglobin).","Putting it together: order → shape → function. One missing or changed bead can break the chain of steps at any point, and a drug that helps the shape can repair it without touching the gene.","One wrong brick can leave a gap in the wall or block the door."]]);
 L("b-dna",[
 ["DNA stores information","Two antiparallel strands with base pairing (A–T, G–C).","Cells must copy it accurately.","A recipe book with two matching copies."],
 ["Replication","Helicase, primase, DNA polymerases, ligase; leading and lagging strands.","Mistakes and damage need repair.","Copying text letter by letter."],

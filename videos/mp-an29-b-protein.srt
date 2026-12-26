@@ -1,0 +1,399 @@
+1
+00:00:00,450 --> 00:00:03,441
+A mother kisses her baby, and she tastes salt.
+
+2
+00:00:03,441 --> 00:00:07,538
+The baby coughs a lot. He's always hungry, but he doesn't grow.
+
+3
+00:00:07,538 --> 00:00:12,155
+A test finds the reason. In one protein with more than fourteen hundred
+
+4
+00:00:12,155 --> 00:00:15,211
+amino acids, a single one is missing. Just one!
+
+5
+00:00:15,211 --> 00:00:17,422
+How can that make a child so sick?
+
+6
+00:00:17,922 --> 00:00:22,387
+This is Perla. She's a protein. Right now, she's only a chain of beads.
+
+7
+00:00:22,387 --> 00:00:25,719
+But soon, she must fold into exactly the right shape.
+
+8
+00:00:25,719 --> 00:00:28,423
+Because for a protein, shape is everything.
+
+9
+00:00:29,573 --> 00:00:33,656
+Look at one bead: an amino acid. In the middle, there's a carbon.
+
+10
+00:00:33,656 --> 00:00:37,990
+It holds an amino group, an acid group, a hydrogen, and a side chain,
+
+11
+00:00:37,990 --> 00:00:40,880
+called R. The first three are always the same.
+
+12
+00:00:40,880 --> 00:00:45,528
+Only the side chain is different. There are twenty kinds, and each one has
+
+13
+00:00:45,528 --> 00:00:46,659
+its own character.
+
+14
+00:00:47,809 --> 00:00:52,385
+Put them into four groups. The oily ones, like leucine and valine, hide
+
+15
+00:00:52,385 --> 00:00:55,737
+from water. The polar ones, like serine, love water.
+
+16
+00:00:55,737 --> 00:00:59,282
+The acidic ones, aspartate and glutamate, are negative.
+
+17
+00:00:59,282 --> 00:01:02,763
+And the basic ones, lysine and arginine, are positive.
+
+18
+00:01:02,763 --> 00:01:07,597
+Histidine is basic too, but it can take or give a proton near the pH of the
+
+19
+00:01:07,597 --> 00:01:09,402
+body. So it's a good buffer.
+
+20
+00:01:10,552 --> 00:01:13,942
+A few have special talents. Glycine is the smallest.
+
+21
+00:01:13,942 --> 00:01:18,831
+It fits into the tightest corner. Proline has a stiff ring, and it breaks a
+
+22
+00:01:18,831 --> 00:01:23,721
+helix. Two cysteines can hold hands. That's a disulfide bond, strong like a
+
+23
+00:01:23,721 --> 00:01:27,632
+clip. And methionine is the first bead of every new protein.
+
+24
+00:01:28,782 --> 00:01:33,538
+Your body can't make nine of them. They are essential, and must come from
+
+25
+00:01:33,538 --> 00:01:38,228
+food: histidine, isoleucine, leucine, lysine, methionine, phenylalanine,
+
+26
+00:01:38,228 --> 00:01:42,657
+threonine, tryptophan, and valine. If only one of them runs out, the
+
+27
+00:01:42,657 --> 00:01:43,635
+building stops.
+
+28
+00:01:44,784 --> 00:01:48,990
+Quick check. Which amino acid makes a kink, and breaks an alpha helix?
+
+29
+00:01:53,990 --> 00:01:58,227
+Proline. Its side chain is a stiff ring, tied back to the backbone.
+
+30
+00:02:00,377 --> 00:02:02,962
+Now, Perla folds. There are four levels.
+
+31
+00:02:02,962 --> 00:02:07,421
+Primary structure is the order of the beads, joined by peptide bonds.
+
+32
+00:02:07,421 --> 00:02:11,234
+The gene writes this order. Secondary structure comes next.
+
+33
+00:02:11,234 --> 00:02:14,207
+The backbone makes hydrogen bonds with itself.
+
+34
+00:02:14,207 --> 00:02:18,731
+It becomes a spiral, the alpha helix, or a flat sheet, the beta sheet.
+
+35
+00:02:19,231 --> 00:02:22,789
+Tertiary structure: the whole chain becomes one body.
+
+36
+00:02:22,789 --> 00:02:26,012
+The oily side chains go inside, away from water.
+
+37
+00:02:26,012 --> 00:02:31,047
+That's the main force. Hydrogen bonds, charges, and disulfide clips hold it
+
+38
+00:02:31,047 --> 00:02:36,082
+together. And quaternary structure: several chains work as a team, like the
+
+39
+00:02:36,082 --> 00:02:37,827
+four chains of hemoglobin.
+
+40
+00:02:38,978 --> 00:02:42,718
+Who tells the chain how to fold? The order of the beads does.
+
+41
+00:02:42,718 --> 00:02:47,194
+It already contains the final shape. But the cell is very crowded, and an
+
+42
+00:02:47,194 --> 00:02:50,014
+unfinished protein is sticky. So helpers come:
+
+43
+00:02:50,014 --> 00:02:53,264
+the chaperones. Many of them are heat shock proteins.
+
+44
+00:02:53,264 --> 00:02:57,004
+They hold the chain, hide its sticky parts, and give it time.
+
+45
+00:02:58,154 --> 00:03:01,313
+Heat, acid, or strong chemicals can unfold her.
+
+46
+00:03:01,313 --> 00:03:04,742
+This is denaturation. Think of an egg in a hot pan.
+
+47
+00:03:04,742 --> 00:03:07,835
+The peptide bonds stay, but the shape is gone.
+
+48
+00:03:07,835 --> 00:03:10,188
+And without shape, there's no work.
+
+49
+00:03:11,338 --> 00:03:15,037
+Quick check. You cook an egg. Which level of protein structure is still
+
+50
+00:03:15,037 --> 00:03:15,349
+there?
+
+51
+00:03:20,350 --> 00:03:23,703
+The primary structure. Cooking doesn't cut the peptide bonds.
+
+52
+00:03:25,853 --> 00:03:28,953
+In the ER, new proteins are checked. Good shape?
+
+53
+00:03:28,953 --> 00:03:31,601
+Go on to the Golgi. Bad shape? Try again.
+
+54
+00:03:31,601 --> 00:03:35,864
+Still bad? Then it gets a tag, called ubiquitin, and goes into the
+
+55
+00:03:35,864 --> 00:03:40,191
+shredder: the proteasome. The drug bortezomib blocks this shredder.
+
+56
+00:03:40,191 --> 00:03:45,035
+Myeloma cells make so many antibodies that they choke on their own garbage.
+
+57
+00:03:46,185 --> 00:03:50,944
+Now you can understand the baby. The missing bead is phenylalanine, number
+
+58
+00:03:50,944 --> 00:03:55,509
+five hundred and eight. The protein is a chloride channel, called CFTR.
+
+59
+00:03:55,509 --> 00:03:59,818
+Without this bead, it folds badly. The ER sees it, and destroys it.
+
+60
+00:03:59,818 --> 00:04:02,776
+So almost no channel reaches the cell surface.
+
+61
+00:04:02,776 --> 00:04:06,827
+Salt stays in the sweat, and the mucus in the lungs gets thick.
+
+62
+00:04:07,326 --> 00:04:11,871
+And here's the beautiful part. This channel could still do some work, if it
+
+63
+00:04:11,871 --> 00:04:16,415
+only reached the surface. So new drugs, called correctors, help it to fold.
+
+64
+00:04:16,415 --> 00:04:19,142
+And a potentiator keeps the gate open longer.
+
+65
+00:04:19,142 --> 00:04:21,929
+We don't change the gene. We rescue the shape!
+
+66
+00:04:23,079 --> 00:04:25,704
+But what if bad proteins aren't removed?
+
+67
+00:04:25,704 --> 00:04:30,627
+They stick together. In amyloid, they stack as beta sheets, into long, hard
+
+68
+00:04:30,627 --> 00:04:34,368
+fibers. In Alzheimer disease, it's amyloid beta, and tau.
+
+69
+00:04:34,368 --> 00:04:37,191
+In Parkinson disease, it's alpha-synuclein.
+
+70
+00:04:37,191 --> 00:04:41,720
+And a prion does something terrible. A badly folded protein touches a
+
+71
+00:04:41,720 --> 00:04:46,445
+normal one, and changes its shape too. One after another, like dominoes.
+
+72
+00:04:47,595 --> 00:04:50,590
+Quick check. Which small tag sends a protein to the shredder?
+
+73
+00:04:55,590 --> 00:05:00,348
+Ubiquitin. The proteasome reads the tag, and cuts the protein into pieces.
+
+74
+00:05:02,498 --> 00:05:05,153
+After folding, many proteins get extras.
+
+75
+00:05:05,153 --> 00:05:09,202
+A phosphate works like a switch. Sugars work like an address.
+
+76
+00:05:09,202 --> 00:05:13,583
+Vitamin C helps to put OH groups on collagen, and makes it strong.
+
+77
+00:05:13,583 --> 00:05:18,561
+And vitamin K helps to put an extra acid group on clotting factors, so that
+
+78
+00:05:18,561 --> 00:05:20,021
+they can hold calcium.
+
+79
+00:05:21,171 --> 00:05:25,898
+Now, three patients. Case one. A man of thirty-eight has emphysema, and he
+
+80
+00:05:25,898 --> 00:05:28,772
+never smoked much. His liver is damaged, too.
+
+81
+00:05:28,772 --> 00:05:32,860
+Under the microscope, the liver cells are full of pink globules.
+
+82
+00:05:32,860 --> 00:05:34,713
+Which protein is stuck there?
+
+83
+00:05:39,712 --> 00:05:43,584
+Alpha-1 antitrypsin. It folds badly, and stays in the liver.
+
+84
+00:05:43,584 --> 00:05:46,423
+So nothing protects the lungs from elastase.
+
+85
+00:05:48,574 --> 00:05:52,740
+Case two. A woman of sixty loses her memory within a few weeks.
+
+86
+00:05:52,740 --> 00:05:56,708
+Her arms jerk. Her brain has many tiny holes, like a sponge.
+
+87
+00:05:56,708 --> 00:06:00,345
+There are no bacteria, and no virus. What is the cause?
+
+88
+00:06:05,346 --> 00:06:10,291
+A prion. A badly folded protein forces the normal ones into the same shape.
+
+89
+00:06:12,441 --> 00:06:16,355
+Case three. A girl has attacks of strong pain, and anemia.
+
+90
+00:06:16,355 --> 00:06:20,067
+In her hemoglobin, one glutamate is replaced by valine.
+
+91
+00:06:20,067 --> 00:06:24,252
+Why do her red cells become stiff, when there's little oxygen?
+
+92
+00:06:29,251 --> 00:06:34,189
+Valine is oily. It makes a sticky patch, and the hemoglobins join into long
+
+93
+00:06:34,189 --> 00:06:36,560
+fibers. This is sickle cell disease.
+
+94
+00:06:38,710 --> 00:06:42,953
+So remember Perla. The side chain gives each bead its character.
+
+95
+00:06:42,953 --> 00:06:46,268
+The order decides the shape. Oily parts go inside.
+
+96
+00:06:46,268 --> 00:06:49,318
+Chaperones help, and the proteasome cleans up.
+
+97
+00:06:49,318 --> 00:06:52,235
+Bad shape means lost work, or sticky fibers.
+
+98
+00:06:52,235 --> 00:06:54,953
+And today, some drugs can rescue a shape.
+
+99
+00:06:55,453 --> 00:07:00,139
+This is MedPath Academy. Next: hemoglobin, the protein that breathes with
+
+100
+00:07:00,139 --> 00:07:00,396
+you.
