@@ -1,0 +1,22 @@
+"""pub.py EP info.json : info has slug,title(app),sub,les,quiz(optional), and the publish.py fields without id. Does add, publish, commit, push, live check."""
+import sys,json,re,subprocess as sp,time,os
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))));os.chdir(R);ep=sys.argv[1];I=json.load(open(sys.argv[2]));W=f'/home/claude/w/{ep}';run=lambda *a,**k:sp.run(a,check=True,**k)
+assert len(I['title'])<=100
+run('git','pull','-q','--rebase','--autostash')
+ids=[int(x) for f in('content/rv.js','content/rvx.js') for x in re.findall(r'"?id"?:\s*"an(\d+)-',open(f).read())];N=max(ids)+1
+v=json.load(open('version.json'))['v'];v=v[:-1]+chr(ord(v[-1])+1);
+d=time.strftime('%Y.%m.%d');
+if not v.startswith(d):v=d+'a'
+c=['python3','dev/video/anime/add.py',str(N),I['slug'],W+'/out.mp4',W+'/thumb.jpg',W+'/cap.srt',I['apptitle'],I['sub'],I['les']]
+if I.get('quiz'):c.append('--quiz='+I['quiz'])
+run(*c);vid=f"an{N}-{I['slug']}";I['id']=vid;I['ep']=ep;I['kind']='Lesson';json.dump(I,open('/tmp/info.json','w'))
+run('python3','dev/video/anime/publish.py',v,'/tmp/info.json')
+if I.get('free',1):
+    f='dev/video/anime/claims.json';C=json.load(open(f));C.pop(I['slug'],None);json.dump(C,open(f,'w'),indent=0)
+run('git','add','-A');run('git','commit','-qm',f"Anime lesson: {I['commit']} (v{v})\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
+for i in range(60):
+    q=sp.check_output(['gh','api','repos/Learnecho/MedPath-Academy/actions/runs?per_page=5','-q','[.workflow_runs[]|select(.status!="completed")]|length'],text=True).strip()
+    if q=='0':break
+    time.sleep(15)
+run('git','pull','-q','--rebase');run('git','push','-q','origin','HEAD:main');print(vid,v,'pushed');sys.stdout.flush()
+run('bash','dev/video/anime/live.sh',vid,v)

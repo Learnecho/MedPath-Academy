@@ -1,0 +1,399 @@
+1
+00:00:00,450 --> 00:00:03,823
+A woman has a fever. Last week, she had chemotherapy.
+
+2
+00:00:03,823 --> 00:00:06,304
+The doctor looks for pus. There's none.
+
+3
+00:00:06,304 --> 00:00:09,422
+No red wound. No abscess. Everything looks quiet.
+
+4
+00:00:09,422 --> 00:00:12,031
+But tonight, without help, she could die.
+
+5
+00:00:12,031 --> 00:00:13,049
+What is missing?
+
+6
+00:00:13,549 --> 00:00:17,887
+This is Basil. He's a basophil, the rarest white cell in the blood.
+
+7
+00:00:17,887 --> 00:00:20,542
+He's shy, and hardly anybody notices him.
+
+8
+00:00:20,542 --> 00:00:23,585
+But if you ever see a crowd of him, be careful.
+
+9
+00:00:23,585 --> 00:00:25,462
+Today, he shows you his army.
+
+10
+00:00:26,613 --> 00:00:29,828
+Five kinds of soldiers. Neutrophils come first.
+
+11
+00:00:29,828 --> 00:00:32,634
+They eat bacteria and fungi. Lymphocytes:
+
+12
+00:00:32,634 --> 00:00:36,533
+T cells kill infected cells, and B cells make antibodies.
+
+13
+00:00:36,533 --> 00:00:39,954
+Monocytes leave the blood, and become macrophages.
+
+14
+00:00:39,954 --> 00:00:43,033
+Eosinophils fight worms, and join in allergy.
+
+15
+00:00:43,033 --> 00:00:46,112
+And basophils, like Basil, release histamine.
+
+16
+00:00:46,612 --> 00:00:50,522
+When the white count isn't normal, never look only at the total.
+
+17
+00:00:50,522 --> 00:00:54,432
+Ask: which cell is it? And use the real number, not the percent.
+
+18
+00:00:54,432 --> 00:00:57,181
+Ninety percent lymphocytes sounds like a lot.
+
+19
+00:00:57,181 --> 00:00:59,931
+But maybe there are just no neutrophils left.
+
+20
+00:01:01,081 --> 00:01:06,069
+Too few neutrophils: neutropenia. That's less than fifteen hundred in a
+
+21
+00:01:06,069 --> 00:01:09,160
+microliter. Under five hundred, it's severe.
+
+22
+00:01:09,160 --> 00:01:12,954
+Why does it happen? One: the marrow doesn't make them.
+
+23
+00:01:12,954 --> 00:01:18,083
+Chemotherapy, radiation, aplastic anemia, leukemia, or no B12 and folate.
+
+24
+00:01:18,083 --> 00:01:22,930
+Two: they're used up, or trapped. Severe sepsis, antibodies, or a big
+
+25
+00:01:22,930 --> 00:01:27,427
+spleen. Three: a drug. Clozapine, carbimazole, sulfasalazine, or
+
+26
+00:01:27,427 --> 00:01:31,080
+trimethoprim with sulfa. So, a new drug and a fever?
+
+27
+00:01:31,080 --> 00:01:33,047
+Count the neutrophils today.
+
+28
+00:01:34,197 --> 00:01:38,478
+And now we understand the woman. Pus is made of dead neutrophils.
+
+29
+00:01:38,478 --> 00:01:43,352
+No neutrophils, no pus! The germs come from her own skin, and her own gut:
+
+30
+00:01:43,352 --> 00:01:46,315
+staphylococci, and Pseudomonas. Later, fungi:
+
+31
+00:01:46,315 --> 00:01:50,070
+Candida, and Aspergillus. The fever may be the only sign.
+
+32
+00:01:50,070 --> 00:01:53,033
+So this is an emergency. Take blood cultures.
+
+33
+00:01:53,033 --> 00:01:57,446
+Then give a broad antibiotic at once. It must hit Pseudomonas, too.
+
+34
+00:01:57,446 --> 00:01:59,224
+Don't wait for the results.
+
+35
+00:02:00,374 --> 00:02:03,058
+Quick check. The white count is one thousand.
+
+36
+00:02:03,058 --> 00:02:06,398
+Twenty percent are neutrophils. The patient has a fever.
+
+37
+00:02:06,398 --> 00:02:08,426
+How many neutrophils does he have?
+
+38
+00:02:13,425 --> 00:02:17,147
+Only two hundred. That's severe neutropenia, with a fever.
+
+39
+00:02:17,147 --> 00:02:19,136
+Cultures, and antibiotics, now.
+
+40
+00:02:21,287 --> 00:02:23,784
+Now, too many neutrophils: neutrophilia.
+
+41
+00:02:23,784 --> 00:02:28,279
+Most often, it's bacteria. But it can also be dead tissue, as in a heart
+
+42
+00:02:28,279 --> 00:02:30,713
+attack. Or surgery, stress, or smoking.
+
+43
+00:02:30,713 --> 00:02:34,521
+And here's a trick. Many neutrophils don't swim in the blood.
+
+44
+00:02:34,521 --> 00:02:38,205
+They hold on to the vessel wall. Steroids make them let go.
+
+45
+00:02:38,205 --> 00:02:40,952
+So the count goes up, without any infection.
+
+46
+00:02:42,102 --> 00:02:46,122
+In a big fight, the marrow sends out soldiers that aren't ready:
+
+47
+00:02:46,122 --> 00:02:49,388
+bands, and even younger cells. This is a left shift.
+
+48
+00:02:49,388 --> 00:02:53,094
+They were made in a hurry. So you see dark, rough granules:
+
+49
+00:02:53,094 --> 00:02:55,544
+toxic granulation. And pale blue spots:
+
+50
+00:02:55,544 --> 00:02:59,564
+Döhle bodies. All this tells you: it's a reaction, not a cancer.
+
+51
+00:03:00,714 --> 00:03:03,903
+But sometimes, the count goes above fifty thousand.
+
+52
+00:03:03,903 --> 00:03:06,404
+Is it a strong reaction to an infection?
+
+53
+00:03:06,404 --> 00:03:10,657
+That's a leukemoid reaction. Or is it chronic myeloid leukemia, CML?
+
+54
+00:03:10,657 --> 00:03:13,721
+Now look for Basil! Many basophils: think of CML.
+
+55
+00:03:13,721 --> 00:03:16,911
+Then test an enzyme in the neutrophils, called LAP.
+
+56
+00:03:16,911 --> 00:03:20,538
+In a reaction, it's high, because these are real fighters.
+
+57
+00:03:20,538 --> 00:03:22,977
+In CML, it's low. And here's the proof:
+
+58
+00:03:22,977 --> 00:03:27,667
+chromosomes nine and twenty-two swap pieces, and make a new gene, BCR-ABL1.
+
+59
+00:03:28,817 --> 00:03:32,006
+Quick check. The white count is ninety thousand.
+
+60
+00:03:32,006 --> 00:03:36,790
+Many basophils. LAP is low. The spleen is big, and there's no infection.
+
+61
+00:03:36,790 --> 00:03:38,916
+Which test proves the diagnosis?
+
+62
+00:03:43,916 --> 00:03:49,662
+BCR-ABL1. It's chronic myeloid leukemia, with the Philadelphia chromosome.
+
+63
+00:03:51,812 --> 00:03:54,521
+Too many eosinophils? Remember three words:
+
+64
+00:03:54,521 --> 00:03:57,293
+allergy, drugs, worms. Allergy, like asthma.
+
+65
+00:03:57,293 --> 00:04:01,830
+Drugs, like in DRESS: a rash, fever, and sick organs, some weeks after a
+
+66
+00:04:01,830 --> 00:04:04,917
+new drug. And worms that wander through the body:
+
+67
+00:04:04,917 --> 00:04:09,517
+Strongyloides, Ascaris, Trichinella. More rarely, it's a vasculitis, weak
+
+68
+00:04:09,517 --> 00:04:14,179
+adrenal glands, or a lymphoma. If the count stays very high for months, it
+
+69
+00:04:14,179 --> 00:04:15,502
+can damage the heart.
+
+70
+00:04:16,002 --> 00:04:19,900
+And one warning. Before you give steroids, think of Strongyloides.
+
+71
+00:04:19,900 --> 00:04:24,212
+Steroids send the guards away. Then the worms spread through the gut, the
+
+72
+00:04:24,212 --> 00:04:26,634
+lungs, and the whole body. That can kill.
+
+73
+00:04:27,784 --> 00:04:30,338
+Quick check. A man grew up in the tropics.
+
+74
+00:04:30,338 --> 00:04:34,170
+His eosinophils are high. Now he needs steroids for his asthma.
+
+75
+00:04:34,170 --> 00:04:36,177
+Which worm do you test for first?
+
+76
+00:04:41,176 --> 00:04:45,216
+Strongyloides. It can live in the body for many years, without a sound.
+
+77
+00:04:47,366 --> 00:04:52,270
+Now, three patients. Case one. A man of thirty started clozapine six weeks
+
+78
+00:04:52,270 --> 00:04:56,511
+ago. Now he has a fever, a sore throat, and ulcers in his mouth.
+
+79
+00:04:56,511 --> 00:04:57,902
+What do you do first?
+
+80
+00:05:02,902 --> 00:05:05,839
+Stop the drug, and count the neutrophils at once.
+
+81
+00:05:05,839 --> 00:05:07,518
+Clozapine can wipe them out.
+
+82
+00:05:09,668 --> 00:05:14,043
+Case two. A woman of forty-five has taken prednisone for three days.
+
+83
+00:05:14,043 --> 00:05:18,033
+Her neutrophils are high. She has no fever, and no left shift.
+
+84
+00:05:18,033 --> 00:05:20,478
+She feels well. Why is the count high?
+
+85
+00:05:25,478 --> 00:05:28,687
+The steroid made the neutrophils let go of the vessel wall.
+
+86
+00:05:28,687 --> 00:05:29,829
+There's no infection.
+
+87
+00:05:31,978 --> 00:05:35,289
+Case three. A man of seventy has severe pneumonia.
+
+88
+00:05:35,289 --> 00:05:39,725
+The white count is sixty thousand. There's a left shift, with toxic
+
+89
+00:05:39,725 --> 00:05:42,374
+granules, and Döhle bodies. LAP is high.
+
+90
+00:05:42,374 --> 00:05:44,029
+No basophils. What is it?
+
+91
+00:05:49,028 --> 00:05:53,112
+A leukemoid reaction. It's a very strong answer to an infection.
+
+92
+00:05:53,112 --> 00:05:54,260
+It's not leukemia.
+
+93
+00:05:56,410 --> 00:05:59,579
+So: ask which cell, and use the real number.
+
+94
+00:05:59,579 --> 00:06:03,179
+No neutrophils: no pus, and fever is an emergency.
+
+95
+00:06:03,179 --> 00:06:06,131
+Left shift, toxic granules, Döhle bodies:
+
+96
+00:06:06,131 --> 00:06:09,011
+a reaction. Many basophils, and low LAP:
+
+97
+00:06:09,011 --> 00:06:12,539
+think of CML. Eosinophils: allergy, drugs, worms.
+
+98
+00:06:13,039 --> 00:06:16,119
+This is MedPath Academy. Basil can hide again.
+
+99
+00:06:16,119 --> 00:06:19,333
+But one group is still waiting: the lymphocytes.
+
+100
+00:06:19,333 --> 00:06:21,743
+Next: mono, and swollen lymph nodes.
