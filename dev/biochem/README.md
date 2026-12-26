@@ -10,3 +10,6 @@ For every lesson, in this order:
 3. Film: slug = the lesson id. Same kit and steps as pathology (dev/video/anime/README.md). Read the text with `node dev/video/anime/lesson.js ID`; the video quiz comes from `lesson.js ID --quiz > q.json`, then `add.py N ID out.mp4 thumb.jpg cap.srt "Title" "Subtitle" "ID" --quiz=q.json`. Bigger molecules, fewer words: show the carbon count, what enters, what leaves and who holds the brake. Heroes are molecules, enzymes or organs with a job and a problem; a dry pathway must become a story about a patient.
 4. Checks from dev/AUTHORING.md, then publish.py. It must print a "button on ID" link. Update the lesson count in README.md, EXPANSION.md and the course text in index.html.
 When all 58 are done: physiology next (its written lessons already exist, 77, in the same way: film first, deepen notes under 400 words), then microbiology, immunology and behavioral science, which do not exist yet and need a syllabus first.
+Phone check: put &shy; inside long enzyme names in 4-column tables (Phospho&shy;fructo&shy;kinase) and look at the lesson at 390 px wide. Tables scroll inside .tw.
+Model for biochemistry, written and film: b-glyco (content/b2.js, episodes/b-glyco: a six-wagon train = six carbons, stations = enzymes, coins = ATP).
+Keep phosphates on the right carbon in drawings and thumbnails.
