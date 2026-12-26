@@ -25,3 +25,6 @@ Lesson ids: the ids in content/ran.js are not always real lesson pages (p-hemost
 A scene that opens with only a title for more than 3 seconds looks empty: show the hero until the first picture appears.
 Characters added Dec 25: Captain Nika (NK cell) and Vex (tumor-progression), Sera the blood drop (tumor-clinical-characteristics), Patch the platelet and Willa = von Willebrand factor (primary-hemostasis), Rin = thrombin flame (secondary-hemostasis), Cici = protein C (other-hemostasis-disorders).
 Other courses than pathology: `claim.py next 5 --bioc` and lesson.js (written lessons without an anim/lessons file). Biochemistry plan and rules: dev/biochem/README.md.
+
+## Where films appear in the app
+Films are filed by subject automatically from the first lesson id in `les` (content/rv.js `subjOf`), so always set `les` to real lesson ids. Each film then shows at the top of its subject page (`MP.vidStrip`), as 🎬 beside its lesson, inside the lesson, and in the Video library (`#videos`, or `#videos-<subj>` for one subject). A Short follows its `slug`; if it is not pathology and has no `les`, set `subj:"bioc"` (or phys, …) on its row.
