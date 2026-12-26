@@ -1,0 +1,487 @@
+1
+00:00:00,450 --> 00:00:04,873
+A sprinter runs with all her power. Her muscles need energy faster than
+
+2
+00:00:04,873 --> 00:00:07,551
+oxygen can arrive. But her legs don't stop.
+
+3
+00:00:07,551 --> 00:00:09,731
+So where does the energy come from?
+
+4
+00:00:10,231 --> 00:00:14,299
+From one small sugar, and ten quick steps, with no oxygen at all.
+
+5
+00:00:14,299 --> 00:00:18,867
+Most students learn these steps by heart, and forget them after the exam.
+
+6
+00:00:18,867 --> 00:00:20,369
+Today, you'll ride them.
+
+7
+00:00:20,869 --> 00:00:24,790
+This is Dulcie. She's glucose: a train with six wagons.
+
+8
+00:00:24,790 --> 00:00:28,782
+Each wagon is one carbon. Her road is called glycolysis.
+
+9
+00:00:28,782 --> 00:00:30,564
+Ten stations. All aboard!
+
+10
+00:00:31,714 --> 00:00:35,415
+First, the whole trip in one breath. Six carbons go in.
+
+11
+00:00:35,415 --> 00:00:39,048
+Two pieces of three carbons come out, called pyruvate.
+
+12
+00:00:39,048 --> 00:00:43,758
+In the first half, you pay two ATP. In the second half, you earn four.
+
+13
+00:00:43,758 --> 00:00:48,401
+So you win two ATP, and two NADH. All of this happens in the cytosol.
+
+14
+00:00:49,551 --> 00:00:52,534
+But first, Dulcie needs a door into the cell.
+
+15
+00:00:52,534 --> 00:00:55,715
+The doors are called GLUT. GLUT1 is always open:
+
+16
+00:00:55,715 --> 00:00:58,367
+think of red blood cells, and the brain.
+
+17
+00:00:58,367 --> 00:01:01,349
+GLUT2 is in the liver, and in the beta cells.
+
+18
+00:01:01,349 --> 00:01:04,465
+The more sugar in the blood, the more comes in.
+
+19
+00:01:04,465 --> 00:01:07,646
+And GLUT4, in muscle and fat, waits for insulin.
+
+20
+00:01:07,646 --> 00:01:09,105
+Exercise opens it too.
+
+21
+00:01:10,255 --> 00:01:13,478
+Station one. Hexokinase hangs a phosphate on her.
+
+22
+00:01:13,478 --> 00:01:16,834
+The price: one ATP. Now she is glucose-6-phosphate.
+
+23
+00:01:16,834 --> 00:01:20,255
+And with this tag, she can't leave through the door.
+
+24
+00:01:20,255 --> 00:01:21,176
+She's trapped.
+
+25
+00:01:21,676 --> 00:01:24,907
+The liver uses another enzyme here: glucokinase.
+
+26
+00:01:24,907 --> 00:01:29,820
+Hexokinase grabs even a little sugar, and it stops when its product piles
+
+27
+00:01:29,820 --> 00:01:34,599
+up. Glucokinase waits for a big meal. It works best when blood sugar is
+
+28
+00:01:34,599 --> 00:01:37,763
+high. In the beta cells, it's the sugar sensor.
+
+29
+00:01:38,913 --> 00:01:42,354
+Station two: the same six carbons, in a new shape.
+
+30
+00:01:42,354 --> 00:01:46,827
+Fructose-6-phosphate. Now station three, the most important gate:
+
+31
+00:01:46,827 --> 00:01:51,232
+PFK-1. It takes the second ATP, and hangs on a second phosphate.
+
+32
+00:01:51,232 --> 00:01:56,187
+This is the slowest step. After this gate, the sugar is committed to the
+
+33
+00:01:56,187 --> 00:01:56,531
+trip.
+
+34
+00:01:57,681 --> 00:02:01,602
+Who opens the gate? AMP, the sign of an empty battery.
+
+35
+00:02:01,602 --> 00:02:05,159
+And the strongest key, fructose-2,6-bisphosphate.
+
+36
+00:02:05,159 --> 00:02:08,209
+Who closes it? ATP, and citrate. They say:
+
+37
+00:02:08,209 --> 00:02:11,041
+we have enough. So the logic is simple.
+
+38
+00:02:11,041 --> 00:02:14,090
+Energy low, burn sugar. Energy high, stop.
+
+39
+00:02:15,240 --> 00:02:18,743
+Quick check. Which enzyme is the main gate, and the slowest step?
+
+40
+00:02:23,743 --> 00:02:28,361
+PFK-1. If you control station three, you control the whole line.
+
+41
+00:02:30,511 --> 00:02:33,573
+Station four. Aldolase cuts the train in two.
+
+42
+00:02:33,573 --> 00:02:36,296
+Three carbons here, three carbons there.
+
+43
+00:02:36,296 --> 00:02:41,196
+The halves are not the same yet. But at station five, an isomerase turns
+
+44
+00:02:41,196 --> 00:02:45,347
+one into the other. Now we have two equal trains, called G3P.
+
+45
+00:02:45,347 --> 00:02:48,070
+So from here on, count everything twice.
+
+46
+00:02:49,220 --> 00:02:52,011
+Until now, you only paid. Now you earn.
+
+47
+00:02:52,011 --> 00:02:56,520
+Station six: each train gives electrons to NAD, and makes NADH.
+
+48
+00:02:56,520 --> 00:03:00,457
+It also picks up a new phosphate, and this one is free.
+
+49
+00:03:00,457 --> 00:03:03,535
+Station seven: that phosphate jumps to ADP.
+
+50
+00:03:03,535 --> 00:03:07,185
+ATP! Two trains, two ATP. You have your money back.
+
+51
+00:03:07,686 --> 00:03:12,734
+Station eight moves the phosphate. Station nine, enolase, takes out water.
+
+52
+00:03:12,734 --> 00:03:16,419
+Now the last phosphate sits there like a tight spring.
+
+53
+00:03:16,419 --> 00:03:19,625
+Station ten, pyruvate kinase: the spring jumps!
+
+54
+00:03:19,625 --> 00:03:22,559
+Two more ATP. And at the end, two pyruvate.
+
+55
+00:03:23,709 --> 00:03:28,190
+A little trick from the lab. Blood cells keep eating sugar, even in the
+
+56
+00:03:28,190 --> 00:03:30,967
+test tube. Then the result would be too low.
+
+57
+00:03:30,967 --> 00:03:35,195
+So the gray tube contains fluoride. It stops enolase, station nine.
+
+58
+00:03:35,195 --> 00:03:37,909
+The line stands still, and the sugar stays.
+
+59
+00:03:39,059 --> 00:03:43,310
+Quick check. Count the money. You paid two ATP, and you earned four.
+
+60
+00:03:43,310 --> 00:03:45,873
+How many ATP do you win from one glucose?
+
+61
+00:03:50,873 --> 00:03:56,325
+Two ATP, and two NADH. Not much. But it's fast, and it needs no oxygen.
+
+62
+00:03:58,475 --> 00:04:01,906
+Look at the map again. Three gates go only one way:
+
+63
+00:04:01,906 --> 00:04:05,943
+one, three, and ten. Hexokinase, PFK-1, and pyruvate kinase.
+
+64
+00:04:05,943 --> 00:04:09,105
+All the other stations work in both directions.
+
+65
+00:04:09,105 --> 00:04:13,882
+So when the liver makes new glucose, it needs another road around these
+
+66
+00:04:13,882 --> 00:04:14,689
+three gates.
+
+67
+00:04:15,839 --> 00:04:18,778
+In the liver, two hormones hold the switch.
+
+68
+00:04:18,778 --> 00:04:22,537
+After a meal, insulin raises fructose-2,6-bisphosphate.
+
+69
+00:04:22,537 --> 00:04:27,390
+The gate opens, and sugar burns. When you fast, glucagon lowers it, and
+
+70
+00:04:27,390 --> 00:04:32,517
+turns pyruvate kinase down too. So the liver saves the sugar for the brain.
+
+71
+00:04:33,667 --> 00:04:36,910
+At the last station, pyruvate has four roads.
+
+72
+00:04:36,910 --> 00:04:41,522
+With oxygen, it enters the mitochondria, and becomes acetyl-CoA.
+
+73
+00:04:41,522 --> 00:04:44,765
+There waits the big fire, with much more ATP.
+
+74
+00:04:44,765 --> 00:04:48,369
+This step needs vitamin B1. Or it becomes lactate.
+
+75
+00:04:48,369 --> 00:04:51,900
+Or alanine. Or oxaloacetate, to make new glucose.
+
+76
+00:04:53,050 --> 00:04:55,714
+Now, back to our sprinter. Why lactate?
+
+77
+00:04:55,714 --> 00:04:59,812
+Station six needs NAD. But the cell has only a little of it.
+
+78
+00:04:59,812 --> 00:05:04,456
+When all of it is full, station six stops, and the whole line stops!
+
+79
+00:05:04,956 --> 00:05:08,526
+So pyruvate takes the electrons, and becomes lactate.
+
+80
+00:05:08,526 --> 00:05:11,422
+NAD is empty again, and the trains roll on.
+
+81
+00:05:11,422 --> 00:05:14,991
+Later, the liver turns the lactate back into glucose.
+
+82
+00:05:14,991 --> 00:05:16,473
+That's the Cori cycle.
+
+83
+00:05:17,622 --> 00:05:20,506
+Quick check. Why does a hard-working muscle make lactate?
+
+84
+00:05:25,505 --> 00:05:30,667
+To get NAD back. Without NAD, station six stops, and no ATP is made.
+
+85
+00:05:32,818 --> 00:05:36,664
+One cell lives only on this road: the red blood cell.
+
+86
+00:05:36,664 --> 00:05:41,380
+It has no mitochondria. If pyruvate kinase is weak, ATP runs low.
+
+87
+00:05:41,380 --> 00:05:46,025
+The pumps fail, the cell gets stiff, and the spleen destroys it.
+
+88
+00:05:46,025 --> 00:05:50,016
+This is pyruvate kinase deficiency, a hemolytic anemia.
+
+89
+00:05:50,516 --> 00:05:54,610
+The line is blocked near the end, so a side product piles up:
+
+90
+00:05:54,610 --> 00:05:58,503
+2,3-BPG. It makes hemoglobin let go of oxygen more easily.
+
+91
+00:05:58,503 --> 00:06:03,403
+That's why these patients often feel better than their blood count looks.
+
+92
+00:06:04,554 --> 00:06:08,808
+And many cancer cells love this road, even when oxygen is there.
+
+93
+00:06:08,808 --> 00:06:13,660
+That's the Warburg effect. They eat so much sugar that a PET scan can see
+
+94
+00:06:13,660 --> 00:06:18,379
+them. The scan uses marked glucose. It gets its tag at station one, and
+
+95
+00:06:18,379 --> 00:06:20,373
+it's trapped. The tumor glows.
+
+96
+00:06:21,523 --> 00:06:26,241
+Ride it once more. One, hexokinase. Two, isomerase.
+
+97
+00:06:26,241 --> 00:06:31,052
+Three, PFK-1. Four, aldolase. Five, isomerase again.
+
+98
+00:06:31,052 --> 00:06:36,141
+Six, G3P dehydrogenase. Seven, phosphoglycerate kinase.
+
+99
+00:06:36,141 --> 00:06:40,859
+Eight, mutase. Nine, enolase. Ten, pyruvate kinase.
+
+100
+00:06:42,009 --> 00:06:46,488
+Now, three patients. Case one. A girl is pale since birth.
+
+101
+00:06:46,488 --> 00:06:49,809
+Her eyes are yellow, and her spleen is big.
+
+102
+00:06:49,809 --> 00:06:52,898
+Her G6PD is normal, but 2,3-BPG is high.
+
+103
+00:06:52,898 --> 00:06:54,519
+Which enzyme is weak?
+
+104
+00:06:59,519 --> 00:07:04,664
+Pyruvate kinase, station ten. Too little ATP, so the red cells become stiff
+
+105
+00:07:04,664 --> 00:07:05,350
+and break.
+
+106
+00:07:07,501 --> 00:07:10,794
+Case two. A man drinks a lot, and eats very little.
+
+107
+00:07:10,794 --> 00:07:14,024
+In the hospital, he gets only sugar into his vein.
+
+108
+00:07:14,024 --> 00:07:18,738
+Soon he's confused, his eyes don't move well, and he can't walk straight.
+
+109
+00:07:18,738 --> 00:07:20,547
+Which vitamin was forgotten?
+
+110
+00:07:25,547 --> 00:07:30,064
+Vitamin B1, thiamine. Without it, pyruvate can't enter the big fire.
+
+111
+00:07:30,064 --> 00:07:32,920
+Give thiamine with the sugar, or before it.
+
+112
+00:07:35,070 --> 00:07:39,722
+Case three. A woman has septic shock. Her blood pressure is very low, and
+
+113
+00:07:39,722 --> 00:07:44,054
+her skin is cold. Her blood is acidic, and her lactate is very high.
+
+114
+00:07:44,054 --> 00:07:45,520
+What's the main reason?
+
+115
+00:07:50,520 --> 00:07:55,340
+Too little oxygen reaches her cells. So they live on glycolysis alone, and
+
+116
+00:07:55,340 --> 00:07:56,512
+the lactate rises.
+
+117
+00:07:58,662 --> 00:08:01,907
+So remember the trip. Pay two, cut, earn four.
+
+118
+00:08:01,907 --> 00:08:04,800
+Three one-way gates: one, three, and ten.
+
+119
+00:08:04,800 --> 00:08:09,809
+PFK-1 holds the brake. And when oxygen is short, lactate keeps the line
+
+120
+00:08:09,809 --> 00:08:10,303
+moving.
+
+121
+00:08:10,803 --> 00:08:15,862
+This is MedPath Academy. Next: what happens to pyruvate, when the big fire
+
+122
+00:08:15,862 --> 00:08:16,409
+is open?
