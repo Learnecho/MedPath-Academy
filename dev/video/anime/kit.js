@@ -107,7 +107,7 @@ function cell(st,x,y,w,h,t,o={}){const[f,s,n]=LOOK[st],q=Math.min(w,h),sd=o.sd||
 // plain card with a title
 function card(x,y,w,h,k,ttl,col=C.ink){if(k<=0)return false;g.save();g.translate(x+w/2,y+h/2);const p=pop(k);g.scale(p,p);rr(-w/2,-h/2,w,h,38,'#fff8ef','#e3b98f',6);if(ttl)txt(ttl,0,-h/2+58,56,col);g.restore();return k>=1}
 // P = pill timed to a phrase, text colour chosen by itself, kept inside the frame. sky = plain gradient background. ball = labelled particle
-const lum=c=>{const n=parseInt(c.slice(1),16);return((n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11)};
+const lum=c=>{if(c.length===4)c='#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];const n=parseInt(c.slice(1),16);return((n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11)};
 function P(s,x,y,sz,bg,b,ph,o={}){if(ph&&typeof ph==='object')o=ph;const k=typeof b==='number'?b:K(b,ph);if(k<=0)return;g.save();for(;;){g.font=`700 ${sz}px F`;if(g.measureText(s).width+sz*1.3<(o.mw||1860)||sz<24)break;sz--}const w=g.measureText(s).width+sz*1.3;g.restore();x=cl(x,w/2+24,W-w/2-24);pill(s,x,y,sz,bg,o.fg||(lum(bg)>150?C.ink:'#fff'),k)}
 function sky(a,b){const G=g.createLinearGradient(0,0,0,H);G.addColorStop(0,a);G.addColorStop(1,b);g.fillStyle=G;g.fillRect(0,0,W,H)}
 function ball(s,x,y,r,col,o={}){if(r<=0)return;g.save();g.globalAlpha*=o.al??1;circ(x,y,r,col,o.st||C.ink,Math.max(2,r*.09));circ(x-r*.42,y-r*.62,r*.13,'rgba(255,255,255,.6)');if(s){let z=r*(s.length>3?.62:s.length>2?.75:.95);g.font=`800 ${z}px B`;g.fillStyle=o.fg||(lum(col)>150?C.ink:'#fff');g.textAlign='center';g.textBaseline='middle';g.fillText(s,x,y+r*.06)}g.restore()}

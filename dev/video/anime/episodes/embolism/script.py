@@ -38,7 +38,7 @@ S=[
 ("end","b","This is MedPath Academy. Next: a new chapter. Some babies are born with a piece of the immune army missing. Which piece is it?"),
 ]
 SAY=[("D-dimer","dee dimer"),("CT","C T"),("ECG","E C G"),("BNP","B N P"),("DIC","D I C"),("MedPath","Med Path")]
-IPA={"dimer":"dˈaɪmɚ","embolus":"ˈɛmbələs","emboli":"ˈɛmbəlˌaɪ","embolism":"ˈɛmbəlˌɪzəm","thrombus":"θɹˈɑːmbəs","amniotic":"ˌæmniˈɑːɾɪk","cava":"kˈeɪvə","vena":"vˈiːnə","thrombolysis":"θɹɑːmbˈɑːləsɪs","foramen":"fɚɹˈeɪmən","ovale":"oʊvˈæli","patent":"pˈeɪtənt","atria":"ˈeɪtɹiə","aorta":"eɪˈɔːɹɾə","angiography":"ˌændʒiˈɑːɡɹəfi","saddle":"sˈædəl","septum":"sˈɛptəm","anticoagulant":"ˌæntikoʊˈæɡjələnt","eosinophils":"ˌiːəsˈɪnəfˌɪlz","infarct":"ˈɪnfɑːɹkt","infarcts":"ˈɪnfɑːɹkts","necrosis":"nəkɹˈoʊsɪs","creatinine":"kɹiˈætənˌiːn","sputum":"spjˈuːɾəm","heparin":"hˈɛpɚɹɪn","hepatic":"həpˈæɾɪk","abscesses":"ˈæbsɛsᵻz"}
+IPA={"dimer":"dˈaɪmɚ","embolus":"ˈɛmbələs","emboli":"ˈɛmbəlˌaɪ","embolism":"ˈɛmbəlˌɪzəm","thrombus":"θɹˈɑːmbəs","amniotic":"ˌæmniˈɑːɾɪk","cava":"kˈeɪvə","vena":"vˈiːnə","thrombolysis":"θɹɑːmbˈɑːləsɪs","foramen":"fɚɹˈeɪmən","ovale":"oʊvˈɑːli","patent":"pˈeɪtənt","atria":"ˈeɪtɹiə","aorta":"eɪˈɔːɹɾə","angiography":"ˌændʒiˈɑːɡɹəfi","saddle":"sˈædəl","septum":"sˈɛptəm","anticoagulant":"ˌæntikoʊˈæɡjələnt","eosinophils":"ˌiːəsˈɪnəfˌɪlz","infarct":"ˈɪnfɑːɹkt","infarcts":"ˈɪnfɑːɹkts","necrosis":"nəkɹˈoʊsɪs","creatinine":"kɹiˈætənˌiːn","sputum":"spjˈuːɾəm","heparin":"hˈɛpɚɹɪn","hepatic":"həpˈæɾɪk","abscesses":"ˈæbsɛsᵻz"}
 MED=1
 KEY=-3
 BPM=96
