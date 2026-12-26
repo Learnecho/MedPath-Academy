@@ -1,0 +1,391 @@
+1
+00:00:00,450 --> 00:00:04,944
+A man steps out of a hot shower. And his whole skin starts to itch, like
+
+2
+00:00:04,944 --> 00:00:07,627
+fire. His face is deep red. His head hurts.
+
+3
+00:00:07,627 --> 00:00:10,810
+And in his vessels, the blood is as thick as syrup.
+
+4
+00:00:10,810 --> 00:00:14,243
+He doesn't have too few red cells. He has far too many!
+
+5
+00:00:14,243 --> 00:00:15,304
+Who ordered them?
+
+6
+00:00:15,804 --> 00:00:18,808
+This is Epo. That's short for erythropoietin.
+
+7
+00:00:18,808 --> 00:00:23,680
+He's a messenger from the kidney. When oxygen is low, he runs to the bone
+
+8
+00:00:23,680 --> 00:00:26,683
+marrow, and he calls: more red cells, please!
+
+9
+00:00:26,683 --> 00:00:29,487
+So today, we ask one question. Was it Epo?
+
+10
+00:00:30,637 --> 00:00:33,283
+Too many red cells: that's polycythemia.
+
+11
+00:00:33,283 --> 00:00:37,318
+Hemoglobin and hematocrit are high. Thick blood flows slowly.
+
+12
+00:00:37,318 --> 00:00:41,420
+So it can clot. But first, be sure. The hematocrit is a share:
+
+13
+00:00:41,420 --> 00:00:45,587
+how much of the blood is red cells. Now, take away some plasma.
+
+14
+00:00:45,587 --> 00:00:49,358
+The number of cells is the same. But their share goes up!
+
+15
+00:00:49,358 --> 00:00:51,343
+This is relative polycythemia.
+
+16
+00:00:51,843 --> 00:00:55,692
+Think of a patient who lost water. Or took too many diuretics.
+
+17
+00:00:55,692 --> 00:00:59,728
+Or has bad burns. Or a stressed smoker, with high blood pressure.
+
+18
+00:00:59,728 --> 00:01:03,205
+Give the fluid back, and the hematocrit is normal again.
+
+19
+00:01:04,355 --> 00:01:09,140
+But if there really are too many red cells, it's absolute polycythemia.
+
+20
+00:01:09,140 --> 00:01:13,588
+And now, measure Epo. Is Epo low? Then nobody ordered these cells.
+
+21
+00:01:13,588 --> 00:01:17,228
+The marrow works on its own. That's polycythemia vera.
+
+22
+00:01:17,228 --> 00:01:19,924
+Is Epo high? Then somebody ordered them.
+
+23
+00:01:19,924 --> 00:01:24,237
+That's secondary polycythemia. One hormone, and the road splits.
+
+24
+00:01:25,387 --> 00:01:29,626
+Quick check. A man worked all day in the hot sun, and drank nothing.
+
+25
+00:01:29,626 --> 00:01:33,864
+His hematocrit is fifty-six. After two liters of fluid, it's normal.
+
+26
+00:01:33,864 --> 00:01:34,986
+Which type was it?
+
+27
+00:01:39,986 --> 00:01:42,404
+Relative. He never had too many red cells.
+
+28
+00:01:42,404 --> 00:01:43,843
+He had too little plasma.
+
+29
+00:01:45,993 --> 00:01:51,334
+Now, polycythemia vera. On a normal day, Epo rings at the young red cell.
+
+30
+00:01:51,334 --> 00:01:54,479
+Inside, a switch goes on. It's called JAK2.
+
+31
+00:01:54,479 --> 00:01:57,991
+The cell divides, and the switch goes off again.
+
+32
+00:01:57,991 --> 00:02:02,161
+In polycythemia vera, one mutation holds the switch down:
+
+33
+00:02:02,161 --> 00:02:06,769
+V617F. Now it's always on. The marrow doesn't need Epo anymore.
+
+34
+00:02:06,769 --> 00:02:11,597
+And it's not only red cells. White cells and platelets go up, too.
+
+35
+00:02:11,597 --> 00:02:15,694
+The kidney sees plenty of oxygen, and keeps Epo at home.
+
+36
+00:02:15,694 --> 00:02:16,718
+So Epo is low.
+
+37
+00:02:17,868 --> 00:02:22,383
+What does the patient feel? Headache, and blurred vision, because the blood
+
+38
+00:02:22,383 --> 00:02:26,837
+is thick. A red face. Itching after a hot shower, because histamine is set
+
+39
+00:02:26,837 --> 00:02:30,148
+free. Burning, red hands and feet: tiny platelet clots.
+
+40
+00:02:30,148 --> 00:02:34,482
+The spleen is big. So many cells are made and broken down that uric acid
+
+41
+00:02:34,482 --> 00:02:36,950
+goes up. That means gout. Stomach ulcers.
+
+42
+00:02:36,950 --> 00:02:40,381
+And clots in strange places, like the veins of the liver.
+
+43
+00:02:40,381 --> 00:02:42,126
+This is Budd-Chiari syndrome.
+
+44
+00:02:43,276 --> 00:02:47,873
+The treatment is almost too simple. Take blood away, again and again, until
+
+45
+00:02:47,873 --> 00:02:52,163
+the hematocrit is under forty-five. Add aspirin in a low dose, against
+
+46
+00:02:52,163 --> 00:02:56,025
+clots. If the risk is high, because of age, or an old clot, add
+
+47
+00:02:56,025 --> 00:02:58,660
+hydroxyurea. Ruxolitinib is another choice.
+
+48
+00:02:58,660 --> 00:03:01,909
+It blocks the switch. And watch the patient for life.
+
+49
+00:03:01,909 --> 00:03:06,444
+After many years, the marrow can turn into a scar, or into acute leukemia.
+
+50
+00:03:07,594 --> 00:03:10,319
+Quick check. The hematocrit is fifty-eight.
+
+51
+00:03:10,319 --> 00:03:14,122
+Epo is low. The JAK2 switch is stuck, and the spleen is big.
+
+52
+00:03:14,122 --> 00:03:15,452
+What do you do first?
+
+53
+00:03:20,452 --> 00:03:24,609
+Take blood. Bring the hematocrit under forty-five, and give low-dose
+
+54
+00:03:24,609 --> 00:03:25,099
+aspirin.
+
+55
+00:03:27,249 --> 00:03:31,406
+Now, the other road. Epo is high. Most often, he has a good reason:
+
+56
+00:03:31,406 --> 00:03:34,509
+there's too little oxygen. Sick lungs, as in COPD.
+
+57
+00:03:34,509 --> 00:03:39,101
+Life on a high mountain. A heart defect, where blue blood skips the lungs.
+
+58
+00:03:39,101 --> 00:03:43,321
+Sleep apnea. And smoking, because carbon monoxide takes the seats of
+
+59
+00:03:43,321 --> 00:03:47,292
+oxygen. The marrow does what Epo says. But only red cells go up.
+
+60
+00:03:47,292 --> 00:03:51,884
+White cells and platelets are normal. The spleen isn't big, and there's no
+
+61
+00:03:51,884 --> 00:03:52,380
+itching.
+
+62
+00:03:52,880 --> 00:03:56,570
+But what if there's enough oxygen, and Epo is still high?
+
+63
+00:03:56,570 --> 00:03:59,872
+Then somebody sends false orders. Look for a tumor.
+
+64
+00:03:59,872 --> 00:04:04,340
+First, in the kidney. Then the liver, the cerebellum, and the uterus.
+
+65
+00:04:04,340 --> 00:04:08,613
+Or somebody used a needle: doping, with Epo, or with testosterone.
+
+66
+00:04:09,763 --> 00:04:13,300
+Quick check. A man has a high hematocrit, and high Epo.
+
+67
+00:04:13,300 --> 00:04:16,193
+His lungs are fine, and his oxygen is normal.
+
+68
+00:04:16,193 --> 00:04:19,344
+There's blood in his urine. What do you look for?
+
+69
+00:04:24,343 --> 00:04:27,520
+A kidney tumor. It makes Epo, without any need for it.
+
+70
+00:04:29,670 --> 00:04:32,446
+So, three types, and three answers. Vera:
+
+71
+00:04:32,446 --> 00:04:35,492
+take blood away. Secondary: treat the reason.
+
+72
+00:04:35,492 --> 00:04:38,335
+Give oxygen, stop smoking, find the tumor.
+
+73
+00:04:38,335 --> 00:04:42,261
+Relative: give fluid. If you mix them up, you can do harm.
+
+74
+00:04:42,261 --> 00:04:46,865
+So measure Epo, test JAK2, and look at the oxygen, before you treat.
+
+75
+00:04:48,015 --> 00:04:53,077
+Now, three patients. Case one. A man of sixty-two itches after every hot
+
+76
+00:04:53,077 --> 00:04:56,171
+shower. His face is red, and his hands burn.
+
+77
+00:04:56,171 --> 00:04:59,757
+Red cells, white cells, and platelets are all high.
+
+78
+00:04:59,757 --> 00:05:02,147
+Epo is low. Which gene is mutated?
+
+79
+00:05:07,148 --> 00:05:12,003
+JAK2. This is polycythemia vera. All three cell lines are up, without any
+
+80
+00:05:12,003 --> 00:05:12,403
+order.
+
+81
+00:05:14,552 --> 00:05:18,648
+Case two. A man of sixty-five has smoked for forty years.
+
+82
+00:05:18,648 --> 00:05:23,318
+He has COPD, and his oxygen is low. The hematocrit is fifty-five.
+
+83
+00:05:23,318 --> 00:05:27,126
+White cells and platelets are normal. How is his Epo?
+
+84
+00:05:32,126 --> 00:05:36,375
+High. The kidney feels the low oxygen, and calls for more red cells.
+
+85
+00:05:38,525 --> 00:05:42,670
+Case three. A woman of thirty-eight has belly pain, and her liver is
+
+86
+00:05:42,670 --> 00:05:45,291
+swollen. There's a clot in the liver veins.
+
+87
+00:05:45,291 --> 00:05:48,705
+The hematocrit is fifty-two, and the platelets are high.
+
+88
+00:05:48,705 --> 00:05:51,509
+Which test do you order for her blood disease?
+
+89
+00:05:56,509 --> 00:06:00,951
+A JAK2 test. A clot in the liver veins can be the first sign of
+
+90
+00:06:00,951 --> 00:06:02,220
+polycythemia vera.
+
+91
+00:06:04,370 --> 00:06:07,264
+So: a high hematocrit, and one question.
+
+92
+00:06:07,264 --> 00:06:10,738
+Is it real? If plasma is missing, it's relative.
+
+93
+00:06:10,738 --> 00:06:14,935
+Epo low, and JAK2 stuck: vera. Itching, big spleen, clots.
+
+94
+00:06:14,935 --> 00:06:18,987
+Take blood. Epo high: secondary. Low oxygen, or a tumor.
+
+95
+00:06:18,987 --> 00:06:22,460
+And the danger is always thick blood, and clots.
+
+96
+00:06:22,961 --> 00:06:25,814
+This is MedPath Academy. Epo can rest now.
+
+97
+00:06:25,814 --> 00:06:29,143
+But in the marrow, another army is getting ready.
+
+98
+00:06:29,143 --> 00:06:31,045
+Next: the white blood cells.
