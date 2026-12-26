@@ -1,0 +1,523 @@
+1
+00:00:00,450 --> 00:00:03,414
+Seven days after a hip operation, she stands up.
+
+2
+00:00:03,414 --> 00:00:07,427
+And suddenly, she can't breathe. Something was hiding in her leg.
+
+3
+00:00:07,427 --> 00:00:08,786
+And it has just moved.
+
+4
+00:00:09,286 --> 00:00:12,547
+Go back five days. Inside a vein, something wakes up.
+
+5
+00:00:12,547 --> 00:00:15,624
+It remembers nothing. Who am I? And why am I here?
+
+6
+00:00:16,123 --> 00:00:20,521
+This is Stripe. He's a thrombus: a blood clot inside a living vessel.
+
+7
+00:00:20,521 --> 00:00:23,962
+He's made of platelets, fibrin, and trapped red cells.
+
+8
+00:00:23,962 --> 00:00:27,022
+Tonight we ask three questions. Why was he born?
+
+9
+00:00:27,022 --> 00:00:29,890
+How do we recognize him? And how will he end?
+
+10
+00:00:31,040 --> 00:00:34,251
+At a cut, a clot is a hero. It stops the bleeding.
+
+11
+00:00:34,251 --> 00:00:37,397
+A thrombus does the same work in the wrong place.
+
+12
+00:00:37,397 --> 00:00:40,929
+It holds on to the vessel wall, and it blocks the road.
+
+13
+00:00:40,929 --> 00:00:44,654
+Is the blood outside the vessel? Then it's not a thrombus.
+
+14
+00:00:44,654 --> 00:00:45,681
+It's a hematoma.
+
+15
+00:00:46,831 --> 00:00:49,940
+So, why was Stripe born? There are three reasons.
+
+16
+00:00:49,940 --> 00:00:52,414
+Together, we call them Virchow's triad.
+
+17
+00:00:52,414 --> 00:00:55,459
+Think of a traffic jam. One: the road is broken.
+
+18
+00:00:55,459 --> 00:00:58,885
+The vessel wall is hurt. Two: the traffic is too slow.
+
+19
+00:00:58,885 --> 00:01:02,057
+The flow is wrong. Three: there are too many cars.
+
+20
+00:01:02,057 --> 00:01:05,419
+The blood clots too easily. One reason can be enough.
+
+21
+00:01:05,419 --> 00:01:07,196
+Two together are much worse.
+
+22
+00:01:08,346 --> 00:01:11,936
+Reason one: the wall. A healthy wall is a smooth road.
+
+23
+00:01:11,936 --> 00:01:16,258
+It makes nitric oxide and prostacyclin, so platelets don't stick.
+
+24
+00:01:16,258 --> 00:01:20,647
+It carries thrombomodulin, and that wakes up protein C, the brake.
+
+25
+00:01:20,647 --> 00:01:24,437
+Now, break the wall. Collagen and tissue factor lie open.
+
+26
+00:01:24,437 --> 00:01:26,565
+And the platelets stick at once.
+
+27
+00:01:27,066 --> 00:01:31,855
+What breaks it? In arteries, above all, a fatty plaque that tears open.
+
+28
+00:01:31,855 --> 00:01:36,846
+Smoking, high blood pressure, diabetes, and high cholesterol hurt the wall
+
+29
+00:01:36,846 --> 00:01:41,703
+for years. Other causes are vasculitis, injury, surgery, a catheter, and
+
+30
+00:01:41,703 --> 00:01:42,850
+bacterial toxins.
+
+31
+00:01:43,999 --> 00:01:48,825
+Reason two: the flow. Moving blood washes the active clotting factors away,
+
+32
+00:01:48,825 --> 00:01:53,393
+and the liver removes them. But when blood stands still, they stay, and
+
+33
+00:01:53,393 --> 00:01:58,026
+they pile up. This is stasis. Think of days in bed, a long flight, heart
+
+34
+00:01:58,026 --> 00:02:02,723
+failure, varicose veins, or a pregnancy that presses on the pelvic veins.
+
+35
+00:02:03,222 --> 00:02:08,090
+Blood that swirls is a problem too. Turbulence hurts the wall, and it makes
+
+36
+00:02:08,090 --> 00:02:12,699
+quiet corners. You find it where arteries divide, and in an aneurysm, a
+
+37
+00:02:12,699 --> 00:02:17,242
+bulge in the wall. And in atrial fibrillation, the atrium only shakes.
+
+38
+00:02:17,242 --> 00:02:21,072
+Its small pocket, the left atrial appendage, doesn't empty.
+
+39
+00:02:21,072 --> 00:02:22,500
+So a clot grows there.
+
+40
+00:02:23,650 --> 00:02:27,868
+Reason three: the blood itself. Some people are born with it.
+
+41
+00:02:27,868 --> 00:02:32,707
+Factor five Leiden, the prothrombin mutation, or too little protein C,
+
+42
+00:02:32,707 --> 00:02:36,026
+protein S, or antithrombin. Others get it later:
+
+43
+00:02:36,026 --> 00:02:41,142
+from cancer, estrogen, pregnancy, antiphospholipid syndrome, HIT, smoking,
+
+44
+00:02:41,142 --> 00:02:41,903
+or obesity.
+
+45
+00:02:42,402 --> 00:02:46,300
+But a weak gene can sleep for years. Then comes one long flight.
+
+46
+00:02:46,300 --> 00:02:49,345
+The blood stands still. Now there are two reasons.
+
+47
+00:02:49,345 --> 00:02:50,624
+And the clot is born.
+
+48
+00:02:51,775 --> 00:02:54,572
+Quick check. A man has atrial fibrillation.
+
+49
+00:02:54,572 --> 00:02:58,149
+His atrium only shakes, and a clot grows in the pocket.
+
+50
+00:02:58,149 --> 00:03:00,036
+Which reason is the main one?
+
+51
+00:03:05,036 --> 00:03:07,623
+The flow. The blood stands still in the appendage.
+
+52
+00:03:09,773 --> 00:03:13,548
+Clots come in two families. In an artery, blood runs fast.
+
+53
+00:03:13,548 --> 00:03:17,322
+The clot sits on a torn plaque, and it's mostly platelets.
+
+54
+00:03:17,322 --> 00:03:21,877
+So it's pale: a white thrombus. It often closes the artery completely.
+
+55
+00:03:22,377 --> 00:03:26,083
+In a vein, blood is slow. Fibrin catches many red cells.
+
+56
+00:03:26,083 --> 00:03:30,781
+So the clot is dark: a red thrombus. It grows toward the heart, and its
+
+57
+00:03:30,781 --> 00:03:33,890
+long tail swings free. That tail can break off.
+
+58
+00:03:34,390 --> 00:03:38,845
+So the medicine follows the clot. A white clot is made of platelets:
+
+59
+00:03:38,845 --> 00:03:41,858
+think of aspirin and other antiplatelet drugs.
+
+60
+00:03:41,858 --> 00:03:46,312
+A red clot is rich in fibrin: think of anticoagulants, like heparin.
+
+61
+00:03:47,462 --> 00:03:51,626
+Now, look at Stripe's shirt. The pale lines are platelets and fibrin.
+
+62
+00:03:51,626 --> 00:03:56,091
+The dark lines are red cells. The moving blood laid them down, layer after
+
+63
+00:03:56,091 --> 00:03:59,712
+layer. These are the lines of Zahn. They tell you one thing:
+
+64
+00:03:59,712 --> 00:04:03,091
+this clot was made in flowing blood, in a living person.
+
+65
+00:04:03,591 --> 00:04:08,170
+After death, blood also becomes solid. But that clot isn't fixed to the
+
+66
+00:04:08,170 --> 00:04:11,072
+wall. It's soft, and it has no lines of Zahn.
+
+67
+00:04:11,072 --> 00:04:15,908
+The heavy red cells sink. So it's dark red below, like jelly, and yellow on
+
+68
+00:04:15,908 --> 00:04:17,327
+top, like chicken fat.
+
+69
+00:04:18,477 --> 00:04:22,029
+Quick check. At an autopsy, you find a clot in a vessel.
+
+70
+00:04:22,029 --> 00:04:26,214
+It's firm. It's fixed to the wall. And it has pale and dark lines.
+
+71
+00:04:26,214 --> 00:04:27,292
+When was it made?
+
+72
+00:04:32,292 --> 00:04:35,531
+During life. It has lines of Zahn, and it's fixed to the wall.
+
+73
+00:04:37,680 --> 00:04:40,777
+So, how will Stripe end? There are four roads.
+
+74
+00:04:40,777 --> 00:04:44,143
+Road one: he dissolves. The vessel wall sends tPA.
+
+75
+00:04:44,143 --> 00:04:48,384
+It turns plasminogen into plasmin, and plasmin cuts the fibrin.
+
+76
+00:04:48,384 --> 00:04:51,010
+This works best when the clot is young.
+
+77
+00:04:51,010 --> 00:04:54,780
+The drug alteplase does the same. The price is bleeding.
+
+78
+00:04:55,280 --> 00:04:59,141
+Road two: he grows along the vessel. This is propagation.
+
+79
+00:04:59,141 --> 00:05:02,054
+Road three: a piece breaks off and travels.
+
+80
+00:05:02,054 --> 00:05:05,441
+Now it's an embolus. Road four: he becomes a scar.
+
+81
+00:05:05,441 --> 00:05:10,047
+Macrophages clean up, and fibroblasts and new small vessels grow in.
+
+82
+00:05:10,047 --> 00:05:14,992
+This is organization. New channels can open, and some blood passes again.
+
+83
+00:05:14,992 --> 00:05:16,550
+This is recanalization.
+
+84
+00:05:17,700 --> 00:05:21,357
+Stripe's favorite birthplace is a deep vein of the calf.
+
+85
+00:05:21,357 --> 00:05:26,124
+This is deep vein thrombosis, or DVT. From there he can grow to the knee,
+
+86
+00:05:26,124 --> 00:05:30,629
+the thigh, and the pelvis. The higher he sits, the bigger the danger.
+
+87
+00:05:30,629 --> 00:05:35,397
+One leg is swollen, warm, and painful. But often, there's no sign at all.
+
+88
+00:05:35,897 --> 00:05:40,126
+And if a piece breaks off? It goes up the big vein, through the right
+
+89
+00:05:40,126 --> 00:05:43,497
+heart, and into the lung. This is a pulmonary embolism.
+
+90
+00:05:43,497 --> 00:05:46,746
+She can't breathe. Her chest hurts with every breath.
+
+91
+00:05:46,746 --> 00:05:49,933
+Her heart races. A very big one can kill in minutes.
+
+92
+00:05:49,933 --> 00:05:52,323
+We follow this trip in the next lesson.
+
+93
+00:05:53,473 --> 00:05:58,009
+In an artery, the story is different. A plaque grows for thirty years, and
+
+94
+00:05:58,009 --> 00:06:00,644
+nobody notices. Then one morning, it tears.
+
+95
+00:06:00,644 --> 00:06:04,812
+Platelets stick, wake up, and pile up. Within minutes, the artery is
+
+96
+00:06:04,812 --> 00:06:07,387
+closed. In the heart, it's a heart attack.
+
+97
+00:06:07,387 --> 00:06:10,635
+In the brain, a stroke. In the leg, a cold, pale leg.
+
+98
+00:06:10,635 --> 00:06:13,393
+Decades for the plaque. Minutes for the clot.
+
+99
+00:06:14,543 --> 00:06:17,230
+Can we stop Stripe before he's born? Yes.
+
+100
+00:06:17,230 --> 00:06:20,571
+Attack the three reasons. Walk early after surgery.
+
+101
+00:06:20,571 --> 00:06:25,354
+Press the legs with compression. And give low-dose heparin to patients at
+
+102
+00:06:25,354 --> 00:06:26,009
+high risk.
+
+103
+00:06:26,509 --> 00:06:30,222
+And when a vein clot is already there? Give an anticoagulant.
+
+104
+00:06:30,222 --> 00:06:34,116
+It stops the clot from growing, while the body slowly clears it.
+
+105
+00:06:34,116 --> 00:06:38,315
+If the patient can't take one, a filter in the big vein can catch the
+
+106
+00:06:38,315 --> 00:06:38,741
+pieces.
+
+107
+00:06:39,891 --> 00:06:43,045
+Quick check. She has a clot in her leg, and you give heparin.
+
+108
+00:06:43,045 --> 00:06:44,803
+What does heparin do to this clot?
+
+109
+00:06:49,803 --> 00:06:53,404
+It stops the clot from growing. Her own plasmin does the melting.
+
+110
+00:06:55,554 --> 00:07:00,406
+Now, three patients. Case one. A woman of sixty-eight had a new hip five
+
+111
+00:07:00,406 --> 00:07:04,988
+days ago. She stayed in bed. Now her left calf is swollen, warm, and
+
+112
+00:07:04,988 --> 00:07:08,560
+painful. Ultrasound shows a clot in the femoral vein.
+
+113
+00:07:08,560 --> 00:07:09,638
+What started it?
+
+114
+00:07:14,639 --> 00:07:19,076
+Blood that stood still, plus surgery. Surgery hurts vessels, and it makes
+
+115
+00:07:19,076 --> 00:07:20,717
+the blood clot more easily.
+
+116
+00:07:22,867 --> 00:07:27,131
+Case two. A man of fifty-nine smokes, and he has diabetes.
+
+117
+00:07:27,131 --> 00:07:30,513
+At dawn, he wakes up with crushing chest pain.
+
+118
+00:07:30,513 --> 00:07:35,144
+The ECG shows ST elevation. What is inside his coronary artery?
+
+119
+00:07:40,144 --> 00:07:43,108
+A white clot on a torn plaque. It's full of platelets.
+
+120
+00:07:45,258 --> 00:07:49,423
+Case three. A woman of seventy-six has atrial fibrillation, and no
+
+121
+00:07:49,423 --> 00:07:53,967
+treatment. Suddenly, her right arm is weak, and she can't speak clearly.
+
+122
+00:07:53,967 --> 00:07:57,311
+Her neck arteries are clean. Where was the clot born?
+
+123
+00:08:02,311 --> 00:08:05,573
+In the left atrial appendage. The blood stood still there.
+
+124
+00:08:05,573 --> 00:08:07,316
+Then a piece flew to the brain.
+
+125
+00:08:09,466 --> 00:08:12,954
+So, three reasons: the wall, the flow, and the blood.
+
+126
+00:08:12,954 --> 00:08:16,047
+Arteries make white clots. Veins make red ones.
+
+127
+00:08:16,047 --> 00:08:18,679
+Lines of Zahn mean life. And four roads:
+
+128
+00:08:18,679 --> 00:08:21,575
+dissolve, grow, break off, or become a scar.
+
+129
+00:08:22,075 --> 00:08:25,115
+This is MedPath Academy. Our Stripe dissolved.
+
+130
+00:08:25,115 --> 00:08:28,088
+But one small piece got away. Next: embolism.
+
+131
+00:08:28,088 --> 00:08:29,344
+Where does it land?
