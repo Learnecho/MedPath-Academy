@@ -1,0 +1,411 @@
+1
+00:00:00,450 --> 00:00:03,423
+A man is clearing the snow in front of his house.
+
+2
+00:00:03,423 --> 00:00:07,307
+Suddenly, he holds his chest. An artery of his heart is blocked.
+
+3
+00:00:07,307 --> 00:00:11,615
+And now, a clock is running. His heart has stored energy for only a few
+
+4
+00:00:11,615 --> 00:00:14,042
+seconds of beating. What is this energy?
+
+5
+00:00:14,042 --> 00:00:16,773
+And why can't the heart just keep more of it?
+
+6
+00:00:17,273 --> 00:00:20,335
+This is Trip. He's ATP, adenosine triphosphate.
+
+7
+00:00:20,335 --> 00:00:23,592
+He carries energy to almost every job in the cell.
+
+8
+00:00:23,592 --> 00:00:28,477
+Tonight, he'll show you a very special park, where everything wants to roll
+
+9
+00:00:28,477 --> 00:00:29,063
+downhill.
+
+10
+00:00:30,213 --> 00:00:33,113
+Rule one of the park: free energy is height.
+
+11
+00:00:33,113 --> 00:00:37,794
+Every reaction is a track. If the end is lower than the start, the ball
+
+12
+00:00:37,794 --> 00:00:42,408
+rolls by itself. Delta G is negative. If the end is higher, delta G is
+
+13
+00:00:42,408 --> 00:00:47,352
+positive, and the ball won't go alone. And if both sides are level, delta G
+
+14
+00:00:47,352 --> 00:00:51,043
+is zero. That's equilibrium. Nothing gets done any more.
+
+15
+00:00:51,043 --> 00:00:53,021
+A cell at equilibrium is dead.
+
+16
+00:00:54,171 --> 00:00:57,634
+But be careful. Delta G tells you if a reaction can go.
+
+17
+00:00:57,634 --> 00:01:02,231
+It doesn't tell you how fast. Sugar and oxygen could burn on your kitchen
+
+18
+00:01:02,231 --> 00:01:06,576
+table, but they just sit there. In front of the slope there's a hump:
+
+19
+00:01:06,576 --> 00:01:09,976
+the activation energy. An enzyme makes the hump lower.
+
+20
+00:01:09,976 --> 00:01:11,802
+But it never changes delta G.
+
+21
+00:01:12,952 --> 00:01:16,184
+The height isn't fixed. It also depends on the crowd.
+
+22
+00:01:16,184 --> 00:01:19,111
+Many molecules at the start, and few at the end:
+
+23
+00:01:19,111 --> 00:01:23,684
+that pushes the reaction forward. So when the next enzyme takes the product
+
+24
+00:01:23,684 --> 00:01:26,184
+away at once, even an uphill step can go.
+
+25
+00:01:26,184 --> 00:01:28,258
+That's how a pathway keeps moving.
+
+26
+00:01:29,408 --> 00:01:33,357
+Quick check. An enzyme makes a reaction a million times faster.
+
+27
+00:01:33,357 --> 00:01:34,861
+What happens to delta G?
+
+28
+00:01:39,861 --> 00:01:44,299
+Nothing. The enzyme lowers the hump. Start and end stay at the same height.
+
+29
+00:01:46,449 --> 00:01:49,604
+Now, the big trick. A cell must do uphill work.
+
+30
+00:01:49,604 --> 00:01:52,826
+Build a protein. Pump out sodium. Move a muscle.
+
+31
+00:01:52,826 --> 00:01:56,450
+How? It ties an uphill step to a bigger downhill step.
+
+32
+00:01:56,450 --> 00:02:01,282
+Take glucose. To hang a phosphate on it costs about fourteen kilojoules.
+
+33
+00:02:01,282 --> 00:02:04,773
+Splitting ATP gives about thirty. Put them together:
+
+34
+00:02:04,773 --> 00:02:06,853
+minus seventeen. Now, it rolls!
+
+35
+00:02:08,003 --> 00:02:11,033
+So why can Trip give so much? Look at his tail.
+
+36
+00:02:11,033 --> 00:02:14,514
+Three phosphates, all negative, squeezed side by side.
+
+37
+00:02:14,514 --> 00:02:17,543
+They push each other away, like a tight spring.
+
+38
+00:02:17,543 --> 00:02:20,830
+When water cuts off the last one, the spring opens.
+
+39
+00:02:20,830 --> 00:02:24,698
+What's left is much more relaxed: ADP, and a free phosphate.
+
+40
+00:02:25,848 --> 00:02:28,445
+But Trip isn't the strongest in the park.
+
+41
+00:02:28,445 --> 00:02:32,942
+PEP, from glycolysis, stands higher. And so does creatine phosphate, in
+
+42
+00:02:32,942 --> 00:02:35,476
+your muscles. So they can charge him up.
+
+43
+00:02:35,476 --> 00:02:38,326
+And then, he can charge others, like glucose.
+
+44
+00:02:38,326 --> 00:02:42,696
+He's in the middle. That's why he's the coin that every shop accepts.
+
+45
+00:02:43,846 --> 00:02:48,682
+Now the surprise. Your whole body holds less than two hundred grams of ATP.
+
+46
+00:02:48,682 --> 00:02:51,971
+But in one day, you use about your own body weight!
+
+47
+00:02:51,971 --> 00:02:55,131
+So each ATP is recharged hundreds of times a day.
+
+48
+00:02:55,131 --> 00:02:58,741
+ATP isn't a store. It's a wheel, and it must never stop.
+
+49
+00:02:58,741 --> 00:03:02,804
+For the first few seconds, creatine phosphate keeps it turning.
+
+50
+00:03:02,804 --> 00:03:05,061
+After that, the heart needs oxygen.
+
+51
+00:03:06,211 --> 00:03:10,393
+Quick check. In the first seconds of a sprint, who recharges ATP the
+
+52
+00:03:10,393 --> 00:03:10,886
+fastest?
+
+53
+00:03:15,886 --> 00:03:20,302
+Creatine phosphate. It gives its phosphate to ADP in one single step.
+
+54
+00:03:22,452 --> 00:03:25,501
+But where does the energy come from in the end?
+
+55
+00:03:25,501 --> 00:03:30,368
+From electrons. Food is full of them. When a molecule loses electrons, it's
+
+56
+00:03:30,368 --> 00:03:33,483
+oxidized. When it gains electrons, it's reduced.
+
+57
+00:03:33,483 --> 00:03:36,728
+Remember it like this: OIL RIG. Oxidation is loss.
+
+58
+00:03:36,728 --> 00:03:37,896
+Reduction is gain.
+
+59
+00:03:39,046 --> 00:03:42,521
+Electrons don't travel alone. They take a taxi.
+
+60
+00:03:42,521 --> 00:03:47,918
+NAD is made from vitamin B3. It picks up two electrons, and becomes NADH.
+
+61
+00:03:47,918 --> 00:03:51,319
+FAD is made from vitamin B2. It becomes FADH2.
+
+62
+00:03:51,319 --> 00:03:56,863
+These two drive to the mitochondria. And the third taxi, NADPH, has another
+
+63
+00:03:56,863 --> 00:04:02,408
+route. It helps to build fat and cholesterol, and it protects the cell from
+
+64
+00:04:02,408 --> 00:04:03,591
+oxygen radicals.
+
+65
+00:04:04,741 --> 00:04:09,723
+And why do electrons move at all? Because every molecule pulls on them with
+
+66
+00:04:09,723 --> 00:04:12,977
+its own strength. That's the reduction potential.
+
+67
+00:04:12,977 --> 00:04:16,232
+NADH holds them weakly. Oxygen pulls the hardest.
+
+68
+00:04:16,232 --> 00:04:21,214
+So the electrons fall from NADH down to oxygen, step by step, like water on
+
+69
+00:04:21,214 --> 00:04:25,000
+a staircase. This fall pays for about two and a half ATP.
+
+70
+00:04:25,000 --> 00:04:27,524
+From FADH2, it's about one and a half.
+
+71
+00:04:28,674 --> 00:04:33,003
+Quick check. Which taxi protects the red blood cell from oxygen radicals?
+
+72
+00:04:38,003 --> 00:04:42,802
+NADPH. The P stands for protect. That's an easy way to remember it.
+
+73
+00:04:44,952 --> 00:04:47,382
+Now look at a whole pathway from above.
+
+74
+00:04:47,382 --> 00:04:50,496
+Most steps are almost flat. They can go both ways.
+
+75
+00:04:50,496 --> 00:04:54,421
+But a few steps are steep cliffs, with a very negative delta G.
+
+76
+00:04:54,421 --> 00:04:58,470
+They go only one way. And exactly there, the cell puts its gates.
+
+77
+00:04:58,470 --> 00:05:02,084
+If you want to control a river, you control the waterfall.
+
+78
+00:05:03,234 --> 00:05:06,570
+Back to the man in the snow. No blood, so no oxygen.
+
+79
+00:05:06,570 --> 00:05:10,099
+The electrons have no place to go. The taxis stay full.
+
+80
+00:05:10,099 --> 00:05:14,655
+ATP falls, and within about a minute, the muscle there stops squeezing.
+
+81
+00:05:14,655 --> 00:05:19,403
+Then the sodium pump fails. Sodium and water rush in, and the cell swells.
+
+82
+00:05:19,403 --> 00:05:23,124
+After about twenty to thirty minutes, the first cells die.
+
+83
+00:05:23,624 --> 00:05:26,158
+So what saves him? Open the artery, fast.
+
+84
+00:05:26,158 --> 00:05:30,113
+Give the electrons their oxygen back. And the wheel turns again.
+
+85
+00:05:31,264 --> 00:05:36,105
+Now, three cases. Case one. A man has eaten almost only corn for months.
+
+86
+00:05:36,105 --> 00:05:39,333
+His skin is rough and dark where the sun shines.
+
+87
+00:05:39,333 --> 00:05:43,435
+He has diarrhea, and he's confused. Which carrier is missing?
+
+88
+00:05:48,435 --> 00:05:52,105
+NAD. He has too little vitamin B3. This is pellagra:
+
+89
+00:05:52,105 --> 00:05:54,575
+dermatitis, diarrhea, and dementia.
+
+90
+00:05:56,725 --> 00:06:02,007
+Case two. A boy eats fava beans. Two days later, his eyes are yellow, and
+
+91
+00:06:02,007 --> 00:06:05,118
+his urine is dark. His enzyme G6PD is weak.
+
+92
+00:06:05,118 --> 00:06:07,940
+What is missing in his red blood cells?
+
+93
+00:06:12,940 --> 00:06:17,594
+NADPH. Without it, oxygen radicals destroy the red cells.
+
+94
+00:06:19,743 --> 00:06:23,599
+Case three. A doctor examines a man who died some hours ago.
+
+95
+00:06:23,599 --> 00:06:27,198
+All his muscles are stiff, although no nerve is working.
+
+96
+00:06:27,198 --> 00:06:28,998
+Why can't the muscles relax?
+
+97
+00:06:33,998 --> 00:06:39,205
+There's no ATP. Muscle needs ATP not only to pull, but also to let go.
+
+98
+00:06:41,355 --> 00:06:44,417
+So remember the park. Negative delta G:
+
+99
+00:06:44,417 --> 00:06:48,657
+it can roll. Enzymes change the speed, not the height.
+
+100
+00:06:48,657 --> 00:06:53,603
+ATP pays for uphill work. Oxidation is loss, reduction is gain.
+
+101
+00:06:53,603 --> 00:06:57,215
+NADH makes ATP, and NADPH builds and protects.
+
+102
+00:06:57,215 --> 00:07:00,120
+And the steepest steps are the gates.
+
+103
+00:07:00,620 --> 00:07:05,147
+This is MedPath Academy. Next: sugars, and one wrong bag of blood.
