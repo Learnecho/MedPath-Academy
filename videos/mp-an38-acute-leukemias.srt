@@ -1,0 +1,563 @@
+1
+00:00:00,450 --> 00:00:03,298
+A woman of thirty-eight has bruises everywhere.
+
+2
+00:00:03,298 --> 00:00:06,450
+Her gums are bleeding. And now, a terrible headache.
+
+3
+00:00:06,450 --> 00:00:09,965
+The test that proves her disease will take until tomorrow.
+
+4
+00:00:09,965 --> 00:00:13,722
+But if the doctor waits until tomorrow, she could die tonight.
+
+5
+00:00:13,722 --> 00:00:15,662
+What must he give her right now?
+
+6
+00:00:16,162 --> 00:00:19,688
+This is Auri. He's a young white cell in her bone marrow.
+
+7
+00:00:19,688 --> 00:00:22,658
+He has a big bundle of pink needles on his back.
+
+8
+00:00:22,658 --> 00:00:25,194
+And he has one problem: he can't grow up.
+
+9
+00:00:25,194 --> 00:00:27,298
+This is his story. Acute leukemia.
+
+10
+00:00:28,447 --> 00:00:31,365
+The bone marrow is a school for blood cells.
+
+11
+00:00:31,365 --> 00:00:34,083
+A baby cell comes in. We call it a blast.
+
+12
+00:00:34,083 --> 00:00:37,266
+It learns, it grows up, and it goes out to work.
+
+13
+00:00:37,266 --> 00:00:41,045
+But in acute leukemia, one young cell gets a broken gene.
+
+14
+00:00:41,045 --> 00:00:45,090
+It never grows up. And it makes copy, after copy, after copy.
+
+15
+00:00:45,589 --> 00:00:49,982
+What does a blast look like? A big cell, with a huge nucleus and very
+
+16
+00:00:49,982 --> 00:00:53,546
+little room around it. Inside, one or more bright spots:
+
+17
+00:00:53,546 --> 00:00:58,193
+the nucleoli. When twenty percent or more of the marrow, or of the blood,
+
+18
+00:00:58,193 --> 00:01:02,712
+is blasts, it's acute leukemia. Some special broken genes prove it even
+
+19
+00:01:02,712 --> 00:01:03,540
+below twenty.
+
+20
+00:01:04,690 --> 00:01:08,920
+Now the school is full of babies, and the good cells have no room.
+
+21
+00:01:08,920 --> 00:01:11,420
+So three things go wrong. No red cells:
+
+22
+00:01:11,420 --> 00:01:14,369
+the patient is pale, tired, and out of breath.
+
+23
+00:01:14,369 --> 00:01:17,894
+No neutrophils: fever and infection, often without pus.
+
+24
+00:01:17,894 --> 00:01:22,445
+No platelets: small red spots on the skin, bleeding gums, and at worst,
+
+25
+00:01:22,445 --> 00:01:23,855
+bleeding in the brain.
+
+26
+00:01:24,355 --> 00:01:27,292
+And here's a trap. The white count can be high.
+
+27
+00:01:27,292 --> 00:01:31,541
+It can be normal. It can even be low, because the blasts stay in the
+
+28
+00:01:31,541 --> 00:01:35,415
+marrow. So a normal white count never excludes acute leukemia.
+
+29
+00:01:35,415 --> 00:01:37,914
+Fever, pale skin, and bleeding together?
+
+30
+00:01:37,914 --> 00:01:40,163
+Get a blood count and a smear today.
+
+31
+00:01:41,313 --> 00:01:45,665
+Quick check. A girl is pale. She has a fever, and small red spots on her
+
+32
+00:01:45,665 --> 00:01:49,654
+legs. Her white count is normal. Can this still be acute leukemia?
+
+33
+00:01:54,654 --> 00:01:56,711
+Yes. The blasts can stay in the marrow.
+
+34
+00:01:56,711 --> 00:01:58,926
+Look at the smear, and then at the marrow.
+
+35
+00:02:01,077 --> 00:02:05,255
+There are two families. Family one: acute lymphoblastic leukemia.
+
+36
+00:02:05,255 --> 00:02:08,469
+ALL. The baby cells come from the lymphocyte line.
+
+37
+00:02:08,469 --> 00:02:13,097
+It's the most common cancer in children, most often between two and five
+
+38
+00:02:13,097 --> 00:02:16,697
+years. The bones hurt so much that the child won't walk.
+
+39
+00:02:16,697 --> 00:02:21,518
+Nodes, liver, and spleen can be big. And children with Down syndrome have a
+
+40
+00:02:21,518 --> 00:02:22,610
+much higher risk.
+
+41
+00:02:23,110 --> 00:02:27,102
+How do we know the family? We read the badges on the cell.
+
+42
+00:02:27,102 --> 00:02:30,405
+That's flow cytometry. TdT means: a lymphoblast.
+
+43
+00:02:30,405 --> 00:02:33,433
+Add CD19, and often CD10, and it's a B cell.
+
+44
+00:02:33,433 --> 00:02:38,457
+That's most of the children. But if there's CD3 inside the cell, it's a T
+
+45
+00:02:38,457 --> 00:02:43,137
+cell. Think of a teenage boy with a mass in the middle of his chest.
+
+46
+00:02:44,287 --> 00:02:47,707
+Next, look at the genes, because they tell the future.
+
+47
+00:02:47,707 --> 00:02:52,204
+Good news in a child: a swap between chromosomes twelve and twenty-one.
+
+48
+00:02:52,204 --> 00:02:55,244
+You can't see it on a normal chromosome picture.
+
+49
+00:02:55,244 --> 00:02:58,664
+You need FISH. Also good: more than fifty chromosomes.
+
+50
+00:02:59,164 --> 00:03:04,382
+Bad news: a swap between nine and twenty-two, the Philadelphia chromosome.
+
+51
+00:03:04,382 --> 00:03:09,458
+But now we have a drug against it: a tyrosine kinase inhibitor, together
+
+52
+00:03:09,458 --> 00:03:13,195
+with the chemotherapy. Also bad: too few chromosomes.
+
+53
+00:03:13,195 --> 00:03:16,156
+And in babies, a broken gene called KMT2A.
+
+54
+00:03:17,306 --> 00:03:21,023
+These blasts know two hiding places: the brain and the testes.
+
+55
+00:03:21,023 --> 00:03:23,900
+Most drugs in the blood don't get in there well.
+
+56
+00:03:23,900 --> 00:03:27,677
+So the marrow can look clean, and then the leukemia comes back.
+
+57
+00:03:27,677 --> 00:03:31,993
+That's why every child also gets medicine directly into the fluid around
+
+58
+00:03:31,993 --> 00:03:35,710
+the brain and the spine. And a testis that grows without pain?
+
+59
+00:03:35,710 --> 00:03:37,028
+Think of the leukemia.
+
+60
+00:03:38,179 --> 00:03:42,503
+Quick check. A child's blasts have TdT, CD19, and CD10.
+
+61
+00:03:42,503 --> 00:03:46,120
+There are no needles in the cells. What is it?
+
+62
+00:03:51,121 --> 00:03:55,937
+B-cell acute lymphoblastic leukemia. The most common leukemia in children.
+
+63
+00:03:58,087 --> 00:04:01,660
+Family two is Auri's family: acute myeloid leukemia.
+
+64
+00:04:01,660 --> 00:04:05,303
+AML. Most patients are adults, often over sixty-five.
+
+65
+00:04:05,303 --> 00:04:09,632
+It can start by itself. Or it comes after a sick marrow, called
+
+66
+00:04:09,632 --> 00:04:12,519
+myelodysplasia, or after old chemotherapy.
+
+67
+00:04:12,519 --> 00:04:16,505
+And the sign of the family? A pink needle inside the cell:
+
+68
+00:04:16,505 --> 00:04:20,216
+the Auer rod. It's made of an enzyme, myeloperoxidase.
+
+69
+00:04:20,216 --> 00:04:22,896
+MPO. Lymphoblasts never have Auer rods.
+
+70
+00:04:24,046 --> 00:04:28,340
+In AML too, the genes tell the future. Two of them are good news.
+
+71
+00:04:28,340 --> 00:04:33,294
+A swap between eight and twenty-one. And a chromosome sixteen that turned a
+
+72
+00:04:33,294 --> 00:04:36,069
+piece of itself around: inversion sixteen.
+
+73
+00:04:36,069 --> 00:04:40,429
+There you see strange eosinophils. Both do well with high doses of
+
+74
+00:04:40,429 --> 00:04:45,251
+cytarabine. The bad news: a lost chromosome five or seven, a broken TP53,
+
+75
+00:04:45,251 --> 00:04:50,007
+or a chaos of many changes. Then doctors think early about a transplant.
+
+76
+00:04:51,157 --> 00:04:54,613
+But Auri has another swap: fifteen and seventeen.
+
+77
+00:04:54,613 --> 00:04:57,574
+This is acute promyelocytic leukemia. APL.
+
+78
+00:04:57,574 --> 00:05:02,088
+Look at the logic. To grow up, he needs a signal from vitamin A.
+
+79
+00:05:02,088 --> 00:05:05,684
+But the broken protein, PML-RARA, sits on the lock.
+
+80
+00:05:05,684 --> 00:05:09,351
+The signal can't get in. So he stays a promyelocyte:
+
+81
+00:05:09,351 --> 00:05:12,877
+full of granules, with whole bundles of Auer rods.
+
+82
+00:05:13,376 --> 00:05:17,743
+And this makes him dangerous. His cells switch on clotting everywhere in
+
+83
+00:05:17,743 --> 00:05:20,715
+the blood. That's DIC. The fibrinogen is used up.
+
+84
+00:05:20,715 --> 00:05:25,143
+The platelets are gone. And then the patient bleeds, even into the brain.
+
+85
+00:05:25,143 --> 00:05:28,964
+Her white count can be low, so she looks less sick than she is.
+
+86
+00:05:30,114 --> 00:05:33,683
+So what must the doctor give her? The key to the lock!
+
+87
+00:05:33,683 --> 00:05:37,119
+A strong form of vitamin A: all-trans retinoic acid.
+
+88
+00:05:37,119 --> 00:05:40,819
+ATRA. In a high dose, it pushes the broken protein away.
+
+89
+00:05:40,819 --> 00:05:44,453
+And Auri grows up! Usually, arsenic trioxide helps too.
+
+90
+00:05:44,453 --> 00:05:49,409
+Don't wait for the gene test. If you think of APL, start ATRA now, and give
+
+91
+00:05:49,409 --> 00:05:51,061
+platelets and fibrinogen.
+
+92
+00:05:51,560 --> 00:05:56,101
+Later, watch for one danger. All these cells wake up at the same time.
+
+93
+00:05:56,101 --> 00:06:00,188
+Fever, trouble breathing, swelling, and water around the lungs:
+
+94
+00:06:00,188 --> 00:06:05,053
+that's differentiation syndrome. Give dexamethasone, a steroid, right away.
+
+95
+00:06:06,204 --> 00:06:09,727
+Quick check. A patient bleeds. The fibrinogen is very low.
+
+96
+00:06:09,727 --> 00:06:13,007
+The cells are full of granules and bundles of needles.
+
+97
+00:06:13,007 --> 00:06:14,404
+What do you give first?
+
+98
+00:06:19,404 --> 00:06:22,020
+ATRA, right now. Don't wait for the gene test.
+
+99
+00:06:24,170 --> 00:06:29,206
+Some blasts want to become monocytes. And monocytes love to walk into
+
+100
+00:06:29,206 --> 00:06:34,606
+tissue. So these patients have swollen, bleeding gums, and purple bumps on
+
+101
+00:06:34,606 --> 00:06:38,109
+the skin. The leukemia can go to the brain, too.
+
+102
+00:06:38,109 --> 00:06:40,226
+The badges are CD14 and CD64.
+
+103
+00:06:41,376 --> 00:06:44,070
+And Down syndrome? It has a special story.
+
+104
+00:06:44,070 --> 00:06:48,239
+A newborn can have blasts in the blood, with a broken GATA1 gene.
+
+105
+00:06:48,239 --> 00:06:51,511
+Most often, they go away alone, in weeks or months.
+
+106
+00:06:51,511 --> 00:06:56,065
+But watch this child. A few get a real leukemia before the age of four,
+
+107
+00:06:56,065 --> 00:07:00,748
+from the platelet line. The good news: it's very sensitive to cytarabine,
+
+108
+00:07:00,748 --> 00:07:03,121
+and most of these children are cured.
+
+109
+00:07:04,272 --> 00:07:08,869
+Now, two emergencies. Number one. The white count is above one hundred
+
+110
+00:07:08,869 --> 00:07:12,350
+thousand. Big, sticky blasts block the small vessels.
+
+111
+00:07:12,350 --> 00:07:16,882
+That's leukostasis. The lungs fail. The patient is confused, and sees
+
+112
+00:07:16,882 --> 00:07:20,954
+badly. Lower the cells fast, with hydroxyurea or chemotherapy.
+
+113
+00:07:20,954 --> 00:07:23,647
+And don't give red cells unless you must.
+
+114
+00:07:23,647 --> 00:07:25,814
+They make the blood even thicker.
+
+115
+00:07:26,964 --> 00:07:32,185
+Number two: tumor lysis. Chemotherapy starts, and billions of blasts burst.
+
+116
+00:07:32,185 --> 00:07:35,108
+Potassium, phosphate, and uric acid go up.
+
+117
+00:07:35,108 --> 00:07:38,449
+Phosphate catches calcium, so calcium goes down.
+
+118
+00:07:38,449 --> 00:07:43,043
+Crystals block the kidneys. The high potassium can stop the heart.
+
+119
+00:07:43,043 --> 00:07:47,149
+Prevent it: a lot of fluid, and allopurinol or rasburicase.
+
+120
+00:07:48,299 --> 00:07:52,664
+Now, three patients. Case one. A boy of four won't walk.
+
+121
+00:07:52,664 --> 00:07:58,353
+He's pale, with bruises. The blasts have TdT, CD19, and CD10, but no MPO.
+
+122
+00:07:58,353 --> 00:08:01,626
+FISH shows the swap twelve and twenty-one.
+
+123
+00:08:01,626 --> 00:08:03,886
+What do you tell the parents?
+
+124
+00:08:08,886 --> 00:08:13,308
+It's B-cell ALL, with a good gene. The chance of a cure is very high.
+
+125
+00:08:15,458 --> 00:08:19,563
+Case two. A man of fifty-two is tired and has a fever.
+
+126
+00:08:19,563 --> 00:08:22,756
+His gums are very swollen, and they bleed.
+
+127
+00:08:22,756 --> 00:08:27,544
+He has purple bumps on his skin. The blasts have CD14 and CD64.
+
+128
+00:08:27,544 --> 00:08:29,141
+Which leukemia is it?
+
+129
+00:08:34,140 --> 00:08:38,544
+AML of the monocyte type. Those cells walk into the gums and the skin.
+
+130
+00:08:40,694 --> 00:08:45,513
+Case three. A man with new AML has one hundred and eighty thousand white
+
+131
+00:08:45,513 --> 00:08:48,725
+cells. Now he's confused, and his oxygen is low.
+
+132
+00:08:48,725 --> 00:08:49,729
+What do you do?
+
+133
+00:08:54,729 --> 00:08:58,883
+Lower the white cells now. It's leukostasis, and every hour counts.
+
+134
+00:09:01,034 --> 00:09:05,000
+So: twenty percent blasts, and no room for good cells.
+
+135
+00:09:05,000 --> 00:09:08,598
+Needles or MPO: AML. TdT: ALL. Good genes in ALL:
+
+136
+00:09:08,598 --> 00:09:11,830
+twelve and twenty-one, and many chromosomes.
+
+137
+00:09:11,830 --> 00:09:16,016
+Good in AML: eight and twenty-one, and inversion sixteen.
+
+138
+00:09:16,016 --> 00:09:21,304
+Fifteen and seventeen: give ATRA now. And watch out for thick blood, and
+
+139
+00:09:21,304 --> 00:09:22,700
+for bursting cells.
+
+140
+00:09:23,199 --> 00:09:28,196
+This is MedPath Academy. The woman lives, and Auri is a real neutrophil
+
+141
+00:09:28,196 --> 00:09:33,263
+now. Next: the chronic leukemias. Cells that do grow up, but never stop.

@@ -13,7 +13,7 @@ run(*c);vid=f"an{N}-{I['slug']}";I['id']=vid;I['ep']=ep;I['kind']='Lesson';json.
 run('python3','dev/video/anime/publish.py',v,'/tmp/info.json')
 if I.get('free',1):
     f='dev/video/anime/claims.json';C=json.load(open(f));C.pop(I['slug'],None);json.dump(C,open(f,'w'),indent=0)
-run('git','add','-A');run('git','commit','-qm',f"Anime lesson: {I['commit']} (v{v})\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
+run('git','add','-A');run('git','commit','-qm',f"Anime lesson: {I['commit']} (v{v})\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"+(os.environ.get("SESSION") and "\nClaude-Session: "+os.environ["SESSION"] or ""))
 for i in range(60):
     q=sp.check_output(['gh','api','repos/Learnecho/MedPath-Academy/actions/runs?per_page=5','-q','[.workflow_runs[]|select(.status!="completed")]|length'],text=True).strip()
     if q=='0':break
