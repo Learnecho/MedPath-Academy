@@ -1,0 +1,535 @@
+1
+00:00:00,450 --> 00:00:03,617
+A man of fifty-two eats three bites, and he's full.
+
+2
+00:00:03,617 --> 00:00:08,089
+His belt doesn't close. Under his ribs, the doctor feels something huge:
+
+3
+00:00:08,089 --> 00:00:12,746
+his spleen. And his blood holds one hundred and fifty thousand white cells.
+
+4
+00:00:12,746 --> 00:00:15,851
+Thirty years ago, this disease killed most people.
+
+5
+00:00:15,851 --> 00:00:19,391
+Today, he takes one pill a day. How can one pill do that?
+
+6
+00:00:19,891 --> 00:00:22,906
+This is Phil. He's a chromosome, and he's too short.
+
+7
+00:00:22,906 --> 00:00:26,211
+He lost a piece of himself, and got a strange piece back.
+
+8
+00:00:26,211 --> 00:00:30,444
+Since that day, he has a switch on his chest, and nobody can turn it off.
+
+9
+00:00:30,444 --> 00:00:33,691
+He'll show you the chronic leukemias, and their cousins.
+
+10
+00:00:34,841 --> 00:00:37,497
+In acute leukemia, the cells never grow up.
+
+11
+00:00:37,497 --> 00:00:41,018
+Here, it's different. They do grow up, at least at first.
+
+12
+00:00:41,018 --> 00:00:43,736
+But they never stop. So ask three questions.
+
+13
+00:00:43,736 --> 00:00:47,875
+One: which cell is too many? Two: is it too much work, or bad work?
+
+14
+00:00:47,875 --> 00:00:52,323
+Three: which switch is stuck? Because the switch gives you the name, and
+
+15
+00:00:52,323 --> 00:00:53,250
+often the drug.
+
+16
+00:00:54,400 --> 00:00:57,385
+Disease one: chronic myeloid leukemia. CML.
+
+17
+00:00:57,385 --> 00:01:01,412
+Chromosome nine and chromosome twenty-two swap their ends.
+
+18
+00:01:01,412 --> 00:01:05,092
+Now a gene called ABL sits next to a gene called BCR.
+
+19
+00:01:05,092 --> 00:01:08,217
+Together they build one new protein: BCR-ABL.
+
+20
+00:01:08,217 --> 00:01:11,550
+It's a tyrosine kinase, an on switch for growth.
+
+21
+00:01:11,550 --> 00:01:15,230
+A normal one goes on, and off. This one is always on.
+
+22
+00:01:15,230 --> 00:01:18,076
+That's Phil: the Philadelphia chromosome.
+
+23
+00:01:18,577 --> 00:01:23,265
+So the marrow makes neutrophils, day and night, of every age, from young to
+
+24
+00:01:23,265 --> 00:01:26,141
+old. Basophils go up too. That's a great clue.
+
+25
+00:01:26,141 --> 00:01:29,329
+Platelets are often high. And the spleen gets huge.
+
+26
+00:01:29,329 --> 00:01:33,205
+The patient is tired, he sweats at night, and he loses weight.
+
+27
+00:01:34,355 --> 00:01:38,528
+But a bad infection can also push the neutrophils very high.
+
+28
+00:01:38,528 --> 00:01:42,284
+How do you tell? Look at an enzyme in the neutrophils:
+
+29
+00:01:42,284 --> 00:01:46,945
+LAP. In an infection, the cells are real soldiers, and LAP is high.
+
+30
+00:01:46,945 --> 00:01:50,005
+In CML, they're poor copies, and LAP is low.
+
+31
+00:01:50,005 --> 00:01:53,552
+And the proof is always BCR-ABL: with FISH, or PCR.
+
+32
+00:01:54,702 --> 00:01:57,915
+And now, the pill. The switch needs energy.
+
+33
+00:01:57,915 --> 00:02:02,322
+It has a pocket for ATP. Imatinib sits down in this pocket.
+
+34
+00:02:02,322 --> 00:02:05,684
+No ATP, no signal. The disease goes to sleep.
+
+35
+00:02:05,684 --> 00:02:09,345
+Then you count BCR-ABL with PCR, again and again.
+
+36
+00:02:09,345 --> 00:02:14,051
+Sometimes the pocket changes its shape, for example with T315I.
+
+37
+00:02:14,051 --> 00:02:16,068
+Then you need another drug.
+
+38
+00:02:16,568 --> 00:02:20,674
+And without the pill? First, a quiet chronic phase, for years.
+
+39
+00:02:20,674 --> 00:02:24,912
+Then it speeds up: more blasts, more basophils, fewer platelets.
+
+40
+00:02:24,912 --> 00:02:27,958
+And then, blast crisis. That's acute leukemia.
+
+41
+00:02:27,958 --> 00:02:30,276
+Mostly myeloid, sometimes lymphoid.
+
+42
+00:02:31,426 --> 00:02:36,404
+Quick check. Very high neutrophils, many basophils, a huge spleen, and a
+
+43
+00:02:36,404 --> 00:02:38,271
+low LAP. Infection, or CML?
+
+44
+00:02:43,271 --> 00:02:47,525
+CML. An infection has a high LAP, and no extra basophils.
+
+45
+00:02:49,675 --> 00:02:52,277
+Disease two: chronic lymphocytic leukemia.
+
+46
+00:02:52,277 --> 00:02:56,490
+CLL. It's a disease of older people, and it's often found by chance.
+
+47
+00:02:56,490 --> 00:03:01,075
+The cells aren't fast. They just refuse to die, because they have too much
+
+48
+00:03:01,075 --> 00:03:05,660
+BCL2. So they pile up. Small, all the same, and so weak that they break on
+
+49
+00:03:05,660 --> 00:03:10,307
+the glass: smudge cells. If they live in the nodes and not in the blood, we
+
+50
+00:03:10,307 --> 00:03:12,476
+call it SLL. It's the same disease.
+
+51
+00:03:12,976 --> 00:03:18,565
+Read the badges. They're B cells, but they wear a T-cell badge, CD5.
+
+52
+00:03:18,565 --> 00:03:21,770
+And they wear CD23. Remember this pair.
+
+53
+00:03:21,770 --> 00:03:27,441
+Its dangerous look-alike, mantle cell lymphoma, has CD5, but no CD23.
+
+54
+00:03:28,590 --> 00:03:33,173
+These B cells don't do their work. There are few good antibodies, so
+
+55
+00:03:33,173 --> 00:03:37,689
+bacteria come again and again. And the immune system gets confused.
+
+56
+00:03:37,689 --> 00:03:41,531
+It attacks the patient's own red cells, or his platelets.
+
+57
+00:03:41,531 --> 00:03:46,316
+Bad news in the genes: a lost piece of chromosome seventeen, with TP53.
+
+58
+00:03:46,816 --> 00:03:50,565
+And one more danger. For years, all nodes are quiet.
+
+59
+00:03:50,565 --> 00:03:55,901
+Then one node grows fast, with fever and weight loss, and the LDH goes up.
+
+60
+00:03:55,901 --> 00:04:01,019
+That's Richter transformation. The CLL has turned into a fast lymphoma.
+
+61
+00:04:01,019 --> 00:04:02,029
+Take a biopsy.
+
+62
+00:04:03,178 --> 00:04:06,215
+Quick check. A woman has had CLL for six years.
+
+63
+00:04:06,215 --> 00:04:09,574
+Now one node in her neck has doubled in three weeks.
+
+64
+00:04:09,574 --> 00:04:12,998
+She has a fever, and her LDH is high. What do you do?
+
+65
+00:04:17,998 --> 00:04:21,680
+Take a biopsy of that node. Think of Richter transformation.
+
+66
+00:04:23,829 --> 00:04:27,409
+Disease three: hairy cell leukemia. B cells with fine hairs.
+
+67
+00:04:27,409 --> 00:04:29,735
+Here, the blood isn't full. It's empty!
+
+68
+00:04:29,735 --> 00:04:32,301
+All cells are low, above all the monocytes.
+
+69
+00:04:32,301 --> 00:04:34,925
+The spleen is huge, but the nodes are small.
+
+70
+00:04:34,925 --> 00:04:39,221
+The doctor puts a needle into the marrow, and nothing comes out, because
+
+71
+00:04:39,221 --> 00:04:41,726
+it's full of fibers. We call it a dry tap.
+
+72
+00:04:41,726 --> 00:04:44,351
+The stain is TRAP. The stuck switch is BRAF.
+
+73
+00:04:44,351 --> 00:04:46,737
+And the drug cladribine works very well.
+
+74
+00:04:47,887 --> 00:04:51,300
+Now, the cousins: the myeloproliferative neoplasms.
+
+75
+00:04:51,300 --> 00:04:56,319
+Normally, a messenger must knock at the door, and then a switch called JAK2
+
+76
+00:04:56,319 --> 00:04:59,531
+says: grow. In these patients, JAK2 is stuck on.
+
+77
+00:04:59,531 --> 00:05:02,810
+It says grow, grow, grow, and nobody has knocked.
+
+78
+00:05:02,810 --> 00:05:04,683
+Three diseases come from it.
+
+79
+00:05:05,833 --> 00:05:08,835
+Too many red cells, and often too many of all:
+
+80
+00:05:08,835 --> 00:05:12,554
+polycythemia vera. Almost everyone has the JAK2 mutation.
+
+81
+00:05:12,554 --> 00:05:15,816
+The messenger EPO is low, because nobody needs it.
+
+82
+00:05:15,816 --> 00:05:20,252
+The blood is thick. Headache, clots, even in the veins of the liver.
+
+83
+00:05:20,252 --> 00:05:23,449
+He itches after a hot shower, and his hands burn.
+
+84
+00:05:23,449 --> 00:05:25,603
+Take blood out, and give aspirin.
+
+85
+00:05:26,753 --> 00:05:29,782
+Too many platelets: essential thrombocythemia.
+
+86
+00:05:29,782 --> 00:05:34,457
+First, exclude the usual reasons: low iron, inflammation, or no spleen.
+
+87
+00:05:34,457 --> 00:05:38,408
+These patients can clot, and strangely, they can also bleed.
+
+88
+00:05:38,408 --> 00:05:43,215
+When there are too many platelets, they use up the von Willebrand factor.
+
+89
+00:05:44,365 --> 00:05:46,825
+And number three: primary myelofibrosis.
+
+90
+00:05:46,825 --> 00:05:50,883
+Sick megakaryocytes send a signal, and the marrow fills with scar.
+
+91
+00:05:50,883 --> 00:05:54,019
+The blood factory has to move out, into the spleen.
+
+92
+00:05:54,019 --> 00:05:58,631
+So the spleen gets giant. Red cells must squeeze through, and they come out
+
+93
+00:05:58,631 --> 00:06:02,013
+like a teardrop. And young cells escape into the blood.
+
+94
+00:06:02,013 --> 00:06:05,272
+Ruxolitinib blocks JAK2 and makes the spleen smaller.
+
+95
+00:06:05,272 --> 00:06:07,178
+But only a transplant can cure.
+
+96
+00:06:08,328 --> 00:06:12,667
+Quick check. A huge spleen, teardrop cells, and young red and white cells
+
+97
+00:06:12,667 --> 00:06:15,104
+in the blood. The needle finds no marrow.
+
+98
+00:06:15,104 --> 00:06:15,758
+What is it?
+
+99
+00:06:20,758 --> 00:06:25,232
+Primary myelofibrosis. The marrow is a scar, and the spleen makes the
+
+100
+00:06:25,232 --> 00:06:25,621
+blood.
+
+101
+00:06:27,771 --> 00:06:30,534
+Last group: myelodysplastic syndromes. MDS.
+
+102
+00:06:30,534 --> 00:06:33,041
+The factory is full, and it works hard.
+
+103
+00:06:33,041 --> 00:06:36,447
+But the product is bad, and it dies before it leaves.
+
+104
+00:06:36,447 --> 00:06:39,403
+So the marrow is full, and the blood is empty.
+
+105
+00:06:39,403 --> 00:06:42,810
+The patient is old, and tired. The red cells are big.
+
+106
+00:06:42,810 --> 00:06:46,023
+The neutrophils have only two lobes, like glasses.
+
+107
+00:06:46,023 --> 00:06:49,750
+And blasts are more than normal, but under twenty percent.
+
+108
+00:06:50,250 --> 00:06:54,085
+Two special types. Iron in a ring around the nucleus:
+
+109
+00:06:54,085 --> 00:06:57,340
+ring sideroblasts, often with the gene SF3B1.
+
+110
+00:06:57,340 --> 00:07:02,694
+And a lost arm of chromosome five: mostly older women, with big red cells,
+
+111
+00:07:02,694 --> 00:07:07,614
+and good platelets. A drug called lenalidomide works very well here.
+
+112
+00:07:08,764 --> 00:07:13,108
+Now, three patients. Case one. A woman of seventy-one has CLL.
+
+113
+00:07:13,108 --> 00:07:16,961
+Suddenly, she's yellow and tired. Her hemoglobin falls.
+
+114
+00:07:16,961 --> 00:07:22,006
+The Coombs test is positive, and the smear shows small, round red cells.
+
+115
+00:07:22,006 --> 00:07:24,738
+Her nodes didn't change. What happened?
+
+116
+00:07:29,737 --> 00:07:34,798
+Autoimmune hemolytic anemia. Her confused immune system attacks her own red
+
+117
+00:07:34,798 --> 00:07:35,203
+cells.
+
+118
+00:07:37,354 --> 00:07:40,864
+Case two. A man of sixty itches after a hot shower.
+
+119
+00:07:40,864 --> 00:07:45,751
+His hands are red, and they burn. Hemoglobin is almost nineteen, EPO is
+
+120
+00:07:45,751 --> 00:07:49,744
+low, and oxygen is normal. Which mutation do you look for?
+
+121
+00:07:54,744 --> 00:07:57,137
+JAK2. He has polycythemia vera.
+
+122
+00:07:59,288 --> 00:08:04,254
+Case three. A woman of seventy-six has low red cells, low white cells, and
+
+123
+00:08:04,254 --> 00:08:07,543
+low platelets. Vitamin B12 and folate are normal.
+
+124
+00:08:07,543 --> 00:08:11,771
+Her marrow is full, with six percent blasts, and rings of iron.
+
+125
+00:08:11,771 --> 00:08:13,986
+What is it, and what do you fear?
+
+126
+00:08:18,987 --> 00:08:22,064
+MDS. And you fear acute myeloid leukemia.
+
+127
+00:08:24,214 --> 00:08:28,663
+So, look for the stuck switch. BCR-ABL, basophils, low LAP:
+
+128
+00:08:28,663 --> 00:08:32,659
+CML. Smudge cells, CD5 and CD23: CLL. Hairs and BRAF:
+
+129
+00:08:32,659 --> 00:08:38,239
+hairy cell. JAK2: too many red cells, platelets, or a scar with teardrops.
+
+130
+00:08:38,239 --> 00:08:43,744
+A full marrow with empty blood: MDS. And almost all of them can turn into
+
+131
+00:08:43,744 --> 00:08:47,061
+something fast. When it changes, look again.
+
+132
+00:08:47,561 --> 00:08:51,128
+This is MedPath Academy. Phil takes his pill, and sleeps.
+
+133
+00:08:51,128 --> 00:08:54,821
+But what happens when the trouble starts in the lymph node?
+
+134
+00:08:54,821 --> 00:08:56,072
+Next: the lymphomas.
