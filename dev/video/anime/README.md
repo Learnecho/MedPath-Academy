@@ -24,3 +24,4 @@ mid.py: `python3 mid.py scene:beat:0.3 ...` -> /tmp/mid.jpg, stills at any momen
 Lesson ids: the ids in content/ran.js are not always real lesson pages (p-hemostasis does not exist). Look at content/p0.js and give add.py ids that exist: thrombosis = p-thromb,p-bleed ; embolism = p-embol. publish.py must print a "button on ..." link, not an empty line.
 A scene that opens with only a title for more than 3 seconds looks empty: show the hero until the first picture appears.
 Characters added Dec 25: Captain Nika (NK cell) and Vex (tumor-progression), Sera the blood drop (tumor-clinical-characteristics), Patch the platelet and Willa = von Willebrand factor (primary-hemostasis), Rin = thrombin flame (secondary-hemostasis), Cici = protein C (other-hemostasis-disorders).
+Other courses than pathology: `claim.py next 5 --bioc` and lesson.js (written lessons without an anim/lessons file). Biochemistry plan and rules: dev/biochem/README.md.

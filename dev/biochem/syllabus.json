@@ -1,0 +1,408 @@
+[
+{
+"id": "b-water",
+"unit": 1,
+"title": "Water, pH, buffers and the chemistry of life",
+"scope": "polarity, hydrogen bonds, hydrophobic effect, pH and pKa, Henderson-Hasselbalch, bicarbonate, phosphate and protein buffers, ion trapping of drugs",
+"old": false
+},
+{
+"id": "b-energy",
+"unit": 1,
+"title": "Energy in the cell: free energy, ATP and redox",
+"scope": "delta G, coupled reactions, ATP, NAD/NADP/FAD, reduction potential, why pathways are irreversible",
+"old": false
+},
+{
+"id": "b-carb",
+"unit": 1,
+"title": "Carbohydrates, glycoproteins and glycosaminoglycans",
+"scope": "mono- to polysaccharides, reducing sugars, glycation and HbA1c, blood group sugars, GAGs, hyaluronate, heparin",
+"old": false
+},
+{
+"id": "b-lipid",
+"unit": 1,
+"title": "Lipids and the cell membrane",
+"scope": "fatty acids, phospholipids, sphingolipids, cholesterol, membrane fluidity, surfactant, transporters and channels",
+"old": false
+},
+{
+"id": "b-protein",
+"unit": 1,
+"title": "Amino acids, protein structure and folding",
+"scope": "",
+"old": true
+},
+{
+"id": "b-hb",
+"unit": 1,
+"title": "Hemoglobin and myoglobin",
+"scope": "T and R state, cooperativity, dissociation curve, Bohr effect, 2,3-BPG, CO, methemoglobin, HbF, HbS and HbC, thalassemia basics",
+"old": false
+},
+{
+"id": "b-collagen",
+"unit": 1,
+"title": "Collagen, elastin and connective tissue",
+"scope": "synthesis steps, vitamin C, cross-links and copper, Ehlers-Danlos, osteogenesis imperfecta, Menkes, Marfan, elastase and alpha-1 antitrypsin",
+"old": false
+},
+{
+"id": "b-enzyme",
+"unit": 1,
+"title": "Enzymes, kinetics and inhibition",
+"scope": "",
+"old": true
+},
+{
+"id": "b-enzreg",
+"unit": 1,
+"title": "Enzyme regulation and clinical enzymes",
+"scope": "allostery, phosphorylation, zymogens, isoenzymes, induction, enzymes in blood tests, drugs that inhibit enzymes",
+"old": false
+},
+{
+"id": "b-signal",
+"unit": 1,
+"title": "Cell signaling: receptors and second messengers",
+"scope": "G proteins Gs Gi Gq, cAMP, IP3/DAG/calcium, cGMP and NO, tyrosine kinase, JAK-STAT, nuclear receptors, cholera and pertussis toxins",
+"old": false
+},
+{
+"id": "b-chromatin",
+"unit": 1,
+"title": "Nucleotides, chromatin and chromosome structure",
+"scope": "bases, supercoiling, histones, nucleosome, heterochromatin, telomeres, anti-histone antibodies",
+"old": false
+},
+{
+"id": "b-dna",
+"unit": 1,
+"title": "DNA structure, replication and repair",
+"scope": "",
+"old": true
+},
+{
+"id": "b-mut",
+"unit": 1,
+"title": "Mutations and DNA repair disorders",
+"scope": "mutation types, repair pathways, xeroderma pigmentosum, Lynch, ataxia telangiectasia, BRCA, Fanconi, trinucleotide repeats",
+"old": false
+},
+{
+"id": "b-rna",
+"unit": 1,
+"title": "Transcription and RNA processing",
+"scope": "RNA polymerases, promoters, capping, splicing, polyadenylation, alternative splicing, spliceosome antibodies, alpha-amanitin, rifampin, splice mutations",
+"old": false
+},
+{
+"id": "b-gene",
+"unit": 1,
+"title": "Transcription, translation and gene regulation",
+"scope": "",
+"old": true
+},
+{
+"id": "b-trans",
+"unit": 1,
+"title": "Translation, protein trafficking and quality control",
+"scope": "genetic code, tRNA, ribosome steps, antibiotics that block it, ER and Golgi, signal peptides, I-cell disease, proteasome",
+"old": false
+},
+{
+"id": "b-epi",
+"unit": 1,
+"title": "Gene regulation and epigenetics",
+"scope": "operons, enhancers, transcription factors, methylation, acetylation, imprinting, microRNA",
+"old": false
+},
+{
+"id": "b-cycle",
+"unit": 1,
+"title": "Cell cycle, apoptosis and the biochemistry of cancer",
+"scope": "cyclins and CDKs, checkpoints, p53, RB, caspases, Warburg effect, targeted drugs",
+"old": false
+},
+{
+"id": "b-lab",
+"unit": 1,
+"title": "Molecular biology techniques",
+"scope": "",
+"old": true
+},
+{
+"id": "b-digest",
+"unit": 2,
+"title": "Digestion, absorption and transporters",
+"scope": "digestive enzymes, lactase deficiency, SGLT and GLUT transporters, SGLT2 drugs, protein and fat absorption, Hartnup, cystinuria",
+"old": false
+},
+{
+"id": "b-glyco",
+"unit": 2,
+"title": "Glycolysis and its regulation",
+"scope": "",
+"old": true
+},
+{
+"id": "b-pdh",
+"unit": 2,
+"title": "Pyruvate, lactate and pyruvate dehydrogenase",
+"scope": "fates of pyruvate, five cofactors, thiamine and arsenic, PDH deficiency, lactic acidosis, Cori and alanine cycles",
+"old": false
+},
+{
+"id": "b-tca",
+"unit": 2,
+"title": "TCA cycle and oxidative phosphorylation",
+"scope": "",
+"old": true
+},
+{
+"id": "b-etc",
+"unit": 2,
+"title": "The electron transport chain, poisons and uncouplers",
+"scope": "complexes, proton gradient, ATP synthase, cyanide, CO, rotenone, antimycin, oligomycin, DNP, aspirin overdose, shuttles, ATP yield",
+"old": false
+},
+{
+"id": "b-gng",
+"unit": 2,
+"title": "Gluconeogenesis and fasting glucose",
+"scope": "four bypass enzymes, substrates, Cori cycle, alcohol hypoglycemia, enzyme deficiencies, control by glucagon and insulin",
+"old": false
+},
+{
+"id": "b-glycogen",
+"unit": 2,
+"title": "Gluconeogenesis, glycogen and glycogen storage diseases",
+"scope": "",
+"old": true
+},
+{
+"id": "b-hmp",
+"unit": 2,
+"title": "Pentose phosphate pathway, fructose, galactose and the polyol pathway",
+"scope": "",
+"old": true
+},
+{
+"id": "b-sugars",
+"unit": 2,
+"title": "Fructose, galactose and sorbitol disorders",
+"scope": "essential fructosuria, hereditary fructose intolerance, galactokinase deficiency, classic galactosemia, sorbitol and diabetic damage",
+"old": false
+},
+{
+"id": "b-fat",
+"unit": 2,
+"title": "Fatty acid synthesis, oxidation and ketone bodies",
+"scope": "",
+"old": true
+},
+{
+"id": "b-fao",
+"unit": 2,
+"title": "Carnitine and fatty acid oxidation disorders",
+"scope": "carnitine shuttle, MCAD, VLCAD, hypoketotic hypoglycemia, odd-chain fats, propionic and methylmalonic acid, omega and alpha oxidation, Refsum",
+"old": false
+},
+{
+"id": "b-ketone",
+"unit": 2,
+"title": "Ketone bodies, starvation and diabetic ketoacidosis",
+"scope": "ketogenesis, use by brain and muscle, urine test pitfall, fasting timeline, DKA and alcoholic ketoacidosis",
+"old": false
+},
+{
+"id": "b-eico",
+"unit": 2,
+"title": "Phospholipids, sphingolipids and eicosanoids",
+"scope": "arachidonic acid, prostaglandins, leukotrienes, thromboxane, NSAIDs, steroids, omega-3, surfactant",
+"old": false
+},
+{
+"id": "b-chol",
+"unit": 2,
+"title": "Cholesterol, lipoproteins and dyslipidemias",
+"scope": "",
+"old": true
+},
+{
+"id": "b-lipo",
+"unit": 2,
+"title": "Lipoprotein journeys and lipid drugs",
+"scope": "chylomicron, VLDL, LDL, HDL, apoproteins, LPL, LCAT, familial dyslipidemias, abetalipoproteinemia, statins, PCSK9, bile acids",
+"old": false
+},
+{
+"id": "b-steroid",
+"unit": 2,
+"title": "Steroid hormone synthesis",
+"scope": "from cholesterol to cortisol, aldosterone and sex steroids, 21-, 11- and 17-hydroxylase deficiency, 5-alpha reductase, aromatase",
+"old": false
+},
+{
+"id": "b-amino",
+"unit": 2,
+"title": "Amino acid metabolism, urea cycle and inborn errors",
+"scope": "",
+"old": true
+},
+{
+"id": "b-urea",
+"unit": 2,
+"title": "Nitrogen, the urea cycle and hyperammonemia",
+"scope": "transaminases, glutamine and alanine, urea cycle steps, OTC deficiency and the others, liver failure, treatment",
+"old": false
+},
+{
+"id": "b-aadis",
+"unit": 2,
+"title": "Inborn errors of amino acids",
+"scope": "PKU, tyrosinemia, alkaptonuria, albinism, maple syrup urine disease, homocystinuria, cystinuria, organic acidemias, newborn screening",
+"old": false
+},
+{
+"id": "b-derive",
+"unit": 2,
+"title": "What the body builds from amino acids",
+"scope": "catecholamines, serotonin, melatonin, histamine, GABA, NO, creatine, glutathione, melanin, thyroid hormone, breakdown products in tumors",
+"old": false
+},
+{
+"id": "b-onec",
+"unit": 2,
+"title": "Folate, B12 and one-carbon metabolism",
+"scope": "methyl cycle, SAM, folate trap, homocysteine, methylmalonic acid, neural tube defects, methotrexate",
+"old": false
+},
+{
+"id": "b-nucleo",
+"unit": 2,
+"title": "Purine and pyrimidine metabolism",
+"scope": "",
+"old": true
+},
+{
+"id": "b-purdis",
+"unit": 2,
+"title": "Gout, Lesch-Nyhan, ADA deficiency and orotic aciduria",
+"scope": "salvage, uric acid, allopurinol, SCID, orotic aciduria versus OTC deficiency, tumor lysis, antimetabolite drugs",
+"old": false
+},
+{
+"id": "b-vitw",
+"unit": 3,
+"title": "Water-soluble vitamins",
+"scope": "",
+"old": true
+},
+{
+"id": "b-vitc",
+"unit": 3,
+"title": "B vitamins at the bedside, and vitamin C",
+"scope": "beriberi, Wernicke, pellagra, B6 and isoniazid, biotin and egg white, scurvy, refeeding",
+"old": false
+},
+{
+"id": "b-vitf",
+"unit": 3,
+"title": "Fat-soluble vitamins and minerals",
+"scope": "",
+"old": true
+},
+{
+"id": "b-mineral",
+"unit": 3,
+"title": "Calcium, zinc, copper and trace elements",
+"scope": "calcium and vitamin D axis, zinc, copper, selenium, iodine, chromium, Wilson and Menkes, magnesium",
+"old": false
+},
+{
+"id": "b-heme",
+"unit": 3,
+"title": "Heme synthesis, porphyrias and iron",
+"scope": "",
+"old": true
+},
+{
+"id": "b-iron",
+"unit": 3,
+"title": "Iron: absorption, transport, storage and overload",
+"scope": "ferroportin, hepcidin, transferrin, ferritin, iron tests, deficiency, chronic disease, hemochromatosis",
+"old": false
+},
+{
+"id": "b-bili",
+"unit": 3,
+"title": "Heme breakdown, bilirubin and jaundice",
+"scope": "heme oxygenase, conjugation, Gilbert, Crigler-Najjar, Dubin-Johnson, Rotor, newborn jaundice, kernicterus",
+"old": false
+},
+{
+"id": "b-storage",
+"unit": 3,
+"title": "Lysosomal, peroxisomal and mitochondrial disorders",
+"scope": "",
+"old": true
+},
+{
+"id": "b-perox",
+"unit": 3,
+"title": "Peroxisomal and mitochondrial diseases",
+"scope": "Zellweger, adrenoleukodystrophy, Refsum, MELAS, MERRF, LHON, Leigh, heteroplasmy, maternal inheritance",
+"old": false
+},
+{
+"id": "b-ros",
+"unit": 3,
+"title": "Free radicals and antioxidants",
+"scope": "ROS sources, SOD, catalase, glutathione, G6PD, vitamins E and C, oxygen toxicity, reperfusion",
+"old": false
+},
+{
+"id": "b-alcohol",
+"unit": 3,
+"title": "The biochemistry of alcohol",
+"scope": "ADH and ALDH, NADH excess, fatty liver, hypoglycemia, lactic acidosis, flushing, disulfiram, methanol and ethylene glycol",
+"old": false
+},
+{
+"id": "b-xeno",
+"unit": 3,
+"title": "Drug and toxin metabolism: cytochrome P450",
+"scope": "phase I and II, inducers and inhibitors, acetaminophen, slow acetylators, prodrugs, pharmacogenetics",
+"old": false
+},
+{
+"id": "b-integ",
+"unit": 3,
+"title": "Hormonal control of metabolism and metabolic emergencies",
+"scope": "",
+"old": true
+},
+{
+"id": "b-organs",
+"unit": 3,
+"title": "Who burns what: fed, fasting and exercise",
+"scope": "fuel of brain, muscle, heart, liver, fat and red cell, insulin and glucagon switches, exercise energy systems",
+"old": false
+},
+{
+"id": "b-diab",
+"unit": 3,
+"title": "The biochemistry of diabetes and insulin resistance",
+"scope": "insulin signaling, glucose-stimulated release, HbA1c, sorbitol, AGEs, DKA and HHS, drug targets",
+"old": false
+},
+{
+"id": "b-nutr",
+"unit": 3,
+"title": "Nutrition: energy, protein, obesity and malnutrition",
+"scope": "BMR, respiratory quotient, nitrogen balance, essential nutrients, kwashiorkor and marasmus, leptin, metabolic syndrome, refeeding",
+"old": false
+}
+]
