@@ -1,0 +1,475 @@
+1
+00:00:00,450 --> 00:00:05,068
+This baby is healthy. For now. But his protection gets weaker every day.
+
+2
+00:00:05,068 --> 00:00:08,660
+In about six months, it's gone. And nobody knows it yet:
+
+3
+00:00:08,660 --> 00:00:10,584
+a part of his army is missing.
+
+4
+00:00:11,084 --> 00:00:13,583
+This is Mae. She's an antibody, an IgG.
+
+5
+00:00:13,583 --> 00:00:16,595
+She came from his mother, through the placenta.
+
+6
+00:00:16,595 --> 00:00:19,158
+She guards him while his own army grows.
+
+7
+00:00:19,158 --> 00:00:23,899
+But she can't stay. So tonight, before she goes, she checks every soldier.
+
+8
+00:00:25,049 --> 00:00:28,628
+How do you find a missing soldier? Look at who gets in.
+
+9
+00:00:28,628 --> 00:00:32,793
+No T cells? Then viruses, fungi, and opportunistic germs get in.
+
+10
+00:00:32,793 --> 00:00:37,544
+No antibodies? Then bacteria come back, again and again, in the ears, the
+
+11
+00:00:37,544 --> 00:00:41,058
+sinuses, and the lungs. No end of the complement line?
+
+12
+00:00:41,058 --> 00:00:44,181
+Then it's Neisseria. The germ points at the gap.
+
+13
+00:00:44,681 --> 00:00:47,295
+These are the primary immunodeficiencies.
+
+14
+00:00:47,295 --> 00:00:52,076
+The mistake is in the immune system itself, and most of them are inherited.
+
+15
+00:00:52,076 --> 00:00:56,729
+Most show up in children. And the infections are too many, too severe, or
+
+16
+00:00:56,729 --> 00:00:57,494
+too strange.
+
+17
+00:00:58,644 --> 00:01:01,868
+Check one: the school of the T cells, the thymus.
+
+18
+00:01:01,868 --> 00:01:06,605
+In DiGeorge syndrome, a small piece of chromosome twenty-two is missing:
+
+19
+00:01:06,605 --> 00:01:11,210
+22q11. So in the embryo, the third and the fourth pouch don't develop.
+
+20
+00:01:11,210 --> 00:01:14,763
+The third makes the thymus and the lower parathyroids.
+
+21
+00:01:14,763 --> 00:01:17,395
+The fourth makes the upper parathyroids.
+
+22
+00:01:17,895 --> 00:01:21,410
+Now just follow the logic. No thymus: too few T cells.
+
+23
+00:01:21,410 --> 00:01:24,925
+No parathyroids: calcium falls, and the muscles cramp.
+
+24
+00:01:24,925 --> 00:01:29,611
+This is tetany. The big vessels of the heart are wrong too, like truncus
+
+25
+00:01:29,611 --> 00:01:34,298
+arteriosus, or tetralogy of Fallot. The face can look different, and the
+
+26
+00:01:34,298 --> 00:01:39,180
+palate can be split. And on the X-ray, the shadow of the thymus is missing.
+
+27
+00:01:40,329 --> 00:01:42,964
+Check two: nobody is home. This is SCID:
+
+28
+00:01:42,964 --> 00:01:46,324
+severe combined immunodeficiency. The T cells fail.
+
+29
+00:01:46,324 --> 00:01:50,013
+And without their help, the B cells can't do their work.
+
+30
+00:01:50,013 --> 00:01:53,109
+The most common cause sits on the X chromosome.
+
+31
+00:01:53,109 --> 00:01:56,535
+A part of many receptors is broken: the gamma chain.
+
+32
+00:01:56,535 --> 00:01:59,697
+The message says: grow! But no cell can hear it.
+
+33
+00:02:00,196 --> 00:02:03,150
+A second cause: the enzyme ADA is missing.
+
+34
+00:02:03,150 --> 00:02:06,736
+Adenosine piles up, and it poisons the lymphocytes.
+
+35
+00:02:06,736 --> 00:02:10,744
+A third: no MHC class two. These babies catch everything:
+
+36
+00:02:10,744 --> 00:02:13,487
+viruses, bacteria, fungi, and protozoa.
+
+37
+00:02:13,487 --> 00:02:16,581
+Even a live vaccine can make them very sick.
+
+38
+00:02:16,581 --> 00:02:21,433
+So protect them from every germ, and give them new stem cells, early.
+
+39
+00:02:22,583 --> 00:02:26,257
+Quick check. A newborn has muscle cramps from low calcium.
+
+40
+00:02:26,257 --> 00:02:29,994
+He has a heart defect. And there is no thymus on the X-ray.
+
+41
+00:02:29,994 --> 00:02:32,147
+Which chromosome has lost a piece?
+
+42
+00:02:37,147 --> 00:02:40,176
+Chromosome twenty-two. This is DiGeorge syndrome.
+
+43
+00:02:42,326 --> 00:02:46,612
+Check three: the B cells. To grow up, a B cell needs a switch.
+
+44
+00:02:46,612 --> 00:02:49,584
+It's called Bruton tyrosine kinase, or BTK.
+
+45
+00:02:49,584 --> 00:02:53,317
+In X-linked agammaglobulinemia, this switch is broken.
+
+46
+00:02:53,317 --> 00:02:56,774
+So the young B cells get stuck in the bone marrow.
+
+47
+00:02:56,774 --> 00:03:00,714
+No B cells in the blood. And no antibodies, of any class.
+
+48
+00:03:01,214 --> 00:03:04,032
+But this boy looks healthy at first. Why?
+
+49
+00:03:04,032 --> 00:03:07,607
+Because of Mae. His mother's antibodies protect him.
+
+50
+00:03:07,607 --> 00:03:11,320
+At about six months, they're gone. And then it starts.
+
+51
+00:03:11,320 --> 00:03:14,138
+Bacteria, again and again. Enteroviruses.
+
+52
+00:03:14,138 --> 00:03:17,507
+And Giardia in the gut, because no IgA guards it.
+
+53
+00:03:17,507 --> 00:03:19,570
+Live vaccines are not for him.
+
+54
+00:03:20,720 --> 00:03:24,968
+What if the B cells are there, but the antibodies are still low?
+
+55
+00:03:24,968 --> 00:03:28,485
+Then think of CVID, common variable immunodeficiency.
+
+56
+00:03:28,485 --> 00:03:31,738
+It often starts later, in a teenager or an adult.
+
+57
+00:03:31,738 --> 00:03:36,052
+The germs are the same as before. But watch for two more dangers:
+
+58
+00:03:36,052 --> 00:03:38,242
+autoimmune disease, and lymphoma.
+
+59
+00:03:39,392 --> 00:03:42,205
+And the most common one is almost silent:
+
+60
+00:03:42,205 --> 00:03:47,144
+no IgA. IgA guards the wet surfaces: the nose, the airways, and the gut.
+
+61
+00:03:47,144 --> 00:03:51,878
+Most people never notice. Some get infections there, or an autoimmune
+
+62
+00:03:51,878 --> 00:03:55,446
+disease, like celiac disease. But there is one trap.
+
+63
+00:03:55,446 --> 00:04:00,591
+Donor blood contains IgA. For some of them, it's a stranger, and the answer
+
+64
+00:04:00,591 --> 00:04:01,620
+is anaphylaxis.
+
+65
+00:04:02,770 --> 00:04:05,621
+Quick check. A boy is healthy for six months.
+
+66
+00:04:05,621 --> 00:04:08,218
+Then he gets one pneumonia after another.
+
+67
+00:04:08,218 --> 00:04:11,766
+His blood has almost no B cells. Which switch is broken?
+
+68
+00:04:16,766 --> 00:04:20,256
+BTK. His B cells never leave the bone marrow school.
+
+69
+00:04:22,406 --> 00:04:27,615
+Check four: the change of uniform. The first antibody is always IgM.
+
+70
+00:04:27,615 --> 00:04:31,369
+To make IgG, IgA, or IgE, the B cell must switch.
+
+71
+00:04:31,369 --> 00:04:37,115
+For that, it needs a handshake. CD40 ligand on the T cell holds CD40 on the
+
+72
+00:04:37,115 --> 00:04:42,478
+B cell. No handshake, no switch. So IgM is normal or high, and all the
+
+73
+00:04:42,478 --> 00:04:45,772
+others are low. This is hyper-IgM syndrome.
+
+74
+00:04:46,273 --> 00:04:49,872
+Without IgG, the germs don't get their "eat me" flag.
+
+75
+00:04:49,872 --> 00:04:53,335
+So pus-forming bacteria come back, again and again.
+
+76
+00:04:53,335 --> 00:04:56,799
+And in a baby, think of one special lung infection:
+
+77
+00:04:56,799 --> 00:04:57,681
+Pneumocystis.
+
+78
+00:04:58,831 --> 00:05:03,719
+Check five: a boy with three problems. He bleeds, because his platelets are
+
+79
+00:05:03,719 --> 00:05:07,564
+few, and very small. He has eczema. And he gets infections.
+
+80
+00:05:07,564 --> 00:05:11,410
+This is Wiskott-Aldrich syndrome, also on the X chromosome.
+
+81
+00:05:11,410 --> 00:05:15,255
+The missing protein builds the skeleton inside blood cells.
+
+82
+00:05:15,255 --> 00:05:20,078
+The bleeding can kill. And later, autoimmune disease or lymphoma can come.
+
+83
+00:05:21,228 --> 00:05:26,296
+Last check: complement. The proteins C5 to C9 build a drill, and it makes
+
+84
+00:05:26,296 --> 00:05:30,393
+holes in bacteria. Without this drill, one family survives:
+
+85
+00:05:30,393 --> 00:05:34,351
+Neisseria. So, meningitis from Neisseria, more than once?
+
+86
+00:05:34,351 --> 00:05:35,739
+Test the complement.
+
+87
+00:05:36,240 --> 00:05:40,352
+Complement also needs brakes. One brake is the C1 inhibitor.
+
+88
+00:05:40,352 --> 00:05:44,053
+Without it, bradykinin piles up, and the vessels leak.
+
+89
+00:05:44,053 --> 00:05:47,343
+The lips and the eyelids swell. The belly hurts.
+
+90
+00:05:47,343 --> 00:05:50,701
+And the airway can close. But there are no hives.
+
+91
+00:05:50,701 --> 00:05:55,841
+This is hereditary angioedema. And never give an ACE inhibitor, because ACE
+
+92
+00:05:55,841 --> 00:05:57,417
+breaks bradykinin down.
+
+93
+00:05:58,567 --> 00:06:03,335
+Quick check. A young man has swollen lips and belly pain, again and again.
+
+94
+00:06:03,335 --> 00:06:07,137
+No hives. His father has it too. What piles up in his body?
+
+95
+00:06:12,137 --> 00:06:15,029
+Bradykinin. His C1 inhibitor is missing.
+
+96
+00:06:17,179 --> 00:06:21,720
+Now, three patients. Case one. A woman of thirty has celiac disease, and
+
+97
+00:06:21,720 --> 00:06:25,945
+many sinus infections. After a birth, she gets a blood transfusion.
+
+98
+00:06:25,945 --> 00:06:30,548
+Within minutes, she has hives, she wheezes, and her blood pressure falls.
+
+99
+00:06:30,548 --> 00:06:32,377
+What is missing in her blood?
+
+100
+00:06:37,377 --> 00:06:40,963
+IgA. Her body attacked the IgA in the donor blood.
+
+101
+00:06:43,113 --> 00:06:47,522
+Case two. A boy of two has dry, itchy skin, and many ear infections.
+
+102
+00:06:47,522 --> 00:06:50,375
+Now he has small bleeding spots on his legs.
+
+103
+00:06:50,375 --> 00:06:55,108
+His platelets are few, and very small. His mother's brother had the same.
+
+104
+00:06:55,108 --> 00:06:55,821
+What is it?
+
+105
+00:07:00,821 --> 00:07:04,979
+Wiskott-Aldrich syndrome: small platelets, eczema, and infections.
+
+106
+00:07:07,129 --> 00:07:10,264
+Case three. A baby of four months doesn't grow.
+
+107
+00:07:10,264 --> 00:07:15,199
+He has fungus in his mouth, diarrhea from a virus, and a severe pneumonia.
+
+108
+00:07:15,199 --> 00:07:18,868
+His blood has almost no T cells. His calcium is normal.
+
+109
+00:07:18,868 --> 00:07:19,601
+What is it?
+
+110
+00:07:24,601 --> 00:07:27,495
+SCID. With DiGeorge, you'd expect low calcium.
+
+111
+00:07:27,495 --> 00:07:29,383
+He needs new stem cells, soon.
+
+112
+00:07:31,533 --> 00:07:34,528
+So: no thymus and low calcium, DiGeorge.
+
+113
+00:07:34,528 --> 00:07:39,020
+Everything fails, SCID. No B cells after six months, Bruton.
+
+114
+00:07:39,020 --> 00:07:42,389
+The silent one, IgA. No handshake, hyper-IgM.
+
+115
+00:07:42,389 --> 00:07:45,684
+Small platelets and eczema, Wiskott-Aldrich.
+
+116
+00:07:45,684 --> 00:07:48,080
+And Neisseria again, complement.
+
+117
+00:07:48,579 --> 00:07:53,195
+This is MedPath Academy. Six months are over, and this little army is
+
+118
+00:07:53,195 --> 00:07:56,339
+complete. Mae can go. Next: autoimmune disease.
+
+119
+00:07:56,339 --> 00:08:00,219
+What if the army is complete, but it attacks its own home?
