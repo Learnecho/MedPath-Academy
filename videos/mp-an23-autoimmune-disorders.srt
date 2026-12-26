@@ -1,0 +1,463 @@
+1
+00:00:00,450 --> 00:00:03,128
+The immune army runs, it shoots, it scores!
+
+2
+00:00:03,128 --> 00:00:05,807
+But wait. Look at the goal. It's their own.
+
+3
+00:00:05,807 --> 00:00:09,793
+When the immune system attacks its own body, that's an own goal.
+
+4
+00:00:09,793 --> 00:00:14,340
+And it can hit the skin, the joints, the kidneys, or even the heart of an
+
+5
+00:00:14,340 --> 00:00:15,087
+unborn baby.
+
+6
+00:00:15,587 --> 00:00:19,694
+This is Reg. He's a regulatory T cell, and he's the referee.
+
+7
+00:00:19,694 --> 00:00:23,253
+His job: stop every player who attacks his own team.
+
+8
+00:00:23,253 --> 00:00:28,112
+Today, he's losing control. Why? And how do you recognize each disease?
+
+9
+00:00:28,112 --> 00:00:29,481
+Follow the antibody.
+
+10
+00:00:30,631 --> 00:00:34,240
+First, the training camp. T cells train in the thymus.
+
+11
+00:00:34,240 --> 00:00:38,116
+A protein called AIRE shows them pieces of the whole body.
+
+12
+00:00:38,116 --> 00:00:41,391
+A T cell that attacks them too strongly must die.
+
+13
+00:00:41,391 --> 00:00:46,136
+B cells train in the bone marrow. A bad one changes its receptor, or it
+
+14
+00:00:46,136 --> 00:00:48,274
+dies. This is central tolerance.
+
+15
+00:00:48,774 --> 00:00:52,985
+But some bad players get out. So there are rules on the field.
+
+16
+00:00:52,985 --> 00:00:57,331
+Rule one: no second signal, no game. The T cell is switched off.
+
+17
+00:00:57,331 --> 00:01:02,085
+This is anergy. Rule two: attack your own again and again, and the Fas
+
+18
+00:01:02,085 --> 00:01:04,937
+signal kills you. Rule three: the referee.
+
+19
+00:01:04,937 --> 00:01:08,808
+He carries CD4, CD25, and FOXP3, and he calms the others.
+
+20
+00:01:08,808 --> 00:01:10,777
+This is peripheral tolerance.
+
+21
+00:01:11,927 --> 00:01:16,605
+Who is at risk? Women, more than men, most of all in the years when they
+
+22
+00:01:16,605 --> 00:01:19,789
+can have children. People with certain HLA genes.
+
+23
+00:01:19,789 --> 00:01:24,662
+And sometimes, an infection starts it. A germ wears a shirt that looks like
+
+24
+00:01:24,662 --> 00:01:28,366
+ours. So the attack hits both. This is molecular mimicry.
+
+25
+00:01:29,516 --> 00:01:32,749
+Quick check. In the tissue, a T cell sees its target.
+
+26
+00:01:32,749 --> 00:01:36,348
+But there is no second signal. What happens to this T cell?
+
+27
+00:01:41,348 --> 00:01:43,602
+It's switched off. This is called anergy.
+
+28
+00:01:45,753 --> 00:01:48,651
+Now, the most famous own goal: lupus, or SLE.
+
+29
+00:01:48,651 --> 00:01:52,838
+Cells die every day. But here, the pieces aren't cleaned up well.
+
+30
+00:01:52,838 --> 00:01:57,347
+So the content of the nucleus lies open, and the body makes antibodies
+
+31
+00:01:57,347 --> 00:02:01,018
+against it. Antibody plus target makes an immune complex.
+
+32
+00:02:01,018 --> 00:02:04,496
+It gets stuck in the skin, the joints, and the kidney.
+
+33
+00:02:04,496 --> 00:02:08,682
+It calls complement, and it burns. This is a type three reaction.
+
+34
+00:02:09,183 --> 00:02:12,108
+Other antibodies stick directly to blood cells.
+
+35
+00:02:12,108 --> 00:02:16,340
+This is type two. So red cells, white cells, and platelets can fall.
+
+36
+00:02:17,490 --> 00:02:21,891
+What do you see? Often a young woman. She's tired, with fever and weight
+
+37
+00:02:21,891 --> 00:02:24,885
+loss. The sun brings a red butterfly to her face.
+
+38
+00:02:24,885 --> 00:02:27,575
+She has ulcers in the mouth that don't hurt.
+
+39
+00:02:27,575 --> 00:02:30,936
+Her joints hurt, but the bone is usually not destroyed.
+
+40
+00:02:30,936 --> 00:02:34,054
+And in the cold, her fingers turn white, then blue.
+
+41
+00:02:34,054 --> 00:02:35,032
+This is Raynaud.
+
+42
+00:02:35,532 --> 00:02:40,068
+Inside, it's more serious. The linings of the lung and the heart are
+
+43
+00:02:40,068 --> 00:02:43,137
+inflamed. She can have seizures, or psychosis.
+
+44
+00:02:43,137 --> 00:02:47,340
+On a heart valve, small sterile vegetations grow on both sides:
+
+45
+00:02:47,340 --> 00:02:51,142
+Libman-Sacks. And the most important organ is the kidney.
+
+46
+00:02:51,142 --> 00:02:56,146
+The worst and most common form is diffuse proliferative glomerulonephritis.
+
+47
+00:02:57,295 --> 00:03:00,372
+Which test do you order? ANA is the wide net.
+
+48
+00:03:00,372 --> 00:03:05,226
+It catches almost every lupus patient, but it catches many other people
+
+49
+00:03:05,226 --> 00:03:09,669
+too. The sharp ones are anti-double-stranded DNA, and anti-Smith.
+
+50
+00:03:09,669 --> 00:03:13,430
+They're specific. In a flare, especially in the kidney,
+
+51
+00:03:13,430 --> 00:03:17,463
+anti-double-stranded DNA goes up, and complement goes down.
+
+52
+00:03:18,613 --> 00:03:21,360
+Some drugs can copy lupus. Learn three:
+
+53
+00:03:21,360 --> 00:03:24,248
+hydralazine, procainamide, and isoniazid.
+
+54
+00:03:24,248 --> 00:03:29,179
+The marker is anti-histone. The kidney and the brain are usually safe.
+
+55
+00:03:29,179 --> 00:03:31,432
+Stop the drug, and it goes away.
+
+56
+00:03:31,932 --> 00:03:36,301
+Real lupus stays. Nearly every patient gets hydroxychloroquine.
+
+57
+00:03:36,301 --> 00:03:39,560
+In a flare, we add steroids, or stronger drugs.
+
+58
+00:03:39,560 --> 00:03:43,720
+And lupus has a dangerous friend: antiphospholipid syndrome.
+
+59
+00:03:43,720 --> 00:03:47,187
+Clots in veins and arteries, and lost pregnancies.
+
+60
+00:03:47,187 --> 00:03:49,892
+The PTT is long, but the patient clots.
+
+61
+00:03:49,892 --> 00:03:53,359
+After a clot, she needs an anticoagulant for life.
+
+62
+00:03:54,509 --> 00:03:58,353
+Quick check. A man takes hydralazine for his blood pressure.
+
+63
+00:03:58,353 --> 00:04:02,132
+Now he has a rash and painful joints. His kidneys are fine.
+
+64
+00:04:02,132 --> 00:04:03,989
+Which antibody do you expect?
+
+65
+00:04:08,989 --> 00:04:11,682
+Anti-histone. This is drug-induced lupus.
+
+66
+00:04:11,682 --> 00:04:12,602
+Stop the drug.
+
+67
+00:04:14,752 --> 00:04:20,195
+Next: Sjogren syndrome. Lymphocytes destroy the glands that make tears and
+
+68
+00:04:20,195 --> 00:04:25,490
+saliva. The eyes feel like sand. The mouth is dry, and the teeth go bad.
+
+69
+00:04:25,490 --> 00:04:30,712
+Dry bread doesn't go down. The antibodies are anti-Ro and anti-La, also
+
+70
+00:04:30,712 --> 00:04:35,714
+called SSA and SSB. A small biopsy of the lip shows the lymphocytes.
+
+71
+00:04:36,213 --> 00:04:41,391
+Remember two dangers. In pregnancy, anti-Ro can cross the placenta, and the
+
+72
+00:04:41,391 --> 00:04:44,359
+baby's heart becomes too slow: heart block.
+
+73
+00:04:44,359 --> 00:04:47,397
+And after years, a B cell lymphoma can grow.
+
+74
+00:04:47,397 --> 00:04:50,917
+The clue: one parotid gland gets bigger and bigger.
+
+75
+00:04:52,068 --> 00:04:54,596
+Next: systemic sclerosis, or scleroderma.
+
+76
+00:04:54,596 --> 00:04:59,160
+The small vessels are damaged, and the fibroblasts make too much collagen.
+
+77
+00:04:59,160 --> 00:05:02,305
+The skin gets tight, like a glove that's too small.
+
+78
+00:05:02,305 --> 00:05:05,881
+In the limited type, it's mostly the fingers and the face.
+
+79
+00:05:05,881 --> 00:05:08,533
+The organs come late. Learn the word CREST:
+
+80
+00:05:08,533 --> 00:05:12,973
+calcium in the skin, Raynaud, a weak esophagus, tight fingers, and small
+
+81
+00:05:12,973 --> 00:05:15,748
+red vessels. The antibody is anti-centromere.
+
+82
+00:05:16,249 --> 00:05:21,390
+In the diffuse type, the trunk is tight too, and the organs are hit early:
+
+83
+00:05:21,390 --> 00:05:24,516
+the gut, the lung with scars, and the kidney.
+
+84
+00:05:24,516 --> 00:05:27,851
+In a kidney crisis, the blood pressure explodes.
+
+85
+00:05:27,851 --> 00:05:32,089
+The antibody is anti-Scl-70. Its target is topoisomerase one.
+
+86
+00:05:33,238 --> 00:05:37,903
+And one disease mixes the shirts: mixed connective tissue disease.
+
+87
+00:05:37,903 --> 00:05:42,781
+A bit of lupus, a bit of sclerosis, and a bit of muscle inflammation.
+
+88
+00:05:42,781 --> 00:05:46,103
+It often starts with swollen hands and Raynaud.
+
+89
+00:05:46,103 --> 00:05:48,435
+The marker: a lot of anti-U1 RNP.
+
+90
+00:05:49,585 --> 00:05:54,219
+Quick check. A woman has tight fingers, and small white lumps of calcium in
+
+91
+00:05:54,219 --> 00:05:57,000
+the skin. Her fingers turn white in the cold.
+
+92
+00:05:57,000 --> 00:05:59,533
+Her chest is normal. Which antibody fits?
+
+93
+00:06:04,533 --> 00:06:07,528
+Anti-centromere. This is the limited type, CREST.
+
+94
+00:06:09,678 --> 00:06:14,706
+Now, three patients. Case one. A woman of twenty-six has a red rash on her
+
+95
+00:06:14,706 --> 00:06:18,308
+cheeks, worse in the sun. Now her ankles are swollen.
+
+96
+00:06:18,308 --> 00:06:21,298
+Her urine shows protein, and red cell casts.
+
+97
+00:06:21,298 --> 00:06:24,831
+Complement is low. What will the kidney biopsy show?
+
+98
+00:06:29,832 --> 00:06:32,478
+Diffuse proliferative glomerulonephritis.
+
+99
+00:06:32,478 --> 00:06:34,285
+This is lupus in the kidney.
+
+100
+00:06:36,434 --> 00:06:41,548
+Case two. A woman of fifty-five has had dry eyes and a dry mouth for years.
+
+101
+00:06:41,548 --> 00:06:46,390
+She has anti-Ro and anti-La. Now, one parotid gland is hard, and it has
+
+102
+00:06:46,390 --> 00:06:49,526
+grown for three months. What do you fear most?
+
+103
+00:06:54,526 --> 00:06:57,635
+A B cell lymphoma. That gland needs a biopsy.
+
+104
+00:06:59,784 --> 00:07:04,381
+Case three. A woman of forty-two. In eight months, the skin of her hands,
+
+105
+00:07:04,381 --> 00:07:07,970
+arms, and chest has become tight. She is short of breath.
+
+106
+00:07:07,970 --> 00:07:12,566
+Today, her blood pressure is two hundred ten over one hundred twenty, and
+
+107
+00:07:12,566 --> 00:07:15,903
+her creatinine has doubled. Which antibody fits best?
+
+108
+00:07:20,903 --> 00:07:25,550
+Anti-Scl-70, for the diffuse type. And this is a kidney crisis.
+
+109
+00:07:25,550 --> 00:07:28,280
+An ACE inhibitor can save her kidney.
+
+110
+00:07:30,429 --> 00:07:36,108
+So, follow the antibody. Anti-double-stranded DNA and anti-Smith:
+
+111
+00:07:36,108 --> 00:07:40,388
+lupus. Anti-histone: a drug. Anti-Ro and anti-La:
+
+112
+00:07:40,388 --> 00:07:44,232
+Sjogren. Anti-centromere: limited sclerosis.
+
+113
+00:07:44,232 --> 00:07:48,862
+Anti-Scl-70: diffuse. And anti-U1 RNP: the mixed one.
+
+114
+00:07:49,361 --> 00:07:52,994
+This is MedPath Academy. Next: a new chapter, the blood.
+
+115
+00:07:52,994 --> 00:07:57,340
+The red cells look perfectly normal, but there are too few of them.
+
+116
+00:07:57,340 --> 00:07:58,248
+Who took them?
