@@ -1,0 +1,451 @@
+1
+00:00:00,450 --> 00:00:05,242
+A boy of seven, in East Africa. On Monday, his mother sees a small swelling
+
+2
+00:00:05,242 --> 00:00:08,310
+on his jaw. On Friday, he can't close his mouth.
+
+3
+00:00:08,310 --> 00:00:11,313
+This is one of the fastest tumors that we know.
+
+4
+00:00:11,313 --> 00:00:15,850
+It can double in one or two days. And yet, nothing new was added to his
+
+5
+00:00:15,850 --> 00:00:18,789
+genes. One gene just moved to the wrong place.
+
+6
+00:00:18,789 --> 00:00:20,770
+How can a move be so dangerous?
+
+7
+00:00:21,270 --> 00:00:25,641
+Because of him. This is Iggy. He's an engine, and he sits on chromosome
+
+8
+00:00:25,641 --> 00:00:30,197
+fourteen. In a B cell, he's the strongest engine of all, because he drives
+
+9
+00:00:30,197 --> 00:00:34,691
+the antibody genes. He's a good guy. But whatever you put next to him, he
+
+10
+00:00:34,691 --> 00:00:36,168
+pushes it to full speed.
+
+11
+00:00:37,319 --> 00:00:40,612
+B cells cut and change their own antibody genes.
+
+12
+00:00:40,612 --> 00:00:45,759
+That's normal, and it's dangerous. Sometimes, a piece of another chromosome
+
+13
+00:00:45,759 --> 00:00:50,906
+lands next to Iggy. And now, look at the partner, because the partner tells
+
+14
+00:00:50,906 --> 00:00:54,131
+the story. BCL2: the cell can't die. Cyclin D1:
+
+15
+00:00:54,131 --> 00:00:57,082
+the cell gets a green light. MYC: full gas.
+
+16
+00:00:58,232 --> 00:01:01,162
+Partner one. Chromosome eighteen: BCL2.
+
+17
+00:01:01,162 --> 00:01:06,573
+This is follicular lymphoma. In the germinal center, weak B cells should
+
+18
+00:01:06,573 --> 00:01:12,059
+die. But with BCL2, they stay. So the node fills with follicles, one next
+
+19
+00:01:12,059 --> 00:01:15,817
+to the other. The badges are CD10, BCL6, and BCL2.
+
+20
+00:01:15,817 --> 00:01:20,627
+And that's the exam clue. A healthy germinal center has no BCL2.
+
+21
+00:01:21,127 --> 00:01:23,934
+The patient is older. The nodes don't hurt.
+
+22
+00:01:23,934 --> 00:01:28,830
+They come, and they go, for years. It's slow, but we usually can't cure it.
+
+23
+00:01:28,830 --> 00:01:33,596
+And one day, it can wake up: one node grows fast, he sweats at night, and
+
+24
+00:01:33,596 --> 00:01:37,252
+the LDH goes up. Now it has turned into a fast lymphoma:
+
+25
+00:01:37,252 --> 00:01:38,623
+diffuse large B cell.
+
+26
+00:01:39,773 --> 00:01:42,982
+And that one is the most common of all, in adults.
+
+27
+00:01:42,982 --> 00:01:47,474
+Diffuse large B-cell lymphoma. Big cells, in sheets, and no city left.
+
+28
+00:01:47,474 --> 00:01:50,747
+The mass grows in weeks, in a node, or in an organ.
+
+29
+00:01:50,747 --> 00:01:55,560
+But here's a surprise. Fast cells are sensitive cells, so many patients are
+
+30
+00:01:55,560 --> 00:01:59,732
+cured. The cells carry CD20, and the antibody rituximab finds it.
+
+31
+00:01:59,732 --> 00:02:03,390
+If MYC and BCL2 are both broken, we call it a double hit.
+
+32
+00:02:03,390 --> 00:02:04,866
+That's harder to treat.
+
+33
+00:02:06,016 --> 00:02:08,742
+Quick check. A lymph node is full of follicles.
+
+34
+00:02:08,742 --> 00:02:12,279
+How do you see that it's lymphoma, and not a normal reaction?
+
+35
+00:02:17,279 --> 00:02:20,151
+BCL2. In follicular lymphoma it's there.
+
+36
+00:02:20,151 --> 00:02:22,951
+In a healthy germinal center, it isn't.
+
+37
+00:02:25,101 --> 00:02:29,780
+Partner two. Chromosome eight: MYC. This is Burkitt lymphoma, the boy's
+
+38
+00:02:29,780 --> 00:02:32,482
+disease. MYC says one thing only: divide!
+
+39
+00:02:32,482 --> 00:02:37,095
+Almost every cell is dividing, so the marker Ki-67 is near one hundred
+
+40
+00:02:37,095 --> 00:02:41,247
+percent. Under the microscope, it's a dark blue sheet of cells.
+
+41
+00:02:41,247 --> 00:02:44,476
+Between them, pale macrophages eat the dead ones.
+
+42
+00:02:44,476 --> 00:02:47,573
+It looks like stars in the night: a starry sky.
+
+43
+00:02:48,073 --> 00:02:53,075
+It has three faces. In Africa: a child, with a mass in the jaw, and almost
+
+44
+00:02:53,075 --> 00:02:56,454
+always the Epstein-Barr virus. In other countries:
+
+45
+00:02:56,454 --> 00:02:59,496
+a mass in the belly, often near the appendix.
+
+46
+00:02:59,496 --> 00:03:04,024
+And in people with HIV. It reacts very well to strong chemotherapy.
+
+47
+00:03:04,024 --> 00:03:09,094
+But so many cells die at once, that you must protect the kidneys from tumor
+
+48
+00:03:09,094 --> 00:03:09,499
+lysis.
+
+49
+00:03:10,649 --> 00:03:13,871
+Partner three. Chromosome eleven: cyclin D1.
+
+50
+00:03:13,871 --> 00:03:19,144
+This is mantle cell lymphoma. Cyclin D1 opens the gate from G1 to S, and
+
+51
+00:03:19,144 --> 00:03:23,172
+the cell starts to copy its DNA. It's mostly older men.
+
+52
+00:03:23,172 --> 00:03:28,445
+The nodes, the spleen, the blood, and even many small polyps in the gut.
+
+53
+00:03:28,445 --> 00:03:31,301
+The badge CD5 is there, but CD23 isn't.
+
+54
+00:03:31,301 --> 00:03:33,645
+That's how you tell it from CLL.
+
+55
+00:03:34,795 --> 00:03:38,537
+Quick check. Small B cells with CD5. No CD23.
+
+56
+00:03:38,537 --> 00:03:43,611
+And cyclin D1 in the nucleus. Which chromosomes have swapped?
+
+57
+00:03:48,611 --> 00:03:51,618
+Eleven and fourteen. It's mantle cell lymphoma.
+
+58
+00:03:53,769 --> 00:03:57,999
+Now, one lymphoma without Iggy. It starts with a long inflammation.
+
+59
+00:03:57,999 --> 00:04:00,777
+The stomach has a germ: Helicobacter pylori.
+
+60
+00:04:00,777 --> 00:04:03,618
+For years, B cells gather, fight, and divide.
+
+61
+00:04:03,618 --> 00:04:06,775
+In the end, one clone wins. This is MALT lymphoma.
+
+62
+00:04:06,775 --> 00:04:09,806
+And now, the most beautiful fact in this lesson.
+
+63
+00:04:09,806 --> 00:04:14,415
+In early disease, kill the germ with antibiotics, and the lymphoma can go
+
+64
+00:04:14,415 --> 00:04:19,024
+away! But if it has the swap eleven and eighteen, antibiotics often don't
+
+65
+00:04:19,024 --> 00:04:19,339
+work.
+
+66
+00:04:19,839 --> 00:04:24,568
+The same logic works in other places. The salivary gland, in Sjögren
+
+67
+00:04:24,568 --> 00:04:27,628
+syndrome. The thyroid, in Hashimoto disease.
+
+68
+00:04:28,779 --> 00:04:31,777
+Now, the T cells. Some of them love the skin.
+
+69
+00:04:31,777 --> 00:04:36,640
+Mycosis fungoides. It isn't a fungus. It's a lymphoma of CD4 T cells, and
+
+70
+00:04:36,640 --> 00:04:41,504
+it's slow. First flat red patches, for years, often where the sun doesn't
+
+71
+00:04:41,504 --> 00:04:45,034
+shine. Doctors think it's eczema. Then thick plaques.
+
+72
+00:04:45,034 --> 00:04:48,632
+Then real tumors. The nucleus is folded, like a brain.
+
+73
+00:04:48,632 --> 00:04:52,163
+And small groups of these cells sit in the epidermis:
+
+74
+00:04:52,163 --> 00:04:53,762
+Pautrier microabscesses.
+
+75
+00:04:54,262 --> 00:04:58,304
+And if the cells are in the blood, and the whole skin is red, and itches?
+
+76
+00:04:58,304 --> 00:04:59,577
+That's Sézary syndrome.
+
+77
+00:05:00,727 --> 00:05:05,389
+Next, a virus: HTLV-1. You find it in Japan, and in the Caribbean.
+
+78
+00:05:05,389 --> 00:05:10,405
+It sleeps in T cells for decades. Then, in a few people, it wakes up as
+
+79
+00:05:10,405 --> 00:05:14,290
+adult T-cell leukemia. The nucleus looks like a flower.
+
+80
+00:05:14,290 --> 00:05:19,164
+The skin is sick, the bones have holes, and the calcium is very high.
+
+81
+00:05:20,314 --> 00:05:23,499
+And the last one: anaplastic large cell lymphoma.
+
+82
+00:05:23,499 --> 00:05:27,855
+Big T cells, with a nucleus like a horseshoe, and very strong CD30.
+
+83
+00:05:27,855 --> 00:05:32,471
+Ask one question: is ALK there? With ALK, the patients are younger, and
+
+84
+00:05:32,471 --> 00:05:35,592
+they do better. Without it, it's more difficult.
+
+85
+00:05:35,592 --> 00:05:38,713
+A special form can grow around a breast implant.
+
+86
+00:05:39,863 --> 00:05:42,895
+Quick check. A man has a lymphoma of the stomach.
+
+87
+00:05:42,895 --> 00:05:45,680
+It's early, and Helicobacter pylori is there.
+
+88
+00:05:45,680 --> 00:05:47,165
+What do you treat first?
+
+89
+00:05:52,165 --> 00:05:55,427
+The germ. Antibiotics can make the lymphoma go away.
+
+90
+00:05:57,577 --> 00:06:02,539
+Now, three patients. Case one. A man of sixty-two has had soft nodes for
+
+91
+00:06:02,539 --> 00:06:07,019
+three years. They come and go. The swap is fourteen and eighteen.
+
+92
+00:06:07,019 --> 00:06:11,568
+Now, one node grows fast. He sweats at night, and the LDH is high.
+
+93
+00:06:11,568 --> 00:06:13,016
+What do you think of?
+
+94
+00:06:18,016 --> 00:06:22,954
+His follicular lymphoma has changed into diffuse large B-cell lymphoma.
+
+95
+00:06:22,954 --> 00:06:24,833
+Take a biopsy of that node.
+
+96
+00:06:26,983 --> 00:06:31,747
+Case two. It's the boy with the jaw. The biopsy shows a starry sky, and the
+
+97
+00:06:31,747 --> 00:06:35,240
+swap eight and fourteen. Tomorrow, chemotherapy starts.
+
+98
+00:06:35,240 --> 00:06:36,574
+What do you do today?
+
+99
+00:06:41,574 --> 00:06:45,667
+Protect him from tumor lysis: a lot of fluid, and rasburicase.
+
+100
+00:06:47,818 --> 00:06:51,528
+Case three. A woman of fifty-eight comes from the Caribbean.
+
+101
+00:06:51,528 --> 00:06:54,311
+She has skin lesions, and holes in her bones.
+
+102
+00:06:54,311 --> 00:06:58,763
+Her calcium is very high. In the blood, there are T cells with a nucleus
+
+103
+00:06:58,763 --> 00:07:01,422
+like a flower. Which virus do you test for?
+
+104
+00:07:06,422 --> 00:07:09,685
+HTLV-1. She has adult T-cell leukemia.
+
+105
+00:07:11,835 --> 00:07:16,165
+So, look at the partner. Eighteen: BCL2, follicular, slow.
+
+106
+00:07:16,165 --> 00:07:19,300
+Eight: MYC, Burkitt, a starry sky. Eleven:
+
+107
+00:07:19,300 --> 00:07:22,286
+cyclin D1, mantle cell. The most common:
+
+108
+00:07:22,286 --> 00:07:25,571
+diffuse large B cell, fast, but often cured.
+
+109
+00:07:25,571 --> 00:07:28,632
+A germ in the stomach: MALT. And T cells:
+
+110
+00:07:28,632 --> 00:07:30,424
+skin, flower, horseshoe.
+
+111
+00:07:30,924 --> 00:07:34,194
+This is MedPath Academy. The boy can laugh again.
+
+112
+00:07:34,194 --> 00:07:38,799
+But what if the B cell grows up, and makes only one antibody, day and
+
+113
+00:07:38,799 --> 00:07:41,135
+night? Next: plasma cell disorders.
