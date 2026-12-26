@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:04,190
+A student has a terrible sore throat. He gets amoxicillin.
+
+2
+00:00:04,190 --> 00:00:07,931
+Two days later, his whole body is covered with a red rash.
+
+3
+00:00:07,931 --> 00:00:12,638
+Is it an allergy? No! And one week later, a small bump in a football game
+
+4
+00:00:12,638 --> 00:00:13,928
+could kill him. Why?
+
+5
+00:00:14,428 --> 00:00:17,131
+This is Cody. He's a T cell with a badge:
+
+6
+00:00:17,131 --> 00:00:21,878
+CD8. A killer, but a gentle one. When he's angry, he grows big and blue,
+
+7
+00:00:21,878 --> 00:00:26,294
+and he hugs every red cell he meets. He knows what's wrong with the
+
+8
+00:00:26,294 --> 00:00:26,822
+student.
+
+9
+00:00:27,972 --> 00:00:32,133
+Too many lymphocytes: lymphocytosis. First, look at the age.
+
+10
+00:00:32,133 --> 00:00:35,670
+In a child, or a young adult, it's usually a virus:
+
+11
+00:00:35,670 --> 00:00:38,513
+mono, cytomegalovirus, HIV, or hepatitis.
+
+12
+00:00:38,513 --> 00:00:42,951
+Or whooping cough: its toxin locks the lymphocytes in the blood.
+
+13
+00:00:42,951 --> 00:00:46,973
+The cells all look different, and it's over in some weeks.
+
+14
+00:00:47,473 --> 00:00:52,009
+In an older person, if the count stays high for months, think of chronic
+
+15
+00:00:52,009 --> 00:00:56,355
+lymphocytic leukemia: CLL. Small cells, and every one looks the same.
+
+16
+00:00:56,355 --> 00:01:00,072
+They break easily on the glass. We call these smudge cells.
+
+17
+00:01:00,072 --> 00:01:04,545
+If you aren't sure, flow cytometry shows whether they're all one clone.
+
+18
+00:01:05,695 --> 00:01:08,008
+Quick check. A man of seventy feels well.
+
+19
+00:01:08,008 --> 00:01:10,772
+For eight months, his lymphocytes have been high.
+
+20
+00:01:10,772 --> 00:01:13,479
+They're small, and all alike, with smudge cells.
+
+21
+00:01:13,479 --> 00:01:14,664
+What do you think of?
+
+22
+00:01:19,663 --> 00:01:24,545
+Chronic lymphocytic leukemia. Old age, a long time, and all the same cells.
+
+23
+00:01:26,695 --> 00:01:30,007
+Now, infectious mononucleosis. Mono, for short.
+
+24
+00:01:30,007 --> 00:01:33,390
+It comes from the Epstein-Barr virus, in saliva.
+
+25
+00:01:33,390 --> 00:01:36,421
+That's why it's called the kissing disease.
+
+26
+00:01:36,421 --> 00:01:39,662
+The virus goes into B cells. Its door is CD21.
+
+27
+00:01:39,662 --> 00:01:44,737
+The B cells don't look special. But Cody and his friends see the danger,
+
+28
+00:01:44,737 --> 00:01:46,287
+and grow into an army.
+
+29
+00:01:46,787 --> 00:01:50,463
+So here's the exam trick. The virus lives in B cells.
+
+30
+00:01:50,463 --> 00:01:54,901
+But the big, strange cells in the smear are T cells, mostly CD8.
+
+31
+00:01:54,901 --> 00:01:59,964
+We call them atypical lymphocytes. They have a lot of blue cytoplasm, and
+
+32
+00:01:59,964 --> 00:02:02,044
+it bends around the red cells.
+
+33
+00:02:03,194 --> 00:02:06,514
+What does the patient feel? Fever. A very sore throat.
+
+34
+00:02:06,514 --> 00:02:09,526
+Swollen nodes, above all at the back of the neck.
+
+35
+00:02:09,526 --> 00:02:14,137
+And he's so tired, for weeks. The spleen is often big, and the liver can be
+
+36
+00:02:14,137 --> 00:02:18,502
+a little sick. And the rash? If a patient with mono gets amoxicillin, a
+
+37
+00:02:18,502 --> 00:02:21,638
+rash is common. It isn't a true penicillin allergy.
+
+38
+00:02:21,638 --> 00:02:25,019
+And against a virus, the antibiotic was no help anyway.
+
+39
+00:02:26,169 --> 00:02:30,744
+How do you test it? The Monospot looks for special antibodies, called
+
+40
+00:02:30,744 --> 00:02:35,385
+heterophile. They're IgM, and they make the red cells of a horse, or a
+
+41
+00:02:35,385 --> 00:02:40,226
+sheep, clump. It's fast. But in the first days, and in small children, it
+
+42
+00:02:40,226 --> 00:02:43,408
+can be negative. Then test for the virus itself.
+
+43
+00:02:43,408 --> 00:02:46,724
+VCA IgM: he's sick now. EBNA IgG: it was long ago.
+
+44
+00:02:47,874 --> 00:02:51,575
+And the football game? The spleen is full of angry cells.
+
+45
+00:02:51,575 --> 00:02:54,497
+It's big, and soft. One hit, and it can tear.
+
+46
+00:02:54,497 --> 00:02:59,107
+So: no contact sports, and no heavy lifting, until the doctor says it's
+
+47
+00:02:59,107 --> 00:03:02,094
+safe. And sudden pain in the upper left belly?
+
+48
+00:03:02,094 --> 00:03:03,393
+That's an emergency.
+
+49
+00:03:04,543 --> 00:03:07,440
+Quick check. In mono, which cells carry the virus?
+
+50
+00:03:07,440 --> 00:03:09,874
+And which cells look strange in the smear?
+
+51
+00:03:14,874 --> 00:03:19,719
+The virus is in B cells. The strange, big cells are CD8 T cells.
+
+52
+00:03:21,869 --> 00:03:25,788
+What if it looks like mono, but the Monospot stays negative?
+
+53
+00:03:25,788 --> 00:03:30,425
+First, think of cytomegalovirus. More fever and more liver trouble, but
+
+54
+00:03:30,425 --> 00:03:34,800
+less sore throat. Then toxoplasmosis, from raw meat, or from a cat.
+
+55
+00:03:34,800 --> 00:03:39,176
+Then a fresh HIV infection. This matters most in pregnancy, because
+
+56
+00:03:39,176 --> 00:03:43,029
+cytomegalovirus and toxoplasmosis can harm the unborn baby.
+
+57
+00:03:43,029 --> 00:03:46,164
+And in a weak immune system, they can come back.
+
+58
+00:03:47,314 --> 00:03:51,341
+Now, put your fingers on a lymph node. In an infection, it's soft.
+
+59
+00:03:51,341 --> 00:03:55,673
+It hurts. It moves under your finger. And it sits close to the problem:
+
+60
+00:03:55,673 --> 00:03:58,052
+a sore throat, and the neck node grows.
+
+61
+00:03:58,052 --> 00:04:01,530
+A cat scratch on the hand, and the node in the arm grows.
+
+62
+00:04:01,530 --> 00:04:04,886
+Nodes everywhere? Think of a disease of the whole body:
+
+63
+00:04:04,886 --> 00:04:09,218
+mono, HIV, or lymphoma. After the infection, the node gets small again.
+
+64
+00:04:09,718 --> 00:04:12,680
+But a dangerous node is different. It doesn't hurt.
+
+65
+00:04:12,680 --> 00:04:16,049
+It doesn't move. And it keeps growing. As hard as a stone:
+
+66
+00:04:16,049 --> 00:04:18,779
+think of a cancer that has spread. Like rubber:
+
+67
+00:04:18,779 --> 00:04:22,031
+think of lymphoma. Be very careful above the collarbone.
+
+68
+00:04:22,031 --> 00:04:25,052
+On the left, it can come from a cancer in the belly.
+
+69
+00:04:25,052 --> 00:04:27,665
+We call it Virchow's node. Other alarm signs:
+
+70
+00:04:27,665 --> 00:04:31,499
+fever, night sweats, weight loss, and more than four to six weeks.
+
+71
+00:04:32,649 --> 00:04:35,775
+Then don't wait, and don't try one more antibiotic.
+
+72
+00:04:35,775 --> 00:04:39,147
+You need tissue. For lymphoma, take out the whole node.
+
+73
+00:04:39,147 --> 00:04:41,660
+A thin needle only gives you loose cells.
+
+74
+00:04:41,660 --> 00:04:44,296
+You also need to see how the node is built.
+
+75
+00:04:45,446 --> 00:04:48,222
+Quick check. A node above the left collarbone.
+
+76
+00:04:48,222 --> 00:04:50,937
+Hard, not painful, and growing for six weeks.
+
+77
+00:04:50,937 --> 00:04:51,842
+What do you do?
+
+78
+00:04:56,842 --> 00:05:01,062
+A biopsy. Hard, fixed, and growing means cancer, until you prove it's
+
+79
+00:05:01,062 --> 00:05:01,979
+something else.
+
+80
+00:05:04,129 --> 00:05:08,596
+Now, three patients. Case one. A student of nineteen has a fever, a sore
+
+81
+00:05:08,596 --> 00:05:12,566
+throat, swollen nodes at the back of his neck, and a big spleen.
+
+82
+00:05:12,566 --> 00:05:16,103
+He wants to play rugby on Saturday. What do you tell him?
+
+83
+00:05:21,103 --> 00:05:24,029
+No rugby. He has mono, and his spleen could tear.
+
+84
+00:05:26,179 --> 00:05:30,303
+Case two. A pregnant woman has fever, and strange lymphocytes.
+
+85
+00:05:30,303 --> 00:05:33,363
+Her liver values are high. Her throat is fine.
+
+86
+00:05:33,363 --> 00:05:37,353
+The Monospot is negative. Which virus do you test for first?
+
+87
+00:05:42,353 --> 00:05:46,835
+Cytomegalovirus. It looks like mono without the sore throat, and it can
+
+88
+00:05:46,835 --> 00:05:47,718
+harm the baby.
+
+89
+00:05:49,869 --> 00:05:54,322
+Case three. A man of sixty-seven has lost six kilos, and he sweats at
+
+90
+00:05:54,322 --> 00:05:58,582
+night. A node above his left collarbone is hard, and doesn't move.
+
+91
+00:05:58,582 --> 00:06:01,809
+Two antibiotics didn't help. What's the next step?
+
+92
+00:06:06,809 --> 00:06:09,763
+Take out the node, and look at it under the microscope.
+
+93
+00:06:09,763 --> 00:06:10,890
+Don't lose more time.
+
+94
+00:06:13,041 --> 00:06:16,125
+So: young, and many different lymphocytes:
+
+95
+00:06:16,125 --> 00:06:19,283
+a virus. Old, for months, and all the same:
+
+96
+00:06:19,283 --> 00:06:24,790
+CLL. Mono: the virus is in B cells, but the big blue cells are CD8 T cells.
+
+97
+00:06:24,790 --> 00:06:27,948
+Protect the spleen. Soft, sore, and moving:
+
+98
+00:06:27,948 --> 00:06:31,326
+a good node. Hard, fixed, and growing: biopsy.
+
+99
+00:06:31,826 --> 00:06:34,583
+This is MedPath Academy. Cody can rest.
+
+100
+00:06:34,583 --> 00:06:38,187
+But sometimes, a white cell forgets how to grow up.
+
+101
+00:06:38,187 --> 00:06:39,672
+Next: acute leukemia.
