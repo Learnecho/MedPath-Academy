@@ -1,0 +1,475 @@
+1
+00:00:00,450 --> 00:00:03,096
+A red cell wakes up. And half of her is gone!
+
+2
+00:00:03,096 --> 00:00:06,858
+She was healthy. She was built well. She had many weeks to live.
+
+3
+00:00:06,858 --> 00:00:09,739
+Then, in a tiny vessel, something cut her in two.
+
+4
+00:00:09,739 --> 00:00:10,386
+Who did it?
+
+5
+00:00:10,886 --> 00:00:13,906
+This is Helma. The cut turned her into a helmet.
+
+6
+00:00:13,906 --> 00:00:16,737
+Doctors call her a schistocyte. She got away.
+
+7
+00:00:16,737 --> 00:00:19,253
+And now, she wants to find the attacker.
+
+8
+00:00:20,403 --> 00:00:24,054
+A good cell, killed from outside: that's extrinsic hemolysis.
+
+9
+00:00:24,054 --> 00:00:28,543
+The blood tests look as always. Reticulocytes, LDH, and bilirubin are high.
+
+10
+00:00:28,543 --> 00:00:31,357
+Haptoglobin is low. So you need two more clues.
+
+11
+00:00:31,357 --> 00:00:34,948
+Clue one is the smear. Little balls: something bit the skin.
+
+12
+00:00:34,948 --> 00:00:37,462
+Pieces, like Helma: something cut. Clumps:
+
+13
+00:00:37,462 --> 00:00:40,993
+something glued them together. Clue two is the Coombs test.
+
+14
+00:00:40,993 --> 00:00:43,866
+It finds antibodies, or complement, on the cell.
+
+15
+00:00:43,866 --> 00:00:46,260
+Positive? Then the immune system did it.
+
+16
+00:00:47,410 --> 00:00:51,739
+Suspect one: warm antibodies. They're IgG, and they work at body
+
+17
+00:00:51,739 --> 00:00:54,647
+temperature. They sit down on the red cell.
+
+18
+00:00:54,647 --> 00:00:59,584
+In the spleen, a macrophage grabs the tail of the antibody, and bites off
+
+19
+00:00:59,584 --> 00:01:04,588
+some skin. So the cell becomes a ball. Soon it gets stuck, and it's eaten.
+
+20
+00:01:04,588 --> 00:01:08,578
+The Coombs test is positive for IgG. Sometimes for C3, too.
+
+21
+00:01:09,078 --> 00:01:14,281
+Who sends them? Often, nobody knows. Sometimes it's lupus, or a leukemia
+
+22
+00:01:14,281 --> 00:01:19,268
+called CLL, or a lymphoma. Or a drug: penicillin, a cephalosporin, or
+
+23
+00:01:19,268 --> 00:01:23,315
+methyldopa. So first, stop the drug. Then give steroids.
+
+24
+00:01:23,315 --> 00:01:27,361
+If that's not enough: rituximab, or take out the spleen.
+
+25
+00:01:28,511 --> 00:01:31,339
+Suspect two: cold antibodies. They're IgM.
+
+26
+00:01:31,339 --> 00:01:36,187
+Big ones, with ten hands. In cold fingers, ears, and the nose, they grab
+
+27
+00:01:36,187 --> 00:01:41,034
+many cells at once. The cells clump, and the skin turns blue, and hurts.
+
+28
+00:01:41,034 --> 00:01:46,016
+IgM also calls complement. Then the blood flows back to the warm body, and
+
+29
+00:01:46,016 --> 00:01:49,315
+IgM lets go. But complement C3 stays on the cell.
+
+30
+00:01:49,315 --> 00:01:52,210
+So the Coombs test is positive for C3 only.
+
+31
+00:01:52,210 --> 00:01:54,634
+And the liver eats the marked cells.
+
+32
+00:01:55,135 --> 00:01:58,588
+It can follow Mycoplasma, or the Epstein-Barr virus.
+
+33
+00:01:58,588 --> 00:02:02,574
+In older people, look for a lymphoma. Keep the patient warm.
+
+34
+00:02:02,574 --> 00:02:07,555
+Steroids don't help much here. And there's a rare cousin, in children after
+
+35
+00:02:07,555 --> 00:02:10,279
+a virus: the Donath-Landsteiner antibody.
+
+36
+00:02:10,279 --> 00:02:14,862
+It's an IgG. It binds in the cold. When the blood warms up, the cells
+
+37
+00:02:14,862 --> 00:02:16,987
+burst, and the urine turns dark.
+
+38
+00:02:18,137 --> 00:02:22,006
+Quick check. A woman has blue, painful fingers in winter.
+
+39
+00:02:22,006 --> 00:02:24,721
+The Coombs test is positive for C3 only.
+
+40
+00:02:24,721 --> 00:02:26,486
+Which antibody started it?
+
+41
+00:02:31,486 --> 00:02:35,790
+IgM. It let go in the warm blood, but it left complement behind.
+
+42
+00:02:37,940 --> 00:02:41,830
+Now, the cutters. Tiny clots sit in the smallest vessels.
+
+43
+00:02:41,830 --> 00:02:45,651
+The red cells are pushed past them, and cut into pieces.
+
+44
+00:02:45,651 --> 00:02:50,155
+That's what happened to Helma! And the clots use up the platelets.
+
+45
+00:02:50,155 --> 00:02:55,000
+So learn this alarm: hemolysis, low platelets, and pieces in the smear.
+
+46
+00:02:55,000 --> 00:02:58,002
+It's an emergency. Three diseases can do it:
+
+47
+00:02:58,002 --> 00:02:59,231
+TTP, HUS, and DIC.
+
+48
+00:03:00,381 --> 00:03:04,000
+TTP first. Von Willebrand factor is a long, sticky rope.
+
+49
+00:03:04,000 --> 00:03:07,555
+A pair of scissors called ADAMTS13 has to cut it short.
+
+50
+00:03:07,555 --> 00:03:10,657
+In TTP, an antibody usually blocks the scissors.
+
+51
+00:03:10,657 --> 00:03:14,664
+The long ropes catch platelets, and clots grow in many organs.
+
+52
+00:03:14,664 --> 00:03:18,607
+Low platelets, hemolysis, fever, confusion, and sick kidneys.
+
+53
+00:03:18,607 --> 00:03:23,390
+But don't wait for all five! And the clotting times are normal, because no
+
+54
+00:03:23,390 --> 00:03:25,264
+clotting factors are used up.
+
+55
+00:03:25,764 --> 00:03:29,953
+Without treatment, most patients die. So start at once, with plasma
+
+56
+00:03:29,953 --> 00:03:33,768
+exchange. It takes out the antibody, and brings new scissors.
+
+57
+00:03:33,768 --> 00:03:36,957
+Add steroids. Rituximab and caplacizumab help, too.
+
+58
+00:03:36,957 --> 00:03:40,772
+And don't give platelets, unless the bleeding threatens life.
+
+59
+00:03:40,772 --> 00:03:42,273
+They can feed the clots.
+
+60
+00:03:43,423 --> 00:03:47,003
+Now HUS. A child eats a burger that's still raw inside.
+
+61
+00:03:47,003 --> 00:03:51,039
+In it: E. coli, with Shiga toxin. First comes bloody diarrhea.
+
+62
+00:03:51,039 --> 00:03:54,879
+Days later: hemolysis, low platelets, and the kidneys fail.
+
+63
+00:03:54,879 --> 00:03:58,004
+The toxin hurts the small vessels of the kidney.
+
+64
+00:03:58,004 --> 00:04:00,803
+Support the child, with dialysis if needed.
+
+65
+00:04:00,803 --> 00:04:04,708
+Antibiotics can make it worse. And if there was no diarrhea?
+
+66
+00:04:04,708 --> 00:04:09,525
+Think of atypical HUS. There, complement is out of control, and eculizumab
+
+67
+00:04:09,525 --> 00:04:09,916
+helps.
+
+68
+00:04:11,066 --> 00:04:14,671
+And DIC. Here, the whole clotting system is switched on.
+
+69
+00:04:14,671 --> 00:04:18,662
+By sepsis, by a bad injury, by trouble at birth, or by cancer.
+
+70
+00:04:18,662 --> 00:04:23,362
+Fibrin clots form everywhere. They use up the platelets, and the clotting
+
+71
+00:04:23,362 --> 00:04:27,096
+factors. So the patient clots and bleeds at the same time.
+
+72
+00:04:27,096 --> 00:04:29,607
+PT and PTT are long. Fibrinogen is low.
+
+73
+00:04:29,607 --> 00:04:34,435
+D-dimer is high. Treat the cause. And if he bleeds, replace what's missing.
+
+74
+00:04:35,585 --> 00:04:39,872
+Quick check. A woman is confused. Platelets are very low, and the smear
+
+75
+00:04:39,872 --> 00:04:42,528
+shows pieces. The clotting times are normal.
+
+76
+00:04:42,528 --> 00:04:43,856
+What do you start now?
+
+77
+00:04:48,856 --> 00:04:52,977
+Plasma exchange. It's TTP until you prove it's something else.
+
+78
+00:04:52,977 --> 00:04:54,173
+Every hour counts.
+
+79
+00:04:56,323 --> 00:05:00,923
+The next suspects are alive. Malaria parasites grow inside the red cell,
+
+80
+00:05:00,923 --> 00:05:03,734
+and then burst it. The fever comes in waves.
+
+81
+00:05:03,734 --> 00:05:06,673
+In severe cases, the urine turns almost black.
+
+82
+00:05:06,673 --> 00:05:11,081
+Babesia comes with a tick bite. Look for four together, like a cross.
+
+83
+00:05:11,081 --> 00:05:15,744
+It's very dangerous without a spleen. And Clostridium perfringens makes a
+
+84
+00:05:15,744 --> 00:05:18,236
+toxin that dissolves the cell membrane.
+
+85
+00:05:18,236 --> 00:05:19,961
+This can kill within hours.
+
+86
+00:05:21,111 --> 00:05:25,044
+Two suspects are left. A big spleen catches all blood cells:
+
+87
+00:05:25,044 --> 00:05:28,977
+red, white, and platelets. Often, a sick liver is behind it.
+
+88
+00:05:28,977 --> 00:05:32,779
+The marrow is full, and works hard. This is hypersplenism.
+
+89
+00:05:32,779 --> 00:05:37,171
+And a leaking artificial heart valve beats the red cells to pieces.
+
+90
+00:05:37,171 --> 00:05:40,841
+Even the feet of a runner can do it, on a very long run.
+
+91
+00:05:41,991 --> 00:05:45,725
+Quick check. A man has a scarred liver, and a huge spleen.
+
+92
+00:05:45,725 --> 00:05:48,685
+Red cells, white cells, and platelets are low.
+
+93
+00:05:48,685 --> 00:05:50,487
+But his marrow is full. Why?
+
+94
+00:05:55,488 --> 00:05:57,867
+Hypersplenism. The marrow makes enough.
+
+95
+00:05:57,867 --> 00:05:59,819
+The spleen holds the cells back.
+
+96
+00:06:01,969 --> 00:06:06,371
+Now, three patients. Case one. A woman of thirty-four has lupus.
+
+97
+00:06:06,371 --> 00:06:11,186
+She's tired, and her eyes are yellow. The spleen is big, and the smear
+
+98
+00:06:11,186 --> 00:06:14,970
+shows small balls. The Coombs test is positive for IgG.
+
+99
+00:06:14,970 --> 00:06:16,552
+What do you give first?
+
+100
+00:06:21,552 --> 00:06:24,634
+Steroids. It's warm autoimmune hemolytic anemia.
+
+101
+00:06:26,784 --> 00:06:29,379
+Case two. A boy of five ate a raw burger.
+
+102
+00:06:29,379 --> 00:06:34,062
+He had bloody diarrhea. Four days later, he's pale, and he makes almost no
+
+103
+00:06:34,062 --> 00:06:37,416
+urine. Platelets are low, and the smear shows pieces.
+
+104
+00:06:37,416 --> 00:06:38,555
+What does he have?
+
+105
+00:06:43,556 --> 00:06:46,627
+HUS, from Shiga toxin. Support his kidneys.
+
+106
+00:06:46,627 --> 00:06:49,270
+No antibiotics for the gut infection.
+
+107
+00:06:51,420 --> 00:06:56,556
+Case three. A man of sixty has sepsis. He bleeds from every needle hole.
+
+108
+00:06:56,556 --> 00:07:00,980
+Platelets are low, PT and PTT are long, and fibrinogen is low.
+
+109
+00:07:00,980 --> 00:07:03,476
+The smear shows pieces. What is it?
+
+110
+00:07:08,477 --> 00:07:10,934
+DIC. The clots have used up everything.
+
+111
+00:07:10,934 --> 00:07:13,768
+Treat the sepsis, and replace what's missing.
+
+112
+00:07:15,918 --> 00:07:19,043
+So: warm IgG makes balls, in the spleen.
+
+113
+00:07:19,043 --> 00:07:22,949
+Cold IgM leaves only C3. Pieces and low platelets:
+
+114
+00:07:22,949 --> 00:07:27,168
+an emergency. TTP: no scissors, normal clotting times.
+
+115
+00:07:27,168 --> 00:07:31,778
+HUS: burger, diarrhea, kidneys. DIC: everything is used up.
+
+116
+00:07:31,778 --> 00:07:36,309
+And don't forget parasites, a big spleen, and a bad valve.
+
+117
+00:07:36,810 --> 00:07:40,354
+This is MedPath Academy. Helma has found her attackers.
+
+118
+00:07:40,354 --> 00:07:42,996
+But what if there are too many red cells?
+
+119
+00:07:42,996 --> 00:07:44,221
+Next: polycythemia.
