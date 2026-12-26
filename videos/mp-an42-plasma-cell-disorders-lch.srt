@@ -1,0 +1,515 @@
+1
+00:00:00,450 --> 00:00:05,219
+A man of seventy-two lifts a bag of apples, and a bone in his back breaks.
+
+2
+00:00:05,219 --> 00:00:09,923
+A bag of apples! On the X-ray, his skull has round holes, like a slice of
+
+3
+00:00:09,923 --> 00:00:12,437
+cheese. He's always thirsty. He's pale.
+
+4
+00:00:12,437 --> 00:00:16,497
+And his kidneys are failing. Four problems, and only one cause.
+
+5
+00:00:16,497 --> 00:00:18,108
+Who's making these holes?
+
+6
+00:00:18,608 --> 00:00:23,074
+This is Clara. She's a plasma cell. Her nucleus looks like a clock, and it
+
+7
+00:00:23,074 --> 00:00:27,480
+never stands in the middle. She makes antibodies, thousands every second.
+
+8
+00:00:27,480 --> 00:00:31,343
+She's a good worker. But one day, Clara makes a copy of herself.
+
+9
+00:00:31,343 --> 00:00:33,335
+And another one. And another one.
+
+10
+00:00:34,485 --> 00:00:38,742
+In a healthy marrow, there are many different plasma cells, and each one
+
+11
+00:00:38,742 --> 00:00:42,822
+makes its own antibody. That's good, because there are many different
+
+12
+00:00:42,822 --> 00:00:45,956
+germs. But a clone is one cell with a million copies.
+
+13
+00:00:45,956 --> 00:00:49,209
+They all make the same antibody, or only a piece of it.
+
+14
+00:00:49,209 --> 00:00:50,805
+We call this the M protein.
+
+15
+00:00:51,955 --> 00:00:56,259
+How do you see it? We let the proteins of the blood run in an electric
+
+16
+00:00:56,259 --> 00:01:00,808
+field. In an infection, there are many antibodies, so you see a wide, soft
+
+17
+00:01:00,808 --> 00:01:05,358
+hill. But with a clone, all are the same, and they stop at the same place.
+
+18
+00:01:05,358 --> 00:01:09,969
+You see a sharp tower: the M spike. A second test, immunofixation, gives it
+
+19
+00:01:09,969 --> 00:01:11,383
+a name, like IgG kappa.
+
+20
+00:01:11,882 --> 00:01:16,441
+There's another clue in the smear. The protein makes the red cells sticky,
+
+21
+00:01:16,441 --> 00:01:19,214
+and they stand together like a roll of coins:
+
+22
+00:01:19,214 --> 00:01:22,294
+rouleaux. And the sedimentation rate is very high.
+
+23
+00:01:22,294 --> 00:01:25,436
+But be careful! Some clones make only light chains.
+
+24
+00:01:25,436 --> 00:01:29,871
+Then there may be no spike at all. So always test for free light chains,
+
+25
+00:01:29,871 --> 00:01:30,118
+too.
+
+26
+00:01:31,268 --> 00:01:34,024
+Now, think of a staircase. Step one: MGUS.
+
+27
+00:01:34,024 --> 00:01:38,944
+A small clone. The M protein is under three grams, the marrow has under ten
+
+28
+00:01:38,944 --> 00:01:42,553
+percent, and there's no damage. It's common in old age.
+
+29
+00:01:42,553 --> 00:01:45,440
+About one in a hundred moves up, every year.
+
+30
+00:01:45,440 --> 00:01:48,195
+So don't treat it. But watch it, for life.
+
+31
+00:01:48,695 --> 00:01:51,977
+Step two: smoldering myeloma. The clone is bigger.
+
+32
+00:01:51,977 --> 00:01:55,849
+Three grams or more, or ten to sixty percent in the marrow.
+
+33
+00:01:55,849 --> 00:02:00,640
+But still, no damage. The risk is higher, about ten percent a year in the
+
+34
+00:02:00,640 --> 00:02:03,791
+first years. And step three is multiple myeloma.
+
+35
+00:02:03,791 --> 00:02:06,810
+Now there's damage. That's the important word.
+
+36
+00:02:07,960 --> 00:02:11,263
+Remember the damage with one animal: a crab.
+
+37
+00:02:11,263 --> 00:02:14,792
+C: calcium is high. R: renal, the kidneys fail.
+
+38
+00:02:14,792 --> 00:02:20,124
+A: anemia. B: bone, with holes. A clone, plus one of these, is myeloma.
+
+39
+00:02:20,624 --> 00:02:25,270
+And three signs count even before the damage, because it's coming soon.
+
+40
+00:02:25,270 --> 00:02:30,112
+Sixty percent or more in the marrow. A light chain ratio of one hundred or
+
+41
+00:02:30,112 --> 00:02:32,664
+more. Or more than one spot on the MRI.
+
+42
+00:02:32,664 --> 00:02:35,674
+But the spike alone never makes the diagnosis.
+
+43
+00:02:36,824 --> 00:02:39,957
+Quick check. A woman of sixty-eight feels well.
+
+44
+00:02:39,957 --> 00:02:44,357
+Her M protein is one point five grams. Five percent in the marrow.
+
+45
+00:02:44,357 --> 00:02:47,290
+Calcium, kidneys, blood, and bones are fine.
+
+46
+00:02:47,290 --> 00:02:48,290
+What do you do?
+
+47
+00:02:53,290 --> 00:02:56,464
+Watch her. It's MGUS. No damage, no treatment.
+
+48
+00:02:58,614 --> 00:03:01,291
+So who makes the holes? Not Clara herself.
+
+49
+00:03:01,291 --> 00:03:06,006
+She gives orders. With RANKL, she wakes up the osteoclasts, the cells that
+
+50
+00:03:06,006 --> 00:03:10,658
+eat bone. And with another signal, DKK1, she sends the builders to sleep.
+
+51
+00:03:10,658 --> 00:03:13,206
+So bone is eaten, and nobody repairs it.
+
+52
+00:03:13,206 --> 00:03:16,775
+On the X-ray, you see round holes, with no white border.
+
+53
+00:03:16,775 --> 00:03:19,706
+In the skull, the spine, the ribs, the pelvis.
+
+54
+00:03:20,206 --> 00:03:25,051
+The bones break. A broken vertebra can press on the spinal cord, and that's
+
+55
+00:03:25,051 --> 00:03:28,605
+an emergency. And all that calcium goes into the blood.
+
+56
+00:03:28,605 --> 00:03:31,964
+Thirst, a lot of urine, constipation, and confusion.
+
+57
+00:03:33,114 --> 00:03:36,422
+And the kidneys? Clara sends out too many light chains.
+
+58
+00:03:36,422 --> 00:03:39,129
+They're small, so they go through the filter.
+
+59
+00:03:39,129 --> 00:03:43,580
+In the tubules, they stick to another protein, and make hard plugs, called
+
+60
+00:03:43,580 --> 00:03:47,910
+casts. Now the pipe is blocked. In the urine, we call these light chains
+
+61
+00:03:47,910 --> 00:03:50,256
+Bence Jones protein. And here's a trap:
+
+62
+00:03:50,256 --> 00:03:52,722
+the normal urine strip only sees albumin.
+
+63
+00:03:52,722 --> 00:03:54,586
+It can say: everything is fine!
+
+64
+00:03:55,736 --> 00:03:59,204
+Quick check. A man with bone pain has kidney failure.
+
+65
+00:03:59,204 --> 00:04:01,822
+The urine strip shows almost no protein.
+
+66
+00:04:01,822 --> 00:04:04,897
+But the lab finds a lot of protein. What is it?
+
+67
+00:04:09,897 --> 00:04:13,543
+Light chains. Bence Jones protein. The strip can't see them.
+
+68
+00:04:15,693 --> 00:04:20,158
+Sometimes, the light chains fold in a wrong way, and stick in the organs.
+
+69
+00:04:20,158 --> 00:04:24,318
+That's AL amyloidosis. The clone can be tiny, but the damage is big.
+
+70
+00:04:24,318 --> 00:04:28,478
+The heart gets thick and stiff. But on the ECG, the waves are small.
+
+71
+00:04:28,478 --> 00:04:31,292
+A thick heart with small waves: remember that!
+
+72
+00:04:31,292 --> 00:04:35,758
+Then a big tongue, purple skin around the eyes, protein in the urine, and
+
+73
+00:04:35,758 --> 00:04:40,346
+sick nerves. Congo red stains it, and in polarized light, it's apple green.
+
+74
+00:04:41,496 --> 00:04:44,351
+Now, a cousin: Waldenström macroglobulinemia.
+
+75
+00:04:44,351 --> 00:04:47,777
+This clone makes IgM. Five antibodies in one, a giant.
+
+76
+00:04:47,777 --> 00:04:51,583
+It stays in the blood, and the blood gets thick, like honey.
+
+77
+00:04:51,583 --> 00:04:55,644
+He sees badly, because the veins in his eyes look like sausages.
+
+78
+00:04:55,644 --> 00:04:58,562
+He has headaches, and his nose and gums bleed.
+
+79
+00:04:58,562 --> 00:05:03,130
+But there are no holes in the bones. If the blood is too thick, wash it,
+
+80
+00:05:03,130 --> 00:05:04,526
+fast: plasma exchange.
+
+81
+00:05:05,676 --> 00:05:09,501
+Two rare ones. A clone that makes only a broken heavy chain.
+
+82
+00:05:09,501 --> 00:05:13,516
+The most common kind sits in the gut of young people around the
+
+83
+00:05:13,516 --> 00:05:17,022
+Mediterranean, and they have diarrhea, and lose weight.
+
+84
+00:05:17,022 --> 00:05:21,612
+And sometimes, there's just one single lump of plasma cells, and nothing
+
+85
+00:05:21,612 --> 00:05:25,691
+else. That's a plasmacytoma. It can become myeloma, so watch it.
+
+86
+00:05:26,841 --> 00:05:31,609
+Quick check. A man has an IgM spike. He sees badly, and his gums bleed.
+
+87
+00:05:31,609 --> 00:05:35,167
+There are no holes in his bones. What helps him fast?
+
+88
+00:05:40,167 --> 00:05:42,663
+Plasma exchange. The blood is too thick.
+
+89
+00:05:42,663 --> 00:05:43,723
+It's Waldenström.
+
+90
+00:05:45,873 --> 00:05:50,393
+And now, a completely different cell. This is Lenny, a Langerhans cell.
+
+91
+00:05:50,393 --> 00:05:55,103
+Normally, he's a guard in the skin. But here he's a clone, too, often with
+
+92
+00:05:55,103 --> 00:05:59,814
+a broken BRAF. How do you know him? In the electron microscope, he carries
+
+93
+00:05:59,814 --> 00:06:04,397
+tiny tennis rackets: Birbeck granules. His badges are CD1a and langerin.
+
+94
+00:06:04,397 --> 00:06:07,134
+His nucleus has a line, like a coffee bean.
+
+95
+00:06:07,134 --> 00:06:09,553
+And many eosinophils stand around him.
+
+96
+00:06:10,052 --> 00:06:13,425
+He mostly visits children. A painful hole in the skull.
+
+97
+00:06:13,425 --> 00:06:17,839
+A vertebra as flat as a coin. A rash with scales on the head, and in the
+
+98
+00:06:17,839 --> 00:06:21,886
+diaper area, that never goes away. Ears that run, and loose teeth.
+
+99
+00:06:21,886 --> 00:06:26,362
+And if he sits near the pituitary gland, the child drinks and drinks, and
+
+100
+00:06:26,362 --> 00:06:28,937
+makes liters of water: diabetes insipidus.
+
+101
+00:06:28,937 --> 00:06:32,922
+In adults, think of smokers, with small holes in the upper lungs.
+
+102
+00:06:33,422 --> 00:06:36,356
+It can be one bone only, and that often heals.
+
+103
+00:06:36,356 --> 00:06:41,075
+Or three things together: holes in the skull, diabetes insipidus, and eyes
+
+104
+00:06:41,075 --> 00:06:44,647
+that stand out. The old name is Hand-Schüller-Christian.
+
+105
+00:06:44,647 --> 00:06:48,473
+The worst form hits babies: skin, liver, spleen, and marrow.
+
+106
+00:06:48,473 --> 00:06:50,578
+That one is called Letterer-Siwe.
+
+107
+00:06:51,727 --> 00:06:56,175
+Now, three patients. Case one. A man of seventy has back pain.
+
+108
+00:06:56,175 --> 00:07:00,408
+Hemoglobin is low, calcium is high, and creatinine is high.
+
+109
+00:07:00,408 --> 00:07:05,070
+There's an IgG spike of four grams, and round holes in the skull.
+
+110
+00:07:05,070 --> 00:07:05,860
+What is it?
+
+111
+00:07:10,859 --> 00:07:14,175
+Multiple myeloma. He has all four letters of the crab.
+
+112
+00:07:16,325 --> 00:07:19,661
+Case two. A woman of sixty-four is short of breath.
+
+113
+00:07:19,661 --> 00:07:23,520
+Her tongue is big, and she has purple skin around her eyes.
+
+114
+00:07:23,520 --> 00:07:27,117
+Her heart is thick, but the waves on the ECG are small.
+
+115
+00:07:27,117 --> 00:07:27,837
+What is it?
+
+116
+00:07:32,836 --> 00:07:36,053
+AL amyloidosis. Wrong light chains, in the heart.
+
+117
+00:07:38,204 --> 00:07:42,875
+Case three. A girl of six has a painful hole in her skull, and a rash
+
+118
+00:07:42,875 --> 00:07:45,583
+behind her ears. And she drinks all day.
+
+119
+00:07:45,583 --> 00:07:47,750
+The cells have CD1a. What is it?
+
+120
+00:07:52,750 --> 00:07:57,727
+Langerhans cell histiocytosis. The thirst comes from the pituitary gland.
+
+121
+00:07:59,877 --> 00:08:02,960
+So: one clone, one protein, one sharp spike.
+
+122
+00:08:02,960 --> 00:08:06,673
+No damage: watch it. Crab: it's myeloma, so treat it.
+
+123
+00:08:06,673 --> 00:08:11,437
+Light chains block the kidney, or fold wrong, and stiffen the heart.
+
+124
+00:08:11,437 --> 00:08:15,360
+IgM makes thick blood, and no holes. And tennis rackets:
+
+125
+00:08:15,360 --> 00:08:16,131
+Langerhans.
+
+126
+00:08:16,630 --> 00:08:19,611
+This is MedPath Academy. Clara can rest now.
+
+127
+00:08:19,611 --> 00:08:22,863
+Next, we leave the blood, and look at the pipes.
+
+128
+00:08:22,863 --> 00:08:25,979
+A small plaque can kill faster than a big one.
+
+129
+00:08:25,979 --> 00:08:27,469
+Next: atherosclerosis.
