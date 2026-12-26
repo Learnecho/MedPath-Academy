@@ -1,0 +1,559 @@
+1
+00:00:00,450 --> 00:00:03,229
+A red cell is born. And something is wrong.
+
+2
+00:00:03,229 --> 00:00:06,978
+It's tiny. It's pale. And millions more look just like it.
+
+3
+00:00:06,978 --> 00:00:10,081
+The factory is running. But one part is missing.
+
+4
+00:00:10,081 --> 00:00:10,727
+Which one?
+
+5
+00:00:11,227 --> 00:00:15,707
+This is Ferris. He's an iron atom. His job is to ride to the bone marrow,
+
+6
+00:00:15,707 --> 00:00:20,310
+and help to build hemoglobin. Follow him, and you'll find the missing part.
+
+7
+00:00:21,460 --> 00:00:26,005
+First: why are the cells so small? In the marrow, a young red cell fills
+
+8
+00:00:26,005 --> 00:00:28,909
+itself with hemoglobin. And it keeps dividing.
+
+9
+00:00:28,909 --> 00:00:31,434
+When it has enough hemoglobin, it stops.
+
+10
+00:00:31,434 --> 00:00:34,654
+But if hemoglobin comes too slowly, the cell waits.
+
+11
+00:00:34,654 --> 00:00:37,494
+And while it waits, it divides one more time.
+
+12
+00:00:37,494 --> 00:00:41,345
+So it ends up smaller, and paler. The MCV falls under eighty.
+
+13
+00:00:41,345 --> 00:00:44,375
+Remember: small cells mean a hemoglobin problem.
+
+14
+00:00:45,525 --> 00:00:50,238
+Hemoglobin needs three parts. Iron. A ring, called protoporphyrin.
+
+15
+00:00:50,238 --> 00:00:53,666
+Together, they make heme. And the globin chains.
+
+16
+00:00:53,666 --> 00:00:56,880
+So four things can go wrong. There's no iron:
+
+17
+00:00:56,880 --> 00:00:59,808
+iron deficiency. The iron is locked away:
+
+18
+00:00:59,808 --> 00:01:03,665
+chronic disease. The ring fails: sideroblastic anemia.
+
+19
+00:01:03,665 --> 00:01:06,093
+Or globin is missing: thalassemia.
+
+20
+00:01:07,243 --> 00:01:10,205
+Let's ride with Ferris. He comes in with food.
+
+21
+00:01:10,205 --> 00:01:14,263
+Iron from meat gets in easily. Iron from plants, not so easily.
+
+22
+00:01:14,263 --> 00:01:18,449
+In the duodenum, he enters a gut cell through a door called DMT1.
+
+23
+00:01:18,449 --> 00:01:20,960
+He leaves by another door: ferroportin.
+
+24
+00:01:20,960 --> 00:01:24,567
+In the blood, he takes a truck. Its name is transferrin.
+
+25
+00:01:24,567 --> 00:01:28,688
+It drives him to the marrow. Extra iron goes into the warehouse:
+
+26
+00:01:28,688 --> 00:01:31,908
+ferritin, mostly in the liver, and in macrophages.
+
+27
+00:01:33,058 --> 00:01:35,948
+Now you can read the lab sheet. Serum iron:
+
+28
+00:01:35,948 --> 00:01:40,921
+how many passengers are riding. TIBC: how many seats there are, in all the
+
+29
+00:01:40,921 --> 00:01:43,945
+trucks. Saturation: how many seats are taken.
+
+30
+00:01:43,945 --> 00:01:46,633
+And ferritin: how full the warehouse is.
+
+31
+00:01:46,633 --> 00:01:49,455
+It's the best single test for iron stores.
+
+32
+00:01:49,455 --> 00:01:52,278
+But be careful. Inflammation pushes it up.
+
+33
+00:01:53,428 --> 00:01:56,455
+Cause one: no iron. It happens step by step.
+
+34
+00:01:56,455 --> 00:02:01,339
+First, the warehouse empties. Ferritin falls, and the liver builds more
+
+35
+00:02:01,339 --> 00:02:05,397
+trucks, so TIBC rises. Next, the trucks drive around empty.
+
+36
+00:02:05,397 --> 00:02:10,487
+Serum iron and saturation fall. Then comes the anemia, at first with cells
+
+37
+00:02:10,487 --> 00:02:15,578
+of normal size. And at last, the cells are small, pale, and all different.
+
+38
+00:02:15,578 --> 00:02:16,885
+So the RDW is high.
+
+39
+00:02:17,385 --> 00:02:20,736
+Where did the iron go? In adults, think of bleeding.
+
+40
+00:02:20,736 --> 00:02:25,182
+In younger women, heavy periods. In men, and in older women, the gut.
+
+41
+00:02:25,182 --> 00:02:28,275
+So you must look for colon cancer. Other causes:
+
+42
+00:02:28,275 --> 00:02:32,657
+a poor diet, celiac disease, stomach surgery, growth, and pregnancy.
+
+43
+00:02:33,157 --> 00:02:35,930
+Now look at the patient. Nails like spoons.
+
+44
+00:02:35,930 --> 00:02:39,735
+A craving for ice, or clay. Thin pencil cells in the smear.
+
+45
+00:02:39,735 --> 00:02:43,605
+And if swallowing is hard, and the tongue is smooth and red?
+
+46
+00:02:43,605 --> 00:02:47,474
+That's Plummer-Vinson syndrome, with a web in the esophagus.
+
+47
+00:02:47,474 --> 00:02:49,860
+Give iron. And always find the cause.
+
+48
+00:02:51,010 --> 00:02:54,469
+Quick check. A man of sixty-six has a new iron deficiency.
+
+49
+00:02:54,469 --> 00:02:56,198
+What must you rule out first?
+
+50
+00:03:01,197 --> 00:03:05,836
+Colon cancer. In an older man, no iron means bleeding, until you prove it's
+
+51
+00:03:05,836 --> 00:03:06,764
+something else.
+
+52
+00:03:08,914 --> 00:03:11,902
+Cause two: the iron is there, but it's locked.
+
+53
+00:03:11,902 --> 00:03:15,474
+A long inflammation sends a signal, IL-6, to the liver.
+
+54
+00:03:15,474 --> 00:03:20,215
+The liver makes hepcidin. And hepcidin shuts the door called ferroportin.
+
+55
+00:03:20,215 --> 00:03:22,813
+Now Ferris is stuck inside a macrophage.
+
+56
+00:03:22,813 --> 00:03:26,710
+Why would the body do this? Because bacteria need iron, too.
+
+57
+00:03:26,710 --> 00:03:28,074
+So the body hides it.
+
+58
+00:03:28,573 --> 00:03:32,397
+Read the sheet. The warehouse is full: ferritin is high.
+
+59
+00:03:32,397 --> 00:03:37,040
+No need for more trucks: TIBC is low. And in the blood, iron is low.
+
+60
+00:03:37,040 --> 00:03:40,250
+The marrow also listens less to erythropoietin.
+
+61
+00:03:40,250 --> 00:03:45,371
+So treat the disease behind it. Erythropoietin helps in kidney disease, and
+
+62
+00:03:45,371 --> 00:03:50,151
+in some cancers. In hospital patients, this is the most common anemia.
+
+63
+00:03:51,301 --> 00:03:53,679
+Quick check. Serum iron is low in both.
+
+64
+00:03:53,679 --> 00:03:57,216
+Which test tells you if the warehouse is empty, or locked?
+
+65
+00:04:02,216 --> 00:04:05,167
+Ferritin. Low means empty. High means locked.
+
+66
+00:04:07,317 --> 00:04:11,183
+Cause three: the ring. The work on heme starts and ends in the
+
+67
+00:04:11,183 --> 00:04:14,176
+mitochondria. The first step is the slowest one.
+
+68
+00:04:14,176 --> 00:04:16,858
+Its enzyme, ALA synthase, needs vitamin B6.
+
+69
+00:04:16,858 --> 00:04:20,661
+In the last step, ferrochelatase puts the iron into the ring.
+
+70
+00:04:20,661 --> 00:04:23,093
+If this line breaks, iron keeps coming.
+
+71
+00:04:23,093 --> 00:04:27,707
+But there's no ring for it. So it piles up in the mitochondria, all around
+
+72
+00:04:27,707 --> 00:04:31,386
+the nucleus. Stain it blue, and you see a ring sideroblast.
+
+73
+00:04:31,887 --> 00:04:35,964
+Who breaks the line? A gene defect on the X chromosome.
+
+74
+00:04:35,964 --> 00:04:40,189
+Alcohol. Lead. Too little B6, for example from isoniazid.
+
+75
+00:04:40,189 --> 00:04:43,821
+And too little copper. Now there's too much iron.
+
+76
+00:04:43,821 --> 00:04:46,786
+Ferritin, iron, and saturation are high.
+
+77
+00:04:46,786 --> 00:04:50,196
+TIBC is low. Take away the cause, and give B6.
+
+78
+00:04:51,346 --> 00:04:54,340
+Lead needs its own file. It blocks two enzymes:
+
+79
+00:04:54,340 --> 00:04:58,800
+ALA dehydratase, and ferrochelatase. In the smear, look for blue dots.
+
+80
+00:04:58,800 --> 00:05:02,176
+They are old ribosomes. This is basophilic stippling.
+
+81
+00:05:02,176 --> 00:05:06,508
+Children swallow old paint, or dust, and it harms the growing brain.
+
+82
+00:05:06,508 --> 00:05:10,267
+Adults meet lead at work, for example in battery factories.
+
+83
+00:05:10,267 --> 00:05:14,790
+They get belly cramps, a wrist that drops, and a dark line on the gums.
+
+84
+00:05:15,289 --> 00:05:18,966
+So stop the contact first. Then pull the lead out.
+
+85
+00:05:18,966 --> 00:05:23,746
+Succimer for children. In severe cases, EDTA, often together with
+
+86
+00:05:23,746 --> 00:05:24,628
+dimercaprol.
+
+87
+00:05:25,779 --> 00:05:29,298
+Quick check. A man takes isoniazid for tuberculosis.
+
+88
+00:05:29,298 --> 00:05:31,937
+Now his marrow shows ring sideroblasts.
+
+89
+00:05:31,937 --> 00:05:33,629
+Which vitamin is missing?
+
+90
+00:05:38,630 --> 00:05:42,942
+Vitamin B6. Without it, ALA synthase can't start the ring.
+
+91
+00:05:45,092 --> 00:05:50,082
+Cause four: the globin. Adult hemoglobin has two alpha chains, and two beta
+
+92
+00:05:50,082 --> 00:05:54,008
+chains. You have four alpha genes, but only two beta genes.
+
+93
+00:05:54,008 --> 00:05:56,670
+In alpha thalassemia, genes are deleted.
+
+94
+00:05:56,670 --> 00:05:59,464
+So count them. One lost: silent. Two lost:
+
+95
+00:05:59,464 --> 00:06:03,856
+a mild trait. Three lost: hemoglobin H, four beta chains together.
+
+96
+00:06:03,856 --> 00:06:06,983
+Four lost: hemoglobin Barts, four gamma chains.
+
+97
+00:06:06,983 --> 00:06:10,975
+It grabs oxygen, and doesn't let go. The unborn baby swells.
+
+98
+00:06:10,975 --> 00:06:12,572
+This is hydrops fetalis.
+
+99
+00:06:13,722 --> 00:06:18,017
+In beta thalassemia, the genes are still there, but they carry small
+
+100
+00:06:18,017 --> 00:06:21,111
+mutations. One sick gene: beta thalassemia minor.
+
+101
+00:06:21,111 --> 00:06:24,459
+It's mild, and hemoglobin A2 is high. Two sick genes:
+
+102
+00:06:24,459 --> 00:06:27,237
+major. Now the alpha chains have no partner.
+
+103
+00:06:27,237 --> 00:06:30,774
+They clump, and they kill the young cells in the marrow.
+
+104
+00:06:30,774 --> 00:06:33,237
+The baby gets sick at about six months.
+
+105
+00:06:33,237 --> 00:06:35,827
+Until then, fetal hemoglobin protects it.
+
+106
+00:06:35,827 --> 00:06:37,721
+It has gamma chains, not beta.
+
+107
+00:06:38,221 --> 00:06:41,456
+The marrow works like mad, and pushes the bones out.
+
+108
+00:06:41,456 --> 00:06:44,752
+The skull looks like a crew cut, and the cheeks grow.
+
+109
+00:06:44,752 --> 00:06:47,863
+The spleen gets big. The smear shows target cells.
+
+110
+00:06:47,863 --> 00:06:50,351
+Blood transfusions keep the child alive.
+
+111
+00:06:50,351 --> 00:06:54,891
+But every bag brings more iron, and too much iron hurts the heart and the
+
+112
+00:06:54,891 --> 00:06:55,265
+liver.
+
+113
+00:06:56,415 --> 00:07:01,682
+Now put all four on one page. No iron: ferritin low, TIBC high, serum iron
+
+114
+00:07:01,682 --> 00:07:05,811
+low. Locked iron: ferritin high, TIBC low, serum iron low.
+
+115
+00:07:05,811 --> 00:07:09,370
+No ring: ferritin high, TIBC low, serum iron high.
+
+116
+00:07:09,370 --> 00:07:14,567
+No globin: all normal. Think of thalassemia when the MCV is very low, but
+
+117
+00:07:14,567 --> 00:07:17,983
+the number of red cells is normal, or even high.
+
+118
+00:07:17,983 --> 00:07:20,831
+Then order a hemoglobin electrophoresis.
+
+119
+00:07:21,981 --> 00:07:26,362
+Now, three patients. Case one. A woman of twenty-nine is tired.
+
+120
+00:07:26,362 --> 00:07:31,161
+Her periods are heavy. She chews ice all day, and her nails look like
+
+121
+00:07:31,161 --> 00:07:35,403
+spoons. The MCV is seventy-one. What does her lab sheet show?
+
+122
+00:07:40,404 --> 00:07:44,802
+Ferritin low, TIBC high. The blood loss has emptied the warehouse.
+
+123
+00:07:46,952 --> 00:07:51,887
+Case two. A woman of fifty-six has had rheumatoid arthritis for twelve
+
+124
+00:07:51,887 --> 00:07:54,848
+years. Her serum iron is low. TIBC is low.
+
+125
+00:07:54,848 --> 00:07:58,232
+Ferritin is high. There's no blood in her stool.
+
+126
+00:07:58,232 --> 00:07:59,854
+What causes her anemia?
+
+127
+00:08:04,854 --> 00:08:09,362
+Hepcidin. The inflammation shuts ferroportin, and the iron is locked in.
+
+128
+00:08:11,512 --> 00:08:14,483
+Case three. A man of twenty-four feels well.
+
+129
+00:08:14,483 --> 00:08:18,062
+His family comes from Greece. The MCV is sixty-three.
+
+130
+00:08:18,062 --> 00:08:22,924
+But his red cell count is high. His iron tests are normal, and the smear
+
+131
+00:08:22,924 --> 00:08:25,625
+shows target cells. What do you do next?
+
+132
+00:08:30,625 --> 00:08:34,584
+Hemoglobin electrophoresis. Think of beta thalassemia minor.
+
+133
+00:08:34,584 --> 00:08:37,488
+And don't give him iron. He doesn't need it.
+
+134
+00:08:39,638 --> 00:08:42,748
+So: small cells mean too little hemoglobin.
+
+135
+00:08:42,748 --> 00:08:48,172
+No iron: ferritin is low. Locked iron: ferritin is high, serum iron is low.
+
+136
+00:08:48,172 --> 00:08:51,570
+No ring: everything is full of iron. No globin:
+
+137
+00:08:51,570 --> 00:08:53,451
+the iron tests are normal.
+
+138
+00:08:53,950 --> 00:08:57,148
+This is MedPath Academy. Ferris is back at work.
+
+139
+00:08:57,148 --> 00:09:00,346
+But look at the next cells. They're far too big!
+
+140
+00:09:00,346 --> 00:09:01,945
+Next: macrocytic anemia.
