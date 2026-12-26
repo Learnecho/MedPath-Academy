@@ -1,0 +1,511 @@
+1
+00:00:00,450 --> 00:00:03,212
+A woman can't feel the floor under her feet.
+
+2
+00:00:03,212 --> 00:00:06,790
+In the dark, she falls. Then somebody looks at her blood.
+
+3
+00:00:06,790 --> 00:00:10,807
+The red cells are giants! Big red cells, and a sick spinal cord.
+
+4
+00:00:10,807 --> 00:00:12,000
+What connects them?
+
+5
+00:00:12,500 --> 00:00:17,549
+This is Cobi. He's vitamin B12: a red crystal, with one atom of cobalt
+
+6
+00:00:17,549 --> 00:00:21,227
+inside. He has a long and dangerous road to travel.
+
+7
+00:00:21,227 --> 00:00:23,823
+And in this woman, he never arrives.
+
+8
+00:00:24,973 --> 00:00:27,395
+Big cells mean an MCV over one hundred.
+
+9
+00:00:27,395 --> 00:00:31,865
+This is macrocytic. Now look at the smear, because the road splits here.
+
+10
+00:00:31,865 --> 00:00:36,523
+Are the red cells big and oval? And do the neutrophils have too many lobes,
+
+11
+00:00:36,523 --> 00:00:40,559
+five or more? Then it's megaloblastic. The cells can't build DNA.
+
+12
+00:00:40,559 --> 00:00:44,036
+But are the big cells round, and the neutrophils normal?
+
+13
+00:00:44,036 --> 00:00:46,955
+Then it's the other road. We'll go there later.
+
+14
+00:00:48,105 --> 00:00:52,348
+Why do they get so big? Before a cell divides, it must copy its DNA.
+
+15
+00:00:52,348 --> 00:00:55,031
+Without B12 or folate, the copy gets stuck.
+
+16
+00:00:55,031 --> 00:00:59,149
+But the rest of the cell doesn't wait. It grows, and fills up with
+
+17
+00:00:59,149 --> 00:01:02,706
+hemoglobin. So the nucleus is too young for its big body.
+
+18
+00:01:02,706 --> 00:01:07,198
+The cell can't divide in time. And many of these giants die, before they
+
+19
+00:01:07,198 --> 00:01:08,571
+ever leave the marrow.
+
+20
+00:01:09,070 --> 00:01:12,141
+So the marrow is full, but the blood is empty.
+
+21
+00:01:12,141 --> 00:01:14,878
+This is called ineffective hematopoiesis.
+
+22
+00:01:14,878 --> 00:01:18,417
+Red cells, white cells, and platelets can all be low.
+
+23
+00:01:18,417 --> 00:01:21,688
+The dying cells spill LDH, and bilirubin goes up.
+
+24
+00:01:21,688 --> 00:01:25,359
+It looks like hemolysis. But look at the reticulocytes.
+
+25
+00:01:25,359 --> 00:01:28,430
+In hemolysis, they're high. Here, they're low.
+
+26
+00:01:29,581 --> 00:01:34,120
+Now meet Folia. She's folate. She carries small carbon pieces, and helps to
+
+27
+00:01:34,120 --> 00:01:38,296
+make thymidine, a letter of DNA. But sometimes, she gets stuck with a
+
+28
+00:01:38,296 --> 00:01:42,230
+methyl group, like a chain on her leg. Only Cobi can take it off.
+
+29
+00:01:42,230 --> 00:01:45,438
+He passes it on, and homocysteine becomes methionine.
+
+30
+00:01:45,438 --> 00:01:48,827
+Folia is free again. And without Cobi? She stays locked.
+
+31
+00:01:48,827 --> 00:01:51,309
+There's enough folate, but it can't work.
+
+32
+00:01:51,309 --> 00:01:52,761
+This is the methyl trap.
+
+33
+00:01:53,262 --> 00:01:57,015
+Cobi has a second job, and there he doesn't need Folia.
+
+34
+00:01:57,015 --> 00:01:59,882
+He helps to clear away methylmalonic acid.
+
+35
+00:01:59,882 --> 00:02:03,363
+So when B12 is missing, methylmalonic acid goes up.
+
+36
+00:02:03,363 --> 00:02:06,093
+When folate is missing, it stays normal.
+
+37
+00:02:06,093 --> 00:02:09,983
+Homocysteine goes up in both. This pair tells them apart.
+
+38
+00:02:11,133 --> 00:02:15,560
+Quick check. Homocysteine is high. Methylmalonic acid is high, too.
+
+39
+00:02:15,560 --> 00:02:18,665
+The kidneys are fine. Which vitamin is missing?
+
+40
+00:02:23,665 --> 00:02:28,777
+Vitamin B12. If only folate is missing, methylmalonic acid is normal.
+
+41
+00:02:30,927 --> 00:02:34,142
+Why does folate run out? Because the store is small.
+
+42
+00:02:34,142 --> 00:02:38,654
+It lasts only a few months. So a poor diet is enough, often together with
+
+43
+00:02:38,654 --> 00:02:42,858
+alcohol. Pregnancy, hemolysis, and peeling skin disease use up more.
+
+44
+00:02:42,858 --> 00:02:46,753
+Celiac disease blocks the entrance, high up in the small bowel.
+
+45
+00:02:46,753 --> 00:02:51,266
+And some drugs disturb folate: methotrexate, trimethoprim, and phenytoin.
+
+46
+00:02:51,266 --> 00:02:54,357
+The tongue gets sore. But the nerves stay healthy.
+
+47
+00:02:55,507 --> 00:02:59,061
+Cobi's road is much longer. He comes from animal food.
+
+48
+00:02:59,061 --> 00:03:03,800
+In the stomach, acid sets him free. A bodyguard from the saliva protects
+
+49
+00:03:03,800 --> 00:03:08,341
+him: haptocorrin. In the duodenum, enzymes from the pancreas take the
+
+50
+00:03:08,341 --> 00:03:11,566
+bodyguard away. Now a new partner holds his hand:
+
+51
+00:03:11,566 --> 00:03:15,318
+intrinsic factor, from the parietal cells of the stomach.
+
+52
+00:03:15,318 --> 00:03:19,991
+Together, they travel to the last part of the small bowel, the terminal
+
+53
+00:03:19,991 --> 00:03:24,467
+ileum. Only there, the door opens. Transcobalamin carries him to the
+
+54
+00:03:24,467 --> 00:03:29,205
+marrow, and to the liver. The liver stores enough for two to five years.
+
+55
+00:03:30,355 --> 00:03:33,976
+So B12 is usually not a food problem. It's a road problem.
+
+56
+00:03:33,976 --> 00:03:36,536
+Stomach surgery: no acid, and no partner.
+
+57
+00:03:36,536 --> 00:03:39,283
+A sick pancreas: the bodyguard never leaves.
+
+58
+00:03:39,283 --> 00:03:41,718
+Crohn disease, or surgery of the ileum:
+
+59
+00:03:41,718 --> 00:03:45,151
+the door is gone. A fish tapeworm takes him for itself.
+
+60
+00:03:45,151 --> 00:03:48,148
+Metformin and acid blockers let fewer of him in.
+
+61
+00:03:48,148 --> 00:03:51,831
+Laughing gas switches him off, even when the store is full.
+
+62
+00:03:51,831 --> 00:03:55,327
+And a strict vegan diet can do it, but only after years.
+
+63
+00:03:56,477 --> 00:03:59,035
+Quick check. Folate runs out in months.
+
+64
+00:03:59,035 --> 00:04:00,412
+B12 needs years. Why?
+
+65
+00:04:05,411 --> 00:04:08,357
+The liver. It stores B12 for two to five years.
+
+66
+00:04:10,508 --> 00:04:13,411
+The most famous roadblock is pernicious anemia.
+
+67
+00:04:13,411 --> 00:04:17,549
+The immune system attacks the parietal cells, and intrinsic factor.
+
+68
+00:04:17,549 --> 00:04:22,120
+No acid, and no partner. The body calls for more acid, so gastrin goes up.
+
+69
+00:04:22,120 --> 00:04:26,753
+Later, the risk of stomach cancer, and of neuroendocrine tumors, is higher.
+
+70
+00:04:26,753 --> 00:04:31,138
+This disease has friends: Hashimoto thyroiditis, type one diabetes, and
+
+71
+00:04:31,138 --> 00:04:35,091
+vitiligo. Antibodies against intrinsic factor point right at it.
+
+72
+00:04:35,091 --> 00:04:37,500
+But they aren't found in every patient.
+
+73
+00:04:38,650 --> 00:04:41,319
+And now we understand the woman in the dark.
+
+74
+00:04:41,319 --> 00:04:45,564
+Nerves need B12 to keep their myelin. Without it, the spinal cord gets
+
+75
+00:04:45,564 --> 00:04:48,293
+sick. This is subacute combined degeneration.
+
+76
+00:04:48,293 --> 00:04:52,720
+The dorsal columns fail: she can't feel vibration, or where her feet are.
+
+77
+00:04:52,720 --> 00:04:56,420
+When she closes her eyes, she sways. That's the Romberg sign.
+
+78
+00:04:56,420 --> 00:05:00,847
+The lateral tracts fail, too: weak, stiff legs, strong reflexes, and toes
+
+79
+00:05:00,847 --> 00:05:03,213
+that go up. Memory and mood can change.
+
+80
+00:05:03,713 --> 00:05:07,508
+Two warnings. The nerves can get sick before the blood does.
+
+81
+00:05:07,508 --> 00:05:10,798
+So a normal MCV doesn't rule it out. And don't wait.
+
+82
+00:05:10,798 --> 00:05:14,403
+Early treatment can repair a lot. Late treatment may not.
+
+83
+00:05:15,553 --> 00:05:20,665
+The tests have traps, too. Kidney failure also raises methylmalonic acid.
+
+84
+00:05:20,665 --> 00:05:25,707
+Serum folate goes up after one good meal, so the folate inside red cells
+
+85
+00:05:25,707 --> 00:05:30,958
+tells you more. And in pregnancy, B12 can look low, without a real problem.
+
+86
+00:05:32,108 --> 00:05:35,050
+Now, give back what's missing. Folate by mouth.
+
+87
+00:05:35,050 --> 00:05:38,054
+B12 as an injection, or by mouth in a high dose.
+
+88
+00:05:38,054 --> 00:05:41,809
+In pernicious anemia, for life. But never make this mistake:
+
+89
+00:05:41,809 --> 00:05:45,377
+folate alone, when B12 is missing. The blood gets better.
+
+90
+00:05:45,377 --> 00:05:49,319
+Everybody is happy. And in silence, the spinal cord gets worse.
+
+91
+00:05:49,319 --> 00:05:53,763
+So check B12 first, or give both. After about a week, the reticulocytes
+
+92
+00:05:53,763 --> 00:05:57,456
+jump up. And watch the potassium: the new cells pull it in.
+
+93
+00:05:58,606 --> 00:06:01,352
+Quick check. A patient has too little B12.
+
+94
+00:06:01,352 --> 00:06:05,014
+By mistake, he gets only folate. His anemia gets better.
+
+95
+00:06:05,014 --> 00:06:06,060
+What gets worse?
+
+96
+00:06:11,061 --> 00:06:13,566
+The spinal cord. Folate repairs the blood.
+
+97
+00:06:13,566 --> 00:06:15,177
+It doesn't save the nerves.
+
+98
+00:06:17,327 --> 00:06:21,222
+Back to the other road: big, round cells, and normal neutrophils.
+
+99
+00:06:21,222 --> 00:06:25,716
+Alcohol is the most common cause. In liver disease, extra fat goes into the
+
+100
+00:06:25,716 --> 00:06:29,731
+membrane. A slow thyroid can do it. So can drugs, like hydroxyurea.
+
+101
+00:06:29,731 --> 00:06:34,225
+In an older patient, with strange neutrophils and low platelets, think of a
+
+102
+00:06:34,225 --> 00:06:37,341
+myelodysplastic syndrome. And do you remember Retta?
+
+103
+00:06:37,341 --> 00:06:41,776
+Reticulocytes are big, too. After bleeding, there are so many of them that
+
+104
+00:06:41,776 --> 00:06:42,735
+the MCV goes up.
+
+105
+00:06:43,885 --> 00:06:48,821
+Now, three patients. Case one. A woman of sixty-eight has tingling feet,
+
+106
+00:06:48,821 --> 00:06:52,455
+and falls in the dark. She has Hashimoto thyroiditis.
+
+107
+00:06:52,455 --> 00:06:56,844
+The MCV is one hundred eighteen. Her neutrophils have six lobes.
+
+108
+00:06:56,844 --> 00:06:58,832
+What's the most likely cause?
+
+109
+00:07:03,832 --> 00:07:07,264
+Pernicious anemia. No intrinsic factor, so no B12.
+
+110
+00:07:07,264 --> 00:07:09,597
+Treat her now, to save her nerves.
+
+111
+00:07:11,748 --> 00:07:14,712
+Case two. A woman is thirty weeks pregnant.
+
+112
+00:07:14,712 --> 00:07:18,367
+She eats almost no vegetables, and takes no vitamins.
+
+113
+00:07:18,367 --> 00:07:23,469
+The MCV is one hundred twelve. Her B12 is normal, and her nerves are fine.
+
+114
+00:07:23,469 --> 00:07:24,572
+What is missing?
+
+115
+00:07:29,572 --> 00:07:33,160
+Folate. The baby needs a lot, and the store lasts only months.
+
+116
+00:07:35,310 --> 00:07:40,288
+Case three. A man of seventy-six. The MCV is one hundred fourteen, and his
+
+117
+00:07:40,288 --> 00:07:43,920
+platelets are low. His neutrophils have too few lobes.
+
+118
+00:07:43,920 --> 00:07:46,812
+B12, folate, thyroid, and liver are normal.
+
+119
+00:07:46,812 --> 00:07:49,838
+He doesn't drink. What do you think of first?
+
+120
+00:07:54,838 --> 00:07:58,572
+A myelodysplastic syndrome. He needs a look into his bone marrow.
+
+121
+00:08:00,722 --> 00:08:05,166
+So: big cells, look at the smear. Oval cells and many lobes:
+
+122
+00:08:05,166 --> 00:08:08,870
+megaloblastic. Folate: months, and healthy nerves.
+
+123
+00:08:08,870 --> 00:08:13,315
+B12: years, a sick spinal cord, and high methylmalonic acid.
+
+124
+00:08:13,315 --> 00:08:18,871
+Round cells: alcohol, liver, thyroid, drugs, marrow, or many reticulocytes.
+
+125
+00:08:18,871 --> 00:08:20,574
+And never folate alone.
+
+126
+00:08:21,075 --> 00:08:24,079
+This is MedPath Academy. Cobi has arrived.
+
+127
+00:08:24,079 --> 00:08:28,657
+Next, we meet red cells that carry the danger inside themselves.
+
+128
+00:08:28,657 --> 00:08:30,517
+Next: intrinsic hemolysis.

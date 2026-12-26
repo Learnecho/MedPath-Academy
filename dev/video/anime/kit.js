@@ -188,7 +188,7 @@ function gRb(x,y,r,t=0,o={}){const k=o.k||'n',p=o.p??.42,f=o.col||'#dd4853',d=o.
  else if(k==='sickle'){g.moveTo(-r*1.25,r*.55);g.quadraticCurveTo(0,-r*1.35,r*1.25,r*.55);g.quadraticCurveTo(0,-r*.25,-r*1.25,r*.55);g.closePath()}
  else if(k==='schisto'){g.arc(0,0,r*.95,Math.PI*1.02,Math.PI*1.98);g.lineTo(r*.5,r*.32);g.lineTo(-r*.35,r*.12);g.closePath()}
  else if(k==='tear'){g.moveTo(0,-r*1.5);g.quadraticCurveTo(r*.2,-r*.8,r*.75,-r*.2);g.arc(0,r*.2,r*.82,-.5,Math.PI+.5);g.quadraticCurveTo(-r*.2,-r*.8,0,-r*1.5);g.closePath()}
- else if(k==='bite'){g.arc(0,0,r,-.35,T-1.25);g.arc(r*.8,-r*.62,r*.48,2.75,.9,true);g.closePath()}
+ else if(k==='bite'){g.arc(0,0,r,-.177,T-1.141);g.arc(r*.8,-r*.62,r*.48,3.788,1.178,true);g.closePath()}
  else if(k==='burr'){for(let i=0;i<=40;i++){const a=i/40*T,q=r*(i%4===0?1.16:i%4===2?.92:1);g.lineTo(Math.cos(a)*q,Math.sin(a)*q)}g.closePath()}
  else g.arc(0,0,r*(k==='sphere'?.86:1),0,T);F();
  if(!['sphere','sickle','schisto','pencil','bite'].includes(k)){g.beginPath();if(k==='oval')g.ellipse(0,0,r*p*1.15,r*p*.75,0,0,T);else g.arc(0,k==='tear'?r*.2:0,r*p,0,T);g.fillStyle=o.pc||'#f8b4b4';g.fill();if(k==='target')circ(0,0,r*.24,f)}
