@@ -1,0 +1,479 @@
+1
+00:00:00,450 --> 00:00:05,325
+This girl is sixteen. She breathes fast and deep, as if she had just run a
+
+2
+00:00:05,325 --> 00:00:09,343
+race. But she's lying in bed. The doctor looks at one number.
+
+3
+00:00:09,343 --> 00:00:13,296
+Her blood pH is seven point one. Normal is seven point four.
+
+4
+00:00:13,296 --> 00:00:16,853
+Such a small difference. So why is her life in danger?
+
+5
+00:00:17,353 --> 00:00:20,386
+The answer begins with the smallest hero of all.
+
+6
+00:00:20,386 --> 00:00:24,810
+This is Dew, one molecule of water. More than half of your body is her
+
+7
+00:00:24,810 --> 00:00:29,486
+family. Follow her, and you'll understand pH, and buffers, and even how to
+
+8
+00:00:29,486 --> 00:00:31,319
+wash a drug out of the blood.
+
+9
+00:00:32,469 --> 00:00:35,634
+Look at Dew. One oxygen, and two small hydrogens.
+
+10
+00:00:35,634 --> 00:00:38,412
+They share electrons, but oxygen is greedy.
+
+11
+00:00:38,412 --> 00:00:42,933
+It pulls them to its side. So the oxygen is a little negative, and the
+
+12
+00:00:42,933 --> 00:00:47,455
+hydrogens are a little positive. And because she's bent, the two sides
+
+13
+00:00:47,455 --> 00:00:51,783
+don't cancel out. Water is polar. She has two poles, like a magnet.
+
+14
+00:00:52,933 --> 00:00:57,556
+Now put many of them together. The plus of one likes the minus of the next.
+
+15
+00:00:57,556 --> 00:01:01,932
+That's a hydrogen bond. Each bond is weak, and lives a very short time.
+
+16
+00:01:01,932 --> 00:01:05,692
+But there are so many! One water can hold up to four friends.
+
+17
+00:01:05,692 --> 00:01:10,130
+That's why water stays liquid, warms up slowly, and carries so much heat
+
+18
+00:01:10,130 --> 00:01:11,363
+away when you sweat.
+
+19
+00:01:12,513 --> 00:01:16,671
+What dissolves in water? Everything with a charge, or with poles.
+
+20
+00:01:16,671 --> 00:01:20,956
+Drop in some salt. Water turns its negative side to sodium, and its
+
+21
+00:01:20,956 --> 00:01:25,242
+positive side to chloride. It surrounds them, and keeps them apart.
+
+22
+00:01:25,242 --> 00:01:28,824
+Sugar dissolves too, because it can make hydrogen bonds.
+
+23
+00:01:28,824 --> 00:01:31,767
+These things are hydrophilic. They love water.
+
+24
+00:01:32,917 --> 00:01:35,913
+But oil has no poles. Water can't hold its hand.
+
+25
+00:01:35,913 --> 00:01:40,158
+So around each drop, the waters must stand in a stiff, ordered cage.
+
+26
+00:01:40,158 --> 00:01:44,715
+Nature doesn't like that. When the drops join, the cage gets smaller, and
+
+27
+00:01:44,715 --> 00:01:48,522
+many waters are free again. So the oil isn't pulled together.
+
+28
+00:01:48,522 --> 00:01:50,332
+The water pushes it together.
+
+29
+00:01:50,833 --> 00:01:54,816
+This is the hydrophobic effect, and your body is built with it.
+
+30
+00:01:54,816 --> 00:01:57,913
+It makes the double layer of every cell membrane.
+
+31
+00:01:57,913 --> 00:02:01,643
+And it folds proteins, with their oily parts hidden inside.
+
+32
+00:02:02,792 --> 00:02:05,491
+Quick check. Why do oil drops come together in water?
+
+33
+00:02:10,491 --> 00:02:14,724
+Because water becomes freer. The ordered cage around the oil gets smaller.
+
+34
+00:02:16,874 --> 00:02:21,273
+Now, the number from the hospital. Sometimes, a water breaks.
+
+35
+00:02:21,273 --> 00:02:24,158
+It gives a proton, H plus, and OH minus.
+
+36
+00:02:24,158 --> 00:02:27,979
+Protons are very rare, so we count them with a trick:
+
+37
+00:02:27,979 --> 00:02:31,369
+pH. Many protons, low pH. Few protons, high pH.
+
+38
+00:02:31,369 --> 00:02:34,830
+And one step on this scale means ten times more.
+
+39
+00:02:35,329 --> 00:02:40,009
+So look at the girl again. At seven point four, there are forty nanomoles
+
+40
+00:02:40,009 --> 00:02:44,625
+of protons in each liter of blood. At seven point one, there are eighty.
+
+41
+00:02:44,625 --> 00:02:47,510
+A tiny step on the scale, but twice the acid!
+
+42
+00:02:48,661 --> 00:02:51,904
+Why does that hurt? Because protons stick to proteins.
+
+43
+00:02:51,904 --> 00:02:54,547
+They change the charges, and then the shape.
+
+44
+00:02:54,547 --> 00:02:58,571
+Enzymes slow down. The heart pumps weakly, and its rhythm can fail.
+
+45
+00:02:58,571 --> 00:03:02,716
+We can live only between about six point eight and seven point eight.
+
+46
+00:03:03,866 --> 00:03:09,042
+Who controls the protons? Weak acids. A strong acid throws its proton away
+
+47
+00:03:09,042 --> 00:03:12,330
+at once. A weak acid holds it, but not tightly.
+
+48
+00:03:12,330 --> 00:03:16,946
+How tightly? That's its pKa. It's the pH where exactly half of the
+
+49
+00:03:16,946 --> 00:03:19,954
+molecules have let go. Many protons around?
+
+50
+00:03:19,954 --> 00:03:22,682
+They hold on. Few protons? They let go.
+
+51
+00:03:23,182 --> 00:03:27,590
+And there's one formula, the Henderson-Hasselbalch equation.
+
+52
+00:03:27,590 --> 00:03:30,970
+pH equals pKa, plus the log of base over acid.
+
+53
+00:03:30,970 --> 00:03:34,496
+You need only three points. Same amount of both:
+
+54
+00:03:34,496 --> 00:03:38,243
+pH equals pKa. Ten times more base: one step above.
+
+55
+00:03:38,243 --> 00:03:40,888
+Ten times more acid: one step below.
+
+56
+00:03:42,038 --> 00:03:45,297
+Quick check. The pH is exactly equal to the pKa.
+
+57
+00:03:45,297 --> 00:03:48,421
+How much of the weak acid has lost its proton?
+
+58
+00:03:53,420 --> 00:03:55,628
+Half of it. That's the meaning of pKa.
+
+59
+00:03:57,779 --> 00:04:00,683
+Now put a weak acid and its base together.
+
+60
+00:04:00,683 --> 00:04:04,347
+That's a buffer: a sponge for protons. Too much acid?
+
+61
+00:04:04,347 --> 00:04:08,980
+The base catches it. Too little acid? The weak acid gives a proton.
+
+62
+00:04:08,980 --> 00:04:13,819
+So the pH moves only a little. The sponge works best close to its pKa,
+
+63
+00:04:13,819 --> 00:04:15,340
+within about one step.
+
+64
+00:04:16,490 --> 00:04:19,547
+The great buffer of your blood is bicarbonate.
+
+65
+00:04:19,547 --> 00:04:22,470
+Carbon dioxide and water make carbonic acid.
+
+66
+00:04:22,470 --> 00:04:25,526
+And that splits into a proton and bicarbonate.
+
+67
+00:04:25,526 --> 00:04:30,376
+Its pKa is six point one. So in a closed glass, it would be a poor buffer
+
+68
+00:04:30,376 --> 00:04:33,433
+for blood. Its secret? It's open at both ends.
+
+69
+00:04:33,433 --> 00:04:38,416
+The lungs blow out carbon dioxide. The kidneys throw out acid, and make new
+
+70
+00:04:38,416 --> 00:04:39,213
+bicarbonate.
+
+71
+00:04:39,713 --> 00:04:44,688
+Healthy blood holds twenty parts of bicarbonate, and one part of dissolved
+
+72
+00:04:44,688 --> 00:04:48,252
+carbon dioxide. The log of twenty is one point three.
+
+73
+00:04:48,252 --> 00:04:52,286
+Six point one, plus one point three, makes seven point four.
+
+74
+00:04:52,286 --> 00:04:53,765
+That's you, right now!
+
+75
+00:04:54,916 --> 00:04:58,737
+There are helpers, too. Inside the cells, and in the urine:
+
+76
+00:04:58,737 --> 00:05:01,392
+phosphate, with a pKa of six point eight.
+
+77
+00:05:01,392 --> 00:05:04,954
+In the red cells: hemoglobin, with its many histidines.
+
+78
+00:05:04,954 --> 00:05:09,164
+In the kidney: ammonia, which carries protons out into the urine.
+
+79
+00:05:09,164 --> 00:05:12,986
+And in a long illness, even the bones give their base away.
+
+80
+00:05:14,136 --> 00:05:17,966
+Now you can read the girl. She has diabetes, and no insulin.
+
+81
+00:05:17,966 --> 00:05:22,116
+Her liver makes keto acids. Their protons use up her bicarbonate.
+
+82
+00:05:22,116 --> 00:05:26,649
+It falls from twenty-four to five. So her lungs work hard, and blow out
+
+83
+00:05:26,649 --> 00:05:30,735
+carbon dioxide, to save the balance. This is Kussmaul breathing.
+
+84
+00:05:30,735 --> 00:05:35,332
+It's not the disease. It's the rescue! What she needs is fluid, insulin,
+
+85
+00:05:35,332 --> 00:05:36,736
+and careful potassium.
+
+86
+00:05:37,886 --> 00:05:41,408
+Quick check. A frightened man breathes much too fast.
+
+87
+00:05:41,408 --> 00:05:45,593
+He loses a lot of carbon dioxide. What happens to his blood pH?
+
+88
+00:05:50,593 --> 00:05:53,784
+It goes up. Less carbon dioxide means less acid.
+
+89
+00:05:53,784 --> 00:05:55,778
+That's why his fingers tingle.
+
+90
+00:05:57,928 --> 00:06:01,868
+One more trick: how to catch a drug. Cell membranes are oily.
+
+91
+00:06:01,868 --> 00:06:05,549
+A drug without charge slips through. A charged one can't.
+
+92
+00:06:05,549 --> 00:06:09,812
+Now take aspirin, a weak acid. In acid urine, it keeps its proton.
+
+93
+00:06:09,812 --> 00:06:12,912
+It has no charge, and slips back into the blood.
+
+94
+00:06:12,912 --> 00:06:15,689
+But in alkaline urine, it loses the proton.
+
+95
+00:06:15,689 --> 00:06:19,435
+Now it's charged. It's trapped, and leaves with the urine.
+
+96
+00:06:19,934 --> 00:06:23,796
+This is ion trapping. Weak acids are trapped where it's alkaline.
+
+97
+00:06:23,796 --> 00:06:26,232
+Weak bases are trapped where it's acidic.
+
+98
+00:06:27,382 --> 00:06:31,662
+Now, three patients. Case one. A young woman swallowed a whole box of
+
+99
+00:06:31,662 --> 00:06:34,949
+aspirin. Her ears are ringing, and she breathes fast.
+
+100
+00:06:34,949 --> 00:06:37,553
+The kidneys should remove the drug faster.
+
+101
+00:06:37,553 --> 00:06:39,166
+What does the doctor give?
+
+102
+00:06:44,165 --> 00:06:48,787
+Sodium bicarbonate. The urine becomes alkaline, and the aspirin is trapped
+
+103
+00:06:48,787 --> 00:06:49,162
+in it.
+
+104
+00:06:51,312 --> 00:06:54,760
+Case two. A man has a big abscess under his tooth.
+
+105
+00:06:54,760 --> 00:06:57,724
+The dentist injects lidocaine, a weak base.
+
+106
+00:06:57,724 --> 00:07:01,172
+But the pain stays. The infected tissue is acidic.
+
+107
+00:07:01,172 --> 00:07:03,723
+Why does the drug work so badly here?
+
+108
+00:07:08,722 --> 00:07:13,218
+In the acid, it picks up a proton. Now it's charged, and only a little gets
+
+109
+00:07:13,218 --> 00:07:14,117
+into the nerve.
+
+110
+00:07:16,267 --> 00:07:19,229
+Case three. A man took too much of an opioid.
+
+111
+00:07:19,229 --> 00:07:23,837
+He breathes only five times a minute. His blood pH is seven point two.
+
+112
+00:07:23,837 --> 00:07:25,812
+Where does the acid come from?
+
+113
+00:07:30,812 --> 00:07:35,618
+From carbon dioxide. He can't blow it out, so it makes carbonic acid.
+
+114
+00:07:35,618 --> 00:07:37,639
+This is respiratory acidosis.
+
+115
+00:07:39,789 --> 00:07:42,995
+So remember Dew. Her poles make hydrogen bonds.
+
+116
+00:07:42,995 --> 00:07:47,975
+She pushes oil together. On the pH scale, down by point three means twice
+
+117
+00:07:47,975 --> 00:07:50,976
+the acid. A buffer is a sponge near its pKa.
+
+118
+00:07:50,976 --> 00:07:54,660
+Lungs and kidneys hold your blood at seven point four.
+
+119
+00:07:54,660 --> 00:07:57,593
+And charge decides where a drug is trapped.
+
+120
+00:07:58,094 --> 00:08:01,431
+This is MedPath Academy. Next: energy in the cell.
