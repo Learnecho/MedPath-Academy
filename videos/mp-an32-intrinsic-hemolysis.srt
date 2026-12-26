@@ -1,0 +1,491 @@
+1
+00:00:00,450 --> 00:00:04,662
+A red cell should sail through the body for one hundred twenty days.
+
+2
+00:00:04,662 --> 00:00:07,450
+This one sinks after ten. Nobody attacked it.
+
+3
+00:00:07,450 --> 00:00:10,671
+There was no storm. The ship itself was built wrong.
+
+4
+00:00:10,671 --> 00:00:11,972
+But which part broke?
+
+5
+00:00:12,472 --> 00:00:15,242
+This is Anka. She's ankyrin, a tiny anchor.
+
+6
+00:00:15,242 --> 00:00:18,335
+She holds the skin of the red cell to its frame.
+
+7
+00:00:18,335 --> 00:00:21,234
+And today, she checks the ship, part by part.
+
+8
+00:00:22,384 --> 00:00:26,187
+When the red cell itself is faulty, we call it intrinsic hemolysis.
+
+9
+00:00:26,187 --> 00:00:29,594
+When a good cell is attacked from outside, that's extrinsic.
+
+10
+00:00:29,594 --> 00:00:33,624
+We'll do that in another lesson. Inside the ship, three parts can fail.
+
+11
+00:00:33,624 --> 00:00:36,122
+The hull: that's the membrane. The machines:
+
+12
+00:00:36,122 --> 00:00:38,904
+those are the enzymes. And the cargo: hemoglobin.
+
+13
+00:00:38,904 --> 00:00:41,288
+Today, we check the hull and the machines.
+
+14
+00:00:41,288 --> 00:00:43,616
+Almost all of these faults are inherited.
+
+15
+00:00:43,616 --> 00:00:47,533
+And the Coombs test, which looks for antibodies, is usually negative.
+
+16
+00:00:48,683 --> 00:00:51,858
+First, how do you know that red cells are breaking?
+
+17
+00:00:51,858 --> 00:00:55,033
+The marrow builds new ones, so reticulocytes go up.
+
+18
+00:00:55,033 --> 00:00:58,707
+LDH leaks out, and goes up. Unconjugated bilirubin goes up.
+
+19
+00:00:58,707 --> 00:01:02,567
+And haptoglobin goes down, because it catches free hemoglobin.
+
+20
+00:01:02,567 --> 00:01:06,801
+Remember the two places. If the spleen eats the cells, you see a big
+
+21
+00:01:06,801 --> 00:01:11,160
+spleen, and gallstones. If they burst inside the vessels, you see dark
+
+22
+00:01:11,160 --> 00:01:11,533
+urine.
+
+23
+00:01:12,683 --> 00:01:15,954
+Now, the hull. A red cell is eight micrometers wide.
+
+24
+00:01:15,954 --> 00:01:18,785
+But the gaps in the spleen are much narrower.
+
+25
+00:01:18,785 --> 00:01:21,302
+So it has to fold, again and again. How?
+
+26
+00:01:21,302 --> 00:01:25,328
+It's not a ball. It's a flat disc, with more skin than it needs.
+
+27
+00:01:25,328 --> 00:01:29,795
+Under the skin lies a net of spectrin. Ankyrin, band three, and protein
+
+28
+00:01:29,795 --> 00:01:32,248
+four point two tie the net to the skin.
+
+29
+00:01:33,398 --> 00:01:37,013
+In hereditary spherocytosis, one of these ties is weak.
+
+30
+00:01:37,013 --> 00:01:41,679
+So little bubbles of skin break off. Each time, the cell loses surface.
+
+31
+00:01:41,679 --> 00:01:45,162
+But the inside stays the same. Less skin, same cargo:
+
+32
+00:01:45,162 --> 00:01:49,631
+the disc becomes a ball. It has no pale center, and it's packed with
+
+33
+00:01:49,631 --> 00:01:52,983
+hemoglobin. So the MCHC is high. A ball can't fold.
+
+34
+00:01:52,983 --> 00:01:56,532
+It gets stuck in the spleen, and a macrophage eats it.
+
+35
+00:01:57,032 --> 00:02:00,835
+It usually comes from one parent: it's autosomal dominant.
+
+36
+00:02:00,835 --> 00:02:03,655
+It's common in people from Northern Europe.
+
+37
+00:02:03,655 --> 00:02:08,441
+You see yellow eyes, a big spleen, and dark gallstones, sometimes already
+
+38
+00:02:08,441 --> 00:02:13,031
+in children. And two dangers. Parvovirus B19 stops the marrow for some
+
+39
+00:02:13,031 --> 00:02:15,916
+days. The reticulocytes fall almost to zero.
+
+40
+00:02:15,916 --> 00:02:20,309
+This is an aplastic crisis. And the busy marrow uses up its folate.
+
+41
+00:02:21,459 --> 00:02:25,152
+Quick check. A boy with spherocytosis catches a virus.
+
+42
+00:02:25,152 --> 00:02:29,460
+Suddenly he's very pale, and his reticulocytes are almost zero.
+
+43
+00:02:29,460 --> 00:02:30,691
+Which virus is it?
+
+44
+00:02:35,691 --> 00:02:40,703
+Parvovirus B19. It kills the young red cells in the marrow, so nobody
+
+45
+00:02:40,703 --> 00:02:42,373
+replaces the lost ones.
+
+46
+00:02:44,523 --> 00:02:48,041
+But be careful. Autoimmune hemolysis makes balls, too.
+
+47
+00:02:48,041 --> 00:02:52,537
+There, antibodies sit on the cell, and macrophages bite off the skin.
+
+48
+00:02:52,537 --> 00:02:55,404
+So do the Coombs test. Positive: autoimmune.
+
+49
+00:02:55,404 --> 00:02:59,965
+Negative: hereditary. Then prove it. Put the cells in weak salt water.
+
+50
+00:02:59,965 --> 00:03:03,092
+A ball has no room to swell, so it bursts early.
+
+51
+00:03:03,092 --> 00:03:07,848
+Today, the EMA test is preferred: a dye binds to band three, and here, it
+
+52
+00:03:07,848 --> 00:03:08,630
+shines less.
+
+53
+00:03:09,130 --> 00:03:12,516
+The treatment? Folate. Blood, only when it's needed.
+
+54
+00:03:12,516 --> 00:03:17,334
+If it's severe, take out the spleen. The cells are still balls, but nobody
+
+55
+00:03:17,334 --> 00:03:21,957
+eats them now. The price: without a spleen, bacteria with a capsule are
+
+56
+00:03:21,957 --> 00:03:24,561
+dangerous, for life. So vaccinate first.
+
+57
+00:03:25,711 --> 00:03:31,476
+Next, the machines. Oxygen makes rust. In the red cell, reactive oxygen can
+
+58
+00:03:31,476 --> 00:03:34,859
+damage hemoglobin. The guard is glutathione.
+
+59
+00:03:34,859 --> 00:03:38,472
+But after each fight, he must be charged again.
+
+60
+00:03:38,472 --> 00:03:43,622
+The charger is NADPH. And in a red cell, only one path makes NADPH.
+
+61
+00:03:43,622 --> 00:03:47,158
+Its first enzyme is G6PD. No G6PD, no charger.
+
+62
+00:03:47,158 --> 00:03:48,772
+No charger, no guard.
+
+63
+00:03:49,272 --> 00:03:52,934
+On a normal day, that's fine. Then comes oxidative stress.
+
+64
+00:03:52,934 --> 00:03:56,091
+The hemoglobin clumps, and sticks to the membrane.
+
+65
+00:03:56,091 --> 00:04:00,763
+These clumps are Heinz bodies. In the spleen, a macrophage bites them out.
+
+66
+00:04:00,763 --> 00:04:05,183
+What's left is a bite cell. And many cells burst right in the vessels.
+
+67
+00:04:06,333 --> 00:04:09,325
+So what sets it off? Most often, an infection.
+
+68
+00:04:09,325 --> 00:04:13,553
+Fava beans. And some drugs: primaquine, dapsone, rasburicase, and
+
+69
+00:04:13,553 --> 00:04:17,065
+nitrofurantoin. Methylene blue is dangerous here, too:
+
+70
+00:04:17,065 --> 00:04:20,187
+it needs NADPH to work. One to three days later:
+
+71
+00:04:20,187 --> 00:04:23,439
+yellow eyes, back pain, and urine as dark as cola.
+
+72
+00:04:23,439 --> 00:04:28,187
+Then it stops by itself. The old cells are gone, and the young ones still
+
+73
+00:04:28,187 --> 00:04:29,423
+have enough enzyme.
+
+74
+00:04:29,924 --> 00:04:33,900
+The gene is on the X chromosome, so mostly boys and men get sick.
+
+75
+00:04:33,900 --> 00:04:37,019
+Newborns can become very yellow. And here's a trap.
+
+76
+00:04:37,019 --> 00:04:40,567
+Test the enzyme during the attack, and it can look normal.
+
+77
+00:04:40,567 --> 00:04:44,605
+Because only the young cells are left! So test again, weeks later.
+
+78
+00:04:44,605 --> 00:04:49,009
+Treatment: take away the trigger, give fluids, and blood if it's severe.
+
+79
+00:04:49,009 --> 00:04:51,150
+Taking out the spleen doesn't help.
+
+80
+00:04:52,299 --> 00:04:56,975
+Quick check. Two days after the attack, the G6PD test is normal.
+
+81
+00:04:56,975 --> 00:04:57,268
+Why?
+
+82
+00:05:02,267 --> 00:05:05,283
+Only young cells are left, and they're full of enzyme.
+
+83
+00:05:05,283 --> 00:05:06,678
+Test again in some weeks.
+
+84
+00:05:08,829 --> 00:05:12,698
+Last machine: the engine. A red cell has no mitochondria.
+
+85
+00:05:12,698 --> 00:05:16,092
+So it makes all its ATP from sugar, by glycolysis.
+
+86
+00:05:16,092 --> 00:05:21,048
+Pyruvate kinase does the last step. If it's weak, there's too little ATP.
+
+87
+00:05:21,048 --> 00:05:24,103
+The pumps stop. Potassium and water leak out.
+
+88
+00:05:24,103 --> 00:05:29,126
+The cell dries up. It becomes stiff and spiky, and the spleen destroys it.
+
+89
+00:05:29,626 --> 00:05:33,661
+This one is autosomal recessive. And it doesn't come in attacks.
+
+90
+00:05:33,661 --> 00:05:37,065
+It's there from birth, every day. But one thing helps.
+
+91
+00:05:37,065 --> 00:05:40,280
+Because the last step is blocked, 2,3-BPG piles up.
+
+92
+00:05:40,280 --> 00:05:43,622
+It makes hemoglobin let go of its oxygen more easily.
+
+93
+00:05:43,622 --> 00:05:47,026
+So these patients feel better than their numbers look.
+
+94
+00:05:47,026 --> 00:05:50,115
+Iron can pile up, even without many transfusions.
+
+95
+00:05:50,115 --> 00:05:52,826
+A new drug, mitapivat, wakes the enzyme up.
+
+96
+00:05:53,977 --> 00:05:58,928
+Quick check. One patient is well for months, then breaks down after fava
+
+97
+00:05:58,928 --> 00:06:04,085
+beans. Another one has hemolysis every day, from birth, and too little ATP.
+
+98
+00:06:04,085 --> 00:06:06,905
+Which one has pyruvate kinase deficiency?
+
+99
+00:06:11,905 --> 00:06:17,177
+The second one. Attacks mean G6PD. Every day means pyruvate kinase.
+
+100
+00:06:19,327 --> 00:06:24,193
+Now, three patients. Case one. A man of nineteen has had yellow eyes all
+
+101
+00:06:24,193 --> 00:06:27,639
+his life. His spleen is big, and he has gallstones.
+
+102
+00:06:27,639 --> 00:06:31,356
+The smear shows small red balls, without a pale center.
+
+103
+00:06:31,356 --> 00:06:35,005
+The Coombs test is negative. His father has no spleen.
+
+104
+00:06:35,005 --> 00:06:36,019
+What is broken?
+
+105
+00:06:41,019 --> 00:06:44,775
+The ties of the membrane. It's hereditary spherocytosis:
+
+106
+00:06:44,775 --> 00:06:46,988
+ankyrin, spectrin, or band three.
+
+107
+00:06:49,137 --> 00:06:53,207
+Case two. A man of twenty-six takes primaquine against malaria.
+
+108
+00:06:53,207 --> 00:06:57,536
+Two days later, he's yellow, his back hurts, and his urine is dark.
+
+109
+00:06:57,536 --> 00:07:01,283
+The smear shows bite cells. What can't his red cells make?
+
+110
+00:07:06,283 --> 00:07:10,974
+Enough NADPH. It's G6PD deficiency. Stop the drug.
+
+111
+00:07:13,124 --> 00:07:17,044
+Case three. A woman of thirty has red balls in her smear, too.
+
+112
+00:07:17,044 --> 00:07:21,216
+But she got sick only last month, and nobody in her family has it.
+
+113
+00:07:21,216 --> 00:07:24,250
+The Coombs test is positive. What does she have?
+
+114
+00:07:29,250 --> 00:07:32,400
+Autoimmune hemolysis. The fault isn't in the cell.
+
+115
+00:07:32,400 --> 00:07:34,291
+The attack comes from outside.
+
+116
+00:07:36,441 --> 00:07:40,102
+So: a broken hull makes balls. Spherocytosis:
+
+117
+00:07:40,102 --> 00:07:44,008
+Coombs negative, high MCHC, stuck in the spleen.
+
+118
+00:07:44,008 --> 00:07:48,240
+No charger: G6PD, attacks, Heinz bodies, bite cells.
+
+119
+00:07:48,240 --> 00:07:51,983
+No engine: pyruvate kinase, no ATP, every day.
+
+120
+00:07:51,983 --> 00:07:54,587
+And parvovirus stops the marrow.
+
+121
+00:07:55,087 --> 00:07:59,375
+This is MedPath Academy. The hull and the machines are checked.
+
+122
+00:07:59,375 --> 00:08:02,710
+But the cargo can be faulty, too. Next, part two:
+
+123
+00:08:02,710 --> 00:08:05,093
+sickle cells, thalassemia, and PNH.

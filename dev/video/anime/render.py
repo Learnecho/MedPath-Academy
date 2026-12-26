@@ -7,7 +7,7 @@ if len(sys.argv)==2:
     open('l.txt','w').write(''.join(f"file p{i}.mp4\n" for i in range(W)))
     subprocess.check_call(f"ffmpeg -v error -y -f concat -i l.txt -i mix.wav -c:v copy -c:a aac -b:a 128k -shortest -movflags +faststart {sys.argv[1]}",shell=True);sys.exit()
 a,b,name,port=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3],sys.argv[4]
-s=subprocess.Popen([sys.executable,'-m','http.server',port],stdout=-3,stderr=-3);time.sleep(.8)
+s=subprocess.Popen([sys.executable,'-m','http.server',port],stdout=-3,stderr=-3);time.sleep(.8);assert s.poll() is None,'port is busy: an old http.server still runs and would show ANOTHER lesson, kill it'
 ff=subprocess.Popen(f'ffmpeg -v error -y -f image2pipe -c:v mjpeg -framerate 30 -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -crf 25 -preset fast -g 60 -colorspace bt709 -color_primaries bt709 -color_trc bt709 {name}.mp4',shell=True,stdin=-1)
 with P() as p:
     w=p.chromium.launch(channel='chrome');g=w.new_page(viewport={'width':1280,'height':720});g.goto(f'http://localhost:{port}/film.html');g.evaluate('init()')

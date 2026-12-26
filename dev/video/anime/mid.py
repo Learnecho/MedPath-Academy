@@ -2,7 +2,7 @@ import subprocess,base64,json,time,sys
 from playwright.sync_api import sync_playwright as P
 import numpy as np,cv2
 tl={s['id']:s for s in json.load(open('timeline.json'))};F=[]
-s=subprocess.Popen([sys.executable,'-m','http.server','8153'],stdout=-3,stderr=-3);time.sleep(.8)
+s=subprocess.Popen([sys.executable,'-m','http.server','8153'],stdout=-3,stderr=-3);time.sleep(.8);assert s.poll() is None,'port is busy: an old http.server still runs and would show ANOTHER lesson, kill it'
 with P() as p:
     w=p.chromium.launch(channel='chrome');g=w.new_page();g.goto('http://localhost:8153/film.html');g.evaluate('init()')
     for a in sys.argv[1:]:
