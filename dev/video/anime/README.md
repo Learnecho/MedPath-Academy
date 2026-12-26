@@ -38,5 +38,10 @@ Lessons with two parts keep one slug in ran.js but use two episode folders: extr
 Voice: letters like IgA, ANA, ADA end in "uh" when written "I g A"; give them an IPA word (see primary-immunodeficiency/script.py). A P() pill whose time is a number can take its options as the next argument. Titles for the upload list: 100 characters at most (publish.py stops otherwise, after the video is already stored).
 Other courses than pathology: `claim.py next 5 --bioc` and lesson.js (written lessons without an anim/lessons file). Biochemistry plan and rules: dev/biochem/README.md.
 
+Characters added Dec 26, evening run: Auri = promyelocyte with pink Auer rods (acute-leukemias; grown up he wears a graduation cap), Phil = short Philadelphia chromosome with a switch (chronic-leukemias-mpn-mds), Olli = owl-eyed Reed-Sternberg cell (lymphomas-hodgkin), Iggy = IGH engine of chromosome 14 (lymphomas-non-hodgkin), Clara = plasma cell with a clock nucleus and Lenny = Langerhans cell with a tennis racket (plasma-cell-disorders-lch), Eldie = LDL courier, rusty when oxidized (atherosclerosis).
+pre.sh EP: preview before the voice exists. It makes /home/claude/w/pre/EP with an estimated timeline, so stills.py, mid.py and thumb.py work there while the voice of another lesson is still being computed. All drawing faults can be fixed before the render.
+Reusable drawings: chromosome swap chr2 (acute-leukemias), artery cross-section ring and side view side (atherosclerosis), lymph node map city (lymphomas-hodgkin), protein electrophoresis spep (plasma-cell-disorders-lch).
+Never use sed -i on the links in /home/claude/w/EP: it replaces the link by a copy. Edit the files in episodes/.
+
 ## Where films appear in the app
 Films are filed by subject automatically from the first lesson id in `les` (content/rv.js `subjOf`), so always set `les` to real lesson ids. Each film then shows at the top of its subject page (`MP.vidStrip`), as 🎬 beside its lesson, inside the lesson, and in the Video library (`#videos`, or `#videos-<subj>` for one subject). A Short follows its `slug`; if it is not pathology and has no `les`, set `subj:"bioc"` (or phys, …) on its row.

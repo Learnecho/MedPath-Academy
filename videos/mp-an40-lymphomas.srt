@@ -1,0 +1,427 @@
+1
+00:00:00,450 --> 00:00:03,117
+A woman of twenty-four has a lump in her neck.
+
+2
+00:00:03,117 --> 00:00:07,176
+It doesn't hurt. But at night, she sweats so much that the bed is wet.
+
+3
+00:00:07,176 --> 00:00:10,770
+And when she drinks a glass of wine, suddenly, the lump hurts.
+
+4
+00:00:10,770 --> 00:00:13,031
+One strange cell is behind all of this.
+
+5
+00:00:13,031 --> 00:00:16,974
+But when the doctors look into the lump, they almost can't find him.
+
+6
+00:00:16,974 --> 00:00:18,075
+Where is he hiding?
+
+7
+00:00:18,575 --> 00:00:23,493
+Here he is! This is Olli. He's a giant, with two nuclei, and in each one, a
+
+8
+00:00:23,493 --> 00:00:26,706
+big dark spot. He looks like an owl in the night.
+
+9
+00:00:26,706 --> 00:00:31,558
+His real name is Reed-Sternberg cell, and his disease is Hodgkin lymphoma.
+
+10
+00:00:32,709 --> 00:00:36,549
+First, we need a map. A lymph node isn't just a bag of cells.
+
+11
+00:00:36,549 --> 00:00:40,137
+It's a city. In the outer part, you find round follicles.
+
+12
+00:00:40,137 --> 00:00:44,858
+That's where B cells live. In the middle of a busy follicle there's a light
+
+13
+00:00:44,858 --> 00:00:49,327
+area: the germinal center. Here, B cells divide fast, and only the best
+
+14
+00:00:49,327 --> 00:00:51,845
+ones may live. Around it is a dark ring:
+
+15
+00:00:51,845 --> 00:00:52,538
+the mantle.
+
+16
+00:00:53,038 --> 00:00:55,673
+Between the follicles is the T-cell zone.
+
+17
+00:00:55,673 --> 00:00:59,530
+It has special vessels, with doors for cells from the blood.
+
+18
+00:00:59,530 --> 00:01:04,030
+And deep inside, near the exit, you find plasma cells and macrophages.
+
+19
+00:01:04,030 --> 00:01:08,272
+Now remember this. A lymphoma is one clone that destroys the city.
+
+20
+00:01:08,272 --> 00:01:11,807
+And the place where it was born tells you how it looks.
+
+21
+00:01:12,957 --> 00:01:18,176
+Olli was born in the germinal center. He was a B cell, but a bad one.
+
+22
+00:01:18,176 --> 00:01:23,773
+He should have died there. He didn't. And he threw away his B-cell badges.
+
+23
+00:01:23,773 --> 00:01:26,875
+CD20 is weak, or gone. CD45 is gone, too.
+
+24
+00:01:26,875 --> 00:01:29,900
+Now he wears two others: CD15, and CD30.
+
+25
+00:01:29,900 --> 00:01:32,094
+Remember: fifteen and thirty.
+
+26
+00:01:32,594 --> 00:01:36,871
+And here's his secret. In the whole lump, maybe one or two cells in a
+
+27
+00:01:36,871 --> 00:01:39,537
+hundred are his. All the others are guests!
+
+28
+00:01:39,537 --> 00:01:42,264
+Olli sends out signals, loud, day and night.
+
+29
+00:01:42,264 --> 00:01:46,417
+And they come: lymphocytes, eosinophils, plasma cells, macrophages.
+
+30
+00:01:46,417 --> 00:01:50,137
+So the lump is a big party, and the bad one is hard to find.
+
+31
+00:01:50,137 --> 00:01:53,112
+The guests also make the fever, and the itching.
+
+32
+00:01:54,262 --> 00:01:57,826
+Quick check. A giant cell with two nuclei, like owl eyes.
+
+33
+00:01:57,826 --> 00:01:59,452
+Which badges does it wear?
+
+34
+00:02:04,452 --> 00:02:09,011
+CD15 and CD30. And usually no CD45.
+
+35
+00:02:11,161 --> 00:02:13,739
+How does he travel? Like a polite neighbor.
+
+36
+00:02:13,739 --> 00:02:17,636
+From one group of nodes to the next one, along the lymph vessels.
+
+37
+00:02:17,636 --> 00:02:20,273
+The neck, then the chest, then further down.
+
+38
+00:02:20,273 --> 00:02:23,031
+He almost never jumps. So we count. One group:
+
+39
+00:02:23,031 --> 00:02:26,388
+stage one. Two groups on the same side of the diaphragm:
+
+40
+00:02:26,388 --> 00:02:30,764
+stage two. Both sides: stage three. Far away in an organ, like the liver:
+
+41
+00:02:30,764 --> 00:02:31,424
+stage four.
+
+42
+00:02:32,574 --> 00:02:35,599
+The lump doesn't hurt. But ask for three things.
+
+43
+00:02:35,599 --> 00:02:40,073
+We call them B symptoms. Fever. Night sweats, so strong that the bed is
+
+44
+00:02:40,073 --> 00:02:43,728
+wet. And weight loss: more than ten percent in six months.
+
+45
+00:02:43,728 --> 00:02:46,375
+They mean more disease. Two famous extras:
+
+46
+00:02:46,375 --> 00:02:49,526
+the skin itches, and the node hurts after alcohol.
+
+47
+00:02:49,526 --> 00:02:51,858
+That one is rare, but it's a classic.
+
+48
+00:02:53,008 --> 00:02:57,548
+Who gets it? There are two peaks: young adults, and then older people.
+
+49
+00:02:57,548 --> 00:03:02,088
+And in many tumors, we find the Epstein-Barr virus, the virus of mono,
+
+50
+00:03:02,088 --> 00:03:06,824
+inside Olli. It helps him stay alive. You see this most often in patients
+
+51
+00:03:06,824 --> 00:03:07,407
+with HIV.
+
+52
+00:03:08,557 --> 00:03:12,088
+Now, his four costumes. Number one is the most common:
+
+53
+00:03:12,088 --> 00:03:16,338
+nodular sclerosis. Often a young woman, with a mass in the chest.
+
+54
+00:03:16,338 --> 00:03:19,934
+Thick bands of collagen cut the node into round pieces.
+
+55
+00:03:19,934 --> 00:03:24,184
+And the cell seems to sit in an empty hole, like in a small lake.
+
+56
+00:03:24,184 --> 00:03:26,668
+That's why it's called a lacunar cell.
+
+57
+00:03:27,168 --> 00:03:31,629
+Number two: mixed cellularity. Many owl cells, a mixed party, often with
+
+58
+00:03:31,629 --> 00:03:36,214
+the virus, and it's often found late. Number three is rich in lymphocytes.
+
+59
+00:03:36,214 --> 00:03:39,374
+The guests are strong, and the outlook is the best.
+
+60
+00:03:39,374 --> 00:03:43,339
+Number four has lost its lymphocytes. Many owl cells, no guests.
+
+61
+00:03:43,339 --> 00:03:46,809
+That's the worst one. Think of HIV, and of older people.
+
+62
+00:03:47,959 --> 00:03:51,778
+And be careful. There's a cousin who looks different.
+
+63
+00:03:51,778 --> 00:03:56,823
+His nucleus is like popcorn. And he never threw away his B-cell badge:
+
+64
+00:03:56,823 --> 00:04:01,795
+he has CD20, but no CD15, and no CD30. It's called nodular lymphocyte
+
+65
+00:04:01,795 --> 00:04:07,200
+predominant. It's its own disease, often slow, and CD20 can be a target for
+
+66
+00:04:07,200 --> 00:04:07,704
+a drug.
+
+67
+00:04:08,854 --> 00:04:11,944
+Quick check. A young woman has a mass in the chest.
+
+68
+00:04:11,944 --> 00:04:16,368
+In the node, you see thick bands of collagen, and cells that sit in empty
+
+69
+00:04:16,368 --> 00:04:17,822
+holes. Which type is it?
+
+70
+00:04:22,822 --> 00:04:26,829
+Nodular sclerosis. The most common type of Hodgkin lymphoma.
+
+71
+00:04:28,978 --> 00:04:31,761
+All the other lymphomas have one simple name:
+
+72
+00:04:31,761 --> 00:04:35,780
+non-Hodgkin. What's different? In Hodgkin, the bad cells are few.
+
+73
+00:04:35,780 --> 00:04:39,861
+Here, they are the crowd. Hodgkin walks from neighbor to neighbor.
+
+74
+00:04:39,861 --> 00:04:44,127
+Here, they jump: to far nodes, to the gut, the skin, the bone marrow.
+
+75
+00:04:44,127 --> 00:04:46,724
+Most come from B cells, some from T cells.
+
+76
+00:04:46,724 --> 00:04:49,445
+Some sleep for years. Others double in days.
+
+77
+00:04:50,595 --> 00:04:53,565
+How do you prove it? A thin needle isn't enough.
+
+78
+00:04:53,565 --> 00:04:57,277
+You must see the city: the follicles, the bands, the guests.
+
+79
+00:04:57,277 --> 00:05:00,556
+So take out the whole node. Then look for the badges.
+
+80
+00:05:00,556 --> 00:05:05,010
+Then a PET scan, to see where it is. And before treatment, test for HIV,
+
+81
+00:05:05,010 --> 00:05:07,794
+and hepatitis B and C. And there's good news.
+
+82
+00:05:07,794 --> 00:05:11,073
+Today, most patients with Hodgkin lymphoma are cured.
+
+83
+00:05:12,223 --> 00:05:16,120
+Quick check. You think of lymphoma. A thin needle shows only some loose
+
+84
+00:05:16,120 --> 00:05:17,546
+cells. What do you do now?
+
+85
+00:05:22,546 --> 00:05:25,346
+Take out the whole node. You need to see how it's built.
+
+86
+00:05:27,497 --> 00:05:32,150
+Now, three patients. Case one. A man of twenty-six has a lump in his neck,
+
+87
+00:05:32,150 --> 00:05:36,552
+and one in his chest. He has fever, night sweats, and he's lost twelve
+
+88
+00:05:36,552 --> 00:05:40,702
+percent of his weight. The biopsy shows giant cells with owl eyes.
+
+89
+00:05:40,702 --> 00:05:43,657
+Which stage is it, and does he have B symptoms?
+
+90
+00:05:48,658 --> 00:05:52,860
+Stage two, with B symptoms. Two groups, both above the diaphragm.
+
+91
+00:05:55,010 --> 00:05:58,993
+Case two. A man of fifty-eight with HIV is very sick.
+
+92
+00:05:58,993 --> 00:06:02,826
+The node is full of giant cells with CD15 and CD30.
+
+93
+00:06:02,826 --> 00:06:06,884
+But there are almost no lymphocytes. Which type is it?
+
+94
+00:06:11,884 --> 00:06:15,323
+Lymphocyte-depleted. It's rare, and it has the worst outlook.
+
+95
+00:06:17,473 --> 00:06:22,222
+Case three. A man of forty has had one big node for two years.
+
+96
+00:06:22,222 --> 00:06:26,281
+He feels well. The cells have a nucleus like popcorn.
+
+97
+00:06:26,281 --> 00:06:29,422
+They have CD20, but no CD15, and no CD30.
+
+98
+00:06:29,422 --> 00:06:30,264
+What is it?
+
+99
+00:06:35,264 --> 00:06:38,808
+Nodular lymphocyte predominant Hodgkin lymphoma.
+
+100
+00:06:38,808 --> 00:06:41,170
+The popcorn cell keeps its CD20.
+
+101
+00:06:43,321 --> 00:06:48,107
+So: owl eyes, with CD15 and CD30. One bad cell, and many guests.
+
+102
+00:06:48,107 --> 00:06:53,716
+He walks from neighbor to neighbor. Ask for fever, night sweats, and weight
+
+103
+00:06:53,716 --> 00:06:56,783
+loss. Bands and holes: nodular sclerosis.
+
+104
+00:06:56,783 --> 00:07:01,345
+Popcorn and CD20: the cousin. And always take the whole node.
+
+105
+00:07:01,845 --> 00:07:06,376
+This is MedPath Academy. Olli has been found, and she will be cured.
+
+106
+00:07:06,376 --> 00:07:10,042
+But some lymphomas have a stolen engine, and they race.
+
+107
+00:07:10,042 --> 00:07:11,841
+Next: non-Hodgkin lymphoma.
