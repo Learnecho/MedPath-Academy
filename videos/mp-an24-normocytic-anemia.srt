@@ -1,0 +1,447 @@
+1
+00:00:00,450 --> 00:00:03,864
+Look through the microscope. Every red cell is perfect.
+
+2
+00:00:03,864 --> 00:00:08,023
+The right size, the right color. But there are far too few of them.
+
+3
+00:00:08,023 --> 00:00:11,002
+Millions are missing. Did somebody destroy them?
+
+4
+00:00:11,002 --> 00:00:12,492
+Or did nobody make them?
+
+5
+00:00:12,992 --> 00:00:17,405
+This is Retta. She's a reticulocyte: a red cell on her first day at work.
+
+6
+00:00:17,405 --> 00:00:21,636
+And she's our best witness. Count the cells like her, and you know the
+
+7
+00:00:21,636 --> 00:00:22,060
+answer.
+
+8
+00:00:23,209 --> 00:00:28,348
+First, the size. The lab calls it MCV. Under eighty, the cells are small:
+
+9
+00:00:28,348 --> 00:00:31,305
+microcytic. Over one hundred, they're big:
+
+10
+00:00:31,305 --> 00:00:35,740
+macrocytic. Between eighty and one hundred, the size is normal.
+
+11
+00:00:35,740 --> 00:00:39,823
+So this is normocytic anemia. The size is not the problem.
+
+12
+00:00:39,823 --> 00:00:40,809
+The number is.
+
+13
+00:00:41,959 --> 00:00:45,076
+Now you need only one question. Think of a bathtub.
+
+14
+00:00:45,076 --> 00:00:48,315
+The water is too low. Why? Maybe the tap is too weak.
+
+15
+00:00:48,315 --> 00:00:51,493
+Or maybe there's a hole. The tap is the bone marrow:
+
+16
+00:00:51,493 --> 00:00:54,121
+it doesn't make enough. The hole is a loss:
+
+17
+00:00:54,121 --> 00:00:56,748
+cells are destroyed, or the patient bleeds.
+
+18
+00:00:56,748 --> 00:00:59,988
+How do you find out? Look at the tap. And that means:
+
+19
+00:00:59,988 --> 00:01:00,843
+look at Retta.
+
+20
+00:01:01,993 --> 00:01:06,538
+Retta has just left the bone marrow. She's a bit bigger than the others,
+
+21
+00:01:06,538 --> 00:01:10,577
+and a bit blue. She has no nucleus. The blue comes from old RNA.
+
+22
+00:01:10,577 --> 00:01:14,364
+With it, she still makes some hemoglobin, for about one day.
+
+23
+00:01:14,364 --> 00:01:18,088
+Then the RNA is used up, and she becomes a normal red cell.
+
+24
+00:01:18,588 --> 00:01:21,456
+A red cell lives about one hundred twenty days.
+
+25
+00:01:21,456 --> 00:01:24,446
+So every day, about one percent must be replaced.
+
+26
+00:01:24,446 --> 00:01:28,413
+That's why one to two percent of the red cells are reticulocytes.
+
+27
+00:01:28,413 --> 00:01:32,928
+And when the blood gets low? A healthy marrow works harder, and the number
+
+28
+00:01:32,928 --> 00:01:34,454
+goes above three percent.
+
+29
+00:01:35,604 --> 00:01:39,702
+But be careful. This number can lie. Take one hundred red cells.
+
+30
+00:01:39,702 --> 00:01:42,391
+Two are reticulocytes. That's two percent.
+
+31
+00:01:42,391 --> 00:01:46,489
+Now, sixty old cells disappear. Two reticulocytes are still two.
+
+32
+00:01:46,489 --> 00:01:51,227
+But two out of forty is five percent! It looks like the marrow works hard.
+
+33
+00:01:51,227 --> 00:01:52,764
+But it made nothing new.
+
+34
+00:01:53,264 --> 00:01:57,947
+So we correct the number. Take the count, times the hematocrit, divided by
+
+35
+00:01:57,947 --> 00:02:02,250
+forty-five, a normal hematocrit. Here: five percent, times eighteen,
+
+36
+00:02:02,250 --> 00:02:04,908
+divided by forty-five. That's two percent.
+
+37
+00:02:04,908 --> 00:02:09,464
+Above three, the marrow answers well: think of destruction, or bleeding.
+
+38
+00:02:09,464 --> 00:02:13,388
+Below three, the answer is too weak: think of underproduction.
+
+39
+00:02:14,538 --> 00:02:17,702
+Quick check. The reticulocyte count is nine percent.
+
+40
+00:02:17,702 --> 00:02:20,987
+The hematocrit is twenty. What is the corrected count?
+
+41
+00:02:25,987 --> 00:02:29,665
+Four percent. Nine times twenty, divided by forty-five.
+
+42
+00:02:29,665 --> 00:02:33,074
+The marrow works well, so the cells are being lost.
+
+43
+00:02:35,224 --> 00:02:40,209
+So the marrow works, and nobody is bleeding, but the cells still disappear.
+
+44
+00:02:40,209 --> 00:02:43,333
+Then somebody destroys them. This is hemolysis.
+
+45
+00:02:43,333 --> 00:02:48,185
+And there are two crime scenes. One: outside the vessels, inside a hungry
+
+46
+00:02:48,185 --> 00:02:50,777
+macrophage. This is extravascular. Two:
+
+47
+00:02:50,777 --> 00:02:53,901
+right inside the vessel. This is intravascular.
+
+48
+00:02:55,051 --> 00:02:59,993
+Scene one: the spleen. A macrophage eats the red cell and takes it apart.
+
+49
+00:02:59,993 --> 00:03:04,733
+Globin becomes amino acids. The heme is opened, and the iron is saved.
+
+50
+00:03:04,733 --> 00:03:09,201
+What is left is protoporphyrin. It becomes unconjugated bilirubin.
+
+51
+00:03:09,201 --> 00:03:12,316
+It's yellow, and it doesn't dissolve in water.
+
+52
+00:03:12,316 --> 00:03:14,821
+So it rides on albumin, to the liver.
+
+53
+00:03:15,322 --> 00:03:18,581
+The liver conjugates it, and sends it into the bile.
+
+54
+00:03:18,581 --> 00:03:21,590
+Imagine the liver can handle eight every second.
+
+55
+00:03:21,590 --> 00:03:25,915
+On a normal day, four arrive. Easy. But now the spleen sends sixteen.
+
+56
+00:03:25,915 --> 00:03:30,491
+The liver is full. The rest stays in the blood, and the eyes turn yellow.
+
+57
+00:03:30,491 --> 00:03:35,192
+This is jaundice. And the bile carries so much pigment that dark stones can
+
+58
+00:03:35,192 --> 00:03:35,506
+form.
+
+59
+00:03:36,655 --> 00:03:40,722
+So, what do you find? A big spleen, because it works overtime.
+
+60
+00:03:40,722 --> 00:03:43,411
+Yellow eyes, from unconjugated bilirubin.
+
+61
+00:03:43,411 --> 00:03:48,002
+Pigment stones in the gallbladder. And a busy marrow, with a corrected
+
+62
+00:03:48,002 --> 00:03:49,183
+count above three.
+
+63
+00:03:50,333 --> 00:03:54,462
+Quick check. The spleen eats too many red cells, and the patient turns
+
+64
+00:03:54,462 --> 00:03:57,117
+yellow. Which bilirubin is high in his blood?
+
+65
+00:04:02,117 --> 00:04:06,160
+The unconjugated one. The liver can't conjugate it fast enough.
+
+66
+00:04:08,310 --> 00:04:12,975
+Scene two: inside the vessel. The red cell bursts, and its hemoglobin
+
+67
+00:04:12,975 --> 00:04:16,761
+spills into the plasma. The first helper is haptoglobin.
+
+68
+00:04:16,761 --> 00:04:21,696
+It grabs the free hemoglobin and carries it away, so the iron isn't lost.
+
+69
+00:04:21,696 --> 00:04:24,738
+That's why free haptoglobin falls very early.
+
+70
+00:04:25,238 --> 00:04:30,109
+But there's only a little haptoglobin. When it's used up, free hemoglobin
+
+71
+00:04:30,109 --> 00:04:32,979
+stays in the blood. This is hemoglobinemia.
+
+72
+00:04:32,979 --> 00:04:37,250
+Then it passes into the urine, and the urine turns red or brown.
+
+73
+00:04:37,250 --> 00:04:42,188
+This is hemoglobinuria. Under the microscope, that urine has almost no red
+
+74
+00:04:42,188 --> 00:04:42,588
+cells.
+
+75
+00:04:43,739 --> 00:04:48,476
+And there's one late clue. The cells of the kidney tubule take in some of
+
+76
+00:04:48,476 --> 00:04:51,721
+the hemoglobin. They keep the iron as hemosiderin.
+
+77
+00:04:51,721 --> 00:04:54,901
+Days later, these cells fall off, into the urine.
+
+78
+00:04:54,901 --> 00:04:58,211
+This is hemosiderinuria. The color is normal again.
+
+79
+00:04:58,211 --> 00:05:00,483
+But the iron still tells the story.
+
+80
+00:05:01,633 --> 00:05:04,758
+Now put them side by side. Outside the vessel:
+
+81
+00:05:04,758 --> 00:05:08,291
+big spleen, jaundice, and stones. Inside the vessel:
+
+82
+00:05:08,291 --> 00:05:12,231
+free hemoglobin, dark urine, and later, iron in the urine.
+
+83
+00:05:12,231 --> 00:05:16,579
+Haptoglobin is very low here. It can fall in the other type too.
+
+84
+00:05:16,579 --> 00:05:18,481
+So the urine helps you more.
+
+85
+00:05:19,631 --> 00:05:23,893
+Quick check. A patient had red-brown urine a week ago, from hemolysis.
+
+86
+00:05:23,893 --> 00:05:27,669
+Now the color is normal. What can you still find in his urine?
+
+87
+00:05:32,668 --> 00:05:36,106
+Hemosiderin. The iron leaves with the old tubule cells.
+
+88
+00:05:38,256 --> 00:05:43,368
+Now, three patients. Case one. A man of nineteen is tired, and his eyes are
+
+89
+00:05:43,368 --> 00:05:48,412
+yellow. His spleen is big. His mother lost her gallbladder at twenty-five.
+
+90
+00:05:48,412 --> 00:05:53,115
+The MCV is ninety. The corrected reticulocyte count is seven percent.
+
+91
+00:05:53,115 --> 00:05:55,432
+Where are his red cells destroyed?
+
+92
+00:06:00,432 --> 00:06:04,962
+In the macrophages of the spleen. Big spleen, jaundice, and stones in the
+
+93
+00:06:04,962 --> 00:06:05,397
+family.
+
+94
+00:06:07,547 --> 00:06:10,367
+Case two. A woman gets a blood transfusion.
+
+95
+00:06:10,367 --> 00:06:14,892
+Within minutes, she has fever, pain in her side, and red-brown urine.
+
+96
+00:06:14,892 --> 00:06:18,368
+Her plasma is pink. You stop the transfusion at once.
+
+97
+00:06:18,368 --> 00:06:21,385
+Which protein in her blood is now almost zero?
+
+98
+00:06:26,385 --> 00:06:30,576
+Haptoglobin. Her red cells burst inside the vessels, and all the
+
+99
+00:06:30,576 --> 00:06:32,082
+haptoglobin is used up.
+
+100
+00:06:34,233 --> 00:06:38,673
+Case three. A man of seventy has kidney disease, and he's tired.
+
+101
+00:06:38,673 --> 00:06:42,559
+The MCV is eighty-eight. The hematocrit is twenty-eight.
+
+102
+00:06:42,559 --> 00:06:47,763
+Reticulocytes, one point two percent. Bilirubin and haptoglobin are normal.
+
+103
+00:06:47,763 --> 00:06:48,942
+Why is he anemic?
+
+104
+00:06:53,942 --> 00:06:57,614
+The tap is weak. Corrected, his count is under one percent.
+
+105
+00:06:57,614 --> 00:07:00,601
+The sick kidney makes too little erythropoietin.
+
+106
+00:07:02,751 --> 00:07:07,999
+So: normal size, too few cells. Count the reticulocytes, and correct them.
+
+107
+00:07:07,999 --> 00:07:11,403
+Above three: loss. Below three: underproduction.
+
+108
+00:07:11,403 --> 00:07:14,595
+Outside the vessel: spleen, jaundice, stones.
+
+109
+00:07:14,595 --> 00:07:18,708
+Inside: free hemoglobin, dark urine, and iron, days later.
+
+110
+00:07:19,208 --> 00:07:23,082
+This is MedPath Academy. Retta is a grown red cell now.
+
+111
+00:07:23,082 --> 00:07:26,392
+But some of her sisters come out far too small.
+
+112
+00:07:26,392 --> 00:07:28,082
+Next: microcytic anemia.
