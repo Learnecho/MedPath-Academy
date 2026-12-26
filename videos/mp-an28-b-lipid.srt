@@ -1,0 +1,435 @@
+1
+00:00:00,450 --> 00:00:05,102
+A baby is born ten weeks too early. He takes a breath, and his lungs open.
+
+2
+00:00:05,102 --> 00:00:08,057
+He breathes out, and they stick together again.
+
+3
+00:00:08,057 --> 00:00:10,634
+Every breath is as hard as the first one.
+
+4
+00:00:10,634 --> 00:00:13,337
+His chest pulls in, and his lips turn blue.
+
+5
+00:00:13,337 --> 00:00:17,235
+What's missing? A film of fat, so thin that nobody can see it.
+
+6
+00:00:17,735 --> 00:00:22,294
+This is Flip. He's a phospholipid. He has a head that loves water, and two
+
+7
+00:00:22,294 --> 00:00:26,606
+tails that hate it. He looks simple. But his family builds the wall of
+
+8
+00:00:26,606 --> 00:00:29,501
+every cell, sends signals, and opens the lungs.
+
+9
+00:00:30,651 --> 00:00:33,123
+Start with one tail. It's a fatty acid:
+
+10
+00:00:33,123 --> 00:00:36,230
+a long chain of carbons, with an acid at one end.
+
+11
+00:00:36,230 --> 00:00:39,336
+If the chain is full of hydrogen, it's saturated.
+
+12
+00:00:39,336 --> 00:00:42,126
+It's straight, and many chains pack tightly.
+
+13
+00:00:42,126 --> 00:00:45,359
+So butter is solid. A cis double bond makes a bend.
+
+14
+00:00:45,359 --> 00:00:49,036
+Now the chains can't pack so well. So olive oil is liquid.
+
+15
+00:00:49,036 --> 00:00:51,635
+Trans fats are unsaturated, but straight.
+
+16
+00:00:51,635 --> 00:00:53,854
+And they are bad for your arteries.
+
+17
+00:00:55,004 --> 00:01:00,121
+Count from the far end, the omega end. Is the first double bond at carbon
+
+18
+00:01:00,121 --> 00:01:02,925
+three? Then it's omega-3. At carbon six?
+
+19
+00:01:02,925 --> 00:01:06,430
+Omega-6. Our enzymes can't put double bonds there.
+
+20
+00:01:06,430 --> 00:01:10,776
+So linoleic acid and alpha-linolenic acid must come from food.
+
+21
+00:01:10,776 --> 00:01:12,108
+They are essential.
+
+22
+00:01:13,258 --> 00:01:16,788
+Now, hang the tails on something. Three tails on glycerol:
+
+23
+00:01:16,788 --> 00:01:19,161
+that's a triglyceride, your fuel store.
+
+24
+00:01:19,161 --> 00:01:23,482
+It's pure oil. But take only two tails, and put a phosphate with a head
+
+25
+00:01:23,482 --> 00:01:27,742
+group in the third place. Now one side loves water, and the other side
+
+26
+00:01:27,742 --> 00:01:30,907
+hates it. We call this amphipathic. And that's Flip.
+
+27
+00:01:32,057 --> 00:01:34,914
+Throw a crowd of them into water. What happens?
+
+28
+00:01:34,914 --> 00:01:37,832
+The tails hide, and the heads look at the water.
+
+29
+00:01:37,832 --> 00:01:40,446
+Without any plan, they make a double layer.
+
+30
+00:01:40,446 --> 00:01:44,155
+It closes into a bubble. And that's how a cell gets its wall:
+
+31
+00:01:44,155 --> 00:01:45,249
+the cell membrane.
+
+32
+00:01:45,750 --> 00:01:48,614
+This wall isn't hard. It's a crowd of dancers.
+
+33
+00:01:48,614 --> 00:01:51,665
+They turn, and they slide sideways, all the time.
+
+34
+00:01:51,665 --> 00:01:56,086
+But jumping to the other side is very difficult, because the head would
+
+35
+00:01:56,086 --> 00:02:00,632
+have to go through the oil. Special enzymes, like flippases, do that job.
+
+36
+00:02:01,781 --> 00:02:04,345
+Does it matter who stands on which side?
+
+37
+00:02:04,345 --> 00:02:07,742
+Very much. Phosphatidylserine normally stands inside.
+
+38
+00:02:07,742 --> 00:02:10,690
+When a cell is dying, it turns to the outside.
+
+39
+00:02:10,690 --> 00:02:13,254
+Macrophages read it like a sign: eat me!
+
+40
+00:02:13,254 --> 00:02:17,997
+Platelets use the same trick. There, it's the place where clotting factors
+
+41
+00:02:17,997 --> 00:02:18,317
+work.
+
+42
+00:02:19,467 --> 00:02:22,863
+Between the dancers stands cholesterol, stiff and flat.
+
+43
+00:02:22,863 --> 00:02:26,505
+When it's warm, it holds them, so the wall isn't too loose.
+
+44
+00:02:26,505 --> 00:02:30,456
+When it's cold, it keeps them apart, so the wall doesn't freeze.
+
+45
+00:02:30,456 --> 00:02:35,024
+It's a buffer for fluidity. In severe liver disease, red cells take up too
+
+46
+00:02:35,024 --> 00:02:38,172
+much of it. They grow spikes. These are spur cells.
+
+47
+00:02:39,322 --> 00:02:42,310
+Quick check. A membrane should stay fluid in the cold.
+
+48
+00:02:42,310 --> 00:02:43,693
+Which tails does it need?
+
+49
+00:02:48,693 --> 00:02:51,977
+Bent tails, with cis double bonds. They can't pack tightly.
+
+50
+00:02:54,126 --> 00:02:58,954
+There's a second family. They don't stand on glycerol, but on sphingosine.
+
+51
+00:02:58,954 --> 00:03:02,021
+Add a fatty acid: ceramide. Add phosphocholine:
+
+52
+00:03:02,021 --> 00:03:04,891
+sphingomyelin, for the cover of your nerves.
+
+53
+00:03:04,891 --> 00:03:07,632
+Add sugars: cerebrosides and gangliosides.
+
+54
+00:03:07,632 --> 00:03:10,307
+Later, the lysosome must take them apart.
+
+55
+00:03:10,307 --> 00:03:12,851
+If one enzyme is missing, they pile up.
+
+56
+00:03:12,851 --> 00:03:16,178
+That's Tay-Sachs, Gaucher, or Niemann-Pick disease.
+
+57
+00:03:17,328 --> 00:03:21,594
+Now, who gets through the wall? Small things without charge just slip
+
+58
+00:03:21,594 --> 00:03:24,684
+through: oxygen, carbon dioxide, steroid hormones.
+
+59
+00:03:24,684 --> 00:03:28,208
+But ions and glucose need a protein. There are two kinds.
+
+60
+00:03:28,208 --> 00:03:31,546
+A channel is a tunnel: very fast, and always downhill.
+
+61
+00:03:31,546 --> 00:03:34,822
+A carrier takes hold, changes its shape, and lets go.
+
+62
+00:03:34,822 --> 00:03:39,149
+That's slower. And when all carriers are busy, it can't go any faster.
+
+63
+00:03:40,299 --> 00:03:45,137
+And uphill? That costs ATP. The sodium-potassium pump throws three sodium
+
+64
+00:03:45,137 --> 00:03:48,385
+out, and takes two potassium in. Again and again.
+
+65
+00:03:48,385 --> 00:03:52,560
+Now other carriers can use this sodium hill, like a water mill.
+
+66
+00:03:52,560 --> 00:03:55,940
+In your gut, glucose rides in together with sodium.
+
+67
+00:03:55,940 --> 00:03:58,193
+That's secondary active transport.
+
+68
+00:03:58,693 --> 00:04:01,730
+The drug digoxin blocks this pump in the heart.
+
+69
+00:04:01,730 --> 00:04:06,383
+Sodium rises in the cell. So less calcium can leave, and the heart beats
+
+70
+00:04:06,383 --> 00:04:06,965
+stronger.
+
+71
+00:04:08,115 --> 00:04:10,499
+Quick check. How does oxygen get into a cell?
+
+72
+00:04:15,500 --> 00:04:19,258
+It just diffuses through the lipids. No door, and no ATP.
+
+73
+00:04:21,408 --> 00:04:25,828
+Back to the baby. Every air sac is covered with a thin layer of water.
+
+74
+00:04:25,828 --> 00:04:30,121
+And waters hold on to each other. So the wet bubble wants to shrink.
+
+75
+00:04:30,121 --> 00:04:33,089
+And the smaller it gets, the stronger it pulls.
+
+76
+00:04:33,089 --> 00:04:37,320
+This force is surface tension. At the end of a breath, the air sacs
+
+77
+00:04:37,320 --> 00:04:37,888
+collapse.
+
+78
+00:04:38,389 --> 00:04:43,100
+And here comes Flip's family. Type two cells in the lung make surfactant.
+
+79
+00:04:43,100 --> 00:04:47,102
+Its main part is DPPC, a phospholipid with two straight tails.
+
+80
+00:04:47,102 --> 00:04:51,878
+They stand on the water, close together, and break the grip of the waters.
+
+81
+00:04:51,878 --> 00:04:55,557
+Now the air sacs stay open. But this baby came too early.
+
+82
+00:04:55,557 --> 00:04:59,365
+There's enough surfactant only from about week thirty-five.
+
+83
+00:05:00,515 --> 00:05:04,361
+How can we help? Before the birth, we give the mother a steroid.
+
+84
+00:05:04,361 --> 00:05:08,689
+It wakes up the type two cells. The amniotic fluid can show if the lungs
+
+85
+00:05:08,689 --> 00:05:11,695
+are ready: lecithin to sphingomyelin, two or more.
+
+86
+00:05:11,695 --> 00:05:15,782
+And after the birth, we give surfactant through a tube, and a gentle
+
+87
+00:05:15,782 --> 00:05:17,886
+pressure that holds the lungs open.
+
+88
+00:05:19,036 --> 00:05:22,057
+Quick check. What is the most important lipid of surfactant?
+
+89
+00:05:27,058 --> 00:05:31,728
+DPPC, a phosphatidylcholine with two straight, saturated tails.
+
+90
+00:05:33,878 --> 00:05:38,092
+Now, three patients. Case one. A farmer was bitten by a snake.
+
+91
+00:05:38,092 --> 00:05:41,491
+His urine is dark, and his red cells are bursting.
+
+92
+00:05:41,491 --> 00:05:45,093
+The venom contains a phospholipase. What does it cut?
+
+93
+00:05:50,093 --> 00:05:52,583
+The phospholipids of the red cell membrane.
+
+94
+00:05:52,583 --> 00:05:54,551
+Without its wall, the cell breaks.
+
+95
+00:05:56,701 --> 00:05:59,579
+Case two. A woman takes digoxin for her heart.
+
+96
+00:05:59,579 --> 00:06:02,708
+Now she vomits, and she sees everything in yellow.
+
+97
+00:06:02,708 --> 00:06:06,275
+Her potassium is high. Which machine is blocked too much?
+
+98
+00:06:11,275 --> 00:06:15,903
+The sodium-potassium pump. Potassium can't go in, so it stays in the blood.
+
+99
+00:06:18,053 --> 00:06:21,391
+Case three. A big baby is born at thirty-six weeks.
+
+100
+00:06:21,391 --> 00:06:26,103
+His mother has diabetes. He breathes very hard, and the X-ray looks like
+
+101
+00:06:26,103 --> 00:06:29,310
+ground glass. Why is there too little surfactant?
+
+102
+00:06:34,310 --> 00:06:37,374
+High insulin in the baby slows down the surfactant.
+
+103
+00:06:37,374 --> 00:06:38,696
+So his lungs are late.
+
+104
+00:06:40,846 --> 00:06:45,190
+So remember Flip. Bent tails make oil, straight tails make butter.
+
+105
+00:06:45,190 --> 00:06:47,756
+Heads out, tails in: that's a membrane.
+
+106
+00:06:47,756 --> 00:06:50,455
+Phosphatidylserine outside means: eat me.
+
+107
+00:06:50,455 --> 00:06:55,128
+Cholesterol buffers fluidity. The sodium pump builds the hill for other
+
+108
+00:06:55,128 --> 00:06:59,866
+carriers. And surfactant lowers surface tension, so the lungs stay open.
+
+109
+00:07:00,367 --> 00:07:05,626
+This is MedPath Academy. Next: amino acids, and a kiss that tastes of salt.
