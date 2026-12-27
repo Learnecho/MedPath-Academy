@@ -1,0 +1,36 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A boy of two is playing. Suddenly, he cries, and he turns blue. He can't get enough air. And then, he does something strange. He squats down, with his knees on his chest. And slowly, his color comes back. Nobody taught him that! How does a small child know what his heart needs?"),
+("hook","b","This is Ruby. She's a red blood cell. With oxygen, she's bright red. Without it, she's dark, and the skin looks blue. Her trip is simple: go to the lungs, take oxygen, and bring it to the body. But in some hearts, the road is built wrong. And she never sees the lungs."),
+("tof","a","This is our boy's heart. Tetralogy of Fallot, the most common blue heart defect. There are four things, but only one mistake: the wall that divides the two exits moved too far forward. So the way to the lungs is narrow. There's a hole between the ventricles. The aorta sits right above the hole. And the right ventricle gets thick, because it pushes so hard. How blue is the child? That depends on one thing: how narrow is the way to the lungs."),
+("tof","b","When he cries, the narrow place can get even tighter. The dark blood takes the easy way: through the hole, and into the aorta. Now, he squats. That squeezes the leg arteries, and the pressure in the body goes up. So the easy way isn't easy anymore, and more blood goes to the lungs. Smart boy! On the X-ray, the heart looks like a boot. And the treatment is surgery: close the hole, and open the way."),
+("ck1","a","Quick check. In tetralogy of Fallot, what decides how blue the child is?"),
+("ck1","b","The narrow way to the lungs. The tighter it is, the bluer the child."),
+("tga","a","This newborn is deep blue, from the first hours. You give oxygen, and almost nothing changes! And there's hardly any murmur. The two big arteries are switched: transposition. The aorta comes from the right ventricle, and the lung artery comes from the left. So Ruby runs in a circle: body, heart, body, heart. She never sees the lungs! And the oxygen runs in another circle, and never sees the body."),
+("tga","b","The baby lives only if the two circles can mix. Through the foramen ovale, through a hole, or through Duke, the ductus. So we give prostaglandin E, and Duke stays awake. With a small balloon, doctors can make the door between the atria bigger. And in the first weeks, the surgeon switches the arteries back. On the X-ray, it can look like an egg on a string. And think of it if the mother has diabetes."),
+("ck2","a","Quick check. A newborn is blue. Oxygen doesn't help, and there's hardly any murmur. Which drug do you start?"),
+("ck2","b","Prostaglandin E. It keeps the ductus open, so the blood can mix."),
+("rare","a","Three rare ones. First, tricuspid atresia: the door between the right atrium and the right ventricle was never built. So the blood must go through a hole to the left side. The left ventricle works alone, and the ECG points to the left. Second, truncus arteriosus: the big vessel never divided. One pipe, for the lungs and for the body. Think of DiGeorge syndrome, a missing piece of chromosome twenty-two."),
+("rare","b","And third: all the lung veins go to the wrong place, and end in the right side of the heart. The name is long: total anomalous pulmonary venous return. If the road is wide, the X-ray can show a snowman. But if the road is blocked, the lungs fill with water right after birth. Then, only surgery helps. And here's a trick. Count on your hand. One: one vessel, truncus. Two: two switched vessels. Three: tricuspid. Four: tetralogy. And five: the long name with five words."),
+("coa","a","Now, the narrow places. Coarctation: the aorta is narrow, near the place where Duke was. If it's very tight in a newborn, Duke feeds the lower body. And when he closes, the baby goes into shock! So again: prostaglandin. In older children, the arms have high pressure, and the leg pulses are weak and late. The blood takes a detour along the ribs, and it carves little bites into the bone. Think of Turner syndrome. And look at the aortic valve: often, it has only two leaflets."),
+("ste","a","That valve with two leaflets is very common. About one in a hundred people has it. For years, it's quiet. But it gets hard and narrow, much too early. Then, the left ventricle gets thick, and people can faint when they run. A narrow pulmonary valve does the same to the right ventricle. You hear a click, and a murmur high on the left side. Think of Noonan syndrome."),
+("preg","a","And always ask: what happened in the pregnancy? Rubella: an open ductus, narrow lung arteries, cataracts, and deafness. Diabetes: switched arteries. Alcohol: holes in the walls. And lithium: Ebstein anomaly. Here, the tricuspid valve sits much too low, and it leaks. The risk with lithium is small, but exams love it."),
+("ck3","a","Quick check. A newborn has a cleft palate, and low calcium. One single big vessel leaves the heart. Which syndrome is it?"),
+("ck3","b","DiGeorge syndrome. A piece of chromosome twenty-two is missing."),
+("case1","a","Now, three patients. Case one is our boy. When he turns blue, he squats, and it helps. What does the squatting do?"),
+("case1","b","It raises the pressure in the body, so more blood goes to the lungs."),
+("case2","a","Case two. A girl of sixteen is short, and she has a wide neck. Her arms have a pressure of one hundred and sixty-five. The leg pulses are weak and late. What do you look for?"),
+("case2","b","Coarctation of the aorta. She has Turner syndrome."),
+("case3","a","Case three. A baby is ten days old. Yesterday, he was fine. Today, he's gray and cold, and you can't feel the pulses in his legs. What just closed?"),
+("case3","b","The ductus. Give prostaglandin now! His aorta is too narrow."),
+("end","a","So, blue from the start means: dark blood misses the lungs. The boy who squats: tetralogy. Oxygen doesn't help: switched arteries. One big vessel: truncus, and DiGeorge. Strong arms and weak legs: coarctation, and Turner. Two leaflets: trouble later in life. And if a newborn needs the ductus, keep it open with prostaglandin."),
+("end","b","This is MedPath Academy. Our boy had his operation, and today, he runs and runs. And Ruby is bright red. But what happens when the heart's own arteries close? Next: ischemic heart disease."),
+]
+SAY=[("X-ray","x ray"),("ECG","E C G"),("MedPath","Med Path")]
+IPA={"tetralogy":"tɛtɹˈælədʒi","fallot":"fæloʊ","aorta":"eɪˈɔːɹtə","aortic":"eɪˈɔːɹɾɪk","transposition":"tɹˌænspəzˈɪʃən","foramen":"fɚɹˈeɪmən","ovale":"oʊvˈɑːleɪ","ductus":"dˈʌktəs","arteriosus":"ɑːɹtˌɪɹiˈoʊsəs","atrium":"ˈeɪtɹiəm","atria":"ˈeɪtɹiə","prostaglandin":"pɹˌɑːstəɡlˈændɪn","tricuspid":"tɹaɪkˈʌspɪd","atresia":"ətɹˈiːʒə","truncus":"tɹˈʌŋkəs","digeorge":"dɪdʒˈɔːɹdʒ","anomalous":"ənˈɑːmələs","coarctation":"kˌoʊɑːɹktˈeɪʃən","noonan":"nˈuːnən","rubella":"ɹuːbˈɛlə","ebstein":"ˈɛbstaɪn","anomaly":"ənˈɑːməli","lithium":"lˈɪθiəm","ischemic":"ɪskˈiːmɪk","cataracts":"kˈæɾɚɹˌækts","palate":"pˈælət","ruby":"ɹˈuːbi"}
+IPA["fallot"]="fælˈoʊ"
+MED=1
+KEY=-4
+BPM=106
+POPS=[("tof","a",.4),("tof","a",.52),("tof","a",.6),("tof","a",.7),("rare","b",.62)]
+HITS=[("hook","a",.12),("coa","a",.35),("tga","a",.35)]
