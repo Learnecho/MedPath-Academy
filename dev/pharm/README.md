@@ -1,0 +1,17 @@
+# Pharmacology: complete course with anime films (asked for by the owner, Dec 27, 2026)
+Plan: `syllabus.json`, 53 lessons in teaching order (30 old ids to deepen, 23 new). `scope` is the minimum a lesson must cover; add what is missing. "NARROW when ..." = when that new lesson is written, keep a short summary in the old lesson and give it the narrower title from the syllabus in content/rx0.js (not before).
+
+For every lesson, in this order:
+1. Pick: `python3 dev/video/anime/claim.py next 5 --pharm`, then `claim.py take <ids>`.
+2. Written lesson (`MP.les`, format in dev/AUTHORING.md): 600-1,000 words of notes besides tables, usmle points, flow of 6 steps, rounds, 10 quiz questions, 3 vignettes, a 4-5 block first-principles chain. Every drug class: target, mechanism, what the body does next, uses, side effects explained from the mechanism, contraindications, interactions, clearance, reversal or antidote, name-ending clues.
+   - Old lesson: edit it in its rx*.js file and KEEP ITS ID (student progress). Chains in content/pfp*.js win over a chain in rx*.js.
+   - New lesson: rx11.js, rx12.js ... (about 5 per file). Add it to rx0.js at its place in the syllabus ONLY when it is written, never as "Coming soon" (that locks the final exam).
+3. Film: slug = the lesson id. Kit and steps: dev/video/anime/README.md. Text: `node dev/video/anime/lesson.js ID`; quiz: `lesson.js ID --quiz > q.json`, then pub.py with `quiz` and `les` = the x- id.
+4. Checks from dev/AUTHORING.md, then publish. Update the lesson count in README.md, EXPANSION.md and index.html when a new lesson is added.
+
+Rules: check mechanisms, boxed warnings, contraindications and antidotes against current labels and guidelines. No doses unless needed, then "typical adult teaching value". No advice for a viewer's own treatment. Toxicology and opioid lessons teach recognition, mechanism and treatment, never amounts or methods. Generic drug names only. Never copy other courses' mnemonic pictures. Overdose cases are neutral (accidental or cause not stated) and show the patient receiving care.
+Drawing rule: the drug at its target AND the effect on the organ (curve, action potential, synapse, vessel, nephron, bacterium).
+Do not repeat g-pharm (pharmacogenomics) or b-signal (second messengers): refer to them.
+
+Characters: see the list at the end of dev/video/anime/README.md.
+Progress (done = film in content/rvx.js; `claim.py next 5 --pharm` prints how many are left):

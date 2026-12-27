@@ -1,0 +1,373 @@
+[
+{
+"id": "x-pk",
+"unit": 1,
+"title": "Pharmacokinetics",
+"scope": "",
+"old": true
+},
+{
+"id": "x-pd",
+"unit": 1,
+"title": "Pharmacodynamics and dose–response",
+"scope": "",
+"old": true
+},
+{
+"id": "x-metab",
+"unit": 1,
+"title": "Drug metabolism and interactions",
+"scope": "",
+"old": true
+},
+{
+"id": "x-pop",
+"unit": 1,
+"title": "Drugs in pregnancy, children, older adults, kidney and liver disease",
+"scope": "teratogens and safer choices, lactation, neonatal metabolism, weight-based dosing, Beers-type drugs and falls, anticholinergic burden, creatinine clearance and dose adjustment, dialysis, Child-Pugh, drugs that harm the kidney or liver",
+"old": false
+},
+{
+"id": "x-ans",
+"unit": 1,
+"title": "The autonomic nervous system: receptors and reflexes",
+"scope": "two-neuron chain, sympathetic and parasympathetic, acetylcholine and norepinephrine synthesis, release and end, nicotinic, M1-M3, alpha 1, alpha 2, beta 1-3, D1, G proteins, organ map, baroreflex, reflex tachycardia, pupil and bladder, drugs at each step of the synapse",
+"old": false
+},
+{
+"id": "x-chol",
+"unit": 1,
+"title": "Cholinergic drugs",
+"scope": "agonists, cholinesterase inhibitors, antimuscarinics, poisoning; glaucoma drops of this class",
+"old": true
+},
+{
+"id": "x-nmj",
+"unit": 1,
+"title": "Neuromuscular blockers and their reversal",
+"scope": "end plate, depolarizing and nondepolarizing blockers, phase I and II, train of four, succinylcholine and high potassium, malignant hyperthermia and dantrolene, neostigmine, sugammadex, botulinum toxin, myasthenia",
+"old": false
+},
+{
+"id": "x-adren",
+"unit": 1,
+"title": "Adrenergic drugs",
+"scope": "agonists, alpha and beta blockers, pressors and shock, epinephrine reversal; glaucoma drops of this class",
+"old": true
+},
+{
+"id": "x-htn",
+"unit": 2,
+"title": "Antihypertensives",
+"scope": "",
+"old": true
+},
+{
+"id": "x-diur",
+"unit": 2,
+"title": "Diuretics",
+"scope": "",
+"old": true
+},
+{
+"id": "x-hfarr",
+"unit": 2,
+"title": "Heart failure drugs",
+"scope": "NARROW when x-arr is written: remove antiarrhythmics except a short summary; four pillars, digoxin, inotropes",
+"old": true
+},
+{
+"id": "x-arr",
+"unit": 2,
+"title": "Antiarrhythmic drugs",
+"scope": "action potentials, classes I-IV, adenosine, magnesium, digoxin, torsades, amiodarone toxicity, drug choice in AF, SVT, VT",
+"old": false
+},
+{
+"id": "x-angina",
+"unit": 2,
+"title": "Antianginal drugs",
+"scope": "NARROW when x-lipid is written; nitrates, beta blockers, calcium blockers, ranolazine",
+"old": true
+},
+{
+"id": "x-lipid",
+"unit": 2,
+"title": "Lipid-lowering drugs",
+"scope": "statins, ezetimibe, PCSK9 drugs, bempedoic acid, fibrates, bile acid resins, omega-3, niacin, inclisiran",
+"old": false
+},
+{
+"id": "x-coag",
+"unit": 2,
+"title": "Anticoagulants and their reversal",
+"scope": "NARROW when x-platelet is written; heparins, HIT, warfarin, DOACs, reversal",
+"old": true
+},
+{
+"id": "x-platelet",
+"unit": 2,
+"title": "Antiplatelet drugs and thrombolytics",
+"scope": "aspirin, P2Y12 blockers, GP IIb/IIIa, dipyridamole, cilostazol, alteplase, tenecteplase, tranexamic acid",
+"old": false
+},
+{
+"id": "x-heme",
+"unit": 2,
+"title": "Drugs for anemia and blood cell growth",
+"scope": "iron, B12, folate, erythropoiesis-stimulating agents, G-CSF, thrombopoietin agonists, hydroxyurea and other sickle cell drugs, iron chelators",
+"old": false
+},
+{
+"id": "x-pulm",
+"unit": 2,
+"title": "Pulmonary hypertension and erectile dysfunction drugs",
+"scope": "nitric oxide, PDE5 inhibitors, riociguat, endothelin blockers, prostacyclins, sotatercept, nitrate interaction",
+"old": false
+},
+{
+"id": "x-sed",
+"unit": 2,
+"title": "Sedatives, anxiolytics and hypnotics",
+"scope": "",
+"old": true
+},
+{
+"id": "x-psych",
+"unit": 2,
+"title": "Antidepressants",
+"scope": "NARROW when x-antipsy is written",
+"old": true
+},
+{
+"id": "x-antipsy",
+"unit": 2,
+"title": "Antipsychotics",
+"scope": "dopamine pathways, first and second generation, movement side effects, neuroleptic malignant syndrome, metabolic effects, clozapine, partial agonists, xanomeline-trospium",
+"old": false
+},
+{
+"id": "x-mood",
+"unit": 2,
+"title": "Mood stabilizers, ADHD drugs and drugs for substance use disorders",
+"scope": "lithium, valproate, lamotrigine, stimulants, atomoxetine, guanfacine, naltrexone, acamprosate, disulfiram, buprenorphine, methadone, varenicline, nicotine replacement",
+"old": false
+},
+{
+"id": "x-aed",
+"unit": 2,
+"title": "Antiepileptics",
+"scope": "",
+"old": true
+},
+{
+"id": "x-opioid",
+"unit": 2,
+"title": "Opioids",
+"scope": "NARROW when x-anesth is written",
+"old": true
+},
+{
+"id": "x-anesth",
+"unit": 2,
+"title": "General and local anesthetics",
+"scope": "MAC, blood-gas partition, propofol, etomidate, ketamine, volatile gases, malignant hyperthermia, local anesthetics, sodium channel, lipid rescue",
+"old": false
+},
+{
+"id": "x-parkdem",
+"unit": 2,
+"title": "Parkinson and dementia drugs",
+"scope": "",
+"old": true
+},
+{
+"id": "x-headache",
+"unit": 2,
+"title": "Drugs for migraine, spasticity and multiple sclerosis",
+"scope": "triptans, ditans, CGRP drugs, prevention, baclofen, tizanidine, dantrolene, interferon beta, natalizumab, fingolimod, ocrelizumab, riluzole",
+"old": false
+},
+{
+"id": "x-cellwall",
+"unit": 3,
+"title": "Cell-wall antibiotics",
+"scope": "",
+"old": true
+},
+{
+"id": "x-protsyn",
+"unit": 3,
+"title": "Protein-synthesis inhibitors",
+"scope": "",
+"old": true
+},
+{
+"id": "x-otherab",
+"unit": 3,
+"title": "Fluoroquinolones, sulfonamides, metronidazole and other antibacterials",
+"scope": "NARROW when x-tb is written",
+"old": true
+},
+{
+"id": "x-tb",
+"unit": 3,
+"title": "Tuberculosis and leprosy drugs",
+"scope": "rifamycins, isoniazid, pyrazinamide, ethambutol, bedaquiline, pretomanid, linezolid, latent TB, dapsone, clofazimine, MAC",
+"old": false
+},
+{
+"id": "x-fungpar",
+"unit": 3,
+"title": "Antifungals",
+"scope": "NARROW when x-parasite is written",
+"old": true
+},
+{
+"id": "x-parasite",
+"unit": 3,
+"title": "Malaria and antiparasitic drugs",
+"scope": "chloroquine, artemisinins, primaquine and G6PD, prophylaxis, metronidazole, nitazoxanide, benznidazole, ivermectin, albendazole, praziquantel",
+"old": false
+},
+{
+"id": "x-antiviral",
+"unit": 3,
+"title": "Antivirals: herpes, influenza, hepatitis and COVID-19",
+"scope": "NARROW when x-hiv is written",
+"old": true
+},
+{
+"id": "x-hiv",
+"unit": 3,
+"title": "HIV drugs",
+"scope": "life cycle, NRTI, NNRTI, integrase, protease, entry and capsid inhibitors, boosters, PrEP and PEP, class toxicities, HLA-B*5701",
+"old": false
+},
+{
+"id": "x-chemo",
+"unit": 3,
+"title": "Cancer chemotherapy",
+"scope": "",
+"old": true
+},
+{
+"id": "x-cahorm",
+"unit": 3,
+"title": "Hormonal cancer drugs and supportive care",
+"scope": "tamoxifen, raloxifene, aromatase inhibitors, fulvestrant, GnRH drugs, antiandrogens, abiraterone, CDK4/6; mesna, leucovorin, dexrazoxane, rasburicase",
+"old": false
+},
+{
+"id": "x-target",
+"unit": 3,
+"title": "Targeted therapy, monoclonal antibodies and immunotherapy",
+"scope": "",
+"old": true
+},
+{
+"id": "x-transpl",
+"unit": 3,
+"title": "Immunosuppressants and transplant drugs",
+"scope": "calcineurin inhibitors, mTOR, mycophenolate, azathioprine and TPMT, basiliximab, ATG, belatacept, infection prophylaxis",
+"old": false
+},
+{
+"id": "x-diab",
+"unit": 4,
+"title": "Diabetes drugs",
+"scope": "",
+"old": true
+},
+{
+"id": "x-thyster",
+"unit": 4,
+"title": "Thyroid drugs",
+"scope": "NARROW when x-steroid and x-bone are written",
+"old": true
+},
+{
+"id": "x-steroid",
+"unit": 4,
+"title": "Corticosteroids and adrenal drugs",
+"scope": "mechanism, potency, side effects, adrenal suppression, fludrocortisone, ketoconazole, metyrapone, spironolactone",
+"old": false
+},
+{
+"id": "x-bone",
+"unit": 4,
+"title": "Bone and calcium drugs",
+"scope": "bisphosphonates, denosumab, teriparatide, romosozumab, SERMs, vitamin D, cinacalcet, calcitonin, hypercalcemia",
+"old": false
+},
+{
+"id": "x-pitu",
+"unit": 4,
+"title": "Pituitary and hypothalamic drugs",
+"scope": "GH, octreotide, pegvisomant, dopamine agonists, desmopressin, vaptans, demeclocycline, oxytocin, GnRH",
+"old": false
+},
+{
+"id": "x-repro",
+"unit": 4,
+"title": "Reproductive hormones",
+"scope": "",
+"old": true
+},
+{
+"id": "x-resp",
+"unit": 4,
+"title": "Asthma, COPD and antihistamines",
+"scope": "",
+"old": true
+},
+{
+"id": "x-gi",
+"unit": 4,
+"title": "Acid, ulcer and inflammatory bowel drugs",
+"scope": "NARROW when x-emesis is written",
+"old": true
+},
+{
+"id": "x-emesis",
+"unit": 4,
+"title": "Antiemetics, laxatives and antidiarrheals",
+"scope": "vomiting center, 5-HT3, NK1, D2, H1/M1, laxative types, loperamide, IBS drugs, hepatic encephalopathy",
+"old": false
+},
+{
+"id": "x-nsaid",
+"unit": 4,
+"title": "NSAIDs, acetaminophen and antirheumatic drugs",
+"scope": "NARROW when x-gout is written",
+"old": true
+},
+{
+"id": "x-gout",
+"unit": 4,
+"title": "Gout drugs",
+"scope": "urate path, colchicine, NSAID, steroid, allopurinol, febuxostat, HLA-B*5801, probenecid, pegloticase, azathioprine interaction",
+"old": false
+},
+{
+"id": "x-tox",
+"unit": 4,
+"title": "Toxicology 1: the poisoned patient and antidotes",
+"scope": "",
+"old": true
+},
+{
+"id": "x-tox2",
+"unit": 4,
+"title": "Toxicology 2: metals, gases, alcohols and environmental poisons",
+"scope": "lead, iron, mercury, arsenic, chelators, CO, cyanide, methemoglobin, toxic alcohols, organophosphates, venoms; recognition and treatment only",
+"old": false
+},
+{
+"id": "x-devae",
+"unit": 4,
+"title": "Drug development and adverse effects",
+"scope": "",
+"old": true
+}
+]
