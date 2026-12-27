@@ -1,0 +1,423 @@
+1
+00:00:00,450 --> 00:00:04,936
+Marco is sixty-eight. In the evening, he takes his first tablet for a weak
+
+2
+00:00:04,936 --> 00:00:09,241
+stream of urine. At night, he wakes up, stands up, and everything turns
+
+3
+00:00:09,241 --> 00:00:12,878
+black. He falls! His heart is healthy. His brain is healthy.
+
+4
+00:00:12,878 --> 00:00:16,698
+So why does a tablet for the prostate throw a man to the floor?
+
+5
+00:00:17,198 --> 00:00:20,918
+Because of these two. This is Syma, the sympathetic nerve.
+
+6
+00:00:20,918 --> 00:00:24,702
+Fight, or run! And this is Para, the parasympathetic nerve.
+
+7
+00:00:24,702 --> 00:00:29,512
+Rest, and digest. They fight over every organ, day and night, and you never
+
+8
+00:00:29,512 --> 00:00:32,783
+notice. Until a drug ties the hands of one of them.
+
+9
+00:00:33,933 --> 00:00:37,053
+Imagine a big dog runs at you. Syma takes over.
+
+10
+00:00:37,053 --> 00:00:40,373
+The heart beats fast and strong. The airways open.
+
+11
+00:00:40,373 --> 00:00:44,555
+The pupils get wide. The gut stops. Sugar pours into the blood.
+
+12
+00:00:44,555 --> 00:00:47,609
+Then the dog is gone, and you sit down to eat.
+
+13
+00:00:47,609 --> 00:00:50,398
+Now Para takes over. The heart slows down.
+
+14
+00:00:50,398 --> 00:00:54,448
+The mouth gets wet, the gut works, and the bladder can empty.
+
+15
+00:00:55,598 --> 00:01:00,308
+Both use a chain of two nerve cells. The first cell always releases
+
+16
+00:01:00,308 --> 00:01:04,244
+acetylcholine. Always! It lands on a nicotinic receptor.
+
+17
+00:01:04,244 --> 00:01:09,517
+The second cell makes the difference. Para releases acetylcholine again, on
+
+18
+00:01:09,517 --> 00:01:14,367
+muscarinic receptors. Syma releases norepinephrine, on alpha and beta
+
+19
+00:01:14,367 --> 00:01:15,070
+receptors.
+
+20
+00:01:15,571 --> 00:01:20,125
+Learn two exceptions. Sweat glands belong to Syma, but they listen to
+
+21
+00:01:20,125 --> 00:01:24,218
+acetylcholine. And the adrenal gland has no second nerve cell.
+
+22
+00:01:24,218 --> 00:01:27,254
+It throws epinephrine directly into the blood.
+
+23
+00:01:28,404 --> 00:01:31,948
+Quick check. What does the first nerve cell release, in both systems?
+
+24
+00:01:36,948 --> 00:01:40,483
+Acetylcholine. Always. And the receptor is nicotinic.
+
+25
+00:01:42,633 --> 00:01:46,920
+Now look into Para's nerve ending. It takes in choline, and builds
+
+26
+00:01:46,920 --> 00:01:49,907
+acetylcholine. It packs it into small bubbles.
+
+27
+00:01:49,907 --> 00:01:54,063
+When calcium comes in, the bubbles open, and the message is out.
+
+28
+00:01:54,063 --> 00:01:58,544
+Botulinum toxin stops this step. After one moment, an enzyme cuts the
+
+29
+00:01:58,544 --> 00:02:03,415
+acetylcholine into pieces. Drugs like neostigmine block this enzyme, so the
+
+30
+00:02:03,415 --> 00:02:04,778
+message lasts longer.
+
+31
+00:02:05,928 --> 00:02:10,403
+Syma's nerve ending is different. Tyrosine becomes dopa, then dopamine,
+
+32
+00:02:10,403 --> 00:02:13,744
+then norepinephrine. After the message, it's not cut.
+
+33
+00:02:13,744 --> 00:02:18,219
+It's pumped back into the nerve. Cocaine and some antidepressants block
+
+34
+00:02:18,219 --> 00:02:22,820
+this pump, so the message gets louder. And there is a clever brake on the
+
+35
+00:02:22,820 --> 00:02:25,404
+nerve itself: alpha two. It says: enough!
+
+36
+00:02:25,404 --> 00:02:27,232
+Clonidine presses this brake.
+
+37
+00:02:28,382 --> 00:02:32,389
+Now the receptors. Ask what the organ must do when you run.
+
+38
+00:02:32,389 --> 00:02:37,347
+Alpha one squeezes. It closes the vessels of the skin and the gut, so the
+
+39
+00:02:37,347 --> 00:02:41,694
+pressure rises. It pulls the pupil open, and it holds the urine.
+
+40
+00:02:41,694 --> 00:02:43,731
+Its signal is Gq, and calcium.
+
+41
+00:02:44,881 --> 00:02:47,776
+Beta one is in the heart, and in the kidney:
+
+42
+00:02:47,776 --> 00:02:51,330
+more beats, more power, and renin. You have one heart:
+
+43
+00:02:51,330 --> 00:02:56,133
+beta one. Beta two opens: the airways, the vessels of the muscles, and it
+
+44
+00:02:56,133 --> 00:02:58,699
+relaxes the uterus. You have two lungs:
+
+45
+00:02:58,699 --> 00:03:01,397
+beta two. Beta three relaxes the bladder.
+
+46
+00:03:01,397 --> 00:03:02,647
+All of them use Gs.
+
+47
+00:03:03,797 --> 00:03:07,157
+Para has three important keys. M two slows the heart.
+
+48
+00:03:07,157 --> 00:03:10,453
+M three does the wet work: saliva, tears, and sweat.
+
+49
+00:03:10,453 --> 00:03:15,081
+It squeezes the gut, the bladder, and the airways, and it makes the pupil
+
+50
+00:03:15,081 --> 00:03:18,315
+small. M one helps the brain, and the stomach acid.
+
+51
+00:03:18,315 --> 00:03:22,689
+Block them all, and you get a dry, hot, confused patient, with a fast
+
+52
+00:03:22,689 --> 00:03:23,069
+heart.
+
+53
+00:03:24,219 --> 00:03:27,511
+Quick check. Which receptor must be active to open the airways?
+
+54
+00:03:32,510 --> 00:03:36,476
+Beta two. Two lungs, beta two. That's how albuterol works.
+
+55
+00:03:38,626 --> 00:03:41,518
+The eye is everybody's favorite exam question.
+
+56
+00:03:41,518 --> 00:03:44,536
+One muscle pulls the pupil open, with alpha one.
+
+57
+00:03:44,536 --> 00:03:48,874
+Another one closes it, with M three. So a wide pupil has two possible
+
+58
+00:03:48,874 --> 00:03:52,206
+reasons: alpha one is pressed, or M three is blocked.
+
+59
+00:03:52,206 --> 00:03:56,670
+How do you know? If M three is blocked, the patient can't read, and the
+
+60
+00:03:56,670 --> 00:03:58,556
+light doesn't close the pupil.
+
+61
+00:03:59,706 --> 00:04:04,182
+But the body always answers back. In the neck and above the heart, sensors
+
+62
+00:04:04,182 --> 00:04:08,415
+measure the pressure with every beat. If the pressure falls, they call
+
+63
+00:04:08,415 --> 00:04:11,499
+Syma. The heart speeds up, and the vessels squeeze.
+
+64
+00:04:11,499 --> 00:04:15,370
+If the pressure rises, they call Para, and the heart slows down.
+
+65
+00:04:15,370 --> 00:04:16,761
+This is the baroreflex.
+
+66
+00:04:17,911 --> 00:04:22,744
+So every pressure drug has two acts. Phenylephrine squeezes the vessels.
+
+67
+00:04:22,744 --> 00:04:26,033
+Pressure up! Act two: the reflex slows the heart.
+
+68
+00:04:26,033 --> 00:04:29,053
+Hydralazine opens the vessels. Pressure down!
+
+69
+00:04:29,053 --> 00:04:33,618
+Act two: the heart races. If you forget the second act, you lose the
+
+70
+00:04:33,618 --> 00:04:34,222
+question.
+
+71
+00:04:35,372 --> 00:04:37,957
+Quick check. A drug squeezes only the vessels.
+
+72
+00:04:37,957 --> 00:04:40,767
+The pressure goes up. What does the heart rate do?
+
+73
+00:04:45,768 --> 00:04:49,218
+It falls. The sensors call Para, and Para slows the heart.
+
+74
+00:04:51,368 --> 00:04:55,831
+Back to Marco. When you stand up, more than half a liter of blood sinks
+
+75
+00:04:55,831 --> 00:05:00,420
+into your legs. The sensors call Syma, and she squeezes the veins through
+
+76
+00:05:00,420 --> 00:05:02,872
+alpha one. In two seconds, all is fine.
+
+77
+00:05:02,872 --> 00:05:07,399
+But Marco's tablet blocks alpha one. It relaxes the prostate, and that's
+
+78
+00:05:07,399 --> 00:05:11,736
+good. But it also blocks the veins. Syma pulls and pulls, and nothing
+
+79
+00:05:11,736 --> 00:05:12,239
+happens!
+
+80
+00:05:12,740 --> 00:05:15,814
+His heart runs fast, but there's no blood to pump.
+
+81
+00:05:15,814 --> 00:05:18,273
+The brain gets too little, and he falls.
+
+82
+00:05:18,273 --> 00:05:20,979
+The doctors lay him down, and lift his legs.
+
+83
+00:05:20,979 --> 00:05:23,746
+They measure his pressure lying and standing.
+
+84
+00:05:23,746 --> 00:05:28,173
+Then they teach him: take it at bedtime, sit first, and stand up slowly.
+
+85
+00:05:28,173 --> 00:05:31,432
+There are also drugs that act mostly on the prostate.
+
+86
+00:05:31,432 --> 00:05:32,969
+Tomorrow night, he walks.
+
+87
+00:05:34,118 --> 00:05:38,752
+Now, three patients. Case one. A family ate vegetables from a home-made
+
+88
+00:05:38,752 --> 00:05:43,451
+can. Now they see double, the mouth is dry, the pupils are wide, and the
+
+89
+00:05:43,451 --> 00:05:45,865
+arms get weak. Which step is blocked?
+
+90
+00:05:50,865 --> 00:05:53,916
+The release of acetylcholine. This is botulism.
+
+91
+00:05:53,916 --> 00:05:56,642
+Protect the breathing, and give antitoxin.
+
+92
+00:05:58,792 --> 00:06:03,087
+Case two. A woman with asthma gets propranolol, because her hands shake.
+
+93
+00:06:03,087 --> 00:06:07,024
+An hour later, she can't breathe out. Which receptor did it block?
+
+94
+00:06:12,024 --> 00:06:14,647
+Beta two. Without it, the airways can't open.
+
+95
+00:06:14,647 --> 00:06:16,220
+She needs a different drug.
+
+96
+00:06:18,370 --> 00:06:21,468
+Case three. A man has a new heart from a donor.
+
+97
+00:06:21,468 --> 00:06:25,951
+It beats too slowly. The doctor gives atropine, and nothing happens.
+
+98
+00:06:25,951 --> 00:06:26,215
+Why?
+
+99
+00:06:31,215 --> 00:06:35,083
+The nerves were cut. Para doesn't reach the new heart, so there's nothing
+
+100
+00:06:35,083 --> 00:06:35,560
+to block.
+
+101
+00:06:37,709 --> 00:06:40,764
+So remember Syma and Para. The first nerve:
+
+102
+00:06:40,764 --> 00:06:43,676
+always acetylcholine. Alpha one squeezes.
+
+103
+00:06:43,676 --> 00:06:47,369
+Beta one drives the heart. Beta two opens the lungs.
+
+104
+00:06:47,369 --> 00:06:50,779
+M two slows, and M three makes wet and squeezes.
+
+105
+00:06:50,779 --> 00:06:54,401
+And after every drug, ask: what does the reflex do?
+
+106
+00:06:54,901 --> 00:06:59,392
+This is MedPath Academy. Next: the drugs that play the part of Para.
