@@ -1,0 +1,387 @@
+1
+00:00:00,450 --> 00:00:03,830
+An old man lives alone. He eats only toast and tea.
+
+2
+00:00:03,830 --> 00:00:07,275
+Now his gums bleed, and purple spots cover his legs.
+
+3
+00:00:07,275 --> 00:00:11,914
+Then something strange happens. A scar on his belly, twenty years old,
+
+4
+00:00:11,914 --> 00:00:15,029
+opens again! Why would an old wound fall apart?
+
+5
+00:00:15,529 --> 00:00:20,243
+This is Trix. She's collagen: three chains, twisted into one strong rope.
+
+6
+00:00:20,243 --> 00:00:23,020
+She's the most common protein in your body.
+
+7
+00:00:23,020 --> 00:00:26,184
+She holds skin, bone, and blood vessels together.
+
+8
+00:00:26,184 --> 00:00:30,834
+But no rope lasts forever. Old ropes are cut, and new ones must be made.
+
+9
+00:00:30,834 --> 00:00:31,480
+Every day.
+
+10
+00:00:32,629 --> 00:00:37,630
+Look closely at one chain. Every third bead is glycine, the smallest amino
+
+11
+00:00:37,630 --> 00:00:42,631
+acid. Why? Because the three chains meet in the middle, and there's almost
+
+12
+00:00:42,631 --> 00:00:47,429
+no room. Only glycine fits. The other two places are often proline, and
+
+13
+00:00:47,429 --> 00:00:51,889
+hydroxyproline. So the pattern is: glycine, X, Y, again and again.
+
+14
+00:00:53,039 --> 00:00:55,914
+How does a fibroblast make a rope? Step one:
+
+15
+00:00:55,914 --> 00:00:59,443
+ribosomes make long chains, and push them into the ER.
+
+16
+00:00:59,443 --> 00:01:02,972
+Step two: enzymes put OH groups on proline and lysine.
+
+17
+00:01:02,972 --> 00:01:05,586
+For this, they need vitamin C, and iron.
+
+18
+00:01:05,586 --> 00:01:08,984
+Step three: sugars are added to some of the lysines.
+
+19
+00:01:08,984 --> 00:01:13,886
+Step four: three chains find each other, and twist together, like a zipper.
+
+20
+00:01:13,886 --> 00:01:17,480
+This is procollagen. The OH groups hold the rope tight.
+
+21
+00:01:17,980 --> 00:01:22,197
+Now she leaves the cell. Outside, scissors cut off the loose ends.
+
+22
+00:01:22,197 --> 00:01:26,670
+These clean ropes line up, each one a small step behind the other, and
+
+23
+00:01:26,670 --> 00:01:29,865
+build a fibril. And last, the most important knot.
+
+24
+00:01:29,865 --> 00:01:34,657
+The enzyme lysyl oxidase, with copper, makes cross-links between the ropes.
+
+25
+00:01:34,657 --> 00:01:36,510
+Now she's as strong as steel.
+
+26
+00:01:37,660 --> 00:01:41,803
+Quick check. Which vitamin do you need, to put OH groups on collagen?
+
+27
+00:01:46,802 --> 00:01:50,433
+Vitamin C. It keeps the iron in the enzyme ready to work.
+
+28
+00:01:52,584 --> 00:01:56,994
+Now you understand the old man. No vitamin C, so there are no OH groups.
+
+29
+00:01:56,994 --> 00:02:00,914
+The three chains can't hold together. Small blood vessels break.
+
+30
+00:02:00,914 --> 00:02:04,406
+So his gums bleed, and red spots appear around the hairs.
+
+31
+00:02:04,406 --> 00:02:07,346
+The hairs twist, like a corkscrew. And the scar?
+
+32
+00:02:07,346 --> 00:02:11,940
+Even a scar is always renewed. Old ropes are cut, but no good ropes replace
+
+33
+00:02:11,940 --> 00:02:16,534
+them. So it opens. This is scurvy. With vitamin C, he feels better in a few
+
+34
+00:02:16,534 --> 00:02:16,840
+days.
+
+35
+00:02:17,990 --> 00:02:20,851
+There are many types of collagen. Learn four.
+
+36
+00:02:20,851 --> 00:02:24,094
+Type one is the strong one: bone, skin, and tendon.
+
+37
+00:02:24,094 --> 00:02:27,718
+Type two is for cartilage. Type three stretches a little:
+
+38
+00:02:27,718 --> 00:02:30,707
+blood vessels, bowel, uterus, and fresh wounds.
+
+39
+00:02:30,707 --> 00:02:33,377
+Type four isn't a rope at all. It's a net:
+
+40
+00:02:33,377 --> 00:02:37,701
+the basement membrane. If this net is broken from birth, it's Alport
+
+41
+00:02:37,701 --> 00:02:41,071
+syndrome. The kidneys, the ears, and the eyes suffer.
+
+42
+00:02:42,221 --> 00:02:46,431
+Now, a broken gene. A little girl breaks her arm, when she only lifts a
+
+43
+00:02:46,431 --> 00:02:50,403
+toy. It's her fifth fracture. And the white of her eyes looks blue.
+
+44
+00:02:50,403 --> 00:02:54,316
+This is osteogenesis imperfecta: a problem with type one collagen.
+
+45
+00:02:54,316 --> 00:02:58,704
+Sometimes there's too little rope. Sometimes a bigger amino acid takes the
+
+46
+00:02:58,704 --> 00:03:02,261
+place of glycine. Then the rope can't twist, and it's worse.
+
+47
+00:03:02,261 --> 00:03:05,107
+Her teeth can be weak, and her hearing can fail.
+
+48
+00:03:06,257 --> 00:03:11,000
+In Ehlers-Danlos syndrome, the joints bend too far, the skin stretches, and
+
+49
+00:03:11,000 --> 00:03:15,617
+every small bump leaves a bruise. The classic type is a problem with type
+
+50
+00:03:15,617 --> 00:03:19,285
+five collagen. But the dangerous one is the vascular type:
+
+51
+00:03:19,285 --> 00:03:23,776
+type three. Then an artery, the bowel, or the uterus can suddenly tear.
+
+52
+00:03:24,926 --> 00:03:28,384
+Quick check. A child has many fractures, and blue sclerae.
+
+53
+00:03:28,384 --> 00:03:30,172
+Which collagen is the problem?
+
+54
+00:03:35,172 --> 00:03:38,707
+Type one. It's the collagen of bone, and of the white of the eye.
+
+55
+00:03:40,857 --> 00:03:45,186
+And copper? A baby boy has pale, twisted hair, like steel wool.
+
+56
+00:03:45,186 --> 00:03:48,072
+His muscles are weak, and he has seizures.
+
+57
+00:03:48,072 --> 00:03:51,026
+In Menkes disease, a copper pump is broken.
+
+58
+00:03:51,026 --> 00:03:53,912
+Copper gets stuck in the cells of the gut.
+
+59
+00:03:53,912 --> 00:03:57,898
+So lysyl oxidase has no copper. No copper, no cross-links.
+
+60
+00:03:59,048 --> 00:04:01,698
+A rope is strong, but it doesn't stretch.
+
+61
+00:04:01,698 --> 00:04:05,125
+Your lungs and your big arteries need something else:
+
+62
+00:04:05,125 --> 00:04:09,716
+elastin. It's like a rubber band. Its chains are tied together at their
+
+63
+00:04:09,716 --> 00:04:12,496
+lysines, by the same enzyme, lysyl oxidase.
+
+64
+00:04:12,496 --> 00:04:15,729
+You pull, it gets long. You let go, it jumps back.
+
+65
+00:04:15,729 --> 00:04:18,509
+And it needs a frame to grow on: fibrillin.
+
+66
+00:04:19,659 --> 00:04:22,280
+In Marfan syndrome, the frame is broken:
+
+67
+00:04:22,280 --> 00:04:25,424
+the gene for fibrillin one. The patient is tall.
+
+68
+00:04:25,424 --> 00:04:30,272
+His arms and fingers are very long. The lens of the eye slips, usually up.
+
+69
+00:04:30,272 --> 00:04:34,400
+And the most dangerous part: the aorta gets wide, and can tear.
+
+70
+00:04:34,400 --> 00:04:38,265
+Fibrillin also holds back a growth signal, called TGF beta.
+
+71
+00:04:38,265 --> 00:04:42,196
+So we watch the aorta, and give a beta blocker, or losartan.
+
+72
+00:04:43,346 --> 00:04:47,469
+The rubber band also has an enemy. Neutrophils carry elastase:
+
+73
+00:04:47,469 --> 00:04:51,460
+scissors for elastin. In a healthy lung, a guard stops them:
+
+74
+00:04:51,460 --> 00:04:56,448
+alpha-1 antitrypsin. If the guard is missing, the scissors cut the walls of
+
+75
+00:04:56,448 --> 00:05:00,372
+the lung. This is emphysema. And smoke does two bad things.
+
+76
+00:05:00,372 --> 00:05:04,163
+It calls more neutrophils, and it switches off the guard!
+
+77
+00:05:05,313 --> 00:05:08,006
+Quick check. What does alpha-1 antitrypsin stop?
+
+78
+00:05:13,007 --> 00:05:17,050
+Elastase from neutrophils. So it protects the rubber bands of the lung.
+
+79
+00:05:19,199 --> 00:05:24,109
+Now, three patients. Case one. A woman of twenty-six has sudden, terrible
+
+80
+00:05:24,109 --> 00:05:27,875
+belly pain. Her skin is thin, and you can see her veins.
+
+81
+00:05:27,875 --> 00:05:31,977
+Her bowel is torn. Her father died young, from a torn artery.
+
+82
+00:05:31,977 --> 00:05:33,524
+Which collagen is weak?
+
+83
+00:05:38,524 --> 00:05:42,342
+Type three. This is the vascular type of Ehlers-Danlos syndrome.
+
+84
+00:05:44,491 --> 00:05:49,365
+Case two. A basketball player of twenty-two is very tall, with long, thin
+
+85
+00:05:49,365 --> 00:05:53,437
+fingers. Suddenly, he has tearing pain in the chest and back.
+
+86
+00:05:53,437 --> 00:05:56,909
+As a child, he had an operation because of his lens.
+
+87
+00:05:56,909 --> 00:05:58,511
+Which protein is broken?
+
+88
+00:06:03,510 --> 00:06:07,633
+Fibrillin one. He has Marfan syndrome, and his aorta is tearing.
+
+89
+00:06:09,784 --> 00:06:13,971
+Case three. A boy of four eats only plain noodles and biscuits.
+
+90
+00:06:13,971 --> 00:06:18,623
+Now his legs hurt, and he won't walk. His gums are swollen and purple.
+
+91
+00:06:18,623 --> 00:06:20,550
+Which step of collagen fails?
+
+92
+00:06:25,551 --> 00:06:29,328
+Adding OH groups. He has scurvy, and he needs vitamin C.
+
+93
+00:06:31,478 --> 00:06:35,075
+So remember Trix. Glycine sits at every third place.
+
+94
+00:06:35,075 --> 00:06:39,157
+Vitamin C adds the OH groups. Copper makes the cross-links.
+
+95
+00:06:39,157 --> 00:06:44,138
+Type one is bone, type two is cartilage, type three is vessels, and type
+
+96
+00:06:44,138 --> 00:06:49,187
+four is the net. And elastin is the rubber band, on a frame of fibrillin.
+
+97
+00:06:49,687 --> 00:06:54,610
+This is MedPath Academy. Next: enzymes, the machines that make life fast.
