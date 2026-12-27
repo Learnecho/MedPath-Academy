@@ -1,0 +1,451 @@
+1
+00:00:00,450 --> 00:00:03,431
+A young man lies on the floor of a train station.
+
+2
+00:00:03,431 --> 00:00:07,933
+His lips are blue. He takes only four breaths a minute, and his pupils are
+
+3
+00:00:07,933 --> 00:00:12,131
+as small as the tip of a pen. A nurse sprays something into his nose.
+
+4
+00:00:12,131 --> 00:00:14,686
+One minute later, he sits up and breathes!
+
+5
+00:00:14,686 --> 00:00:17,545
+But forty minutes later, he falls asleep again.
+
+6
+00:00:17,545 --> 00:00:18,884
+Did the medicine fail?
+
+7
+00:00:19,384 --> 00:00:24,131
+This is Miko. He is a receptor: a protein with a seat, in the membrane of a
+
+8
+00:00:24,131 --> 00:00:28,750
+nerve cell. He helps to control pain, and he sits in the breathing center
+
+9
+00:00:28,750 --> 00:00:31,662
+too. Whoever takes his seat can turn his dial.
+
+10
+00:00:31,662 --> 00:00:35,142
+If we understand Miko, we understand almost every drug.
+
+11
+00:00:35,142 --> 00:00:38,750
+This is pharmacodynamics: what the drug does to the body.
+
+12
+00:00:39,899 --> 00:00:42,467
+For every drug, ask two questions. First:
+
+13
+00:00:42,467 --> 00:00:45,911
+how well does it hold on to the seat? This is affinity.
+
+14
+00:00:45,911 --> 00:00:49,544
+Second: when it sits there, how far does it turn the dial?
+
+15
+00:00:49,544 --> 00:00:54,178
+This is efficacy. A key can fit perfectly, and still not start the engine.
+
+16
+00:00:54,178 --> 00:00:56,307
+So these are two different things.
+
+17
+00:00:57,457 --> 00:01:00,585
+Miko has a big family. Some receptors are doors.
+
+18
+00:01:00,585 --> 00:01:04,690
+The drug opens them, and ions rush in. That takes milliseconds.
+
+19
+00:01:04,690 --> 00:01:07,752
+Some work with a G protein. That takes seconds.
+
+20
+00:01:07,752 --> 00:01:10,619
+Some are enzymes, like the insulin receptor.
+
+21
+00:01:10,619 --> 00:01:15,376
+That takes minutes to hours. And some wait inside the cell, and go to the
+
+22
+00:01:15,376 --> 00:01:18,438
+genes. Steroids and thyroid hormone work there.
+
+23
+00:01:18,438 --> 00:01:20,067
+That takes hours to days.
+
+24
+00:01:21,217 --> 00:01:25,261
+There are three famous G proteins. Gs makes more cyclic AMP.
+
+25
+00:01:25,261 --> 00:01:28,294
+The heart beats faster, and the airways open.
+
+26
+00:01:28,294 --> 00:01:31,462
+Gi makes less. It is a brake, and Miko uses it.
+
+27
+00:01:31,462 --> 00:01:36,315
+Gq sends calcium into the cell. Then muscles around vessels squeeze, and
+
+28
+00:01:36,315 --> 00:01:40,830
+glands release. If you know the letter, you can predict the effect!
+
+29
+00:01:41,980 --> 00:01:44,858
+Quick check. A drug must work within milliseconds.
+
+30
+00:01:44,858 --> 00:01:46,872
+Which kind of receptor does it use?
+
+31
+00:01:51,872 --> 00:01:56,056
+An ion channel. The door opens, and the ions rush in at once.
+
+32
+00:01:58,206 --> 00:02:01,736
+Now give more and more of a drug, and measure the effect.
+
+33
+00:02:01,736 --> 00:02:06,256
+You get a curve like the letter S. At the bottom, almost nothing happens.
+
+34
+00:02:06,256 --> 00:02:10,901
+In the middle, it climbs quickly. At the top, more drug gives nothing more.
+
+35
+00:02:10,901 --> 00:02:15,483
+This ceiling is the maximal effect. And the dose for half of the effect is
+
+36
+00:02:15,483 --> 00:02:16,536
+called E D fifty.
+
+37
+00:02:17,686 --> 00:02:21,040
+Here are two drugs. The red one works at a tiny dose.
+
+38
+00:02:21,040 --> 00:02:24,268
+It is more potent: its curve lies more to the left.
+
+39
+00:02:24,268 --> 00:02:27,180
+The blue one needs more, but it climbs higher.
+
+40
+00:02:27,180 --> 00:02:31,863
+It has more efficacy. For a patient with terrible pain, the height matters
+
+41
+00:02:31,863 --> 00:02:34,838
+more than the left or right. Potent only means:
+
+42
+00:02:34,838 --> 00:02:35,914
+a smaller tablet.
+
+43
+00:02:37,064 --> 00:02:39,860
+A full agonist turns the dial all the way.
+
+44
+00:02:39,860 --> 00:02:44,721
+Morphine does this to Miko. A partial agonist turns it only a part of the
+
+45
+00:02:44,721 --> 00:02:48,517
+way, even when every seat is taken. Buprenorphine is one.
+
+46
+00:02:48,517 --> 00:02:52,046
+It has a ceiling, also for breathing, so it is safer.
+
+47
+00:02:52,046 --> 00:02:56,175
+And an inverse agonist turns the dial below the resting level.
+
+48
+00:02:56,675 --> 00:03:00,809
+But here is the trap. Buprenorphine holds the seat very tightly.
+
+49
+00:03:00,809 --> 00:03:05,461
+If a person has a strong opioid on board, it pushes the strong one away.
+
+50
+00:03:05,461 --> 00:03:08,627
+The signal suddenly drops, and withdrawal starts.
+
+51
+00:03:08,627 --> 00:03:13,472
+The same drug can help or hurt. It depends on who was sitting there before.
+
+52
+00:03:14,622 --> 00:03:18,645
+Quick check. Drug A works with one milligram, drug B with ten.
+
+53
+00:03:18,645 --> 00:03:21,369
+Both reach the same maximum. What is true?
+
+54
+00:03:26,369 --> 00:03:29,118
+A is more potent, and the efficacy is the same.
+
+55
+00:03:31,268 --> 00:03:36,043
+Now the blockers. An antagonist takes the seat, but doesn't touch the dial.
+
+56
+00:03:36,043 --> 00:03:39,227
+A competitive antagonist fights for the same seat.
+
+57
+00:03:39,227 --> 00:03:42,538
+If you give more agonist, the agonist can win again.
+
+58
+00:03:42,538 --> 00:03:46,358
+So the curve moves to the right, and the top stays the same.
+
+59
+00:03:46,358 --> 00:03:50,497
+Naloxone does this to opioids. Atropine does it to acetylcholine.
+
+60
+00:03:51,647 --> 00:03:56,062
+Other blockers don't play fair. They sit at another place, or they glue
+
+61
+00:03:56,062 --> 00:03:59,855
+themselves to the seat forever. Now, more agonist can't help.
+
+62
+00:03:59,855 --> 00:04:04,395
+The top of the curve comes down. Ketamine blocks its channel like a cork.
+
+63
+00:04:04,395 --> 00:04:06,883
+Phenoxybenzamine makes a permanent bond.
+
+64
+00:04:06,883 --> 00:04:08,997
+The cell must build new receptors.
+
+65
+00:04:10,147 --> 00:04:13,765
+And you can block a drug without touching its receptor.
+
+66
+00:04:13,765 --> 00:04:18,500
+In a severe allergy, histamine opens the vessels and closes the airways.
+
+67
+00:04:18,500 --> 00:04:22,249
+Epinephrine does the opposite, through its own receptors.
+
+68
+00:04:22,249 --> 00:04:27,182
+This is physiological antagonism. Protamine catches heparin directly in the
+
+69
+00:04:27,182 --> 00:04:29,485
+blood. That is chemical antagonism.
+
+70
+00:04:30,635 --> 00:04:34,143
+Quick check. The curve moves to the right, but the top is the same.
+
+71
+00:04:34,143 --> 00:04:34,928
+What was added?
+
+72
+00:04:39,929 --> 00:04:44,137
+A competitive antagonist. More agonist brings the full effect back.
+
+73
+00:04:46,286 --> 00:04:48,840
+How safe is a drug? Look at two curves:
+
+74
+00:04:48,840 --> 00:04:51,853
+one for the good effect, and one for the harm.
+
+75
+00:04:51,853 --> 00:04:55,193
+The distance between them is the therapeutic index:
+
+76
+00:04:55,193 --> 00:04:58,926
+toxic dose, divided by effective dose. Far apart is safe.
+
+77
+00:04:58,926 --> 00:05:03,510
+Close together is dangerous. Then we must measure blood levels, or the
+
+78
+00:05:03,510 --> 00:05:07,701
+effect: warfarin, digoxin, lithium, phenytoin, theophylline, and
+
+79
+00:05:07,701 --> 00:05:08,749
+aminoglycosides.
+
+80
+00:05:09,899 --> 00:05:14,297
+Receptors are alive. Shout at a cell all day, and it covers its ears.
+
+81
+00:05:14,297 --> 00:05:18,950
+It pulls its receptors inside. This is down-regulation, and the drug gets
+
+82
+00:05:18,950 --> 00:05:22,838
+weaker. Block a cell for weeks, and it builds more receptors.
+
+83
+00:05:22,838 --> 00:05:26,981
+If you stop a beta blocker suddenly, all these new receptors hear
+
+84
+00:05:26,981 --> 00:05:30,423
+adrenaline. The heart races! So never stop it at once.
+
+85
+00:05:31,573 --> 00:05:35,961
+Back to the train station. A strong opioid was sitting on Miko, in the
+
+86
+00:05:35,961 --> 00:05:40,662
+breathing center. The dial was on full brake, so the man stopped breathing.
+
+87
+00:05:40,662 --> 00:05:44,361
+Naloxone holds the seat better, and pushes the opioid away.
+
+88
+00:05:44,361 --> 00:05:47,621
+It has no efficacy at all, so the brake is released.
+
+89
+00:05:47,621 --> 00:05:48,373
+He breathes!
+
+90
+00:05:48,873 --> 00:05:53,121
+But naloxone leaves the body quickly, often within thirty to ninety
+
+91
+00:05:53,121 --> 00:05:57,559
+minutes. The opioid stays longer. When the seat is empty, it sits down
+
+92
+00:05:57,559 --> 00:06:00,920
+again. The medicine didn't fail. It was only shorter.
+
+93
+00:06:00,920 --> 00:06:05,612
+So call emergency services, watch the patient for hours, and give naloxone
+
+94
+00:06:05,612 --> 00:06:08,592
+again, or as a drip. This time, he stays awake.
+
+95
+00:06:09,742 --> 00:06:14,414
+Now, three patients. Case one. A woman takes a beta blocker for angina.
+
+96
+00:06:14,414 --> 00:06:19,283
+She forgets her tablets on a journey. Two days later, her heart races, and
+
+97
+00:06:19,283 --> 00:06:20,665
+her chest hurts. Why?
+
+98
+00:06:25,665 --> 00:06:30,160
+Up-regulation. Her heart built more beta receptors, and now nothing blocks
+
+99
+00:06:30,160 --> 00:06:30,463
+them.
+
+100
+00:06:32,614 --> 00:06:35,589
+Case two. A man depends on a strong opioid.
+
+101
+00:06:35,589 --> 00:06:39,188
+One hour after his last dose, he gets buprenorphine.
+
+102
+00:06:39,188 --> 00:06:43,340
+He starts to sweat, vomit, and shake. What is buprenorphine?
+
+103
+00:06:48,341 --> 00:06:52,869
+A partial agonist. It pushed the full agonist away, so the signal dropped.
+
+104
+00:06:55,018 --> 00:06:59,710
+Case three. After a wasp sting, a child has swollen lips, and can't breathe
+
+105
+00:06:59,710 --> 00:07:02,525
+well. Epinephrine is injected into the thigh.
+
+106
+00:07:02,525 --> 00:07:04,715
+How does it work against histamine?
+
+107
+00:07:09,715 --> 00:07:14,217
+Physiological antagonism: another receptor, and the opposite effect.
+
+108
+00:07:16,366 --> 00:07:20,229
+So remember Miko. Affinity: how well it holds the seat.
+
+109
+00:07:20,229 --> 00:07:23,390
+Efficacy: how far it turns the dial. Potency:
+
+110
+00:07:23,390 --> 00:07:27,464
+how small the dose is. Competitive: the curve moves right.
+
+111
+00:07:27,464 --> 00:07:31,818
+Noncompetitive: the top comes down. And the therapeutic index:
+
+112
+00:07:31,818 --> 00:07:34,066
+how far apart good and harm are.
+
+113
+00:07:34,565 --> 00:07:39,045
+This is MedPath Academy. Next: the liver, and the drugs that fight there.

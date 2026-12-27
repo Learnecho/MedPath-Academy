@@ -13,6 +13,6 @@ Rules: check mechanisms, boxed warnings, contraindications and antidotes against
 Drawing rule: the drug at its target AND the effect on the organ (curve, action potential, synapse, vessel, nephron, bacterium).
 Do not repeat g-pharm (pharmacogenomics) or b-signal (second messengers): refer to them.
 
-Characters: see the list at the end of dev/video/anime/README.md.
+Characters: Dot, Miko (with his ligands), Cypri, Libby, Syma and Para may come back as guests (Syma and Para in every autonomic, heart and eye lesson, Miko's ligands for every agonist or antagonist). Full list at the end of dev/video/anime/README.md.
 Progress (done = film in content/rvx.js; `claim.py next 5 --pharm` prints how many are left):
-- Dec 27: x-pk (Dot), deepened in rx1.js.
+- Dec 27, run 1: x-pk (Dot), x-pd (Miko), x-metab (Cypri) deepened in rx1.js; x-pop (Libby), x-ans (Syma and Para) new in rx11.js. Next new lessons (x-nmj ...) also go to rx11.js until it holds 5, then rx12.js.
