@@ -1,0 +1,407 @@
+1
+00:00:00,450 --> 00:00:03,637
+Three days ago, he had an infection in his belly.
+
+2
+00:00:03,637 --> 00:00:07,020
+The antibiotics work, and the infection gets better.
+
+3
+00:00:07,020 --> 00:00:10,792
+But now his lungs turn white, on both sides, in one night.
+
+4
+00:00:10,792 --> 00:00:13,589
+The doctors give him oxygen. Fifty percent.
+
+5
+00:00:13,589 --> 00:00:16,451
+Eighty. A hundred! And his blood stays blue.
+
+6
+00:00:16,451 --> 00:00:20,029
+The heart is strong. So why does the oxygen not get in?
+
+7
+00:00:20,529 --> 00:00:24,482
+Ask Tully. Tully is a type two cell in the wall of the alveolus.
+
+8
+00:00:24,482 --> 00:00:28,867
+He's small, and he has two jobs. He makes a soap that keeps the air sac
+
+9
+00:00:28,867 --> 00:00:33,067
+open. And when the wall is broken, he's the only one who can fix it.
+
+10
+00:00:33,067 --> 00:00:35,291
+This is the worst night of his life.
+
+11
+00:00:36,440 --> 00:00:40,264
+Look at the wall first. On the air side, there are flat, thin cells:
+
+12
+00:00:40,264 --> 00:00:44,200
+type one. They cover almost everything, because gas must pass quickly.
+
+13
+00:00:44,200 --> 00:00:47,293
+On the blood side, there's the lining of the capillary.
+
+14
+00:00:47,293 --> 00:00:51,398
+Between them, almost nothing. In heart failure, this wall is healthy, and
+
+15
+00:00:51,398 --> 00:00:54,997
+the pressure pushes water through. Here, the pressure is normal.
+
+16
+00:00:54,997 --> 00:00:58,034
+The wall itself is broken. So everything runs through:
+
+17
+00:00:58,034 --> 00:01:01,464
+water, protein, and neutrophils. That's a permeability edema.
+
+18
+00:01:02,614 --> 00:01:06,313
+The disease is called ARDS, acute respiratory distress syndrome.
+
+19
+00:01:06,313 --> 00:01:10,012
+There are four signs. It starts within one week after a trigger.
+
+20
+00:01:10,012 --> 00:01:13,191
+Both lungs are white. The heart alone can't explain it.
+
+21
+00:01:13,191 --> 00:01:16,485
+And the oxygen is low, even with pressure from a machine.
+
+22
+00:01:16,485 --> 00:01:20,820
+The trigger can hit the lung directly: pneumonia, or stomach acid that went
+
+23
+00:01:20,820 --> 00:01:23,537
+down the wrong way. Or it comes with the blood:
+
+24
+00:01:23,537 --> 00:01:26,832
+sepsis, a big injury, pancreatitis, burns, a transfusion.
+
+25
+00:01:26,832 --> 00:01:28,045
+Sepsis is number one.
+
+26
+00:01:29,195 --> 00:01:32,839
+Under the microscope, it's called diffuse alveolar damage.
+
+27
+00:01:32,839 --> 00:01:37,487
+Watch the first days. Neutrophils stick in the capillaries, and they fire.
+
+28
+00:01:37,487 --> 00:01:41,256
+The lining leaks. The flat type one cells die, and fall off.
+
+29
+00:01:41,256 --> 00:01:45,654
+Protein, fibrin, and dead cells dry on the naked wall, like pink glue.
+
+30
+00:01:45,654 --> 00:01:49,674
+Those are the hyaline membranes. If you see them, think of ARDS.
+
+31
+00:01:50,824 --> 00:01:54,971
+Quick check. A patient with sepsis has white lungs on both sides.
+
+32
+00:01:54,971 --> 00:01:59,055
+The biopsy shows pink, glassy bands on the walls of the alveoli.
+
+33
+00:01:59,055 --> 00:02:00,395
+What are they called?
+
+34
+00:02:05,395 --> 00:02:08,876
+Hyaline membranes. Protein, fibrin, and dead cells.
+
+35
+00:02:11,026 --> 00:02:15,145
+Now, why doesn't oxygen help? Every alveolus has its own little stream of
+
+36
+00:02:15,145 --> 00:02:19,038
+blood. If the alveolus is full, or collapsed, the blood still passes.
+
+37
+00:02:19,038 --> 00:02:23,045
+But there's no air to meet. So blue blood goes in, and blue blood comes
+
+38
+00:02:23,045 --> 00:02:26,374
+out. That's a shunt. You can give a hundred percent oxygen.
+
+39
+00:02:26,374 --> 00:02:29,647
+It never reaches that blood! And there's a second problem.
+
+40
+00:02:29,647 --> 00:02:33,541
+The soap is gone. Without soap, the wet walls stick together, and the
+
+41
+00:02:33,541 --> 00:02:36,757
+alveolus collapses. So the lung is wet, heavy, and stiff.
+
+42
+00:02:37,907 --> 00:02:40,368
+After about a week, Tully goes to work.
+
+43
+00:02:40,368 --> 00:02:43,839
+He divides, again and again, and covers the naked wall.
+
+44
+00:02:43,839 --> 00:02:48,067
+Then many of his children turn flat, and become new type one cells.
+
+45
+00:02:48,067 --> 00:02:51,663
+That's the repair phase. Often, the lung gets well again.
+
+46
+00:02:51,663 --> 00:02:55,513
+But sometimes, the fibroblasts come too, and they don't stop.
+
+47
+00:02:55,513 --> 00:02:59,614
+Then a scar stays. So remember: type one dies, type two rebuilds.
+
+48
+00:03:00,114 --> 00:03:02,620
+How do we help him? First, treat the cause.
+
+49
+00:03:02,620 --> 00:03:06,465
+And then, be gentle! Only a small part of this lung is still open.
+
+50
+00:03:06,465 --> 00:03:10,661
+We call it the baby lung. If the machine pushes in big breaths, it tears
+
+51
+00:03:10,661 --> 00:03:14,856
+that part, too. So we give small breaths, about six milliliters for each
+
+52
+00:03:14,856 --> 00:03:19,168
+kilo of ideal body weight. And we keep a little pressure at the end of the
+
+53
+00:03:19,168 --> 00:03:21,965
+breath. That's PEEP. It holds the air sacs open.
+
+54
+00:03:21,965 --> 00:03:23,421
+Small breaths save lives.
+
+55
+00:03:24,572 --> 00:03:29,161
+Quick check. A patient has ARDS. He gets a hundred percent oxygen, and his
+
+56
+00:03:29,161 --> 00:03:33,626
+blood is still blue. Is the problem a thick wall, a shunt, or too little
+
+57
+00:03:33,626 --> 00:03:34,308
+hemoglobin?
+
+58
+00:03:39,309 --> 00:03:42,180
+A shunt. The blood passes, but there's no air to meet.
+
+59
+00:03:44,330 --> 00:03:46,893
+A lung can also collapse without all this.
+
+60
+00:03:46,893 --> 00:03:50,066
+That's called atelectasis, and there are three ways.
+
+61
+00:03:50,066 --> 00:03:53,667
+One: the airway is blocked, by mucus, a peanut, or a tumor.
+
+62
+00:03:53,667 --> 00:03:57,390
+The blood takes up the air that's left, and the lung shrinks.
+
+63
+00:03:57,390 --> 00:04:00,868
+It pulls the heart and the windpipe toward the sick side.
+
+64
+00:04:00,868 --> 00:04:04,896
+Two: something presses from outside, water or air around the lung.
+
+65
+00:04:04,896 --> 00:04:07,703
+If there's a lot, it pushes the windpipe away.
+
+66
+00:04:07,703 --> 00:04:10,266
+And three: a scar pulls the lung together.
+
+67
+00:04:10,266 --> 00:04:13,501
+And in premature babies, there isn't enough soap yet.
+
+68
+00:04:13,501 --> 00:04:16,247
+So their air sacs collapse with every breath.
+
+69
+00:04:16,247 --> 00:04:18,993
+That's why we give them soap, through a tube.
+
+70
+00:04:20,143 --> 00:04:22,473
+And sometimes, the lung fills with blood.
+
+71
+00:04:22,473 --> 00:04:26,734
+That's diffuse alveolar hemorrhage. He coughs up blood, the X-ray is white,
+
+72
+00:04:26,734 --> 00:04:29,916
+and the hemoglobin falls. The small vessels are on fire:
+
+73
+00:04:29,916 --> 00:04:34,064
+a vasculitis. Or, antibodies attack the floor under the cells, a collagen
+
+74
+00:04:34,064 --> 00:04:36,450
+called type four. The lung has this floor.
+
+75
+00:04:36,450 --> 00:04:38,837
+And the kidney has it, too. So both bleed.
+
+76
+00:04:38,837 --> 00:04:41,848
+That's Goodpasture syndrome. Here, every hour counts.
+
+77
+00:04:41,848 --> 00:04:45,882
+We wash the antibodies out of the blood, and we calm the immune system.
+
+78
+00:04:47,032 --> 00:04:51,377
+Quick check. A young man coughs up blood, and there's blood in his urine.
+
+79
+00:04:51,377 --> 00:04:54,294
+Antibodies attack collagen type four. What is it?
+
+80
+00:04:59,293 --> 00:05:03,062
+Goodpasture syndrome. The lung and the kidney share the same floor.
+
+81
+00:05:05,212 --> 00:05:08,981
+Three patients. Case one. A woman has severe pancreatitis.
+
+82
+00:05:08,981 --> 00:05:12,880
+Two days later, she can't breathe, and both lungs are white.
+
+83
+00:05:12,880 --> 00:05:14,959
+Her heart is strong. What broke?
+
+84
+00:05:19,959 --> 00:05:23,896
+The wall of the alveoli. It's ARDS, and the trigger came with the blood.
+
+85
+00:05:26,047 --> 00:05:29,368
+Case two. After an operation, a man can't cough well.
+
+86
+00:05:29,368 --> 00:05:33,691
+One lobe is white and small, and the windpipe is pulled to that side.
+
+87
+00:05:33,691 --> 00:05:34,568
+What happened?
+
+88
+00:05:39,569 --> 00:05:42,428
+A mucus plug. It's resorption atelectasis:
+
+89
+00:05:42,428 --> 00:05:43,858
+the air was taken up.
+
+90
+00:05:46,008 --> 00:05:49,008
+Case three. A baby is born ten weeks too early.
+
+91
+00:05:49,008 --> 00:05:53,156
+It breathes fast, it groans, and its lungs look like white glass.
+
+92
+00:05:53,156 --> 00:05:54,177
+What is missing?
+
+93
+00:05:59,178 --> 00:06:02,300
+Surfactant, Tully's soap. So we give it through a tube.
+
+94
+00:06:04,450 --> 00:06:07,701
+So, high pressure, healthy wall: heart failure.
+
+95
+00:06:07,701 --> 00:06:11,713
+Normal pressure, broken wall: ARDS. Pink glue on the wall:
+
+96
+00:06:11,713 --> 00:06:14,410
+hyaline membranes. Oxygen doesn't help:
+
+97
+00:06:14,410 --> 00:06:17,315
+a shunt. Type one dies, type two rebuilds.
+
+98
+00:06:17,315 --> 00:06:20,428
+Small breaths. And lung plus kidney bleeding:
+
+99
+00:06:20,428 --> 00:06:21,258
+Goodpasture.
+
+100
+00:06:21,757 --> 00:06:26,678
+This is MedPath Academy. On day twelve, our patient breathes alone again.
+
+101
+00:06:26,678 --> 00:06:31,261
+Tully is tired. But the wall is new, and nobody can see where it was
+
+102
+00:06:31,261 --> 00:06:35,103
+broken. Next: five suspects, and one shadow on the X-ray.
