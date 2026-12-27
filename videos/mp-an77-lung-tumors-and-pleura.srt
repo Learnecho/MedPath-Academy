@@ -1,0 +1,411 @@
+1
+00:00:00,450 --> 00:00:04,790
+She's forty-four. She teaches yoga, and she has never touched a cigarette.
+
+2
+00:00:04,790 --> 00:00:09,012
+She only came because of a cough. But on the X-ray, near the edge of her
+
+3
+00:00:09,012 --> 00:00:11,651
+lung, there's a shadow, as small as a cherry.
+
+4
+00:00:11,651 --> 00:00:15,346
+It's lung cancer. How can that be? And why does her doctor say:
+
+5
+00:00:15,346 --> 00:00:16,988
+we may have a pill for this?
+
+6
+00:00:17,488 --> 00:00:20,911
+Ask Mika. Mika is a microscope, and she never guesses.
+
+7
+00:00:20,911 --> 00:00:23,509
+On an X-ray, every shadow looks the same.
+
+8
+00:00:23,509 --> 00:00:27,946
+But under her lens, there are five suspects, and each one leaves other
+
+9
+00:00:27,946 --> 00:00:29,847
+traces. So let's line them up.
+
+10
+00:00:30,997 --> 00:00:35,354
+First, who gets it? Smoking is the main cause, and every year of smoking
+
+11
+00:00:35,354 --> 00:00:39,529
+adds more risk. If you stop, the risk falls, but never quite to zero.
+
+12
+00:00:39,529 --> 00:00:42,494
+The second cause is a gas you can't see or smell:
+
+13
+00:00:42,494 --> 00:00:46,245
+radon. It comes out of the ground, and collects in the cellar.
+
+14
+00:00:46,245 --> 00:00:49,876
+Then asbestos, and together with smoke, the risk multiplies.
+
+15
+00:00:49,876 --> 00:00:53,748
+Metals, exhaust, dirty air, old scars. But remember our teacher.
+
+16
+00:00:53,748 --> 00:00:56,532
+At least one in ten patients has never smoked.
+
+17
+00:00:57,682 --> 00:01:01,888
+Suspect number one: adenocarcinoma. Today, it's the most common one.
+
+18
+00:01:01,888 --> 00:01:05,043
+Also in women, and also in people who never smoked.
+
+19
+00:01:05,043 --> 00:01:08,941
+It sits at the edge of the lung, far away from the big airways.
+
+20
+00:01:08,941 --> 00:01:12,714
+So for a long time, it's silent. Mika sees glands, and mucus.
+
+21
+00:01:12,714 --> 00:01:17,292
+Sometimes, the cells creep along the walls of the alveoli, and don't break
+
+22
+00:01:17,292 --> 00:01:21,066
+them. That's called lepidic growth, and it's the gentle form.
+
+23
+00:01:21,566 --> 00:01:26,325
+And now, the good news. In many of these tumors, one switch is stuck on.
+
+24
+00:01:26,325 --> 00:01:29,828
+EGFR, ALK, or ROS1, often in people who never smoked.
+
+25
+00:01:29,828 --> 00:01:34,521
+KRAS, more often in smokers. For many of these switches, there's a pill
+
+26
+00:01:34,521 --> 00:01:38,091
+that turns them off. So we always look for the switch!
+
+27
+00:01:38,091 --> 00:01:40,008
+That's what the doctor meant.
+
+28
+00:01:41,158 --> 00:01:43,772
+Suspect number two: squamous cell carcinoma.
+
+29
+00:01:43,772 --> 00:01:48,110
+This one is a smoker's tumor, and it sits in the center, in a big airway.
+
+30
+00:01:48,110 --> 00:01:52,507
+So it coughs early, with blood, and the lung behind it gets infected again
+
+31
+00:01:52,507 --> 00:01:55,419
+and again. Mika sees pink onions: keratin pearls.
+
+32
+00:01:55,419 --> 00:01:59,816
+And tiny bridges between the cells. It grows so fast that the middle dies.
+
+33
+00:01:59,816 --> 00:02:02,549
+Then there's a hole in it. And it has a trick.
+
+34
+00:02:02,549 --> 00:02:05,639
+It makes a false hormone, PTHrP. So calcium goes up.
+
+35
+00:02:05,639 --> 00:02:07,600
+Center, cavity, keratin, calcium.
+
+36
+00:02:08,750 --> 00:02:12,874
+Quick check. A smoker has a tumor in a big airway, with a hole in the
+
+37
+00:02:12,874 --> 00:02:16,819
+middle. Mika sees keratin pearls. Which salt in the blood is high?
+
+38
+00:02:21,819 --> 00:02:24,363
+Calcium. The tumor makes PTHrP.
+
+39
+00:02:26,513 --> 00:02:29,040
+Suspect number three is the most dangerous:
+
+40
+00:02:29,040 --> 00:02:33,037
+small cell carcinoma. Almost always a heavy smoker, and again in the
+
+41
+00:02:33,037 --> 00:02:37,446
+center. The cells are small and dark, with almost no body, pressed together
+
+42
+00:02:37,446 --> 00:02:40,678
+like dates in a box. They come from the hormone family.
+
+43
+00:02:40,678 --> 00:02:43,559
+So they stain for chromogranin and synaptophysin.
+
+44
+00:02:43,559 --> 00:02:47,262
+And it spreads very early. So the knife usually comes too late.
+
+45
+00:02:47,262 --> 00:02:51,611
+Chemotherapy makes it melt like snow. But most of the time, it comes back.
+
+46
+00:02:52,112 --> 00:02:54,993
+And it talks to the whole body. It makes ADH:
+
+47
+00:02:54,993 --> 00:02:57,491
+the body keeps water, and sodium falls.
+
+48
+00:02:57,491 --> 00:02:59,988
+It makes ACTH: that's Cushing syndrome.
+
+49
+00:02:59,988 --> 00:03:04,215
+And the immune system attacks the tumor, but hits the nerves, too.
+
+50
+00:03:04,215 --> 00:03:08,825
+The legs are weak, and they get stronger for a moment when he uses them.
+
+51
+00:03:08,825 --> 00:03:10,746
+That's Lambert-Eaton syndrome.
+
+52
+00:03:11,896 --> 00:03:15,052
+Two more suspects. Number four, large cell carcinoma.
+
+53
+00:03:15,052 --> 00:03:17,852
+Big, wild cells, and no glands, and no keratin.
+
+54
+00:03:17,852 --> 00:03:20,770
+It's the name that's left when nothing else fits.
+
+55
+00:03:20,770 --> 00:03:25,237
+And number five, the carcinoid. It's a quiet cousin of small cell, from the
+
+56
+00:03:25,237 --> 00:03:29,525
+same hormone family. But it grows slowly, in younger people, and smoking
+
+57
+00:03:29,525 --> 00:03:33,039
+isn't the reason. It often sits in an airway, and whistles.
+
+58
+00:03:33,039 --> 00:03:37,089
+So people call it asthma, for years! Most patients can be cured with
+
+59
+00:03:37,089 --> 00:03:37,566
+surgery.
+
+60
+00:03:38,716 --> 00:03:41,920
+Quick check. A woman of thirty-five never smoked.
+
+61
+00:03:41,920 --> 00:03:45,255
+She has had asthma for years, but only on one side.
+
+62
+00:03:45,255 --> 00:03:49,832
+A smooth, red ball sits in her airway, and it stains for chromogranin.
+
+63
+00:03:49,832 --> 00:03:51,140
+Which suspect is it?
+
+64
+00:03:56,140 --> 00:03:59,331
+The carcinoid. Slow, young, and usually curable.
+
+65
+00:04:01,481 --> 00:04:03,932
+Where a tumor sits, tells you what it breaks.
+
+66
+00:04:03,932 --> 00:04:06,055
+At the very top, it's a Pancoast tumor.
+
+67
+00:04:06,055 --> 00:04:10,139
+It grows into the nerves of the arm: pain in the shoulder, and a weak hand.
+
+68
+00:04:10,139 --> 00:04:14,223
+If it hits the sympathetic nerve, the eyelid hangs, the pupil is small, and
+
+69
+00:04:14,223 --> 00:04:16,783
+the face doesn't sweat. That's Horner syndrome.
+
+70
+00:04:16,783 --> 00:04:19,996
+If it presses on the big vein, the face and the arms swell.
+
+71
+00:04:19,996 --> 00:04:22,718
+If it hits the nerve of the voice, he gets hoarse.
+
+72
+00:04:22,718 --> 00:04:26,094
+And the phrenic nerve? Then half of the diaphragm stands high.
+
+73
+00:04:27,244 --> 00:04:31,056
+Then it travels. First to the lymph nodes, then with the blood.
+
+74
+00:04:31,056 --> 00:04:34,928
+Its favorite places: brain, bone, liver, and the adrenal glands.
+
+75
+00:04:34,928 --> 00:04:37,529
+Sometimes a seizure is the very first sign.
+
+76
+00:04:37,529 --> 00:04:40,252
+But traffic goes in the other direction, too.
+
+77
+00:04:40,252 --> 00:04:44,185
+Many cancers send cells to the lung: breast, colon, kidney, skin.
+
+78
+00:04:44,185 --> 00:04:46,907
+Then you see many round balls, on both sides.
+
+79
+00:04:46,907 --> 00:04:51,082
+So, one shadow, think of the lung. Many balls, look for another home.
+
+80
+00:04:52,232 --> 00:04:55,419
+Quick check. A smoker has pain in his right shoulder.
+
+81
+00:04:55,419 --> 00:04:58,606
+His right eyelid hangs, and his right pupil is small.
+
+82
+00:04:58,606 --> 00:05:00,109
+Where does the tumor sit?
+
+83
+00:05:05,110 --> 00:05:08,204
+At the very top of the right lung. It's a Pancoast tumor.
+
+84
+00:05:10,354 --> 00:05:14,004
+Three patients. Case one. A heavy smoker is confused.
+
+85
+00:05:14,004 --> 00:05:19,101
+His sodium is very low. The scan shows a big mass in the center, and large
+
+86
+00:05:19,101 --> 00:05:21,236
+lymph nodes. Which tumor is it?
+
+87
+00:05:26,236 --> 00:05:30,482
+Small cell carcinoma. It makes ADH, and the body keeps the water.
+
+88
+00:05:32,632 --> 00:05:37,393
+Case two. A man of sixty has painful joints, and his fingertips are round.
+
+89
+00:05:37,393 --> 00:05:39,967
+At the edge of his lung, there's a mass.
+
+90
+00:05:39,967 --> 00:05:42,541
+Mika sees glands with mucus. What is it?
+
+91
+00:05:47,541 --> 00:05:51,538
+Adenocarcinoma. Round fingers with painful bones go with it.
+
+92
+00:05:53,688 --> 00:05:56,907
+Case three. A woman had colon cancer two years ago.
+
+93
+00:05:56,907 --> 00:05:59,811
+Now there are nine round balls, in both lungs.
+
+94
+00:05:59,811 --> 00:06:01,831
+She never smoked. What are they?
+
+95
+00:06:06,831 --> 00:06:09,365
+Metastases. Many balls, another home.
+
+96
+00:06:11,515 --> 00:06:14,999
+So, the edge, glands, and a switch: adenocarcinoma.
+
+97
+00:06:14,999 --> 00:06:18,210
+The center, pearls, and calcium: squamous cell.
+
+98
+00:06:18,210 --> 00:06:21,352
+Small, dark, and early everywhere: small cell.
+
+99
+00:06:21,352 --> 00:06:25,314
+No signs at all: large cell. Slow, young, and it whistles:
+
+100
+00:06:25,314 --> 00:06:28,935
+carcinoid. And many round balls: from somewhere else.
+
+101
+00:06:29,436 --> 00:06:33,838
+This is MedPath Academy. Our teacher's tumor had an EGFR switch.
+
+102
+00:06:33,838 --> 00:06:37,416
+She takes one pill a day, and she's back on her mat.
+
+103
+00:06:37,416 --> 00:06:39,961
+Next: the thinnest space in the body.
