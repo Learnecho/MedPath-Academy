@@ -1,0 +1,439 @@
+1
+00:00:00,450 --> 00:00:03,790
+Two weeks ago, she only had a cold. She's twenty-eight.
+
+2
+00:00:03,790 --> 00:00:08,042
+Today, she can't climb ten stairs, and her heart pumps half of what it
+
+3
+00:00:08,042 --> 00:00:11,321
+should. Troponin is high. The doctors look for a clot.
+
+4
+00:00:11,321 --> 00:00:14,115
+But her coronary arteries are perfectly clean!
+
+5
+00:00:14,115 --> 00:00:15,937
+So who is attacking her heart?
+
+6
+00:00:16,437 --> 00:00:20,332
+Ask Perry. Perry is the pericardium, the sac around the heart.
+
+7
+00:00:20,332 --> 00:00:24,730
+Think of a raincoat with two layers, and a few spoons of fluid between
+
+8
+00:00:24,730 --> 00:00:27,996
+them, so the heart can slide. Perry sees everything.
+
+9
+00:00:27,996 --> 00:00:30,823
+The fire in the muscle. The water in the sac.
+
+10
+00:00:30,823 --> 00:00:32,771
+And sometimes, a wall of stone.
+
+11
+00:00:33,921 --> 00:00:38,434
+First, the fire. Myocarditis is an inflammation of the heart muscle.
+
+12
+00:00:38,434 --> 00:00:43,345
+Most often, it's a virus. The classic name is Coxsackie B, but parvovirus,
+
+13
+00:00:43,345 --> 00:00:46,663
+herpes six, adenovirus, and the flu can do it too.
+
+14
+00:00:46,663 --> 00:00:51,109
+First comes the fever. Then chest pain, a racing heart, and no air.
+
+15
+00:00:51,109 --> 00:00:55,954
+Under the microscope, lymphocytes sit between the muscle cells, and cells
+
+16
+00:00:55,954 --> 00:00:59,073
+are dying. The virus does a part of the damage.
+
+17
+00:00:59,073 --> 00:01:03,785
+But the immune system does the rest, and it can go on when the virus is
+
+18
+00:01:03,785 --> 00:01:04,116
+gone.
+
+19
+00:01:04,616 --> 00:01:08,385
+Most people get well. Some are left with a big, weak heart.
+
+20
+00:01:08,385 --> 00:01:11,131
+And a few die suddenly, often during sport.
+
+21
+00:01:11,131 --> 00:01:12,792
+So the first rule is rest.
+
+22
+00:01:13,943 --> 00:01:16,983
+Three special fires. Number one: giant cells.
+
+23
+00:01:16,983 --> 00:01:21,779
+The immune system goes wild. In a few days, the heart fails, with heart
+
+24
+00:01:21,779 --> 00:01:26,642
+block and dangerous rhythms. He needs a biopsy, and strong drugs against
+
+25
+00:01:26,642 --> 00:01:29,547
+the immune system. Number two: eosinophils.
+
+26
+00:01:29,547 --> 00:01:32,924
+Think of a drug, like clozapine, or of a parasite.
+
+27
+00:01:32,924 --> 00:01:36,370
+Later, they scar the inner layer. And number three:
+
+28
+00:01:36,370 --> 00:01:41,233
+Chagas disease. A bug in Latin America carries the parasite, Trypanosoma
+
+29
+00:01:41,233 --> 00:01:46,232
+cruzi. Many years later, the heart is big, the tip bulges out, and the ECG
+
+30
+00:01:46,232 --> 00:01:48,529
+shows a right bundle branch block.
+
+31
+00:01:49,679 --> 00:01:53,734
+Quick check. A man of fifty-five grew up in a village in Bolivia.
+
+32
+00:01:53,734 --> 00:01:58,101
+His heart is big, the tip bulges out, and he has a right bundle branch
+
+33
+00:01:58,101 --> 00:01:59,224
+block. What is it?
+
+34
+00:02:04,225 --> 00:02:07,922
+Chagas disease. A bug brought the parasite, many years ago.
+
+35
+00:02:10,071 --> 00:02:12,693
+Now, the sac itself is on fire: pericarditis.
+
+36
+00:02:12,693 --> 00:02:17,003
+Often, it's a virus again. But also think of tuberculosis, kidney failure,
+
+37
+00:02:17,003 --> 00:02:19,508
+an infarction, lupus, radiation, or cancer.
+
+38
+00:02:19,508 --> 00:02:23,819
+Sticky fibrin covers the two layers. Take two slices of bread with butter,
+
+39
+00:02:23,819 --> 00:02:26,207
+and pull them apart. That's how it looks.
+
+40
+00:02:26,207 --> 00:02:29,994
+The pain is sharp. It's worse when she lies flat, or breathes in.
+
+41
+00:02:29,994 --> 00:02:32,615
+It's better when she sits, and leans forward.
+
+42
+00:02:32,615 --> 00:02:35,761
+And you hear a scratching rub, like steps in the snow.
+
+43
+00:02:36,261 --> 00:02:41,467
+Now the ECG. In an infarction, one artery is closed, so the ST goes up in
+
+44
+00:02:41,467 --> 00:02:45,176
+one region. But the sac goes around the whole heart.
+
+45
+00:02:45,176 --> 00:02:49,883
+So the ST goes up almost everywhere, and the PR segment goes down.
+
+46
+00:02:49,883 --> 00:02:52,165
+Only lead aVR does the opposite.
+
+47
+00:02:53,315 --> 00:02:56,312
+Quick check. A young man has sharp chest pain.
+
+48
+00:02:56,312 --> 00:03:01,003
+It's better when he leans forward. The ST is up in almost all leads, and
+
+49
+00:03:01,003 --> 00:03:03,283
+the PR segment is down. What is it?
+
+50
+00:03:08,283 --> 00:03:12,484
+Acute pericarditis. The whole sac is inflamed, not one region.
+
+51
+00:03:14,634 --> 00:03:17,327
+Next, water in the sac. That's an effusion.
+
+52
+00:03:17,327 --> 00:03:21,898
+It can be clear fluid, pus, or blood. But the most important thing is the
+
+53
+00:03:21,898 --> 00:03:26,345
+speed. If it comes slowly, over weeks, Perry stretches, and he can hold
+
+54
+00:03:26,345 --> 00:03:30,102
+more than a liter. If it comes fast, one small cup can kill.
+
+55
+00:03:30,102 --> 00:03:33,233
+The sac is full, so the heart has no room to fill.
+
+56
+00:03:33,233 --> 00:03:34,799
+That's cardiac tamponade.
+
+57
+00:03:35,299 --> 00:03:38,403
+Look for the three signs of Beck. Low blood pressure.
+
+58
+00:03:38,403 --> 00:03:40,745
+Full neck veins. And quiet heart sounds.
+
+59
+00:03:40,745 --> 00:03:45,079
+The heart swings in the water, so the ECG waves go big, small, big, small.
+
+60
+00:03:45,079 --> 00:03:48,359
+That's electrical alternans. And then, pulsus paradoxus.
+
+61
+00:03:48,359 --> 00:03:51,814
+When he breathes in, more blood comes into the right heart.
+
+62
+00:03:51,814 --> 00:03:56,206
+The right side pushes the septum to the left, and the left ventricle has no
+
+63
+00:03:56,206 --> 00:03:59,252
+space. So the upper pressure falls by more than ten.
+
+64
+00:03:59,252 --> 00:04:01,946
+The treatment? A needle. Drain the fluid, now.
+
+65
+00:04:03,096 --> 00:04:07,914
+And the last one is stone. After tuberculosis, heart surgery, or radiation,
+
+66
+00:04:07,914 --> 00:04:10,483
+the sac can heal with scars and calcium.
+
+67
+00:04:10,483 --> 00:04:13,374
+It's a hard shell: constrictive pericarditis.
+
+68
+00:04:13,374 --> 00:04:16,200
+The blood rushes in, and suddenly, it stops.
+
+69
+00:04:16,200 --> 00:04:19,283
+You hear a knock. And there's the Kussmaul sign.
+
+70
+00:04:19,283 --> 00:04:22,816
+Normally, when you breathe in, the neck veins get flat.
+
+71
+00:04:22,816 --> 00:04:26,799
+But this heart can't take more blood. So the neck veins go up.
+
+72
+00:04:26,799 --> 00:04:29,432
+It looks a lot like a stiff heart muscle.
+
+73
+00:04:29,432 --> 00:04:33,608
+But here, a surgeon can take off the shell, and cure the patient.
+
+74
+00:04:34,757 --> 00:04:37,737
+Quick check. A woman had tuberculosis years ago.
+
+75
+00:04:37,737 --> 00:04:40,468
+Now you hear a knock after the second sound.
+
+76
+00:04:40,468 --> 00:04:43,137
+When she breathes in, her neck veins go up.
+
+77
+00:04:43,137 --> 00:04:43,820
+What is it?
+
+78
+00:04:48,820 --> 00:04:52,422
+Constrictive pericarditis. A shell of scar and calcium.
+
+79
+00:04:54,571 --> 00:04:58,829
+And one strange guest: the myxoma. It's the most common primary tumor of
+
+80
+00:04:58,829 --> 00:05:03,205
+the adult heart. It's a soft ball of jelly on a stalk, usually in the left
+
+81
+00:05:03,205 --> 00:05:06,280
+atrium. In diastole, it falls into the mitral valve.
+
+82
+00:05:06,280 --> 00:05:10,597
+Plop! So she gets dizzy when she changes her position, and it sounds like
+
+83
+00:05:10,597 --> 00:05:13,258
+mitral stenosis. Pieces can fly to the brain.
+
+84
+00:05:13,258 --> 00:05:15,565
+And it can cause fever and weight loss.
+
+85
+00:05:15,565 --> 00:05:19,882
+If there are several in one family, with dark spots on the skin, think of
+
+86
+00:05:19,882 --> 00:05:20,769
+Carney complex.
+
+87
+00:05:21,919 --> 00:05:24,730
+Now, three patients. Case one is our woman.
+
+88
+00:05:24,730 --> 00:05:29,306
+Two weeks after a cold, troponin is high, and the ejection fraction is
+
+89
+00:05:29,306 --> 00:05:31,855
+thirty percent. The arteries are clean.
+
+90
+00:05:31,855 --> 00:05:34,797
+The biopsy shows lymphocytes and dying cells.
+
+91
+00:05:34,797 --> 00:05:35,516
+What is it?
+
+92
+00:05:40,516 --> 00:05:43,490
+Viral myocarditis. Think of Coxsackie B.
+
+93
+00:05:45,641 --> 00:05:49,521
+Case two. A man with lung cancer has a very low blood pressure.
+
+94
+00:05:49,521 --> 00:05:52,970
+His neck veins are full, and his heart sounds are quiet.
+
+95
+00:05:52,970 --> 00:05:56,172
+When he breathes in, his pressure falls by eighteen.
+
+96
+00:05:56,172 --> 00:05:57,527
+What does he need now?
+
+97
+00:06:02,528 --> 00:06:05,034
+Drain the fluid. It's cardiac tamponade.
+
+98
+00:06:07,184 --> 00:06:10,398
+Case three. A woman gets dizzy every time she sits up.
+
+99
+00:06:10,398 --> 00:06:14,446
+She has a little fever, she lost weight, and she had a small stroke.
+
+100
+00:06:14,446 --> 00:06:17,660
+In diastole, you hear a plop. What will the echo show?
+
+101
+00:06:22,660 --> 00:06:26,173
+A myxoma, a jelly ball on a stalk in the left atrium.
+
+102
+00:06:28,323 --> 00:06:32,616
+So, fire in the muscle: a virus, clean arteries, high troponin.
+
+103
+00:06:32,616 --> 00:06:37,590
+Fire in the sac: a rub, better leaning forward, and the ST up everywhere.
+
+104
+00:06:37,590 --> 00:06:40,589
+Water, fast: tamponade, and a needle. Stone:
+
+105
+00:06:40,589 --> 00:06:43,860
+a knock, and the neck veins go up. A jelly ball:
+
+106
+00:06:43,860 --> 00:06:47,403
+plop. And breathing in: pressure falls in tamponade.
+
+107
+00:06:47,403 --> 00:06:49,584
+Neck veins rise in constriction.
+
+108
+00:06:50,084 --> 00:06:54,063
+This is MedPath Academy. Our patient rested for six months.
+
+109
+00:06:54,063 --> 00:06:56,761
+Today, she ran up the stairs. And Perry?
+
+110
+00:06:56,761 --> 00:07:00,065
+He's dry again. Next: when the air can't get out.
