@@ -6,7 +6,7 @@ run('git','pull','-q','--rebase','--autostash')
 if not I.get('part') and I['slug'] in open('content/rvx.js').read() and I['slug'] not in sp.check_output(['git','show','HEAD:content/rvx.js'],text=True):  # an earlier pub.py was cut off: undo it, or the film appears twice
     run('git','checkout','--','content/rvx.js','upload/list.js');[os.remove(f) for f in sp.check_output(['git','ls-files','-o','videos'],text=True).split() if I['slug'] in f]
 ids=[int(x) for f in('content/rv.js','content/rvx.js') for x in re.findall(r'"?id"?:\s*"an(\d+)-',open(f).read())];N=max(ids)+1
-v=json.load(open('version.json'))['v'];v=v[:-1]+chr(ord(v[-1])+1);
+v=json.load(open('version.json'))['v'];v=v+'a' if v[-1]=='z' else v[:-1]+chr(ord(v[-1])+1);
 d=time.strftime('%Y.%m.%d');
 if not v.startswith(d):v=d+'a'
 c=['python3','dev/video/anime/add.py',str(N),I['slug'],W+'/out.mp4',W+'/thumb.jpg',W+'/cap.srt',I['apptitle'],I['sub'],I['les']]

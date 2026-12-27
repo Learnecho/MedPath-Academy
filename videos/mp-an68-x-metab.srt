@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:04,068
+Lena has a new kidney. For three years, it works perfectly.
+
+2
+00:00:04,068 --> 00:00:07,072
+Every day, she takes the tablet that protects it.
+
+3
+00:00:07,072 --> 00:00:10,874
+This month she feels a little sad, so she drinks a herbal tea.
+
+4
+00:00:10,874 --> 00:00:15,166
+It's natural, so it must be safe. Three weeks later, she's back in the
+
+5
+00:00:15,166 --> 00:00:17,802
+hospital. Her body is attacking her kidney!
+
+6
+00:00:17,802 --> 00:00:19,151
+Who did this? The tea.
+
+7
+00:00:19,651 --> 00:00:22,539
+To understand it, meet Cypri. He is an enzyme:
+
+8
+00:00:22,539 --> 00:00:26,871
+C Y P three A four. He works in the liver and in the wall of the gut.
+
+9
+00:00:26,871 --> 00:00:29,948
+And he alone handles about half of all medicines!
+
+10
+00:00:29,948 --> 00:00:33,150
+The tea never touched the kidney. It changed Cypri.
+
+11
+00:00:33,150 --> 00:00:34,845
+Let's go into his workshop.
+
+12
+00:00:35,995 --> 00:00:40,010
+Why do we need him? The kidney can only throw out what stays in water.
+
+13
+00:00:40,010 --> 00:00:44,196
+But many drugs are fatty. They are filtered into the urine, and then they
+
+14
+00:00:44,196 --> 00:00:48,325
+slip right back into the blood. Without the liver, one tablet could stay
+
+15
+00:00:48,325 --> 00:00:51,651
+for months. So the liver must make fatty drugs love water.
+
+16
+00:00:52,801 --> 00:00:57,738
+That happens in two phases. In phase one, Cypri holds the drug at his iron,
+
+17
+00:00:57,738 --> 00:01:00,635
+takes oxygen, and puts a small handle on it.
+
+18
+00:01:00,635 --> 00:01:05,573
+Usually, the drug gets weaker. But sometimes the new molecule works better,
+
+19
+00:01:05,573 --> 00:01:10,050
+or it's even poisonous. So phase one is a small change, with a risk.
+
+20
+00:01:11,200 --> 00:01:15,246
+In phase two, other enzymes hang something big on the drug:
+
+21
+00:01:15,246 --> 00:01:18,470
+a sugar acid, sulfate, acetate, or glutathione.
+
+22
+00:01:18,470 --> 00:01:22,037
+Now it loves water, and it's almost always inactive.
+
+23
+00:01:22,037 --> 00:01:26,426
+Out it goes, with urine or bile. Phase one gets weaker with age.
+
+24
+00:01:26,426 --> 00:01:31,570
+Phase two stays strong. So for an old patient, lorazepam is easier to clear
+
+25
+00:01:31,570 --> 00:01:32,530
+than diazepam.
+
+26
+00:01:33,680 --> 00:01:37,096
+Quick check. Which step makes a drug big, and soluble in water?
+
+27
+00:01:42,095 --> 00:01:45,202
+Phase two. Glucuronidation is the most common one.
+
+28
+00:01:47,352 --> 00:01:52,163
+Some drugs arrive asleep. They are called prodrugs, and an enzyme must wake
+
+29
+00:01:52,163 --> 00:01:56,461
+them up. Codeine becomes morphine. Clopidogrel becomes a blocker of
+
+30
+00:01:56,461 --> 00:01:59,091
+platelets. Enalapril becomes enalaprilat.
+
+31
+00:01:59,091 --> 00:02:03,838
+If the enzyme is blocked, the drug never wakes up, and the patient gets no
+
+32
+00:02:03,838 --> 00:02:04,287
+effect.
+
+33
+00:02:05,437 --> 00:02:10,018
+Now the first villain: the inducer. It goes to the DNA, and orders more
+
+34
+00:02:10,018 --> 00:02:14,857
+enzymes. Suddenly there are many workers, and the drugs disappear too fast.
+
+35
+00:02:14,857 --> 00:02:18,083
+But building workers takes time: one to two weeks.
+
+36
+00:02:18,083 --> 00:02:22,858
+The famous inducers are rifampin, carbamazepine, phenytoin, phenobarbital,
+
+37
+00:02:22,858 --> 00:02:26,213
+and Saint John's wort. Smoking does it to one A two.
+
+38
+00:02:27,363 --> 00:02:32,406
+The second villain is the inhibitor. It sits on Cypri, and he can't work.
+
+39
+00:02:32,406 --> 00:02:35,100
+The drugs pile up, and the level rises.
+
+40
+00:02:35,100 --> 00:02:39,937
+This is fast: hours to days. Remember clarithromycin and erythromycin,
+
+41
+00:02:39,937 --> 00:02:44,773
+azole antifungals, ritonavir, diltiazem and verapamil, amiodarone, and
+
+42
+00:02:44,773 --> 00:02:45,947
+grapefruit juice.
+
+43
+00:02:47,097 --> 00:02:51,493
+Quick check. A drug level falls slowly, over two weeks, after a second drug
+
+44
+00:02:51,493 --> 00:02:53,544
+was added. What is the second drug?
+
+45
+00:02:58,544 --> 00:03:02,015
+An inducer. New enzymes must be built first, so it's slow.
+
+46
+00:03:04,166 --> 00:03:07,299
+Who gets hurt? Drugs with a small safety distance.
+
+47
+00:03:07,299 --> 00:03:09,993
+Warfarin: too much, and the patient bleeds.
+
+48
+00:03:09,993 --> 00:03:12,750
+Too little, and he gets a clot. Simvastatin:
+
+49
+00:03:12,750 --> 00:03:16,885
+too much, and the muscles break down. Tacrolimus and cyclosporine:
+
+50
+00:03:16,885 --> 00:03:20,269
+too much hurts the kidney, too little means rejection.
+
+51
+00:03:20,269 --> 00:03:23,590
+And with an inducer, the birth control pill can fail.
+
+52
+00:03:24,740 --> 00:03:27,595
+Not every interaction happens in the liver.
+
+53
+00:03:27,595 --> 00:03:31,910
+Sometimes two drugs do the same thing. Opioid plus sleeping pill:
+
+54
+00:03:31,910 --> 00:03:35,695
+breathing stops. Two serotonin drugs: serotonin syndrome.
+
+55
+00:03:35,695 --> 00:03:38,550
+And many drugs make the QT interval longer:
+
+56
+00:03:38,550 --> 00:03:41,471
+some antibiotics, antipsychotics, methadone.
+
+57
+00:03:41,471 --> 00:03:45,654
+Two of them, plus low potassium, and the heart starts to twist.
+
+58
+00:03:45,654 --> 00:03:47,845
+This is torsades. Give magnesium!
+
+59
+00:03:48,995 --> 00:03:53,697
+And people are different. Some are born with a slow enzyme, some with a
+
+60
+00:03:53,697 --> 00:03:58,399
+very fast one. A person with ultrafast two D six turns codeine into too
+
+61
+00:03:58,399 --> 00:04:01,644
+much morphine. That can stop a child's breathing.
+
+62
+00:04:01,644 --> 00:04:04,691
+So children under twelve must not get codeine.
+
+63
+00:04:04,691 --> 00:04:09,592
+Slow acetylators get nerve damage from isoniazid, unless they take vitamin
+
+64
+00:04:09,592 --> 00:04:09,989
+B six.
+
+65
+00:04:11,139 --> 00:04:15,754
+The liver can also make a poison. A normal dose of acetaminophen leaves
+
+66
+00:04:15,754 --> 00:04:19,199
+through phase two. In an overdose, this road is full.
+
+67
+00:04:19,199 --> 00:04:23,100
+More goes to an enzyme called two E one, and he makes NAPQI.
+
+68
+00:04:23,100 --> 00:04:25,895
+Glutathione catches it, until it's used up.
+
+69
+00:04:25,895 --> 00:04:29,600
+Then the liver cells die. The antidote is acetylcysteine.
+
+70
+00:04:29,600 --> 00:04:31,420
+It fills up the glutathione.
+
+71
+00:04:32,570 --> 00:04:35,552
+Quick check. What does acetylcysteine bring back in the liver?
+
+72
+00:04:40,552 --> 00:04:43,364
+Glutathione. It catches the poison, NAPQI.
+
+73
+00:04:45,513 --> 00:04:48,309
+Back to Lena. The tea was Saint John's wort.
+
+74
+00:04:48,309 --> 00:04:51,676
+It went to the DNA, and ordered more and more Cypris.
+
+75
+00:04:51,676 --> 00:04:56,440
+After two weeks, they destroyed her tacrolimus so fast, that almost nothing
+
+76
+00:04:56,440 --> 00:05:00,315
+was left. Her T cells woke up, and they saw a foreign kidney.
+
+77
+00:05:00,315 --> 00:05:01,205
+They attacked.
+
+78
+00:05:01,704 --> 00:05:04,946
+The doctors stop the tea, and give strong steroids.
+
+79
+00:05:04,946 --> 00:05:08,124
+They measure the tacrolimus level again and again.
+
+80
+00:05:08,124 --> 00:05:12,890
+Because now everything runs backwards: the extra workers disappear, and the
+
+81
+00:05:12,890 --> 00:05:16,068
+level climbs. The kidney is saved! And Lena knows:
+
+82
+00:05:16,068 --> 00:05:19,182
+before every new tablet, tea, or juice, she asks.
+
+83
+00:05:20,333 --> 00:05:24,162
+Now, three patients. Case one. A man takes simvastatin.
+
+84
+00:05:24,162 --> 00:05:29,174
+He gets clarithromycin for his lungs. Five days later, his muscles hurt,
+
+85
+00:05:29,174 --> 00:05:31,054
+and his urine is dark. Why?
+
+86
+00:05:36,054 --> 00:05:40,423
+The antibiotic blocked the enzyme. Simvastatin went up, and the muscles
+
+87
+00:05:40,423 --> 00:05:41,100
+broke down.
+
+88
+00:05:43,250 --> 00:05:47,773
+Case two. A woman takes warfarin. For tuberculosis, she gets rifampin.
+
+89
+00:05:47,773 --> 00:05:50,615
+Two weeks later, her blood clots too easily.
+
+90
+00:05:50,615 --> 00:05:52,554
+What happened to the warfarin?
+
+91
+00:05:57,553 --> 00:06:02,011
+Rifampin is an inducer. Warfarin is destroyed faster, so it's too weak.
+
+92
+00:06:04,161 --> 00:06:07,796
+Case three. A man has a new stent, and takes clopidogrel.
+
+93
+00:06:07,796 --> 00:06:11,559
+For his stomach, he buys omeprazole. Why is that a problem?
+
+94
+00:06:16,559 --> 00:06:20,025
+Omeprazole blocks the enzyme that wakes up clopidogrel.
+
+95
+00:06:20,025 --> 00:06:21,286
+The stent may close.
+
+96
+00:06:23,436 --> 00:06:26,601
+So remember Cypri. Phase one: a small handle.
+
+97
+00:06:26,601 --> 00:06:29,767
+Phase two: a big water-loving group. Inducer:
+
+98
+00:06:29,767 --> 00:06:34,269
+slow, and the level falls. Inhibitor: fast, and the level rises.
+
+99
+00:06:34,269 --> 00:06:39,545
+Prodrug: the opposite. And always ask about tea, juice, and tablets without
+
+100
+00:06:39,545 --> 00:06:40,600
+a prescription.
+
+101
+00:06:41,101 --> 00:06:46,082
+This is MedPath Academy. Next: one tablet, and five very different people.
