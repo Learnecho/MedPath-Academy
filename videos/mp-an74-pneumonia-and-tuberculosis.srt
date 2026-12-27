@@ -1,0 +1,467 @@
+1
+00:00:00,450 --> 00:00:03,718
+When she was seven, her grandfather coughed all winter.
+
+2
+00:00:03,718 --> 00:00:08,174
+She felt fine. Now she's sixty-two. Her doctor gives her a new medicine for
+
+3
+00:00:08,174 --> 00:00:12,393
+her joints. Three months later, she wakes up every night in wet sheets.
+
+4
+00:00:12,393 --> 00:00:15,245
+She loses weight. And then, she coughs up blood.
+
+5
+00:00:15,245 --> 00:00:19,701
+The germ is from her grandfather. Where was it hiding for fifty-five years?
+
+6
+00:00:20,201 --> 00:00:23,684
+Ask Tibo. Yes, today the bad guy tells the story.
+
+7
+00:00:23,684 --> 00:00:28,944
+Tibo is Mycobacterium tuberculosis. He isn't fast, and he makes no poison.
+
+8
+00:00:28,944 --> 00:00:32,711
+He has only two tricks. He wears a thick coat of wax.
+
+9
+00:00:32,711 --> 00:00:33,849
+And he can wait.
+
+10
+00:00:34,999 --> 00:00:39,601
+It starts in the air. Someone coughs, and tiny drops float through the room
+
+11
+00:00:39,601 --> 00:00:43,098
+for hours. You breathe in, and Tibo lands in an alveolus.
+
+12
+00:00:43,098 --> 00:00:46,289
+A macrophage swallows him. Normally, that's the end.
+
+13
+00:00:46,289 --> 00:00:50,891
+The macrophage pours acid on its food. But Tibo stops the acid from coming.
+
+14
+00:00:50,891 --> 00:00:55,248
+So the soldier becomes his house. He even rides inside it, to the lymph
+
+15
+00:00:55,248 --> 00:00:57,088
+nodes at the root of the lung.
+
+16
+00:00:57,588 --> 00:01:01,712
+After about three weeks, help arrives. The T cells learn his face.
+
+17
+00:01:01,712 --> 00:01:06,211
+They shout a signal, interferon gamma, and the macrophages get angry and
+
+18
+00:01:06,211 --> 00:01:08,774
+strong. They can't kill all of the germs.
+
+19
+00:01:08,774 --> 00:01:12,023
+So they do the next best thing. They build a prison.
+
+20
+00:01:13,174 --> 00:01:15,800
+This prison is called a caseating granuloma.
+
+21
+00:01:15,800 --> 00:01:20,157
+Let's walk in from the outside. First, a ring of lymphocytes, the guards.
+
+22
+00:01:20,157 --> 00:01:22,903
+Then macrophages, packed together like bricks.
+
+23
+00:01:22,903 --> 00:01:26,484
+Some melt into one big cell, with its nuclei in a horseshoe:
+
+24
+00:01:26,484 --> 00:01:30,245
+the Langhans giant cell. And in the middle, everything is dead.
+
+25
+00:01:30,245 --> 00:01:33,826
+It's soft and white, like cheese. That's what caseous means.
+
+26
+00:01:33,826 --> 00:01:36,273
+And one signal holds the bricks together.
+
+27
+00:01:36,273 --> 00:01:38,422
+It's called TNF. Remember that name!
+
+28
+00:01:39,572 --> 00:01:42,574
+The first prison sits near the edge of the lung.
+
+29
+00:01:42,574 --> 00:01:46,890
+It's the Ghon focus. Together with the sick lymph node, it's the Ghon
+
+30
+00:01:46,890 --> 00:01:51,393
+complex. In most people, it heals. It turns into scar and chalk, and you
+
+31
+00:01:51,393 --> 00:01:55,645
+can see it on the X-ray for life. But inside, a few germs may sleep.
+
+32
+00:01:55,645 --> 00:02:00,336
+That's latent tuberculosis. The person feels well, and can't infect anyone.
+
+33
+00:02:00,336 --> 00:02:01,649
+The prison is closed.
+
+34
+00:02:02,799 --> 00:02:07,018
+Quick check. A healthy man has a small, chalky spot near the edge of his
+
+35
+00:02:07,018 --> 00:02:09,771
+lung, and a chalky lymph node on the same side.
+
+36
+00:02:09,771 --> 00:02:10,709
+What's the name?
+
+37
+00:02:15,708 --> 00:02:18,895
+The Ghon complex. An old, healed first infection.
+
+38
+00:02:21,045 --> 00:02:23,751
+Then, one day, the guards get weak. Old age.
+
+39
+00:02:23,751 --> 00:02:27,132
+Diabetes. Steroids. HIV. Or a medicine that blocks TNF.
+
+40
+00:02:27,132 --> 00:02:29,776
+That's what our patient got for her joints!
+
+41
+00:02:29,776 --> 00:02:32,296
+The bricks fall apart, and Tibo wakes up.
+
+42
+00:02:32,296 --> 00:02:36,108
+He loves the top of the lung, because there's a lot of oxygen.
+
+43
+00:02:36,108 --> 00:02:39,244
+The cheese turns liquid, and breaks into an airway.
+
+44
+00:02:39,244 --> 00:02:42,502
+What stays behind is a hole, a cavity, full of germs.
+
+45
+00:02:42,502 --> 00:02:45,331
+And now, every cough sends them into the room.
+
+46
+00:02:45,830 --> 00:02:50,415
+So look for the slow story. Weeks of cough, a little fever, night sweats,
+
+47
+00:02:50,415 --> 00:02:53,806
+weight loss, and blood. A hole at the top of the lung.
+
+48
+00:02:53,806 --> 00:02:58,390
+And if the germs break into a blood vessel instead, they land everywhere:
+
+49
+00:02:58,390 --> 00:03:00,902
+lung, liver, spleen, bone marrow, brain.
+
+50
+00:03:00,902 --> 00:03:03,979
+Hundreds of small, white dots, like millet seeds.
+
+51
+00:03:03,979 --> 00:03:07,182
+That's miliary tuberculosis, and it's an emergency.
+
+52
+00:03:08,332 --> 00:03:11,597
+Tibo travels. Lumps on the neck that don't hurt:
+
+53
+00:03:11,597 --> 00:03:16,222
+that's scrofula. In the spine, he eats the bones, and the back bends
+
+54
+00:03:16,222 --> 00:03:21,187
+forward. That's Pott disease. And the coat around the brain, the kidneys,
+
+55
+00:03:21,187 --> 00:03:24,792
+the gut, the heart sac. Now, HIV changes the picture.
+
+56
+00:03:24,792 --> 00:03:29,554
+No CD4 cells, no prison. So there are no good granulomas, and often no
+
+57
+00:03:29,554 --> 00:03:34,179
+cavity. The germs are simply everywhere, and the X-ray can even look
+
+58
+00:03:34,179 --> 00:03:38,328
+normal. So, every patient with tuberculosis gets an HIV test.
+
+59
+00:03:38,328 --> 00:03:42,069
+And if you have HIV and a cough, think of tuberculosis.
+
+60
+00:03:43,219 --> 00:03:47,469
+How do you find him? There are two kinds of tests, and they answer two
+
+61
+00:03:47,469 --> 00:03:52,022
+different questions. The skin test and the IGRA blood test ask the T cells:
+
+62
+00:03:52,022 --> 00:03:56,515
+have you ever met him? They remember. But they can't say if he's asleep or
+
+63
+00:03:56,515 --> 00:04:00,097
+awake. The skin test can also be fooled by the BCG vaccine.
+
+64
+00:04:00,097 --> 00:04:04,650
+And if the immune system is very weak, both can be negative, even when he's
+
+65
+00:04:04,650 --> 00:04:05,015
+awake.
+
+66
+00:04:05,515 --> 00:04:08,896
+The second kind looks for Tibo himself, in the sputum.
+
+67
+00:04:08,896 --> 00:04:12,842
+The acid-fast stain: red rods, because the wax keeps the color.
+
+68
+00:04:12,842 --> 00:04:17,476
+It's quick, but it misses many. The PCR test finds his genes within hours,
+
+69
+00:04:17,476 --> 00:04:19,981
+and it tells you if he resists rifampin.
+
+70
+00:04:19,981 --> 00:04:24,239
+And the culture is slow, it takes weeks, but it tests all the drugs.
+
+71
+00:04:24,239 --> 00:04:25,930
+That's still the reference.
+
+72
+00:04:27,079 --> 00:04:31,742
+Quick check. A nurse feels well. Her IGRA test is positive, and her chest
+
+73
+00:04:31,742 --> 00:04:34,616
+X-ray is normal. Can she infect her patients?
+
+74
+00:04:39,616 --> 00:04:43,889
+No. It's latent tuberculosis. He's asleep, and the prison is closed.
+
+75
+00:04:46,039 --> 00:04:49,350
+When the T cells are gone, other guests come, too.
+
+76
+00:04:49,350 --> 00:04:53,920
+Pneumocystis is a fungus. It waits for a CD4 count below two hundred.
+
+77
+00:04:53,920 --> 00:04:57,695
+Weeks of dry cough, and then he can't walk up the stairs.
+
+78
+00:04:57,695 --> 00:05:00,940
+The scan looks like frosted glass, on both sides.
+
+79
+00:05:00,940 --> 00:05:05,907
+Then there are fungi with an address. Histoplasma lives in the droppings of
+
+80
+00:05:05,907 --> 00:05:09,417
+birds and bats, near the Ohio and Mississippi rivers.
+
+81
+00:05:09,417 --> 00:05:12,066
+It hides in macrophages, just like Tibo.
+
+82
+00:05:12,066 --> 00:05:16,569
+And Coccidioides lives in the desert dust of the American Southwest.
+
+83
+00:05:16,569 --> 00:05:19,814
+Valley fever. So always ask: where have you been?
+
+84
+00:05:20,964 --> 00:05:23,499
+And one mold has three faces. Aspergillus.
+
+85
+00:05:23,499 --> 00:05:26,880
+We breathe it in every day. What happens depends on you.
+
+86
+00:05:26,880 --> 00:05:30,803
+No neutrophils? It grows into the blood vessels, and blocks them.
+
+87
+00:05:30,803 --> 00:05:34,364
+The lung dies and bleeds. That's invasive, and it's deadly.
+
+88
+00:05:34,364 --> 00:05:38,047
+An old hole from tuberculosis? It grows into a ball in there.
+
+89
+00:05:38,047 --> 00:05:40,823
+It moves when you turn over, and it can bleed.
+
+90
+00:05:40,823 --> 00:05:43,781
+Asthma, or cystic fibrosis? Then it's an allergy:
+
+91
+00:05:43,781 --> 00:05:46,558
+very high IgE, and wide airways in the center.
+
+92
+00:05:46,558 --> 00:05:47,886
+One mold, three hosts.
+
+93
+00:05:49,036 --> 00:05:51,965
+Quick check. A man had tuberculosis years ago.
+
+94
+00:05:51,965 --> 00:05:56,296
+In the old hole, there's a round ball. When he turns over, it moves.
+
+95
+00:05:56,296 --> 00:05:56,997
+What is it?
+
+96
+00:06:01,997 --> 00:06:04,053
+A fungus ball, an aspergilloma.
+
+97
+00:06:06,204 --> 00:06:10,582
+Three patients. Case one. A man has had back pain for three months, and he
+
+98
+00:06:10,582 --> 00:06:13,836
+sweats at night. Two bones of his spine have collapsed.
+
+99
+00:06:13,836 --> 00:06:15,079
+What do you think of?
+
+100
+00:06:20,079 --> 00:06:22,735
+Pott disease. Tuberculosis of the spine.
+
+101
+00:06:24,885 --> 00:06:29,673
+Case two. A man with untreated HIV has had a dry cough for three weeks.
+
+102
+00:06:29,673 --> 00:06:34,664
+When he walks, his oxygen falls. The scan looks like frosted glass on both
+
+103
+00:06:34,664 --> 00:06:35,878
+sides. What is it?
+
+104
+00:06:40,879 --> 00:06:45,500
+Pneumocystis pneumonia. His CD4 count is far below two hundred.
+
+105
+00:06:47,650 --> 00:06:51,261
+Case three. A student in Ohio explored a cave full of bats.
+
+106
+00:06:51,261 --> 00:06:55,668
+Two weeks later, she has a fever and a cough, and big lymph nodes in her
+
+107
+00:06:55,668 --> 00:06:57,566
+chest. What did she breathe in?
+
+108
+00:07:02,566 --> 00:07:05,649
+Histoplasma. Bats, birds, and the Ohio River.
+
+109
+00:07:07,798 --> 00:07:10,634
+So, a wax coat, and a prison of cheese:
+
+110
+00:07:10,634 --> 00:07:14,560
+the caseating granuloma. The first spot plus the node:
+
+111
+00:07:14,560 --> 00:07:17,905
+the Ghon complex. Asleep: latent. Weak guards:
+
+112
+00:07:17,905 --> 00:07:21,467
+a hole at the top. Memory tests, or sputum tests.
+
+113
+00:07:21,467 --> 00:07:25,248
+And with HIV, no prison: think of Pneumocystis, too.
+
+114
+00:07:25,748 --> 00:07:30,401
+This is MedPath Academy. Our patient stops her medicine, and takes four
+
+115
+00:07:30,401 --> 00:07:34,201
+drugs for months, every single day. Because Tibo can wait.
+
+116
+00:07:34,201 --> 00:07:36,756
+So she must be more patient than he is.
+
+117
+00:07:36,756 --> 00:07:38,460
+Next: a flood in the lung.
