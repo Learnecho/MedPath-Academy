@@ -1,0 +1,407 @@
+1
+00:00:00,450 --> 00:00:04,915
+At a party, a man drinks cheap alcohol, from a bottle without a label.
+
+2
+00:00:04,915 --> 00:00:08,423
+The next morning, he sees only white, like a snowstorm.
+
+3
+00:00:08,423 --> 00:00:11,484
+He breathes fast, and his blood is full of acid.
+
+4
+00:00:11,484 --> 00:00:14,290
+But the drink itself wasn't the real poison.
+
+5
+00:00:14,290 --> 00:00:17,033
+An enzyme in his own liver made the poison!
+
+6
+00:00:17,533 --> 00:00:20,955
+This is Addy. Her full name is alcohol dehydrogenase.
+
+7
+00:00:20,955 --> 00:00:25,604
+She works in the liver, day and night. She doesn't want to hurt anybody.
+
+8
+00:00:25,604 --> 00:00:29,413
+She just changes every alcohol that sits down at her table.
+
+9
+00:00:29,413 --> 00:00:33,094
+If we want to save him, we must understand how she works.
+
+10
+00:00:33,094 --> 00:00:34,320
+And then, stop her.
+
+11
+00:00:35,470 --> 00:00:37,765
+Every reaction must first climb a hill.
+
+12
+00:00:37,765 --> 00:00:40,647
+The height of this hill is the activation energy.
+
+13
+00:00:40,647 --> 00:00:44,883
+Without help, some reactions in your body would take thousands of years.
+
+14
+00:00:44,883 --> 00:00:48,824
+An enzyme makes the hill lower. She holds the molecule in the right
+
+15
+00:00:48,824 --> 00:00:51,530
+position, and helps it over the top. But look:
+
+16
+00:00:51,530 --> 00:00:55,707
+the start and the end stay the same. So delta G doesn't change, and the
+
+17
+00:00:55,707 --> 00:00:58,472
+balance doesn't change. Only the speed changes.
+
+18
+00:00:59,622 --> 00:01:02,279
+Her work place is called the active site.
+
+19
+00:01:02,279 --> 00:01:05,260
+The molecule that sits there is the substrate.
+
+20
+00:01:05,260 --> 00:01:09,861
+When it sits down, she closes a little around it, like a glove around a
+
+21
+00:01:09,861 --> 00:01:13,685
+hand. This is induced fit. Many enzymes also need a helper.
+
+22
+00:01:13,685 --> 00:01:18,545
+It can be a metal: Addy uses zinc. Or it can be a coenzyme, often made from
+
+23
+00:01:18,545 --> 00:01:21,072
+a vitamin. Addy needs NAD, from niacin.
+
+24
+00:01:22,222 --> 00:01:24,274
+Quick check. What does an enzyme change?
+
+25
+00:01:29,274 --> 00:01:33,818
+The activation energy. The reaction gets faster, but the end stays the
+
+26
+00:01:33,818 --> 00:01:34,143
+same.
+
+27
+00:01:36,293 --> 00:01:40,820
+How fast can she work? Give her a little alcohol, and she often has to
+
+28
+00:01:40,820 --> 00:01:43,536
+wait. Give her more, and she works faster.
+
+29
+00:01:43,536 --> 00:01:46,446
+But at some point, every seat is always full.
+
+30
+00:01:46,446 --> 00:01:49,486
+She can't go faster. This is the maximum speed:
+
+31
+00:01:49,486 --> 00:01:53,043
+Vmax. If you want a higher Vmax, you need more enzymes.
+
+32
+00:01:54,193 --> 00:01:59,081
+Now go to half of the maximum speed. How much substrate do you need for
+
+33
+00:01:59,081 --> 00:02:02,316
+that? This amount is called Km. A low Km means:
+
+34
+00:02:02,316 --> 00:02:05,759
+a little is enough. She holds this substrate well.
+
+35
+00:02:05,759 --> 00:02:08,031
+A high Km means: she needs a lot.
+
+36
+00:02:09,181 --> 00:02:12,321
+A beautiful example. Two enzymes catch glucose.
+
+37
+00:02:12,321 --> 00:02:16,062
+Hexokinase, in the brain and most tissues, has a low Km.
+
+38
+00:02:16,062 --> 00:02:19,335
+So the brain gets sugar, even when you're hungry.
+
+39
+00:02:19,335 --> 00:02:24,012
+Glucokinase, in the liver and in beta cells, has a high Km, and a high
+
+40
+00:02:24,012 --> 00:02:29,022
+Vmax. It works hard only after a meal. So the liver doesn't steal the sugar
+
+41
+00:02:29,022 --> 00:02:30,024
+from the brain.
+
+42
+00:02:31,174 --> 00:02:35,664
+Exams love straight lines. So we turn both numbers upside down:
+
+43
+00:02:35,664 --> 00:02:38,443
+one over speed, and one over substrate.
+
+44
+00:02:38,443 --> 00:02:43,573
+This is the Lineweaver-Burk plot. The line cuts the vertical axis at one
+
+45
+00:02:43,573 --> 00:02:47,849
+over Vmax. It cuts the horizontal axis at minus one over Km.
+
+46
+00:02:47,849 --> 00:02:50,414
+Two points, and you know everything.
+
+47
+00:02:51,564 --> 00:02:53,511
+Quick check. What does Km tell you?
+
+48
+00:02:58,511 --> 00:03:02,369
+The amount of substrate you need for half of the maximum speed.
+
+49
+00:03:02,369 --> 00:03:04,022
+Low Km means high affinity.
+
+50
+00:03:06,172 --> 00:03:09,059
+Enzymes are proteins, so they are sensitive.
+
+51
+00:03:09,059 --> 00:03:13,783
+When it gets warm, they work faster. But when it gets too hot, they lose
+
+52
+00:03:13,783 --> 00:03:17,720
+their shape, and stop. Each enzyme also has its favorite pH.
+
+53
+00:03:17,720 --> 00:03:22,575
+Pepsin loves the acid of the stomach. Trypsin works in the gut, at a pH of
+
+54
+00:03:22,575 --> 00:03:23,363
+about eight.
+
+55
+00:03:24,513 --> 00:03:29,189
+Now, let's stop her. A competitive inhibitor looks like the substrate, and
+
+56
+00:03:29,189 --> 00:03:33,928
+takes the same seat. But if there's a lot of substrate, the substrate wins.
+
+57
+00:03:33,928 --> 00:03:38,415
+So Vmax stays the same. You only need more substrate to reach it, so Km
+
+58
+00:03:38,415 --> 00:03:42,143
+goes up. On the plot, the lines cross on the vertical axis.
+
+59
+00:03:43,293 --> 00:03:46,508
+A noncompetitive inhibitor sits at another place.
+
+60
+00:03:46,508 --> 00:03:51,101
+More substrate doesn't help. It's as if some of the enzymes were gone.
+
+61
+00:03:51,101 --> 00:03:53,792
+So Vmax goes down, and Km stays the same.
+
+62
+00:03:53,792 --> 00:03:56,351
+The lines cross on the horizontal axis.
+
+63
+00:03:56,351 --> 00:04:01,207
+And an uncompetitive inhibitor waits until the substrate is sitting there,
+
+64
+00:04:01,207 --> 00:04:03,897
+and locks them both. Vmax and Km go down.
+
+65
+00:04:03,897 --> 00:04:05,406
+The lines are parallel.
+
+66
+00:04:06,556 --> 00:04:10,778
+Some inhibitors never leave. They make a strong, covalent bond.
+
+67
+00:04:10,778 --> 00:04:15,535
+Aspirin does this with cyclooxygenase. A platelet has no nucleus, so it
+
+68
+00:04:15,535 --> 00:04:19,354
+can't make a new enzyme. It's blocked for its whole life:
+
+69
+00:04:19,354 --> 00:04:24,380
+about eight to ten days. Some insecticides and nerve gases do the same with
+
+70
+00:04:24,380 --> 00:04:25,787
+acetylcholinesterase.
+
+71
+00:04:26,937 --> 00:04:29,958
+Quick check. Vmax is the same, but Km is higher.
+
+72
+00:04:29,958 --> 00:04:31,784
+What kind of inhibitor is it?
+
+73
+00:04:36,784 --> 00:04:39,935
+A competitive one. With enough substrate, you can beat it.
+
+74
+00:04:42,085 --> 00:04:45,750
+Back to our patient. Methanol itself isn't very toxic.
+
+75
+00:04:45,750 --> 00:04:50,839
+But Addy changes it to formaldehyde, and the next enzyme makes formic acid.
+
+76
+00:04:50,839 --> 00:04:54,097
+Formic acid stops the energy of the optic nerve.
+
+77
+00:04:54,097 --> 00:04:57,558
+That's why he can't see. So we must keep Addy busy!
+
+78
+00:04:58,057 --> 00:05:02,784
+We give fomepizole. It's a competitive inhibitor, and it sits on her seat
+
+79
+00:05:02,784 --> 00:05:07,574
+much better than methanol. Ethanol, normal alcohol, can do it too, because
+
+80
+00:05:07,574 --> 00:05:11,200
+she likes it much more. Now the methanol stays methanol.
+
+81
+00:05:11,200 --> 00:05:14,243
+Dialysis washes it out, together with the acid.
+
+82
+00:05:14,243 --> 00:05:17,286
+And folic acid helps to break down what's left.
+
+83
+00:05:18,436 --> 00:05:22,167
+Now, three patients. Case one. A farmer sprayed his field.
+
+84
+00:05:22,167 --> 00:05:26,541
+Now he sweats, his mouth is full of saliva, and his pupils are tiny.
+
+85
+00:05:26,541 --> 00:05:29,564
+He can hardly breathe. Which enzyme is blocked?
+
+86
+00:05:34,564 --> 00:05:39,582
+Acetylcholinesterase. Give atropine, and pralidoxime early, before the bond
+
+87
+00:05:39,582 --> 00:05:40,786
+becomes permanent.
+
+88
+00:05:42,936 --> 00:05:47,498
+Case two. A slim woman of twenty-five always has a slightly high fasting
+
+89
+00:05:47,498 --> 00:05:50,286
+sugar. So do her mother and her grandmother.
+
+90
+00:05:50,286 --> 00:05:52,821
+They feel well, and it never gets worse.
+
+91
+00:05:52,821 --> 00:05:56,179
+Which enzyme needs too much glucose before it reacts?
+
+92
+00:06:01,178 --> 00:06:05,084
+Glucokinase. It's the glucose sensor of the beta cells.
+
+93
+00:06:05,084 --> 00:06:08,138
+This is a mild, inherited form of diabetes.
+
+94
+00:06:10,288 --> 00:06:13,655
+Case three. A woman with cancer gets methotrexate.
+
+95
+00:06:13,655 --> 00:06:18,505
+It looks like folate, and it sits on the active site of the enzyme DHFR.
+
+96
+00:06:18,505 --> 00:06:20,458
+What happens to the kinetics?
+
+97
+00:06:25,458 --> 00:06:29,938
+Km goes up, and Vmax stays the same. It's competitive inhibition.
+
+98
+00:06:32,088 --> 00:06:36,663
+So remember Addy. An enzyme makes the hill lower, not the end.
+
+99
+00:06:36,663 --> 00:06:41,460
+Vmax is the number of enzymes. Km is the substrate at half speed.
+
+100
+00:06:41,460 --> 00:06:44,855
+Competitive: Km up. Noncompetitive: Vmax down.
+
+101
+00:06:44,855 --> 00:06:48,250
+And irreversible means: wait for a new enzyme.
+
+102
+00:06:48,750 --> 00:06:53,013
+This is MedPath Academy. Next: who tells the enzymes when to work?
