@@ -1,0 +1,483 @@
+1
+00:00:00,450 --> 00:00:05,009
+He's fifty-eight. For a year, he has had the same chest pain, always on the
+
+2
+00:00:05,009 --> 00:00:08,596
+same hill. He stops, he waits three minutes, and it's gone.
+
+3
+00:00:08,596 --> 00:00:11,818
+But tonight, he's lying in bed, and the pain is back.
+
+4
+00:00:11,818 --> 00:00:14,250
+He isn't climbing. He isn't even moving.
+
+5
+00:00:14,250 --> 00:00:16,985
+And this time, it doesn't stop. What changed?
+
+6
+00:00:17,485 --> 00:00:21,804
+Ask Cory. Cory is a coronary artery. The name comes from the word for
+
+7
+00:00:21,804 --> 00:00:25,560
+crown, because these arteries sit on the heart like a crown.
+
+8
+00:00:25,560 --> 00:00:28,127
+The heart pumps blood for the whole body.
+
+9
+00:00:28,127 --> 00:00:31,320
+But the food for its own muscle comes through Cory.
+
+10
+00:00:32,470 --> 00:00:34,764
+The whole lesson fits into one picture:
+
+11
+00:00:34,764 --> 00:00:38,411
+a balance. On one side is supply, the oxygen that Cory brings.
+
+12
+00:00:38,411 --> 00:00:41,411
+On the other side is demand, the work of the heart.
+
+13
+00:00:41,411 --> 00:00:45,764
+Supply falls when the artery is narrow, closed by a clot, or squeezed by a
+
+14
+00:00:45,764 --> 00:00:50,058
+spasm. It also falls when the pressure is very low, or when there are too
+
+15
+00:00:50,058 --> 00:00:54,411
+few red cells. Demand goes up with a fast heart, a high pressure, a strong
+
+16
+00:00:54,411 --> 00:00:56,528
+beat, and a thick or stretched wall.
+
+17
+00:00:57,028 --> 00:01:00,752
+And who suffers first? The inner layer, the subendocardium.
+
+18
+00:01:00,752 --> 00:01:03,972
+It's the farthest from the arteries on the surface.
+
+19
+00:01:03,972 --> 00:01:08,517
+It feels the highest pressure. And it gets its blood mainly in diastole,
+
+20
+00:01:08,517 --> 00:01:12,305
+when the heart relaxes. So a short problem hurts the inside.
+
+21
+00:01:12,305 --> 00:01:16,724
+A long, complete block kills the wall, from the inside to the outside.
+
+22
+00:01:17,875 --> 00:01:20,927
+Now, add time. A few minutes without enough oxygen:
+
+23
+00:01:20,927 --> 00:01:23,560
+it hurts, but the cells live. That's angina.
+
+24
+00:01:23,560 --> 00:01:27,091
+After about twenty minutes or more, the cells begin to die.
+
+25
+00:01:27,091 --> 00:01:30,203
+That's an infarction. And some cells are in between.
+
+26
+00:01:30,203 --> 00:01:32,657
+After a short block, they can be stunned:
+
+27
+00:01:32,657 --> 00:01:37,145
+alive, but weak for days. With too little blood for months, they hibernate:
+
+28
+00:01:37,145 --> 00:01:38,761
+they work less, to survive.
+
+29
+00:01:39,911 --> 00:01:44,544
+Angina number one is stable. An old, thick plaque fills about seventy
+
+30
+00:01:44,544 --> 00:01:48,506
+percent of the artery. At rest, enough blood comes through.
+
+31
+00:01:48,506 --> 00:01:52,871
+On the hill, the heart needs more, and Cory can't open any wider.
+
+32
+00:01:52,871 --> 00:01:55,691
+The chest feels pressed, tight, and heavy.
+
+33
+00:01:55,691 --> 00:01:58,982
+The pain can go to the arm, the neck, or the jaw.
+
+34
+00:01:58,982 --> 00:02:02,003
+Rest helps, or nitroglycerin, within minutes.
+
+35
+00:02:02,003 --> 00:02:05,227
+During the pain, the ECG can show ST depression.
+
+36
+00:02:05,227 --> 00:02:08,718
+But troponin stays normal, because no cell has died.
+
+37
+00:02:08,718 --> 00:02:10,666
+Same hill, same pain: stable.
+
+38
+00:02:11,816 --> 00:02:16,783
+Angina number two is strange. It comes at rest, often at night, or early in
+
+39
+00:02:16,783 --> 00:02:20,757
+the morning. There's no hill, and maybe only a small plaque.
+
+40
+00:02:20,757 --> 00:02:25,194
+Cory gets a cramp! It's a vasospasm, also called Prinzmetal angina.
+
+41
+00:02:25,194 --> 00:02:30,029
+For a few minutes, he's shut, the whole wall starves, and the ST goes up.
+
+42
+00:02:30,029 --> 00:02:33,274
+Then the cramp ends, and the ECG is normal again.
+
+43
+00:02:33,274 --> 00:02:37,976
+Smoking and cocaine can start it. Calcium channel blockers and nitrates
+
+44
+00:02:37,976 --> 00:02:42,413
+relax him. But nonselective beta blockers can make the cramp worse.
+
+45
+00:02:43,563 --> 00:02:47,799
+Quick check. A woman of forty-two wakes up at four in the morning with
+
+46
+00:02:47,799 --> 00:02:52,276
+chest pain. The ST goes up. Ten minutes later, everything is normal again.
+
+47
+00:02:52,276 --> 00:02:53,970
+What happened in her artery?
+
+48
+00:02:58,970 --> 00:03:01,223
+A spasm. It's Prinzmetal angina.
+
+49
+00:03:03,374 --> 00:03:06,562
+Now, back to our man. His old plaque has a strong cap.
+
+50
+00:03:06,562 --> 00:03:10,930
+But next to it, there's a smaller one, soft, full of fat, with a thin cap.
+
+51
+00:03:10,930 --> 00:03:14,414
+Macrophages have weakened that cap. And tonight, it breaks!
+
+52
+00:03:14,414 --> 00:03:16,952
+Collagen and tissue factor touch the blood.
+
+53
+00:03:16,952 --> 00:03:21,380
+Platelets jump in, fibrin ties them together, and within minutes, there's a
+
+54
+00:03:21,380 --> 00:03:24,982
+clot. So the plaque that kills is often not the tightest one.
+
+55
+00:03:25,482 --> 00:03:30,294
+The clot decides the rest. If it closes only a part, or if it opens and
+
+56
+00:03:30,294 --> 00:03:33,413
+closes, you get unstable angina, or an NSTEMI.
+
+57
+00:03:33,413 --> 00:03:37,683
+If it closes the artery completely, and stays, you get a STEMI.
+
+58
+00:03:37,683 --> 00:03:40,598
+The family name is acute coronary syndrome.
+
+59
+00:03:40,598 --> 00:03:45,411
+The enemy is a fresh clot. That's why aspirin, heparin, and opening the
+
+60
+00:03:45,411 --> 00:03:46,970
+artery fast save lives.
+
+61
+00:03:48,120 --> 00:03:52,832
+So angina number three is unstable. The pain is new, or it comes at rest,
+
+62
+00:03:52,832 --> 00:03:55,479
+or it comes more often, and lasts longer.
+
+63
+00:03:55,479 --> 00:03:59,030
+The ECG can show ST depression, or T waves upside down.
+
+64
+00:03:59,030 --> 00:04:03,226
+But an NSTEMI looks exactly the same! How do you tell them apart?
+
+65
+00:04:03,226 --> 00:04:07,357
+With one blood test: troponin. It lives inside the heart muscle.
+
+66
+00:04:07,357 --> 00:04:10,069
+No troponin in the blood: unstable angina.
+
+67
+00:04:10,069 --> 00:04:13,942
+Troponin is rising: cells are dying, and it's an infarction.
+
+68
+00:04:15,092 --> 00:04:19,035
+Quick check. Two men have the same pain at rest, and the same ST
+
+69
+00:04:19,035 --> 00:04:22,116
+depression. In the second man, troponin is rising.
+
+70
+00:04:22,116 --> 00:04:23,225
+What does he have?
+
+71
+00:04:28,225 --> 00:04:30,629
+An NSTEMI. His heart cells are dying.
+
+72
+00:04:32,779 --> 00:04:35,139
+For every infarction, ask two questions.
+
+73
+00:04:35,139 --> 00:04:38,797
+First: how deep? If only the inner part of the wall dies, it's
+
+74
+00:04:38,797 --> 00:04:41,453
+subendocardial, and the ST usually goes down.
+
+75
+00:04:41,453 --> 00:04:44,993
+If the whole wall dies, it's transmural, and the ST goes up.
+
+76
+00:04:44,993 --> 00:04:48,651
+Second: why? Type one means a plaque broke, and a clot formed.
+
+77
+00:04:48,651 --> 00:04:52,840
+Type two means there's no new clot, but the oxygen isn't enough for the
+
+78
+00:04:52,840 --> 00:04:56,912
+work. Think of severe anemia, a racing heart, or a very low pressure.
+
+79
+00:04:58,062 --> 00:05:03,083
+And where? Read the ECG like a map. The left anterior descending artery,
+
+80
+00:05:03,083 --> 00:05:07,826
+the LAD, feeds the front wall, the front of the septum, and the tip.
+
+81
+00:05:07,826 --> 00:05:11,802
+The ST goes up in V1 to V4. It's a big piece of the pump.
+
+82
+00:05:11,802 --> 00:05:15,568
+So expect heart failure, shock, and dangerous rhythms.
+
+83
+00:05:16,068 --> 00:05:18,986
+The right coronary artery feeds the bottom wall.
+
+84
+00:05:18,986 --> 00:05:21,662
+The ST goes up in leads two, three, and aVF.
+
+85
+00:05:21,662 --> 00:05:25,979
+In most people, it also feeds the AV node, so the heart can become very
+
+86
+00:05:25,979 --> 00:05:29,020
+slow. And sometimes, the right ventricle dies too.
+
+87
+00:05:29,020 --> 00:05:33,580
+Then the pressure is low, the neck veins are full, but the lungs are clear.
+
+88
+00:05:33,580 --> 00:05:36,317
+Check lead V4R. And be careful with nitrates!
+
+89
+00:05:36,317 --> 00:05:40,695
+This ventricle needs all the blood that comes back, and nitrates take it
+
+90
+00:05:40,695 --> 00:05:40,999
+away.
+
+91
+00:05:41,500 --> 00:05:46,256
+And the circumflex feeds the side: leads one, aVL, V5, and V6.
+
+92
+00:05:46,256 --> 00:05:51,397
+Sometimes, it hides at the back. Then the front leads show a mirror
+
+93
+00:05:51,397 --> 00:05:56,231
+picture: in V1 to V3, the ST goes down, and the R wave is tall.
+
+94
+00:05:57,380 --> 00:06:01,694
+Quick check. A man has ST elevation in leads two, three, and aVF.
+
+95
+00:06:01,694 --> 00:06:05,343
+His pulse is only thirty-eight. Which artery is closed?
+
+96
+00:06:10,343 --> 00:06:14,441
+The right coronary artery. It feeds the bottom wall, and the AV node.
+
+97
+00:06:16,591 --> 00:06:19,532
+Now, three patients. Case one is our man.
+
+98
+00:06:19,532 --> 00:06:22,974
+The pain at rest has lasted twenty-five minutes.
+
+99
+00:06:22,974 --> 00:06:27,851
+The ST is down in V4 to V6. Troponin is high, and it's still rising.
+
+100
+00:06:27,851 --> 00:06:28,640
+What is it?
+
+101
+00:06:33,639 --> 00:06:37,764
+An NSTEMI. A plaque broke, and the clot closes a part of the artery.
+
+102
+00:06:39,914 --> 00:06:42,810
+Case two. A woman has an inferior infarction.
+
+103
+00:06:42,810 --> 00:06:47,315
+Her pressure is low, her lungs are clear, and her neck veins are full.
+
+104
+00:06:47,315 --> 00:06:50,598
+After nitroglycerin, she gets worse. What happened?
+
+105
+00:06:55,598 --> 00:06:59,750
+A right ventricular infarction. It needs blood that comes back, not
+
+106
+00:06:59,750 --> 00:07:00,308
+nitrates.
+
+107
+00:07:02,458 --> 00:07:05,090
+Case three. A man bleeds from an ulcer.
+
+108
+00:07:05,090 --> 00:07:08,330
+His hemoglobin is five, and his heart is racing.
+
+109
+00:07:08,330 --> 00:07:11,165
+He has chest pain, and troponin is rising.
+
+110
+00:07:11,165 --> 00:07:13,730
+His arteries show no clot. What is it?
+
+111
+00:07:18,730 --> 00:07:22,217
+A type two infarction. The supply is too small for the work.
+
+112
+00:07:24,367 --> 00:07:27,976
+So, always ask about the balance. Pain on the hill:
+
+113
+00:07:27,976 --> 00:07:32,576
+a fixed plaque. Pain at night, and the ST goes up and comes back:
+
+114
+00:07:32,576 --> 00:07:35,406
+a spasm. Pain at rest, without troponin:
+
+115
+00:07:35,406 --> 00:07:38,661
+unstable angina. Troponin and ST down: NSTEMI.
+
+116
+00:07:38,661 --> 00:07:42,058
+ST up, and it stays: STEMI, open the artery now.
+
+117
+00:07:42,058 --> 00:07:47,365
+And the map: V1 to V4 is the LAD. Two, three, and aVF is the right coronary
+
+118
+00:07:47,365 --> 00:07:47,860
+artery.
+
+119
+00:07:48,360 --> 00:07:52,793
+This is MedPath Academy. Cory is open again, and our man is alive.
+
+120
+00:07:52,793 --> 00:07:56,621
+But his heart has a wound, and that wound has a calendar.
+
+121
+00:07:56,621 --> 00:07:59,039
+Next: the days after a heart attack.

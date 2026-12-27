@@ -1,0 +1,38 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","Day five after a heart attack. The artery is open again. The pain is gone. He's packing his bag, because tomorrow he can go home. And suddenly, his blood pressure crashes. There's a loud new sound in his chest. Ten minutes later, he's in shock. Why now? Why not on day one?"),
+("hook","b","Ask Troy. Troy is troponin. He lives inside the heart muscle, and he should never leave it. If you find him in the blood, heart cells are hurt. He's seen everything, from the first minute to the scar. And he keeps a calendar."),
+("mk","a","First, the blood tests. When a cell dies, it breaks open, and Troy floats out. He rises after three to six hours. He's highest after one or two days. And he stays for seven to fourteen days! That's good, because you can find an infarction late. But it's also a problem. If a second infarction comes on day four, Troy is still there from the first one."),
+("mk","b","So look at his cousin, CK-MB. He rises at the same time, but after two or three days, he's gone. If he goes up again, it's a new infarction. Today, many hospitals simply check if troponin jumps up again. And be careful: Troy tells you that cells are hurt. He doesn't tell you why. Myocarditis, a clot in the lung, or sepsis can also bring him out."),
+("ck1","a","Quick check. It's day four after an infarction. The chest pain is back. Troponin is still high from the first day. Which marker, back to normal by now, can show a new infarction?"),
+("ck1","b","CK-MB. It's gone after two or three days, so a new rise means new damage."),
+("his","a","Now, the calendar of the tissue. In the first hours, you see almost nothing. Maybe some wavy fibers at the border. Then, during the first day, comes coagulative necrosis. The cells turn bright pink, and their nuclei fade away. The shape is still there, but the cell is dead."),
+("his","b","Days one to three: the neutrophils arrive, in huge crowds. Days three to seven: Inspector Mac and his macrophages eat the dead muscle. Now stop, and think. The dead muscle is taken away. But the scar isn't there yet. So in this week, the wall is as soft as butter."),
+("his","c","Then the builders come. In the first two weeks, granulation tissue grows, with new vessels and fibroblasts. And after about six weeks, there's a firm, white scar of collagen. It's strong. But it will never beat again."),
+("ck2","a","Quick check. Under the microscope, the dead heart muscle is full of neutrophils. There are no macrophages yet, and no scar. How old is the infarct?"),
+("ck2","b","About one to three days."),
+("arr","a","Now, let's put the dangers on the calendar. The first hours belong to electricity. Dying cells leak, and the rhythm breaks. Ventricular fibrillation! The heart only trembles, and it pumps nothing. It's the most common early killer, often before the hospital. So get a defibrillator, fast. An infarction at the bottom can also block the AV node. And if a big part of the wall is lost, the pump fails. That's cardiogenic shock."),
+("rup","a","Days three to seven: the soft wall can tear, in three places. Place one is the free wall. Blood rushes into the sac around the heart, and squeezes it. That's tamponade. The ECG still shows a rhythm, but there's no pulse."),
+("rup","b","Place two is the septum. Suddenly, there's a hole between the two ventricles. You hear a harsh new murmur, and blood runs from left to right. And place three is a papillary muscle. It holds the mitral valve, like the cords of a parachute. If it breaks, the valve flaps open, and the lungs fill with water in minutes. It's usually the one at the back, because it often has only one artery."),
+("per","a","The sac around the heart can also get inflamed. In the first days, the dead wall irritates it from inside, and you hear a rub. Weeks later, it's a different story. The immune system has seen proteins of the heart, and now it attacks the sac. Fever, and a sharp pain, better when he leans forward. That's Dressler syndrome."),
+("ck3","a","Quick check. Three weeks after an infarction, a man has fever, and a sharp chest pain. It's better when he leans forward. You hear a rub. What is it?"),
+("ck3","b","Dressler syndrome. The immune system attacks the sac."),
+("late","a","And after weeks and months? The scar gets thin, and it stretches. With every beat, it bulges out. That's a ventricular aneurysm. It rarely bursts, because scar is tough. But inside, the blood stands still, and it clots. A piece can fly to the brain. The edge of the scar can also start dangerous rhythms. And the rest of the heart gets big, and tired: chronic heart failure."),
+("rep","a","There's one more surprise. Opening the artery saves the heart. But the blood that comes back also hurts. Oxygen makes free radicals. Calcium floods the damaged cells, and they cramp so hard that dark pink stripes appear: contraction bands. That's the sign of reperfusion. So should we keep the artery closed? No! Open it fast. The bands only prove that the blood came back."),
+("scd","a","And sometimes, the very first sign is sudden cardiac death. It's unexpected, often within one hour, and mostly it's ventricular fibrillation. In older people, think of coronary disease, and old scars. In young people, think of a thick heart muscle, sick ion channels, or a coronary artery that was born in the wrong place."),
+("case1","a","Now, three patients. Case one is our man. Day five. Sudden shock, water in the lungs, and a harsh new murmur. The echo shows blood flowing from the left ventricle to the right. What tore?"),
+("case1","b","The septum. The wall was soft, and the scar wasn't ready."),
+("case2","a","Case two. Day four after a first, big infarction. A woman collapses. Her neck veins are full, and her heart sounds are quiet. The ECG shows a rhythm, but there's no pulse. What happened?"),
+("case2","b","The free wall tore. It's tamponade."),
+("case3","a","Case three. Six months after a big infarction of the front wall, a man has a stroke. The ST never came down. On the echo, the tip of the heart bulges out with every beat. Where did the clot come from?"),
+("case3","b","From a ventricular aneurysm. The blood stands still there, and it clots."),
+("end","a","So, the calendar tells you the danger. The first hours: electricity. Days one to three: neutrophils. Days three to seven: macrophages, a soft wall, and the wall can tear. Weeks: Dressler syndrome. Six weeks: a scar. And months later: an aneurysm, clots, and a tired heart."),
+("end","b","This is MedPath Academy. And our man? The surgeons closed the hole, and three weeks later, he went home. Next: sick valves, and a sore throat that attacks the heart."),
+]
+SAY=[("CK-MB","C K M B"),("MedPath","Med Path"),("AV node","A V node"),("ECG","E C G"),("The ST ","The S T ")]
+IPA={"troy":"tɹˈɔɪ","infarction":"ɪnfˈɑːɹkʃən","infarct":"ˈɪnfɑːɹkt","myocarditis":"mˌaɪoʊkɑːɹdˈaɪɾɪs","sepsis":"sˈɛpsɪs","necrosis":"nɛkɹˈoʊsɪs","neutrophils":"nˈuːtɹəfˌɪlz","fibroblasts":"fˈaɪbɹəblˌæsts","granulation":"ɡɹˌænjəlˈeɪʃən","collagen":"kˈɑːlədʒən","fibrillation":"fˌɪbɹɪlˈeɪʃən","defibrillator":"diːfˈɪbɹɪlˌeɪɾɚ","cardiogenic":"kˌɑːɹdioʊdʒˈɛnɪk","tamponade":"tˌæmpənˈeɪd","septum":"sˈɛptəm","papillary":"pˈæpɪlˌɛɹi","mitral":"mˈaɪtɹəl","dressler":"dɹˈɛslɚ","aneurysm":"ˈænjɚɹˌɪzəm","ventricular":"vɛntɹˈɪkjʊlɚ","ventricle":"vˈɛntɹɪkəl","ventricles":"vˈɛntɹɪkəlz","coronary":"kˈɔːɹənˌɛɹi","echo":"ˈɛkoʊ","ion":"ˈaɪɑːn"}
+MED=1
+KEY=3
+BPM=96
+POPS=[("mk","a",.3),("his","a",.4),("his","b",.05),("his","c",.4)]
+HITS=[("hook","a",.55),("arr","a",.24),("rup","a",.1),("rup","b",.52)]
