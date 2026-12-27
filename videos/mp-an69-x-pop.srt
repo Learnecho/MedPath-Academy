@@ -1,0 +1,431 @@
+1
+00:00:00,450 --> 00:00:05,086
+It's three in the morning. Grandpa Omar stands in the kitchen, and talks to
+
+2
+00:00:05,086 --> 00:00:07,496
+a man who isn't there. His heart races.
+
+3
+00:00:07,496 --> 00:00:10,772
+His mouth is dry. He can't pass urine. Then he falls.
+
+4
+00:00:10,772 --> 00:00:15,284
+The day before, he was healthy! He only took one little tablet for sleep,
+
+5
+00:00:15,284 --> 00:00:19,549
+from the supermarket. His grandson takes the same tablet, and nothing
+
+6
+00:00:19,549 --> 00:00:20,352
+happens. Why?
+
+7
+00:00:20,852 --> 00:00:24,546
+This is Libby, the pharmacy scale. She weighs every dose.
+
+8
+00:00:24,546 --> 00:00:29,341
+And she knows a secret: the dose on the box was made for an average adult.
+
+9
+00:00:29,341 --> 00:00:32,646
+But who is average? Today, five people come to her:
+
+10
+00:00:32,646 --> 00:00:37,376
+a pregnant woman, a newborn, a child, an old man, and a patient with sick
+
+11
+00:00:37,376 --> 00:00:39,450
+organs. One tablet, five bodies.
+
+12
+00:00:40,600 --> 00:00:43,291
+For everybody, Libby asks four questions.
+
+13
+00:00:43,291 --> 00:00:45,917
+What is the body made of: water, or fat?
+
+14
+00:00:45,917 --> 00:00:49,199
+How strong is the liver? How strong is the kidney?
+
+15
+00:00:49,199 --> 00:00:53,859
+And how sensitive is the target? The size of the body decides the first
+
+16
+00:00:53,859 --> 00:00:57,535
+dose. The liver and the kidney decide all the next ones.
+
+17
+00:00:58,685 --> 00:01:02,395
+First, a pregnant woman. Here, two people take every tablet.
+
+18
+00:01:02,395 --> 00:01:06,724
+Small, fatty drugs cross the placenta. Big molecules, like heparin and
+
+19
+00:01:06,724 --> 00:01:11,052
+insulin, can't. And the time matters. In weeks three to eight, all the
+
+20
+00:01:11,052 --> 00:01:15,257
+organs are built. A wrong drug can now change the shape of the baby.
+
+21
+00:01:15,257 --> 00:01:17,792
+Later, the organs grow and learn to work.
+
+22
+00:01:17,792 --> 00:01:20,018
+Then a drug can harm their function.
+
+23
+00:01:21,168 --> 00:01:24,753
+Remember these. ACE inhibitors stop the baby's kidneys.
+
+24
+00:01:24,753 --> 00:01:27,360
+Valproate harms the spine and the brain.
+
+25
+00:01:27,360 --> 00:01:31,857
+Isotretinoin, the acne drug, harms the face, the ears, and the heart.
+
+26
+00:01:31,857 --> 00:01:34,855
+Warfarin hurts the bones, and causes bleeding.
+
+27
+00:01:34,855 --> 00:01:38,896
+Tetracyclines stain the teeth. Lithium can harm a heart valve.
+
+28
+00:01:38,896 --> 00:01:43,198
+And ibuprofen, from week twenty, lowers the water around the baby.
+
+29
+00:01:44,348 --> 00:01:47,234
+But an untreated disease is dangerous too.
+
+30
+00:01:47,234 --> 00:01:51,562
+So don't stop the medicine. Change it! For high blood pressure:
+
+31
+00:01:51,562 --> 00:01:54,860
+labetalol, nifedipine, or methyldopa. For clots:
+
+32
+00:01:54,860 --> 00:01:58,020
+heparin. For diabetes: insulin. For infection:
+
+33
+00:01:58,020 --> 00:02:01,524
+penicillin. And never stop a seizure drug suddenly.
+
+34
+00:02:02,674 --> 00:02:06,771
+Quick check. A pregnant woman takes lisinopril, an ACE inhibitor.
+
+35
+00:02:06,771 --> 00:02:09,104
+Which organ of the baby is in danger?
+
+36
+00:02:14,104 --> 00:02:18,048
+The kidney. It makes less urine, and there is less water around the baby.
+
+37
+00:02:20,198 --> 00:02:25,058
+Next, a newborn. She is mostly water. Her liver is new at the job, and her
+
+38
+00:02:25,058 --> 00:02:28,604
+kidneys are slow. Chloramphenicol can't be conjugated.
+
+39
+00:02:28,604 --> 00:02:32,413
+It collects, and the baby turns gray, and goes into shock.
+
+40
+00:02:32,413 --> 00:02:35,040
+Sulfonamides push bilirubin off albumin.
+
+41
+00:02:35,040 --> 00:02:37,667
+It enters the brain. That's kernicterus.
+
+42
+00:02:38,817 --> 00:02:43,193
+A two-year-old is different again. His liver is big for his body, and
+
+43
+00:02:43,193 --> 00:02:47,758
+clears many drugs quickly. So we calculate the dose by weight, and check
+
+44
+00:02:47,758 --> 00:02:51,436
+the decimal point twice! No aspirin for flu or chickenpox:
+
+45
+00:02:51,436 --> 00:02:55,621
+it can cause Reye syndrome, with a swollen brain and a sick liver.
+
+46
+00:02:55,621 --> 00:02:57,396
+And no codeine under twelve.
+
+47
+00:02:58,546 --> 00:03:01,255
+Quick check. A child with the flu gets aspirin.
+
+48
+00:03:01,255 --> 00:03:02,523
+What are we afraid of?
+
+49
+00:03:07,522 --> 00:03:11,171
+Reye syndrome. The brain swells, and the liver fills with fat.
+
+50
+00:03:13,322 --> 00:03:16,969
+Now Grandpa Omar. His kidneys lost power, year by year.
+
+51
+00:03:16,969 --> 00:03:21,811
+But his creatinine looks normal! Creatinine comes from muscle, and he has
+
+52
+00:03:21,811 --> 00:03:25,060
+less muscle. So the lab says: fine. But it isn't.
+
+53
+00:03:25,060 --> 00:03:29,835
+His liver is slower too. And he has more fat, so fatty drugs hide in his
+
+54
+00:03:29,835 --> 00:03:31,427
+body, and stay for days.
+
+55
+00:03:32,577 --> 00:03:35,796
+His brain and his bladder also have no reserve.
+
+56
+00:03:35,796 --> 00:03:39,084
+That's why some drugs are a bad idea at his age:
+
+57
+00:03:39,084 --> 00:03:44,016
+old antihistamines like diphenhydramine, benzodiazepines, long treatment
+
+58
+00:03:44,016 --> 00:03:48,536
+with ibuprofen, and glyburide, which can drop the sugar for hours.
+
+59
+00:03:48,536 --> 00:03:52,852
+The rule is: start low, go slow. And stop what he doesn't need.
+
+60
+00:03:54,002 --> 00:03:58,472
+Next bed: weak kidneys. Drugs that leave through the kidney pile up.
+
+61
+00:03:58,472 --> 00:04:03,337
+Digoxin, lithium, gabapentin, and many antibiotics need a smaller dose, or
+
+62
+00:04:03,337 --> 00:04:08,136
+more time between doses. Morphine makes active products that collect, and
+
+63
+00:04:08,136 --> 00:04:12,935
+breathing slows down. And with very weak kidneys, metformin is forbidden.
+
+64
+00:04:14,085 --> 00:04:18,927
+And there is a dangerous trio. Ibuprofen closes the vessel in front of the
+
+65
+00:04:18,927 --> 00:04:22,330
+filter. An ACE inhibitor opens the vessel behind it.
+
+66
+00:04:22,330 --> 00:04:25,012
+And a water tablet takes the volume away.
+
+67
+00:04:25,012 --> 00:04:28,088
+Now there is no pressure, and the filter stops.
+
+68
+00:04:28,088 --> 00:04:32,865
+Each drug alone is often fine. All three together can shut down a kidney.
+
+69
+00:04:34,015 --> 00:04:38,756
+The last bed: a scarred liver. It has less enzyme, and makes less albumin.
+
+70
+00:04:38,756 --> 00:04:42,728
+The blood runs around it, so more of each tablet gets through.
+
+71
+00:04:42,728 --> 00:04:45,291
+Sleeping pills can push him into a coma.
+
+72
+00:04:45,291 --> 00:04:49,584
+If he needs one, choose lorazepam, because it needs only phase two.
+
+73
+00:04:49,584 --> 00:04:53,108
+And no ibuprofen: his kidneys depend on prostaglandins.
+
+74
+00:04:54,258 --> 00:04:57,044
+Quick check. An old woman's creatinine is normal.
+
+75
+00:04:57,044 --> 00:04:58,978
+Why can her kidneys still be weak?
+
+76
+00:05:03,978 --> 00:05:06,774
+She has less muscle, so she makes less creatinine.
+
+77
+00:05:06,774 --> 00:05:08,117
+Calculate the clearance.
+
+78
+00:05:10,266 --> 00:05:14,375
+Back to Grandpa Omar. His sleeping tablet was diphenhydramine.
+
+79
+00:05:14,375 --> 00:05:17,290
+It blocks histamine, but also acetylcholine.
+
+80
+00:05:17,290 --> 00:05:22,260
+Without acetylcholine, the brain is confused, the mouth is dry, the bladder
+
+81
+00:05:22,260 --> 00:05:27,098
+can't squeeze, and the heart runs. His grandson has a strong liver, and a
+
+82
+00:05:27,098 --> 00:05:29,218
+lot of reserve. Grandpa has not.
+
+83
+00:05:29,718 --> 00:05:32,226
+The doctors don't give him another drug.
+
+84
+00:05:32,226 --> 00:05:35,548
+They take one away. A small tube empties the bladder.
+
+85
+00:05:35,548 --> 00:05:39,684
+Somebody stays with him, the light is on, and he gets his glasses.
+
+86
+00:05:39,684 --> 00:05:42,254
+Two days later, he knows everybody again.
+
+87
+00:05:42,254 --> 00:05:44,824
+And Libby puts a big red sign on the box:
+
+88
+00:05:44,824 --> 00:05:45,639
+not for Omar.
+
+89
+00:05:46,789 --> 00:05:51,433
+Now, three patients. Case one. A young woman takes valproate for epilepsy.
+
+90
+00:05:51,433 --> 00:05:55,763
+Next year, she wants to have a baby. When should the drug be changed?
+
+91
+00:06:00,764 --> 00:06:05,050
+Before the pregnancy. The spine closes in the first four weeks, before many
+
+92
+00:06:05,050 --> 00:06:05,678
+women know.
+
+93
+00:06:07,828 --> 00:06:11,308
+Case two. A man takes lisinopril and a water tablet.
+
+94
+00:06:11,308 --> 00:06:15,927
+For his knee, he adds ibuprofen. After a week with diarrhea, he makes
+
+95
+00:06:15,927 --> 00:06:18,002
+almost no urine. What happened?
+
+96
+00:06:23,002 --> 00:06:26,005
+The dangerous trio. The filter lost its pressure.
+
+97
+00:06:26,005 --> 00:06:27,905
+Stop the drugs, and give fluid.
+
+98
+00:06:30,055 --> 00:06:34,689
+Case three. A woman on dialysis gets morphine again and again after an
+
+99
+00:06:34,689 --> 00:06:38,926
+operation. The next day, she sleeps deeply, and breathes slowly.
+
+100
+00:06:38,926 --> 00:06:39,191
+Why?
+
+101
+00:06:44,191 --> 00:06:47,117
+The active products of morphine leave through the kidney.
+
+102
+00:06:47,117 --> 00:06:47,887
+They collected.
+
+103
+00:06:50,037 --> 00:06:54,597
+So remember Libby. Pregnant: weeks three to eight build the organs.
+
+104
+00:06:54,597 --> 00:06:59,633
+Newborn: weak conjugation. Child: dose by weight, and no aspirin with flu.
+
+105
+00:06:59,633 --> 00:07:03,172
+Old: normal creatinine, weak kidney. Kidney disease:
+
+106
+00:07:03,172 --> 00:07:06,030
+a smaller maintenance dose. Liver disease:
+
+107
+00:07:06,030 --> 00:07:10,182
+be careful with sedatives. The same tablet is never the same.
+
+108
+00:07:10,681 --> 00:07:15,233
+This is MedPath Academy. Next: the two nerves that fight over your heart.
