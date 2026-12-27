@@ -1,0 +1,38 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","Lena has a new kidney. For three years, it works perfectly. Every day, she takes the tablet that protects it. This month she feels a little sad, so she drinks a herbal tea. It's natural, so it must be safe. Three weeks later, she's back in the hospital. Her body is attacking her kidney! Who did this? The tea."),
+("hook","b","To understand it, meet Cypri. He is an enzyme: C Y P three A four. He works in the liver and in the wall of the gut. And he alone handles about half of all medicines! The tea never touched the kidney. It changed Cypri. Let's go into his workshop."),
+("why","a","Why do we need him? The kidney can only throw out what stays in water. But many drugs are fatty. They are filtered into the urine, and then they slip right back into the blood. Without the liver, one tablet could stay for months. So the liver must make fatty drugs love water."),
+("one","a","That happens in two phases. In phase one, Cypri holds the drug at his iron, takes oxygen, and puts a small handle on it. Usually, the drug gets weaker. But sometimes the new molecule works better, or it's even poisonous. So phase one is a small change, with a risk."),
+("two","a","In phase two, other enzymes hang something big on the drug: a sugar acid, sulfate, acetate, or glutathione. Now it loves water, and it's almost always inactive. Out it goes, with urine or bile. Phase one gets weaker with age. Phase two stays strong. So for an old patient, lorazepam is easier to clear than diazepam."),
+("ck1","a","Quick check. Which step makes a drug big, and soluble in water?"),
+("ck1","b","Phase two. Glucuronidation is the most common one."),
+("pro","a","Some drugs arrive asleep. They are called prodrugs, and an enzyme must wake them up. Codeine becomes morphine. Clopidogrel becomes a blocker of platelets. Enalapril becomes enalaprilat. If the enzyme is blocked, the drug never wakes up, and the patient gets no effect."),
+("ind","a","Now the first villain: the inducer. It goes to the DNA, and orders more enzymes. Suddenly there are many workers, and the drugs disappear too fast. But building workers takes time: one to two weeks. The famous inducers are rifampin, carbamazepine, phenytoin, phenobarbital, and Saint John's wort. Smoking does it to one A two."),
+("inh","a","The second villain is the inhibitor. It sits on Cypri, and he can't work. The drugs pile up, and the level rises. This is fast: hours to days. Remember clarithromycin and erythromycin, azole antifungals, ritonavir, diltiazem and verapamil, amiodarone, and grapefruit juice."),
+("ck2","a","Quick check. A drug level falls slowly, over two weeks, after a second drug was added. What is the second drug?"),
+("ck2","b","An inducer. New enzymes must be built first, so it's slow."),
+("vic","a","Who gets hurt? Drugs with a small safety distance. Warfarin: too much, and the patient bleeds. Too little, and he gets a clot. Simvastatin: too much, and the muscles break down. Tacrolimus and cyclosporine: too much hurts the kidney, too little means rejection. And with an inducer, the birth control pill can fail."),
+("add","a","Not every interaction happens in the liver. Sometimes two drugs do the same thing. Opioid plus sleeping pill: breathing stops. Two serotonin drugs: serotonin syndrome. And many drugs make the QT interval longer: some antibiotics, antipsychotics, methadone. Two of them, plus low potassium, and the heart starts to twist. This is torsades. Give magnesium!"),
+("gene","a","And people are different. Some are born with a slow enzyme, some with a very fast one. A person with ultrafast two D six turns codeine into too much morphine. That can stop a child's breathing. So children under twelve must not get codeine. Slow acetylators get nerve damage from isoniazid, unless they take vitamin B six."),
+("nap","a","The liver can also make a poison. A normal dose of acetaminophen leaves through phase two. In an overdose, this road is full. More goes to an enzyme called two E one, and he makes NAPQI. Glutathione catches it, until it's used up. Then the liver cells die. The antidote is acetylcysteine. It fills up the glutathione."),
+("ck3","a","Quick check. What does acetylcysteine bring back in the liver?"),
+("ck3","b","Glutathione. It catches the poison, NAPQI."),
+("rescue","a","Back to Lena. The tea was Saint John's wort. It went to the DNA, and ordered more and more Cypris. After two weeks, they destroyed her tacrolimus so fast, that almost nothing was left. Her T cells woke up, and they saw a foreign kidney. They attacked."),
+("rescue","b","The doctors stop the tea, and give strong steroids. They measure the tacrolimus level again and again. Because now everything runs backwards: the extra workers disappear, and the level climbs. The kidney is saved! And Lena knows: before every new tablet, tea, or juice, she asks."),
+("case1","a","Now, three patients. Case one. A man takes simvastatin. He gets clarithromycin for his lungs. Five days later, his muscles hurt, and his urine is dark. Why?"),
+("case1","b","The antibiotic blocked the enzyme. Simvastatin went up, and the muscles broke down."),
+("case2","a","Case two. A woman takes warfarin. For tuberculosis, she gets rifampin. Two weeks later, her blood clots too easily. What happened to the warfarin?"),
+("case2","b","Rifampin is an inducer. Warfarin is destroyed faster, so it's too weak."),
+("case3","a","Case three. A man has a new stent, and takes clopidogrel. For his stomach, he buys omeprazole. Why is that a problem?"),
+("case3","b","Omeprazole blocks the enzyme that wakes up clopidogrel. The stent may close."),
+("end","a","So remember Cypri. Phase one: a small handle. Phase two: a big water-loving group. Inducer: slow, and the level falls. Inhibitor: fast, and the level rises. Prodrug: the opposite. And always ask about tea, juice, and tablets without a prescription."),
+("end","b","This is MedPath Academy. Next: one tablet, and five very different people."),
+]
+SAY=[("C Y P three A four","sip three ayy four"),("one A two","one ayy two"),("two D six","two dee six"),("two E one","two ee one"),("NAPQI","napkey"),("QT","kew tee"),("DNA","dee en ay"),("vitamin B six","vitamin bee six")]
+IPA={"cypri":"sˈɪpɹi","cypris":"sˈɪpɹiz","ayy":"ˈeɪ","napkey":"nˈæpkiː","lorazepam":"lɚɹˈæzəpˌæm","diazepam":"daɪˈæzəpˌæm","glucuronidation":"ɡluːkjˌʊɹənɪdˈeɪʃən","codeine":"kˈoʊdiːn","clopidogrel":"kloʊpˈɪdəɡɹˌɛl","enalapril":"ɪnˈæləpɹɪl","enalaprilat":"ɪnˈæləpɹɪlˌæt","prodrugs":"pɹˈoʊdɹˌʌɡz","rifampin":"ɹɪfˈæmpɪn","carbamazepine":"kˌɑːɹbəmˈæzəpˌiːn","phenytoin":"fˈɛnɪtˌoʊɪn","phenobarbital":"fˌiːnoʊbˈɑːɹbɪtˌɔːl","wort":"wˈɜːt","clarithromycin":"klˌæɹɪθɹoʊmˈaɪsɪn","erythromycin":"ɪɹˌɪθɹəmˈaɪsɪn","azole":"ˈæzoʊl","ritonavir":"ɹɪtˈoʊnəvˌɪɹ","diltiazem":"dɪltˈaɪəzˌɛm","verapamil":"vɚɹˈæpəmˌɪl","amiodarone":"ˌæmiˈoʊdɚɹˌoʊn","warfarin":"wˈɔːɹfɚɹɪn","simvastatin":"sˈɪmvəstˌætɪn","tacrolimus":"tækɹˈoʊlɪməs","cyclosporine":"sˌaɪkləspˈɔːɹiːn","serotonin":"sˌɛɹətˈoʊnɪn","antipsychotics":"ˌæntisaɪkˈɑːɾɪks","methadone":"mˈɛθədˌoʊn","torsades":"tɔːɹsˈɑːd","magnesium":"mæɡnˈiːziəm","acetylators":"əsˈɛtɪlˌeɪɾɚz","isoniazid":"ˌaɪsənˈaɪəzɪd","acetylcysteine":"əsˌiːtəlsˈɪstiːn","omeprazole":"oʊmˈɛpɹəzˌoʊl","inducer":"ɪndˈuːsɚ","inducers":"ɪndˈuːsɚz","inhibitor":"ɪnhˈɪbɪɾɚ","acetate":"ˈæsɪtˌeɪt","sulfate":"sˈʌlfeɪt","opioid":"ˈoʊpiˌɔɪd","antifungals":"ˌæntifˈʌŋɡəlz","potassium":"pətˈæsiəm"}
+MED=1
+KEY=-4
+BPM=118
+POPS=[("one","a",.3),("two","a",.12),("two","a",.3),("ind","a",.2),("ind","a",.4),("vic","a",.12),("vic","a",.4),("vic","a",.62)]
+HITS=[("hook","a",.83),("hook","a",.98),("hook","b",.08),("inh","a",.1),("add","a",.25),("rescue","a",.98)]

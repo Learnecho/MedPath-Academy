@@ -15,3 +15,4 @@ Do not repeat g-pharm (pharmacogenomics) or b-signal (second messengers): refer 
 
 Characters: see the list at the end of dev/video/anime/README.md.
 Progress (done = film in content/rvx.js; `claim.py next 5 --pharm` prints how many are left):
+- Dec 27: x-pk (Dot), deepened in rx1.js.
