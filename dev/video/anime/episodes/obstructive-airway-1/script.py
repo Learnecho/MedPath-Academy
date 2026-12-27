@@ -27,7 +27,7 @@ S=[
 ("end","b","This is MedPath Academy. Our boy got help in time, and he slept until noon. But some airways don't open again. Next: a lung that loses its elastic."),
 ]
 SAY=[("FEV1","F E V one"),("FVC","F V C"),("IL-4","I L four"),("IL-5","I L five"),("IL-13","I L thirteen"),("IgE","I G E"),("Th2","T H two"),("MedPath","Med Path")]
-IPA={"brona":"bɹˈoʊnə","asthma":"ˈæzmə","asthmaticus":"æzmˈæɾɪkəs","atopic":"eɪtˈɑːpɪk","non-atopic":"nˌɑːn eɪtˈɑːpɪk","bronchodilator":"bɹˌɑːŋkoʊdˈaɪleɪɾɚ","eosinophil":"ˌiːəsˈɪnəfɪl","eosinophils":"ˌiːəsˈɪnəfˌɪlz","histamine":"hˈɪstəmˌiːn","prostaglandin":"pɹˌɑːstəɡlˈændɪn","interleukin":"ˌɪntɚlˈuːkɪn","curschmann":"kˈɜːʃmən","charcot-leyden":"ʃɑːɹkˈoʊ lˈaɪdən","creola":"kɹiˈoʊlə","arachidonic":"ˌæɹəkɪdˈɑːnɪk","eczema":"ˈɛksəmə","sputum":"spjˈuːɾəm","mucus":"mjˈuːkəs","polyps":"pˈɑːlɪps","aspirin":"ˈæspɹɪn","wheezes":"wˈiːzᵻz","wheezing":"wˈiːzɪŋ","residual":"ɹɪzˈɪdʒuːəl","goblet":"ɡˈɑːblət"}
+IPA={"overreacts":"ˌoʊvɚ ɹiˈækts","overreact":"ˌoʊvɚ ɹiˈækt","brona":"bɹˈoʊnə","asthma":"ˈæzmə","asthmaticus":"æzmˈæɾɪkəs","atopic":"eɪtˈɑːpɪk","non-atopic":"nˌɑːn eɪtˈɑːpɪk","bronchodilator":"bɹˌɑːŋkoʊdˈaɪleɪɾɚ","eosinophil":"ˌiːəsˈɪnəfɪl","eosinophils":"ˌiːəsˈɪnəfˌɪlz","histamine":"hˈɪstəmˌiːn","prostaglandin":"pɹˌɑːstəɡlˈændɪn","interleukin":"ˌɪntɚlˈuːkɪn","curschmann":"kˈɜːʃmən","charcot-leyden":"ʃɑːɹkˈoʊ lˈaɪdən","creola":"kɹiˈoʊlə","arachidonic":"ˌæɹəkɪdˈɑːnɪk","eczema":"ˈɛksəmə","sputum":"spjˈuːɾəm","mucus":"mjˈuːkəs","polyps":"pˈɑːlɪps","aspirin":"ˈæspɹɪn","wheezes":"wˈiːzᵻz","wheezing":"wˈiːzɪŋ","residual":"ɹɪzˈɪdʒuːəl","goblet":"ɡˈɑːblət"}
 MED=1
 KEY=5
 BPM=86

@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:03,207
+It's three in the morning. He's nine years old.
+
+2
+00:00:03,207 --> 00:00:07,606
+He sits on the edge of his bed, with his shoulders up, and every breath out
+
+3
+00:00:07,606 --> 00:00:11,535
+sings like a flute. His mother hears the whistle, and she's afraid.
+
+4
+00:00:11,535 --> 00:00:13,823
+Then, after a while, the whistle stops.
+
+5
+00:00:13,823 --> 00:00:17,928
+It's quiet. Is he better? No! This is the most dangerous moment of the
+
+6
+00:00:17,928 --> 00:00:18,280
+night.
+
+7
+00:00:18,780 --> 00:00:23,502
+To understand it, meet Brona. Brona is a small airway, deep in the lung.
+
+8
+00:00:23,502 --> 00:00:28,093
+Inside, she has a thin, wet skin. Outside, she wears a scarf of smooth
+
+9
+00:00:28,093 --> 00:00:31,176
+muscle. When the scarf is loose, the air flows.
+
+10
+00:00:31,176 --> 00:00:34,258
+But when it gets tight, nobody can breathe out.
+
+11
+00:00:35,409 --> 00:00:38,956
+First, the big picture. There are two families of lung disease.
+
+12
+00:00:38,956 --> 00:00:41,208
+In the first one, the air can't get out.
+
+13
+00:00:41,208 --> 00:00:45,375
+That's obstruction. In the second one, the lung is stiff or small, and the
+
+14
+00:00:45,375 --> 00:00:48,640
+air can't get in. That's restriction. How do you find out?
+
+15
+00:00:48,640 --> 00:00:52,075
+Take a deep breath, and blow, as hard and as long as you can.
+
+16
+00:00:52,075 --> 00:00:56,073
+All the air you blow out is the FVC. The air of the first second is the
+
+17
+00:00:56,073 --> 00:01:00,239
+FEV1. A healthy person blows out about eighty percent in the first second.
+
+18
+00:01:00,739 --> 00:01:03,433
+In obstruction, the air comes out slowly.
+
+19
+00:01:03,433 --> 00:01:07,376
+So the FEV1 divided by the FVC falls below zero point seven.
+
+20
+00:01:07,376 --> 00:01:11,450
+The old air is trapped, and the chest blows up like a balloon.
+
+21
+00:01:11,450 --> 00:01:15,195
+So the residual volume and the total lung capacity go up.
+
+22
+00:01:15,195 --> 00:01:17,955
+In restriction, all the volumes are small.
+
+23
+00:01:17,955 --> 00:01:22,555
+The ratio is normal, or even high, but the total lung capacity is low.
+
+24
+00:01:22,555 --> 00:01:26,826
+Remember: a low ratio is obstruction. A low total is restriction.
+
+25
+00:01:27,977 --> 00:01:31,054
+So, what is asthma? It's an airway that overreacts.
+
+26
+00:01:31,054 --> 00:01:34,372
+Cold air, house dust, pollen, a virus, sport, or smoke.
+
+27
+00:01:34,372 --> 00:01:37,448
+For other people, that's nothing. But Brona panics.
+
+28
+00:01:37,448 --> 00:01:41,792
+The scarf gets tight. The skin swells. And the glands make thick, sticky
+
+29
+00:01:41,792 --> 00:01:46,075
+mucus. He wheezes, he coughs, and his chest feels tight, most of all at
+
+30
+00:01:46,075 --> 00:01:48,609
+night. But here's the key. It can go back!
+
+31
+00:01:48,609 --> 00:01:50,962
+With a bronchodilator, she opens again.
+
+32
+00:01:50,962 --> 00:01:52,531
+Reversible: that's asthma.
+
+33
+00:01:53,681 --> 00:01:56,862
+Why does she overreact? Often, it's an allergy.
+
+34
+00:01:56,862 --> 00:02:00,179
+The first time the pollen comes, nothing happens.
+
+35
+00:02:00,179 --> 00:02:05,120
+But a T cell learns it. It becomes a Th2 cell, and it gives three orders.
+
+36
+00:02:05,120 --> 00:02:08,775
+IL-4: B cells, make IgE! IL-5: eosinophils, come here!
+
+37
+00:02:08,775 --> 00:02:13,039
+IL-13: more mucus, please! The IgE sits down on the mast cells.
+
+38
+00:02:13,039 --> 00:02:15,747
+And now, Boomer the mast cell is loaded.
+
+39
+00:02:16,248 --> 00:02:20,166
+The next time, the pollen touches the IgE, and Boomer explodes!
+
+40
+00:02:20,166 --> 00:02:24,705
+Within minutes, histamine, prostaglandin, and leukotrienes pull the scarf
+
+41
+00:02:24,705 --> 00:02:29,245
+tight. That's the early phase. A few hours later, the eosinophils arrive.
+
+42
+00:02:29,245 --> 00:02:33,847
+Their major basic protein burns the skin of the airway, and the nerves lie
+
+43
+00:02:33,847 --> 00:02:38,263
+open. That's the late phase. And that's why she stays nervous for days.
+
+44
+00:02:39,413 --> 00:02:43,900
+Quick check. In allergic asthma, one messenger calls the eosinophils, and
+
+45
+00:02:43,900 --> 00:02:45,989
+keeps them alive. Which one is it?
+
+46
+00:02:50,990 --> 00:02:56,156
+Interleukin five. IL-4 makes IgE, and IL-13 makes mucus.
+
+47
+00:02:58,306 --> 00:03:03,040
+There are two types of patients. Atopic asthma starts in childhood.
+
+48
+00:03:03,040 --> 00:03:08,197
+The child also has eczema, or hay fever, and allergies run in the family.
+
+49
+00:03:08,197 --> 00:03:11,094
+Non-atopic asthma often starts in adults.
+
+50
+00:03:11,094 --> 00:03:15,192
+There's no allergy. A virus, cold air, or smoke is enough.
+
+51
+00:03:16,342 --> 00:03:20,541
+Now look at what they cough up. Three strange names, and all of them make
+
+52
+00:03:20,541 --> 00:03:24,855
+sense. Curschmann spirals are twisted plugs of mucus, shaped like the small
+
+53
+00:03:24,855 --> 00:03:29,054
+airways. Charcot-Leyden crystals look like two pyramids, and they're made
+
+54
+00:03:29,054 --> 00:03:33,310
+from eosinophil protein. And Creola bodies are clumps of airway cells that
+
+55
+00:03:33,310 --> 00:03:37,509
+fell off the wall. In the wall itself, you see a thick basement membrane,
+
+56
+00:03:37,509 --> 00:03:40,270
+more goblet cells, big glands, and thick muscle.
+
+57
+00:03:41,420 --> 00:03:45,828
+Quick check. In the sputum, you see long crystals with two sharp ends, like
+
+58
+00:03:45,828 --> 00:03:48,532
+double pyramids. Which cell do they come from?
+
+59
+00:03:53,532 --> 00:03:56,299
+The eosinophil. They're Charcot-Leyden crystals.
+
+60
+00:03:58,448 --> 00:04:01,098
+Some patients have three problems together:
+
+61
+00:04:01,098 --> 00:04:03,563
+asthma, polyps in the nose, and aspirin.
+
+62
+00:04:03,563 --> 00:04:06,521
+Why aspirin? It blocks one road, cyclooxygenase.
+
+63
+00:04:06,521 --> 00:04:10,588
+So more arachidonic acid takes the other road, and that road makes
+
+64
+00:04:10,588 --> 00:04:13,053
+leukotrienes. They pull the scarf tight.
+
+65
+00:04:13,053 --> 00:04:17,613
+A simple painkiller becomes dangerous. And in asthma that burns for years,
+
+66
+00:04:17,613 --> 00:04:20,632
+the wall is rebuilt, with scars and thick muscle.
+
+67
+00:04:20,632 --> 00:04:23,344
+Then Brona doesn't open completely any more.
+
+68
+00:04:24,494 --> 00:04:28,773
+And now, back to our boy. His attack doesn't stop with the usual medicine.
+
+69
+00:04:28,773 --> 00:04:31,202
+That's status asthmaticus. Think about it:
+
+70
+00:04:31,202 --> 00:04:35,366
+a whistle needs moving air. If the airway is closed by muscle and mucus,
+
+71
+00:04:35,366 --> 00:04:38,604
+there's no air, and no whistle. That's the silent chest.
+
+72
+00:04:38,604 --> 00:04:42,595
+And look at the carbon dioxide. In an attack, he breathes fast, so it
+
+73
+00:04:42,595 --> 00:04:46,354
+should be low. If it becomes normal, or high, he's getting tired.
+
+74
+00:04:46,354 --> 00:04:48,378
+He needs intensive care, right now.
+
+75
+00:04:49,528 --> 00:04:52,299
+Quick check. A girl has a bad asthma attack.
+
+76
+00:04:52,299 --> 00:04:56,960
+After one hour, the wheezing is gone, she's sleepy, and her carbon dioxide
+
+77
+00:04:56,960 --> 00:04:59,795
+went from low to high. Is she getting better?
+
+78
+00:05:04,795 --> 00:05:07,635
+No. It's a silent chest, and she's exhausted.
+
+79
+00:05:07,635 --> 00:05:08,771
+It's an emergency.
+
+80
+00:05:10,921 --> 00:05:16,015
+Now, three patients. Case one. A boy has eczema, and he coughs at night.
+
+81
+00:05:16,015 --> 00:05:21,108
+Between the attacks, he's well. In an attack, his FEV1 ratio is low, and
+
+82
+00:05:21,108 --> 00:05:24,503
+after a bronchodilator, it's normal. What is it?
+
+83
+00:05:29,503 --> 00:05:32,415
+Atopic asthma. The obstruction is reversible.
+
+84
+00:05:34,565 --> 00:05:38,254
+Case two. A woman of forty has asthma, and polyps in her nose.
+
+85
+00:05:38,254 --> 00:05:42,301
+She takes an aspirin for a headache. Twenty minutes later, she can't
+
+86
+00:05:42,301 --> 00:05:44,563
+breathe. What pulls her airways tight?
+
+87
+00:05:49,563 --> 00:05:52,320
+Leukotrienes. Aspirin blocks the other road.
+
+88
+00:05:54,470 --> 00:05:59,822
+Case three. A man is short of breath. His FEV1 ratio is zero point eight
+
+89
+00:05:59,822 --> 00:06:02,870
+five, and his total lung capacity is low.
+
+90
+00:06:02,870 --> 00:06:03,985
+Is this asthma?
+
+91
+00:06:08,984 --> 00:06:12,877
+No. It's restriction. The ratio is fine, but the lung is small.
+
+92
+00:06:15,027 --> 00:06:19,445
+So, a low ratio is obstruction, and a low total is restriction.
+
+93
+00:06:19,445 --> 00:06:22,179
+Asthma overreacts, and it's reversible.
+
+94
+00:06:22,179 --> 00:06:25,685
+Four, five, thirteen: IgE, eosinophils, and mucus.
+
+95
+00:06:25,685 --> 00:06:28,560
+First the mast cell, then the eosinophil.
+
+96
+00:06:28,560 --> 00:06:32,206
+In the sputum: spirals, crystals, and Creola bodies.
+
+97
+00:06:32,206 --> 00:06:34,941
+Aspirin opens the road to leukotrienes.
+
+98
+00:06:34,941 --> 00:06:37,114
+And a silent chest is an alarm.
+
+99
+00:06:37,614 --> 00:06:42,894
+This is MedPath Academy. Our boy got help in time, and he slept until noon.
+
+100
+00:06:42,894 --> 00:06:45,709
+But some airways don't open again. Next:
+
+101
+00:06:45,709 --> 00:06:47,821
+a lung that loses its elastic.
