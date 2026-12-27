@@ -1,0 +1,419 @@
+1
+00:00:00,450 --> 00:00:03,888
+A young man gets a throat spray before a stomach test.
+
+2
+00:00:03,888 --> 00:00:08,091
+Twenty minutes later, he's blue! The doctors give him pure oxygen.
+
+3
+00:00:08,091 --> 00:00:10,829
+Nothing changes. Then they take some blood.
+
+4
+00:00:10,829 --> 00:00:13,440
+It isn't red. It's brown, like chocolate.
+
+5
+00:00:13,440 --> 00:00:15,159
+What happened to his blood?
+
+6
+00:00:15,659 --> 00:00:20,591
+This is Tetra. She's hemoglobin: four protein chains, with four seats for
+
+7
+00:00:20,591 --> 00:00:25,523
+oxygen. And she has two opposite jobs. In the lungs, she must hold oxygen
+
+8
+00:00:25,523 --> 00:00:28,360
+tight. In the muscles, she must let it go.
+
+9
+00:00:28,360 --> 00:00:30,319
+How can one molecule do both?
+
+10
+00:00:31,469 --> 00:00:36,086
+Look at one seat. It's called heme: a flat ring, with an iron in the
+
+11
+00:00:36,086 --> 00:00:39,888
+middle. This iron is iron two plus. It holds one oxygen.
+
+12
+00:00:39,888 --> 00:00:43,147
+From the other side, a histidine holds the iron.
+
+13
+00:00:43,147 --> 00:00:45,795
+So one hemoglobin carries four oxygens.
+
+14
+00:00:45,795 --> 00:00:50,344
+And one red cell has about two hundred seventy million hemoglobins!
+
+15
+00:00:51,494 --> 00:00:54,107
+Muscle has her little brother: myoglobin.
+
+16
+00:00:54,107 --> 00:00:58,824
+He has only one chain, and one seat. He grabs oxygen, and he holds it very
+
+17
+00:00:58,824 --> 00:01:02,713
+tight. He gives it back only when the muscle is almost empty.
+
+18
+00:01:02,713 --> 00:01:05,390
+He's a good store, but a bad delivery man.
+
+19
+00:01:06,540 --> 00:01:10,774
+Tetra is smarter. She has two shapes. Without oxygen, she's tense:
+
+20
+00:01:10,774 --> 00:01:15,457
+the T state. Salt bridges tie her four chains together, and the seats are
+
+21
+00:01:15,457 --> 00:01:18,215
+hard to take. The first oxygen has to push.
+
+22
+00:01:18,215 --> 00:01:22,577
+But when it sits down, it pulls on the iron, and some bridges break.
+
+23
+00:01:23,076 --> 00:01:28,007
+Now she begins to relax: the R state. The next oxygens sit down easily.
+
+24
+00:01:28,007 --> 00:01:31,479
+One helps the other. This is called cooperativity.
+
+25
+00:01:32,630 --> 00:01:37,316
+That's why her curve looks like an S. In the lungs, the oxygen pressure is
+
+26
+00:01:37,316 --> 00:01:39,912
+about one hundred, and she's almost full.
+
+27
+00:01:39,912 --> 00:01:44,282
+In resting tissue, it's forty. She's still seventy-five percent full:
+
+28
+00:01:44,282 --> 00:01:47,385
+a good reserve. In a working muscle, it's twenty.
+
+29
+00:01:47,385 --> 00:01:49,918
+Now she has given away about two thirds.
+
+30
+00:01:49,918 --> 00:01:53,654
+She's half full at twenty-seven. This number is called P50.
+
+31
+00:01:54,804 --> 00:01:58,095
+Quick check. Which shape of hemoglobin holds oxygen tightly?
+
+32
+00:02:03,095 --> 00:02:07,638
+The R state: relaxed, full, and tight. The T state lets oxygen go.
+
+33
+00:02:09,788 --> 00:02:12,679
+But how does she know which muscle needs more?
+
+34
+00:02:12,679 --> 00:02:16,577
+The muscle tells her! It makes carbon dioxide, acid, and heat.
+
+35
+00:02:16,577 --> 00:02:19,154
+The protons build the salt bridges again.
+
+36
+00:02:19,154 --> 00:02:22,737
+So she becomes tense, and drops her oxygen exactly there.
+
+37
+00:02:22,737 --> 00:02:26,131
+The curve moves to the right. This is the Bohr effect.
+
+38
+00:02:27,281 --> 00:02:32,235
+On the way back, she takes the trash. About seventy percent of the carbon
+
+39
+00:02:32,235 --> 00:02:35,356
+dioxide travels as bicarbonate, in the plasma.
+
+40
+00:02:35,356 --> 00:02:39,224
+A part sits on the ends of her chains, never on the iron.
+
+41
+00:02:39,224 --> 00:02:43,906
+In the lungs, new oxygen pushes protons and carbon dioxide off again.
+
+42
+00:02:43,906 --> 00:02:45,738
+This is the Haldane effect.
+
+43
+00:02:46,888 --> 00:02:51,055
+She has one more helper: BPG. Red cells make it from glycolysis.
+
+44
+00:02:51,055 --> 00:02:55,874
+It's very negative, and it fits into the middle of the tense shape, like a
+
+45
+00:02:55,874 --> 00:02:59,194
+wedge in a door. So she lets oxygen go more easily.
+
+46
+00:02:59,194 --> 00:03:03,296
+High in the mountains, or with anemia, red cells make more BPG.
+
+47
+00:03:03,296 --> 00:03:05,901
+In old stored blood, there's less of it.
+
+48
+00:03:07,051 --> 00:03:10,074
+A baby in the womb uses another hemoglobin:
+
+49
+00:03:10,074 --> 00:03:13,660
+HbF. It has two alpha chains, and two gamma chains.
+
+50
+00:03:13,660 --> 00:03:18,652
+Gamma chains hold BPG only weakly. So HbF holds oxygen tighter, and can
+
+51
+00:03:18,652 --> 00:03:23,715
+take it from the mother's blood. After birth, beta chains slowly replace
+
+52
+00:03:23,715 --> 00:03:26,949
+the gamma chains. This takes about six months.
+
+53
+00:03:28,099 --> 00:03:32,680
+Quick check. A muscle works hard. Acid, heat, and carbon dioxide go up.
+
+54
+00:03:32,680 --> 00:03:34,358
+Where does the curve move?
+
+55
+00:03:39,358 --> 00:03:43,046
+To the right. That means: more oxygen for the muscle that needs it.
+
+56
+00:03:45,196 --> 00:03:49,136
+Now, the thieves. Carbon monoxide has no color, and no smell.
+
+57
+00:03:49,136 --> 00:03:53,980
+It sits on the same iron, more than two hundred times stronger than oxygen.
+
+58
+00:03:53,980 --> 00:03:58,630
+And it does a second bad thing. It locks the other seats in the R state.
+
+59
+00:03:58,630 --> 00:04:01,213
+So the oxygen that's left can't get out.
+
+60
+00:04:01,213 --> 00:04:02,569
+The curve moves left.
+
+61
+00:04:03,069 --> 00:04:05,383
+And the normal finger sensor is fooled.
+
+62
+00:04:05,383 --> 00:04:09,000
+It can show one hundred percent, while the brain is starving!
+
+63
+00:04:09,000 --> 00:04:13,449
+So don't trust it. Give pure oxygen at once, and measure carbon monoxide in
+
+64
+00:04:13,449 --> 00:04:14,042
+the blood.
+
+65
+00:04:15,191 --> 00:04:19,986
+And our blue man? The spray changed his iron, from two plus to three plus.
+
+66
+00:04:19,986 --> 00:04:23,615
+That's methemoglobin. Iron three plus can't hold oxygen.
+
+67
+00:04:23,615 --> 00:04:26,725
+And the other seats hold their oxygen too tight.
+
+68
+00:04:26,725 --> 00:04:31,067
+The blood turns brown, and the finger sensor stays near eighty-five
+
+69
+00:04:31,067 --> 00:04:33,076
+percent, even with pure oxygen.
+
+70
+00:04:33,575 --> 00:04:38,575
+The treatment is methylene blue. It helps the red cell to change the iron
+
+71
+00:04:38,575 --> 00:04:41,520
+back to two plus. Yes! He turns pink again.
+
+72
+00:04:41,520 --> 00:04:46,520
+But be careful with G6PD deficiency. There, the drug doesn't work, and it
+
+73
+00:04:46,520 --> 00:04:48,026
+can destroy red cells.
+
+74
+00:04:49,176 --> 00:04:54,404
+Now, one wrong bead. In HbS, glutamate number six of the beta chain becomes
+
+75
+00:04:54,404 --> 00:04:57,958
+valine. Valine is oily, so it makes a sticky patch.
+
+76
+00:04:57,958 --> 00:05:03,046
+When oxygen leaves, the molecules join into long fibers, and the red cell
+
+77
+00:05:03,046 --> 00:05:07,228
+becomes a sickle. In HbC, the same glutamate becomes lysine.
+
+78
+00:05:07,228 --> 00:05:11,270
+HbC makes crystals, not fibers, and the disease is milder.
+
+79
+00:05:12,420 --> 00:05:16,033
+Sometimes a chain is normal, but there's too little of it.
+
+80
+00:05:16,033 --> 00:05:20,581
+This is thalassemia. For alpha, you have four genes, and usually some are
+
+81
+00:05:20,581 --> 00:05:24,817
+deleted. For beta, you have two genes, usually with small mutations.
+
+82
+00:05:24,817 --> 00:05:29,240
+In severe beta thalassemia, the lonely alpha chains stick together, and
+
+83
+00:05:29,240 --> 00:05:31,732
+kill young red cells in the bone marrow.
+
+84
+00:05:32,882 --> 00:05:35,366
+Quick check. Which iron can't carry oxygen?
+
+85
+00:05:40,367 --> 00:05:44,618
+Iron three plus. Hemoglobin with this iron is called methemoglobin.
+
+86
+00:05:46,767 --> 00:05:51,149
+Now, three patients. Case one. On a cold night, a mother and two children
+
+87
+00:05:51,149 --> 00:05:55,591
+wake up with headache and vomiting. There's an old gas heater in the room.
+
+88
+00:05:55,591 --> 00:05:58,233
+The finger sensor shows ninety-nine percent.
+
+89
+00:05:58,233 --> 00:05:59,493
+What do you do first?
+
+90
+00:06:04,493 --> 00:06:07,283
+Give pure oxygen, and measure carbon monoxide.
+
+91
+00:06:07,283 --> 00:06:09,466
+The sensor can't see the difference.
+
+92
+00:06:11,616 --> 00:06:15,518
+Case two. A woman moves to a town, four thousand meters high.
+
+93
+00:06:15,518 --> 00:06:19,868
+In the first days, she's weak. After some days, her tissues get more
+
+94
+00:06:19,868 --> 00:06:24,153
+oxygen. Her lungs didn't change. What went up inside her red cells?
+
+95
+00:06:29,153 --> 00:06:34,022
+BPG. It moves the curve to the right, so hemoglobin lets go more easily.
+
+96
+00:06:36,172 --> 00:06:38,785
+Case three. A boy was healthy at birth.
+
+97
+00:06:38,785 --> 00:06:42,804
+Now he's eight months old, very pale, and his spleen is big.
+
+98
+00:06:42,804 --> 00:06:46,555
+He has almost only HbF. Why did he become sick only now?
+
+99
+00:06:51,555 --> 00:06:55,695
+Beta chains are missing. Gamma chains protected him, until they were
+
+100
+00:06:55,695 --> 00:06:58,252
+switched off. It's beta thalassemia major.
+
+101
+00:07:00,403 --> 00:07:04,625
+So remember Tetra. Tense lets go, relaxed holds tight.
+
+102
+00:07:04,625 --> 00:07:09,551
+Right shift means release: acid, heat, carbon dioxide, and BPG.
+
+103
+00:07:09,551 --> 00:07:14,633
+Left shift means locked: carbon monoxide, HbF, and methemoglobin.
+
+104
+00:07:14,633 --> 00:07:17,760
+And only iron two plus can carry oxygen.
+
+105
+00:07:18,261 --> 00:07:22,904
+This is MedPath Academy. Next: collagen, the rope that holds you together.

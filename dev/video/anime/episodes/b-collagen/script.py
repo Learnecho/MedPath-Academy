@@ -1,0 +1,37 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","An old man lives alone. He eats only toast and tea. Now his gums bleed, and purple spots cover his legs. Then something strange happens. A scar on his belly, twenty years old, opens again! Why would an old wound fall apart?"),
+("hook","b","This is Trix. She's collagen: three chains, twisted into one strong rope. She's the most common protein in your body. She holds skin, bone, and blood vessels together. But no rope lasts forever. Old ropes are cut, and new ones must be made. Every day."),
+("chain","a","Look closely at one chain. Every third bead is glycine, the smallest amino acid. Why? Because the three chains meet in the middle, and there's almost no room. Only glycine fits. The other two places are often proline, and hydroxyproline. So the pattern is: glycine, X, Y, again and again."),
+("make","a","How does a fibroblast make a rope? Step one: ribosomes make long chains, and push them into the ER. Step two: enzymes put OH groups on proline and lysine. For this, they need vitamin C, and iron. Step three: sugars are added to some of the lysines. Step four: three chains find each other, and twist together, like a zipper. This is procollagen. The OH groups hold the rope tight."),
+("make","b","Now she leaves the cell. Outside, scissors cut off the loose ends. These clean ropes line up, each one a small step behind the other, and build a fibril. And last, the most important knot. The enzyme lysyl oxidase, with copper, makes cross-links between the ropes. Now she's as strong as steel."),
+("ck1","a","Quick check. Which vitamin do you need, to put OH groups on collagen?"),
+("ck1","b","Vitamin C. It keeps the iron in the enzyme ready to work."),
+("scurvy","a","Now you understand the old man. No vitamin C, so there are no OH groups. The three chains can't hold together. Small blood vessels break. So his gums bleed, and red spots appear around the hairs. The hairs twist, like a corkscrew. And the scar? Even a scar is always renewed. Old ropes are cut, but no good ropes replace them. So it opens. This is scurvy. With vitamin C, he feels better in a few days."),
+("types","a","There are many types of collagen. Learn four. Type one is the strong one: bone, skin, and tendon. Type two is for cartilage. Type three stretches a little: blood vessels, bowel, uterus, and fresh wounds. Type four isn't a rope at all. It's a net: the basement membrane. If this net is broken from birth, it's Alport syndrome. The kidneys, the ears, and the eyes suffer."),
+("oi","a","Now, a broken gene. A little girl breaks her arm, when she only lifts a toy. It's her fifth fracture. And the white of her eyes looks blue. This is osteogenesis imperfecta: a problem with type one collagen. Sometimes there's too little rope. Sometimes a bigger amino acid takes the place of glycine. Then the rope can't twist, and it's worse. Her teeth can be weak, and her hearing can fail."),
+("eds","a","In Ehlers-Danlos syndrome, the joints bend too far, the skin stretches, and every small bump leaves a bruise. The classic type is a problem with type five collagen. But the dangerous one is the vascular type: type three. Then an artery, the bowel, or the uterus can suddenly tear."),
+("ck2","a","Quick check. A child has many fractures, and blue sclerae. Which collagen is the problem?"),
+("ck2","b","Type one. It's the collagen of bone, and of the white of the eye."),
+("menkes","a","And copper? A baby boy has pale, twisted hair, like steel wool. His muscles are weak, and he has seizures. In Menkes disease, a copper pump is broken. Copper gets stuck in the cells of the gut. So lysyl oxidase has no copper. No copper, no cross-links."),
+("elastin","a","A rope is strong, but it doesn't stretch. Your lungs and your big arteries need something else: elastin. It's like a rubber band. Its chains are tied together at their lysines, by the same enzyme, lysyl oxidase. You pull, it gets long. You let go, it jumps back. And it needs a frame to grow on: fibrillin."),
+("marfan","a","In Marfan syndrome, the frame is broken: the gene for fibrillin one. The patient is tall. His arms and fingers are very long. The lens of the eye slips, usually up. And the most dangerous part: the aorta gets wide, and can tear. Fibrillin also holds back a growth signal, called TGF beta. So we watch the aorta, and give a beta blocker, or losartan."),
+("elast","a","The rubber band also has an enemy. Neutrophils carry elastase: scissors for elastin. In a healthy lung, a guard stops them: alpha-1 antitrypsin. If the guard is missing, the scissors cut the walls of the lung. This is emphysema. And smoke does two bad things. It calls more neutrophils, and it switches off the guard!"),
+("ck3","a","Quick check. What does alpha-1 antitrypsin stop?"),
+("ck3","b","Elastase from neutrophils. So it protects the rubber bands of the lung."),
+("case1","a","Now, three patients. Case one. A woman of twenty-six has sudden, terrible belly pain. Her skin is thin, and you can see her veins. Her bowel is torn. Her father died young, from a torn artery. Which collagen is weak?"),
+("case1","b","Type three. This is the vascular type of Ehlers-Danlos syndrome."),
+("case2","a","Case two. A basketball player of twenty-two is very tall, with long, thin fingers. Suddenly, he has tearing pain in the chest and back. As a child, he had an operation because of his lens. Which protein is broken?"),
+("case2","b","Fibrillin one. He has Marfan syndrome, and his aorta is tearing."),
+("case3","a","Case three. A boy of four eats only plain noodles and biscuits. Now his legs hurt, and he won't walk. His gums are swollen and purple. Which step of collagen fails?"),
+("case3","b","Adding OH groups. He has scurvy, and he needs vitamin C."),
+("end","a","So remember Trix. Glycine sits at every third place. Vitamin C adds the OH groups. Copper makes the cross-links. Type one is bone, type two is cartilage, type three is vessels, and type four is the net. And elastin is the rubber band, on a frame of fibrillin."),
+("end","b","This is MedPath Academy. Next: enzymes, the machines that make life fast."),
+]
+SAY=[("glycine, X, Y,","glycine, exx, wyx,"),("OH groups","ohx groups"),("the ER.","the ee arx."),("TGF beta","teegeex beta"),("lpha-1","lpha one")]
+IPA={"trix":"tɹˈɪks","collagen":"kˈɑːlədʒən","procollagen":"pɹoʊkˈɑːlədʒən","exx":"ˈɛks","wyx":"wˈaɪ","ohx":"ˌoʊˈeɪtʃ","arx":"ˈɑːɹ","teegeex":"tˌiːdʒˌiːˈɛf","glycine":"ɡlˈaɪsiːn","proline":"pɹˈoʊliːn","hydroxyproline":"haɪdɹˌɑːksipɹˈoʊliːn","lysine":"lˈaɪsiːn","lysines":"lˈaɪsiːnz","lysyl":"lˈaɪsɪl","oxidase":"ˈɑːksɪdˌeɪs","fibroblast":"fˈaɪbɹəblˌæst","ribosomes":"ɹˈaɪbəsˌoʊmz","fibril":"fˈaɪbɹəl","cartilage":"kˈɑːɹɾəlɪdʒ","alport":"ˈɔːlpɔːɹt","osteogenesis":"ˌɑːstioʊdʒˈɛnəsɪs","imperfecta":"ˌɪmpɚfˈɛktə","ehlers-danlos":"ˈeɪlɚz dˈænlɑːs","sclerae":"sklˈɛɹiː","menkes":"mˈɛŋkiːz","elastin":"ɪlˈæstɪn","elastase":"ɪlˈæsteɪs","fibrillin":"faɪbɹˈɪlɪn","marfan":"mˈɑːɹfæn","aorta":"eɪˈɔːɹɾə","losartan":"loʊsˈɑːɹtən","antitrypsin":"ˌæntitɹˈɪpsɪn","neutrophils":"nˈuːtɹəfˌɪlz","emphysema":"ˌɛmfɪzˈiːmə","scurvy":"skˈɜːvi","uterus":"jˈuːɾɚɹəs","basement":"bˈeɪsmənt","vascular":"vˈæskjəlɚ","seizures":"sˈiːʒɚz"}
+MED=1
+KEY=3
+BPM=96
+POPS=[("chain","a",.15),("chain","a",.6),("types","a",.17),("types","a",.33),("types","a",.42),("types","a",.63),("make","a",.12),("make","a",.27),("make","a",.6),("make","a",.72)]
+HITS=[("hook","a",.72),("make","b",.62),("scurvy","a",.78),("eds","a",.85),("elast","a",.95),("oi","a",.15)]
