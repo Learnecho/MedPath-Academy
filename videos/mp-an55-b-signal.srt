@@ -1,0 +1,415 @@
+1
+00:00:00,450 --> 00:00:02,995
+After a flood, a young woman gets sick.
+
+2
+00:00:02,995 --> 00:00:07,564
+Every hour, she loses about one liter of water, clear like rice water.
+
+3
+00:00:07,564 --> 00:00:10,566
+Her eyes are sunken. Her pulse is almost gone.
+
+4
+00:00:10,566 --> 00:00:13,569
+But the bacteria never even entered her cells.
+
+5
+00:00:13,569 --> 00:00:16,245
+One small toxin pressed one small switch.
+
+6
+00:00:16,245 --> 00:00:17,811
+And the switch is stuck!
+
+7
+00:00:18,311 --> 00:00:21,722
+This is Gus. He's a G protein, and he's the switch.
+
+8
+00:00:21,722 --> 00:00:25,533
+He sits under the cell membrane, and waits for a message.
+
+9
+00:00:25,533 --> 00:00:30,281
+With GTP, he's on. With GDP, he's off. And he has a little clock, so he
+
+10
+00:00:30,281 --> 00:00:33,224
+always switches himself off again. Normally.
+
+11
+00:00:34,374 --> 00:00:38,784
+Why does a cell need him? Many hormones, like adrenaline, can't pass the
+
+12
+00:00:38,784 --> 00:00:42,030
+oily membrane. So the message goes from hand to hand.
+
+13
+00:00:42,030 --> 00:00:45,399
+The hormone knocks outside: that's the first messenger.
+
+14
+00:00:45,399 --> 00:00:49,809
+The receptor feels it. And inside, a small second messenger runs through
+
+15
+00:00:49,809 --> 00:00:52,749
+the cell. At each step, the message gets louder.
+
+16
+00:00:52,749 --> 00:00:55,444
+One hormone can make thousands of molecules.
+
+17
+00:00:56,594 --> 00:01:01,680
+Watch Gus at work. The hormone sits on a receptor that crosses the membrane
+
+18
+00:01:01,680 --> 00:01:04,800
+seven times. Gus drops his GDP, and takes GTP.
+
+19
+00:01:04,800 --> 00:01:07,648
+He's on! His alpha part runs to an enzyme:
+
+20
+00:01:07,648 --> 00:01:10,971
+adenylyl cyclase. It changes ATP into cyclic AMP.
+
+21
+00:01:10,971 --> 00:01:15,989
+That's the second messenger. It wakes up protein kinase A, and this kinase
+
+22
+00:01:15,989 --> 00:01:19,176
+puts phosphates on many proteins. In the heart:
+
+23
+00:01:19,176 --> 00:01:22,296
+faster and stronger. In the liver: more sugar.
+
+24
+00:01:22,796 --> 00:01:26,286
+And then? Gus cuts his GTP to GDP, and stops.
+
+25
+00:01:26,286 --> 00:01:31,095
+Another enzyme, phosphodiesterase, breaks down the cyclic AMP.
+
+26
+00:01:31,095 --> 00:01:33,344
+Every good signal has an end.
+
+27
+00:01:34,494 --> 00:01:39,310
+Gus has two brothers. His full name is Gs, and the s means stimulate.
+
+28
+00:01:39,310 --> 00:01:43,080
+His brother Gi does the opposite. The i means inhibit.
+
+29
+00:01:43,080 --> 00:01:47,477
+He's the brake on adenylyl cyclase, so there's less cyclic AMP.
+
+30
+00:01:47,477 --> 00:01:50,898
+When the vagus nerve slows your heart, that's Gi.
+
+31
+00:01:50,898 --> 00:01:52,364
+Opioids use him, too.
+
+32
+00:01:53,514 --> 00:01:56,958
+The third brother is Gq. He goes to another enzyme:
+
+33
+00:01:56,958 --> 00:02:01,483
+phospholipase C. It cuts a fat of the membrane into two messengers.
+
+34
+00:02:01,483 --> 00:02:04,792
+IP3 swims to the ER, and opens the calcium store.
+
+35
+00:02:04,792 --> 00:02:09,587
+DAG stays in the membrane, and wakes up protein kinase C, together with
+
+36
+00:02:09,587 --> 00:02:12,829
+calcium. In the wall of a vessel, calcium means:
+
+37
+00:02:12,829 --> 00:02:16,746
+squeeze! Noradrenaline does this, at the alpha-1 receptor.
+
+38
+00:02:17,896 --> 00:02:21,177
+Quick check. Which second messenger opens the calcium store?
+
+39
+00:02:26,177 --> 00:02:30,750
+IP3. Then calcium flows out of the ER, and the muscle contracts.
+
+40
+00:02:32,900 --> 00:02:36,050
+Now, back to the sick woman. She has cholera.
+
+41
+00:02:36,050 --> 00:02:39,270
+The toxin puts a small tag on Gus: ADP-ribose.
+
+42
+00:02:39,270 --> 00:02:42,491
+Now he can't cut his GTP. His clock is broken.
+
+43
+00:02:42,491 --> 00:02:45,361
+He can't stop! Cyclic AMP goes up and up.
+
+44
+00:02:45,361 --> 00:02:49,911
+The gut opens its chloride channels, and salt and water pour out.
+
+45
+00:02:49,911 --> 00:02:52,361
+That's why she loses so much water.
+
+46
+00:02:52,862 --> 00:02:55,982
+And how do we save her? With water, salt, and sugar!
+
+47
+00:02:55,982 --> 00:03:00,301
+In the gut, there's another door. It takes sugar and sodium in together,
+
+48
+00:03:00,301 --> 00:03:03,361
+and water follows. The toxin can't close this door.
+
+49
+00:03:03,361 --> 00:03:05,881
+So a simple drink saves millions of lives.
+
+50
+00:03:05,881 --> 00:03:09,061
+If she's in shock, she needs fluid in the vein first.
+
+51
+00:03:10,210 --> 00:03:15,362
+Whooping cough has a similar toxin. But it puts the tag on Gi, the brake.
+
+52
+00:03:15,362 --> 00:03:20,302
+Now he can't hear the receptor. No brake, so cyclic AMP goes up again.
+
+53
+00:03:20,302 --> 00:03:24,466
+Cholera holds the gas pedal down. Pertussis cuts the brake.
+
+54
+00:03:25,616 --> 00:03:28,997
+Quick check. What does cholera toxin do to the Gs protein?
+
+55
+00:03:33,998 --> 00:03:37,360
+It keeps him switched on. He can't cut his GTP anymore.
+
+56
+00:03:39,510 --> 00:03:42,089
+Some messages don't need a door at all.
+
+57
+00:03:42,089 --> 00:03:46,652
+Nitric oxide is a gas. The lining of a vessel makes it from arginine.
+
+58
+00:03:46,652 --> 00:03:51,347
+It slips into the muscle, and turns on an enzyme that makes cyclic GMP.
+
+59
+00:03:51,347 --> 00:03:55,116
+The vessel relaxes. Nitroglycerin gives you nitric oxide.
+
+60
+00:03:55,116 --> 00:03:58,091
+Sildenafil stops the breakdown of cyclic GMP.
+
+61
+00:03:58,091 --> 00:04:02,125
+Together, they can drop the blood pressure to a deadly level.
+
+62
+00:04:03,275 --> 00:04:06,950
+Insulin and growth factors use another kind of receptor.
+
+63
+00:04:06,950 --> 00:04:09,640
+It's an enzyme itself: a tyrosine kinase.
+
+64
+00:04:09,640 --> 00:04:12,527
+The two halves put phosphates on each other.
+
+65
+00:04:12,527 --> 00:04:15,218
+One road goes through PI3 kinase and Akt.
+
+66
+00:04:15,218 --> 00:04:18,499
+In muscle, it brings glucose doors to the surface.
+
+67
+00:04:18,499 --> 00:04:21,911
+The other road goes through RAS, and tells the cell:
+
+68
+00:04:21,911 --> 00:04:26,242
+grow! RAS has a clock, too. In many cancers, this clock is broken.
+
+69
+00:04:27,392 --> 00:04:30,390
+Other receptors have no enzyme of their own.
+
+70
+00:04:30,390 --> 00:04:35,297
+They borrow one: JAK. Growth hormone, erythropoietin, and many cytokines
+
+71
+00:04:35,297 --> 00:04:38,364
+work like this. JAK puts a phosphate on STAT.
+
+72
+00:04:38,364 --> 00:04:42,317
+Two STATs join, run into the nucleus, and switch on genes.
+
+73
+00:04:42,317 --> 00:04:46,270
+If JAK2 is always on, the marrow makes too many red cells.
+
+74
+00:04:46,270 --> 00:04:48,042
+This is polycythemia vera.
+
+75
+00:04:49,192 --> 00:04:53,889
+And the last group just walks in. Steroids, thyroid hormone, vitamin D:
+
+76
+00:04:53,889 --> 00:04:56,932
+they're small and oily, or they use a carrier.
+
+77
+00:04:56,932 --> 00:05:01,694
+Their receptor waits inside the cell. Together, they sit on the DNA, and
+
+78
+00:05:01,694 --> 00:05:04,671
+change which proteins are made. This is slow.
+
+79
+00:05:04,671 --> 00:05:06,589
+It takes hours. But it lasts.
+
+80
+00:05:07,739 --> 00:05:10,833
+Quick check. Which hormone has its receptor inside the cell?
+
+81
+00:05:15,833 --> 00:05:20,199
+Cortisol. It's a steroid: small and oily, so it slips through the membrane.
+
+82
+00:05:22,349 --> 00:05:26,935
+Now, three patients. Case one. A man of fifty-five has chest pain, and
+
+83
+00:05:26,935 --> 00:05:30,210
+takes nitroglycerin. Two minutes later, he faints.
+
+84
+00:05:30,210 --> 00:05:32,896
+His blood pressure is seventy over forty.
+
+85
+00:05:32,896 --> 00:05:37,810
+Last night, he took sildenafil. Which messenger is too high in his vessels?
+
+86
+00:05:42,810 --> 00:05:47,516
+Cyclic GMP. One drug makes more of it, and the other stops its breakdown.
+
+87
+00:05:49,666 --> 00:05:54,116
+Case two. A baby of seven weeks has long attacks of coughing, and turns
+
+88
+00:05:54,116 --> 00:05:57,062
+blue. He has a very high number of lymphocytes.
+
+89
+00:05:57,062 --> 00:05:59,882
+The mother was never vaccinated in pregnancy.
+
+90
+00:05:59,882 --> 00:06:02,076
+Which protein does the toxin block?
+
+91
+00:06:07,076 --> 00:06:11,494
+Gi, the brake. This is whooping cough. He needs the hospital, and a
+
+92
+00:06:11,494 --> 00:06:12,879
+macrolide antibiotic.
+
+93
+00:06:15,029 --> 00:06:19,994
+Case three. A woman of sixty has a red face, and her skin itches after a
+
+94
+00:06:19,994 --> 00:06:24,890
+hot shower. Her hemoglobin is very high, but her erythropoietin is low.
+
+95
+00:06:24,890 --> 00:06:26,752
+Which protein is always on?
+
+96
+00:06:31,752 --> 00:06:34,683
+JAK2. The marrow doesn't wait for a signal.
+
+97
+00:06:34,683 --> 00:06:36,251
+It's polycythemia vera.
+
+98
+00:06:38,401 --> 00:06:42,089
+So remember Gus. Gs: more cyclic AMP. Gi:
+
+99
+00:06:42,089 --> 00:06:46,227
+less. Gq: IP3, DAG, and calcium. Nitric oxide:
+
+100
+00:06:46,227 --> 00:06:50,544
+cyclic GMP. Insulin: tyrosine kinase. Cytokines:
+
+101
+00:06:50,544 --> 00:06:54,862
+JAK and STAT. Steroids go straight to the genes.
+
+102
+00:06:54,862 --> 00:06:57,560
+And every signal needs an end.
+
+103
+00:06:58,059 --> 00:07:02,109
+This is MedPath Academy. Next: the message of life itself.
+
+104
+00:07:02,109 --> 00:07:03,924
+Nucleotides and chromatin.
