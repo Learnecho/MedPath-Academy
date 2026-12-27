@@ -1,0 +1,35 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","It's three in the morning. He's nine years old. He sits on the edge of his bed, with his shoulders up, and every breath out sings like a flute. His mother hears the whistle, and she's afraid. Then, after a while, the whistle stops. It's quiet. Is he better? No! This is the most dangerous moment of the night."),
+("hook","b","To understand it, meet Brona. Brona is a small airway, deep in the lung. Inside, she has a thin, wet skin. Outside, she wears a scarf of smooth muscle. When the scarf is loose, the air flows. But when it gets tight, nobody can breathe out."),
+("obs","a","First, the big picture. There are two families of lung disease. In the first one, the air can't get out. That's obstruction. In the second one, the lung is stiff or small, and the air can't get in. That's restriction. How do you find out? Take a deep breath, and blow, as hard and as long as you can. All the air you blow out is the FVC. The air of the first second is the FEV1. A healthy person blows out about eighty percent in the first second."),
+("obs","b","In obstruction, the air comes out slowly. So the FEV1 divided by the FVC falls below zero point seven. The old air is trapped, and the chest blows up like a balloon. So the residual volume and the total lung capacity go up. In restriction, all the volumes are small. The ratio is normal, or even high, but the total lung capacity is low. Remember: a low ratio is obstruction. A low total is restriction."),
+("ast","a","So, what is asthma? It's an airway that overreacts. Cold air, house dust, pollen, a virus, sport, or smoke. For other people, that's nothing. But Brona panics. The scarf gets tight. The skin swells. And the glands make thick, sticky mucus. He wheezes, he coughs, and his chest feels tight, most of all at night. But here's the key. It can go back! With a bronchodilator, she opens again. Reversible: that's asthma."),
+("two","a","Why does she overreact? Often, it's an allergy. The first time the pollen comes, nothing happens. But a T cell learns it. It becomes a Th2 cell, and it gives three orders. IL-4: B cells, make IgE! IL-5: eosinophils, come here! IL-13: more mucus, please! The IgE sits down on the mast cells. And now, Boomer the mast cell is loaded."),
+("two","b","The next time, the pollen touches the IgE, and Boomer explodes! Within minutes, histamine, prostaglandin, and leukotrienes pull the scarf tight. That's the early phase. A few hours later, the eosinophils arrive. Their major basic protein burns the skin of the airway, and the nerves lie open. That's the late phase. And that's why she stays nervous for days."),
+("ck1","a","Quick check. In allergic asthma, one messenger calls the eosinophils, and keeps them alive. Which one is it?"),
+("ck1","b","Interleukin five. IL-4 makes IgE, and IL-13 makes mucus."),
+("kin","a","There are two types of patients. Atopic asthma starts in childhood. The child also has eczema, or hay fever, and allergies run in the family. Non-atopic asthma often starts in adults. There's no allergy. A virus, cold air, or smoke is enough."),
+("spu","a","Now look at what they cough up. Three strange names, and all of them make sense. Curschmann spirals are twisted plugs of mucus, shaped like the small airways. Charcot-Leyden crystals look like two pyramids, and they're made from eosinophil protein. And Creola bodies are clumps of airway cells that fell off the wall. In the wall itself, you see a thick basement membrane, more goblet cells, big glands, and thick muscle."),
+("ck2","a","Quick check. In the sputum, you see long crystals with two sharp ends, like double pyramids. Which cell do they come from?"),
+("ck2","b","The eosinophil. They're Charcot-Leyden crystals."),
+("asp","a","Some patients have three problems together: asthma, polyps in the nose, and aspirin. Why aspirin? It blocks one road, cyclooxygenase. So more arachidonic acid takes the other road, and that road makes leukotrienes. They pull the scarf tight. A simple painkiller becomes dangerous. And in asthma that burns for years, the wall is rebuilt, with scars and thick muscle. Then Brona doesn't open completely any more."),
+("sil","a","And now, back to our boy. His attack doesn't stop with the usual medicine. That's status asthmaticus. Think about it: a whistle needs moving air. If the airway is closed by muscle and mucus, there's no air, and no whistle. That's the silent chest. And look at the carbon dioxide. In an attack, he breathes fast, so it should be low. If it becomes normal, or high, he's getting tired. He needs intensive care, right now."),
+("ck3","a","Quick check. A girl has a bad asthma attack. After one hour, the wheezing is gone, she's sleepy, and her carbon dioxide went from low to high. Is she getting better?"),
+("ck3","b","No. It's a silent chest, and she's exhausted. It's an emergency."),
+("case1","a","Now, three patients. Case one. A boy has eczema, and he coughs at night. Between the attacks, he's well. In an attack, his FEV1 ratio is low, and after a bronchodilator, it's normal. What is it?"),
+("case1","b","Atopic asthma. The obstruction is reversible."),
+("case2","a","Case two. A woman of forty has asthma, and polyps in her nose. She takes an aspirin for a headache. Twenty minutes later, she can't breathe. What pulls her airways tight?"),
+("case2","b","Leukotrienes. Aspirin blocks the other road."),
+("case3","a","Case three. A man is short of breath. His FEV1 ratio is zero point eight five, and his total lung capacity is low. Is this asthma?"),
+("case3","b","No. It's restriction. The ratio is fine, but the lung is small."),
+("end","a","So, a low ratio is obstruction, and a low total is restriction. Asthma overreacts, and it's reversible. Four, five, thirteen: IgE, eosinophils, and mucus. First the mast cell, then the eosinophil. In the sputum: spirals, crystals, and Creola bodies. Aspirin opens the road to leukotrienes. And a silent chest is an alarm."),
+("end","b","This is MedPath Academy. Our boy got help in time, and he slept until noon. But some airways don't open again. Next: a lung that loses its elastic."),
+]
+SAY=[("FEV1","F E V one"),("FVC","F V C"),("IL-4","I L four"),("IL-5","I L five"),("IL-13","I L thirteen"),("IgE","I G E"),("Th2","T H two"),("MedPath","Med Path")]
+IPA={"brona":"bɹˈoʊnə","asthma":"ˈæzmə","asthmaticus":"æzmˈæɾɪkəs","atopic":"eɪtˈɑːpɪk","non-atopic":"nˌɑːn eɪtˈɑːpɪk","bronchodilator":"bɹˌɑːŋkoʊdˈaɪleɪɾɚ","eosinophil":"ˌiːəsˈɪnəfɪl","eosinophils":"ˌiːəsˈɪnəfˌɪlz","histamine":"hˈɪstəmˌiːn","prostaglandin":"pɹˌɑːstəɡlˈændɪn","interleukin":"ˌɪntɚlˈuːkɪn","curschmann":"kˈɜːʃmən","charcot-leyden":"ʃɑːɹkˈoʊ lˈaɪdən","creola":"kɹiˈoʊlə","arachidonic":"ˌæɹəkɪdˈɑːnɪk","eczema":"ˈɛksəmə","sputum":"spjˈuːɾəm","mucus":"mjˈuːkəs","polyps":"pˈɑːlɪps","aspirin":"ˈæspɹɪn","wheezes":"wˈiːzᵻz","wheezing":"wˈiːzɪŋ","residual":"ɹɪzˈɪdʒuːəl","goblet":"ɡˈɑːblət"}
+MED=1
+KEY=5
+BPM=86
+POPS=[("two","a",.42),("two","a",.55),("two","a",.68),("spu","a",.18),("spu","a",.36),("spu","a",.55)]
+HITS=[("two","b",.12),("sil","a",.45),("hook","a",.72)]
