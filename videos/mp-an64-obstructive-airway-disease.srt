@@ -1,0 +1,455 @@
+1
+00:00:00,450 --> 00:00:04,469
+She's thirty-four, and she has never smoked a cigarette in her life.
+
+2
+00:00:04,469 --> 00:00:08,251
+But on the scan, her lungs look like the lungs of an old smoker.
+
+3
+00:00:08,251 --> 00:00:11,679
+They're full of holes. And there's one more strange thing.
+
+4
+00:00:11,679 --> 00:00:15,579
+Her liver is sick, too. What can destroy a lung without any smoke?
+
+5
+00:00:16,079 --> 00:00:20,541
+Ask Alvy. Alvy is an alveolus, one of about three hundred million tiny
+
+6
+00:00:20,541 --> 00:00:24,110
+balloons in the lung. When you breathe in, he stretches.
+
+7
+00:00:24,110 --> 00:00:28,189
+When you breathe out, his elastic pulls him back, all by itself.
+
+8
+00:00:28,189 --> 00:00:32,969
+That elastic is made of elastin. If you take it away, the air stays inside.
+
+9
+00:00:34,120 --> 00:00:38,749
+First, COPD. It has two faces. Face one is chronic bronchitis, and its
+
+10
+00:00:38,749 --> 00:00:43,642
+definition is a number. A cough with mucus, on most days, for three months
+
+11
+00:00:43,642 --> 00:00:48,337
+a year, two years in a row. The smoke burns the airways, and the glands
+
+12
+00:00:48,337 --> 00:00:53,231
+answer with mucus, so they get big. The Reid index compares the gland with
+
+13
+00:00:53,231 --> 00:00:56,339
+the wall, and it's higher than zero point four.
+
+14
+00:00:56,339 --> 00:01:01,166
+Smoke also paralyzes the cilia. So the mucus stays, and bacteria love it.
+
+15
+00:01:01,166 --> 00:01:05,266
+And after many years, the lining can turn into squamous cells.
+
+16
+00:01:05,266 --> 00:01:07,250
+That's a first step to cancer.
+
+17
+00:01:08,400 --> 00:01:12,723
+Quick check. A smoker has coughed up mucus every winter, for three months,
+
+18
+00:01:12,723 --> 00:01:16,813
+two years in a row. What has grown too big in the wall of his airways?
+
+19
+00:01:21,813 --> 00:01:24,276
+The mucous glands. The Reid index is high.
+
+20
+00:01:26,426 --> 00:01:30,689
+Face two is emphysema. The walls between the alveoli are destroyed, and
+
+21
+00:01:30,689 --> 00:01:34,472
+they never come back. It's a war between scissors and a shield.
+
+22
+00:01:34,472 --> 00:01:38,075
+The scissors are elastase, from neutrophils and macrophages.
+
+23
+00:01:38,075 --> 00:01:41,558
+The shield is alpha-1 antitrypsin, and the liver makes it.
+
+24
+00:01:41,558 --> 00:01:45,942
+Normally, the shield wins. But smoke calls more neutrophils, so there are
+
+25
+00:01:45,942 --> 00:01:48,524
+more scissors. And smoke breaks the shield.
+
+26
+00:01:48,524 --> 00:01:51,346
+So the scissors cut the elastin, day after day.
+
+27
+00:01:51,846 --> 00:01:55,894
+Now, two things go wrong. First, many small balloons become one big hole.
+
+28
+00:01:55,894 --> 00:01:59,055
+There's less surface, so less oxygen gets into the blood.
+
+29
+00:01:59,055 --> 00:02:03,103
+Second, the elastic is gone. It pulled the air out, and it held the small
+
+30
+00:02:03,103 --> 00:02:05,266
+airways open, like the ropes of a tent.
+
+31
+00:02:05,266 --> 00:02:08,649
+Without the ropes, the airways collapse when you breathe out.
+
+32
+00:02:08,649 --> 00:02:11,921
+The air is trapped, and the chest gets round like a barrel.
+
+33
+00:02:11,921 --> 00:02:15,026
+That's why many patients breathe out through tight lips.
+
+34
+00:02:15,026 --> 00:02:16,468
+It keeps the airways open.
+
+35
+00:02:17,618 --> 00:02:21,729
+The place tells you the cause. In smokers, the damage starts in the center
+
+36
+00:02:21,729 --> 00:02:24,173
+of each unit, and mostly in the upper lobes.
+
+37
+00:02:24,173 --> 00:02:28,118
+That's centriacinar. But if the shield is missing from birth, the whole
+
+38
+00:02:28,118 --> 00:02:30,618
+unit is destroyed, mostly in the lower lobes.
+
+39
+00:02:30,618 --> 00:02:34,285
+That's panacinar, and the cause is alpha-1 antitrypsin deficiency.
+
+40
+00:02:34,285 --> 00:02:38,396
+The liver makes the protein, but it folds the wrong way, and it gets stuck
+
+41
+00:02:38,396 --> 00:02:41,507
+there. So the lung has no shield, and the liver is hurt.
+
+42
+00:02:41,507 --> 00:02:43,618
+And that's the answer for our patient!
+
+43
+00:02:44,118 --> 00:02:47,020
+The third pattern sits right under the pleura:
+
+44
+00:02:47,020 --> 00:02:50,491
+paraseptal. Little bubbles, often in a tall, young man.
+
+45
+00:02:50,491 --> 00:02:54,781
+One day, a bubble bursts. Sudden chest pain, and the lung collapses.
+
+46
+00:02:54,781 --> 00:02:59,198
+It's a pneumothorax. And holes that are bigger than one centimeter are
+
+47
+00:02:59,198 --> 00:03:00,081
+called bullae.
+
+48
+00:03:01,231 --> 00:03:03,556
+Quick check. A young woman never smoked.
+
+49
+00:03:03,556 --> 00:03:07,509
+She has emphysema in the lower lobes, and her liver values are high.
+
+50
+00:03:07,509 --> 00:03:09,194
+What is missing in her lungs?
+
+51
+00:03:14,194 --> 00:03:17,415
+Alpha-1 antitrypsin. The shield is stuck in the liver.
+
+52
+00:03:19,565 --> 00:03:23,418
+How do these patients look? The old books draw two cartoons.
+
+53
+00:03:23,418 --> 00:03:27,271
+The pink puffer is thin, and he works hard for every breath.
+
+54
+00:03:27,271 --> 00:03:31,188
+The blue bloater is swollen and blue, and he coughs up a lot.
+
+55
+00:03:31,188 --> 00:03:34,913
+But real people are mostly a mix. What is real is the end.
+
+56
+00:03:34,913 --> 00:03:37,481
+Low oxygen makes the lung vessels tight.
+
+57
+00:03:37,481 --> 00:03:42,297
+The pressure climbs, and the right ventricle gets thick, and then it fails.
+
+58
+00:03:42,297 --> 00:03:45,059
+Full neck veins, a big liver, swollen legs.
+
+59
+00:03:45,059 --> 00:03:49,746
+That's cor pulmonale. And an infection can push everything over the edge.
+
+60
+00:03:49,746 --> 00:03:52,957
+The carbon dioxide goes up, and it's an emergency.
+
+61
+00:03:54,107 --> 00:03:58,133
+Next, bronchiectasis. The bronchi are wide, and they stay wide.
+
+62
+00:03:58,133 --> 00:04:00,625
+It's a vicious circle. The mucus stays.
+
+63
+00:04:00,625 --> 00:04:04,779
+Bacteria grow in it. Neutrophils come, and they destroy the wall.
+
+64
+00:04:04,779 --> 00:04:08,293
+The wall gets weak and wide, and even more mucus stays.
+
+65
+00:04:08,293 --> 00:04:12,958
+So the patient coughs up a lot of smelly, yellow-green sputum, every day.
+
+66
+00:04:12,958 --> 00:04:17,048
+Sometimes there's blood, because the bronchial arteries are big.
+
+67
+00:04:17,048 --> 00:04:21,649
+The fingertips can get round. And on the scan, you see tram tracks, or a
+
+68
+00:04:21,649 --> 00:04:25,674
+signet ring: an airway that's wider than the artery next to it.
+
+69
+00:04:26,824 --> 00:04:30,238
+But why? You have to search. Cilia that don't beat:
+
+70
+00:04:30,238 --> 00:04:35,058
+primary ciliary dyskinesia. If the heart is also on the right side, it's
+
+71
+00:04:35,058 --> 00:04:39,810
+Kartagener syndrome. Many of these men can't have children, because the
+
+72
+00:04:39,810 --> 00:04:44,496
+sperm can't swim. An allergy to a mold, Aspergillus, in a patient with
+
+73
+00:04:44,496 --> 00:04:48,713
+asthma: the IgE is very high, and the central airways get wide.
+
+74
+00:04:48,713 --> 00:04:53,265
+A weak immune system. Old infections, like tuberculosis, measles, or
+
+75
+00:04:53,265 --> 00:04:57,482
+whooping cough. Or one blocked airway, by a peanut, or a tumor.
+
+76
+00:04:57,482 --> 00:04:59,356
+Then it's only in one place.
+
+77
+00:05:00,506 --> 00:05:03,636
+And the most famous cause is cystic fibrosis.
+
+78
+00:05:03,636 --> 00:05:08,435
+It's autosomal recessive. The broken gate is called CFTR, and it lets
+
+79
+00:05:08,435 --> 00:05:13,443
+chloride out. In the most common mutation, delta F508, one amino acid is
+
+80
+00:05:13,443 --> 00:05:18,659
+missing. The protein folds the wrong way, and it never reaches the surface.
+
+81
+00:05:18,659 --> 00:05:21,650
+No chloride outside means no water outside.
+
+82
+00:05:21,650 --> 00:05:23,459
+So the mucus is like glue.
+
+83
+00:05:23,958 --> 00:05:28,384
+In the lung, Staph aureus comes first, and later Pseudomonas, in a coat of
+
+84
+00:05:28,384 --> 00:05:31,135
+slime. In the pancreas, the ducts are blocked.
+
+85
+00:05:31,135 --> 00:05:33,946
+Fat isn't digested, and the child doesn't grow.
+
+86
+00:05:33,946 --> 00:05:36,817
+In a newborn, the first stool can block the gut.
+
+87
+00:05:36,817 --> 00:05:40,944
+And most men have no vas deferens. In the sweat glands, the same gate
+
+88
+00:05:40,944 --> 00:05:44,652
+should take the salt back. It can't. So the skin tastes salty.
+
+89
+00:05:44,652 --> 00:05:46,386
+That's why we test the sweat.
+
+90
+00:05:47,537 --> 00:05:52,120
+Quick check. A little boy has one pneumonia after the other, and he doesn't
+
+91
+00:05:52,120 --> 00:05:55,542
+grow. His mother says: when I kiss him, he tastes salty.
+
+92
+00:05:55,542 --> 00:05:56,826
+Which gate is broken?
+
+93
+00:06:01,826 --> 00:06:05,464
+CFTR, the chloride gate. It's cystic fibrosis.
+
+94
+00:06:07,614 --> 00:06:12,006
+Now, three patients. Case one. A man of sixty-six has smoked for fifty
+
+95
+00:06:12,006 --> 00:06:16,335
+years. He has a barrel chest, and he breathes out through tight lips.
+
+96
+00:06:16,335 --> 00:06:18,844
+The scan shows holes in the upper lobes.
+
+97
+00:06:18,844 --> 00:06:20,099
+Which pattern is it?
+
+98
+00:06:25,099 --> 00:06:28,615
+Centriacinar emphysema. Smoke attacks the center first.
+
+99
+00:06:30,765 --> 00:06:35,148
+Case two. A woman has coughed up yellow sputum since she was a child.
+
+100
+00:06:35,148 --> 00:06:39,595
+Her sinuses are always infected. And on the X-ray, her heart is on the
+
+101
+00:06:39,595 --> 00:06:41,501
+right side. What doesn't work?
+
+102
+00:06:46,502 --> 00:06:48,703
+Her cilia. It's Kartagener syndrome.
+
+103
+00:06:50,852 --> 00:06:55,873
+Case three. A man with severe COPD has swollen legs and full neck veins.
+
+104
+00:06:55,873 --> 00:06:59,708
+His left ventricle is healthy. Why does his heart fail?
+
+105
+00:07:04,707 --> 00:07:07,974
+The lung did it. It's cor pulmonale, the right ventricle.
+
+106
+00:07:10,124 --> 00:07:13,536
+So, three months, two years: chronic bronchitis.
+
+107
+00:07:13,536 --> 00:07:18,156
+Scissors against a shield: emphysema. Upper lobes and the center:
+
+108
+00:07:18,156 --> 00:07:21,995
+smoke. Lower lobes and the liver: alpha-1 antitrypsin.
+
+109
+00:07:21,995 --> 00:07:25,477
+Wide airways and a lot of sputum: bronchiectasis.
+
+110
+00:07:25,477 --> 00:07:28,818
+The heart on the right: cilia. And salty sweat:
+
+111
+00:07:28,818 --> 00:07:29,955
+cystic fibrosis.
+
+112
+00:07:30,455 --> 00:07:35,244
+This is MedPath Academy. Our patient now gets the shield she was missing,
+
+113
+00:07:35,244 --> 00:07:38,918
+through a vein. It can't bring back Alvy's lost friends.
+
+114
+00:07:38,918 --> 00:07:42,525
+But it protects the others. Next: lungs that get stiff.
