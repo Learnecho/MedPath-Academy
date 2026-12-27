@@ -50,3 +50,7 @@ Never use sed -i on the links in /home/claude/w/EP: it replaces the link by a co
 
 ## Where films appear in the app
 Films are filed by subject automatically from the first lesson id in `les` (content/rv.js `subjOf`), so always set `les` to real lesson ids. Each film then shows at the top of its subject page (`MP.vidStrip`), as 🎬 beside its lesson, inside the lesson, and in the Video library (`#videos`, or `#videos-<subj>` for one subject). A Short follows its `slug`; if it is not pathology and has no `les`, set `subj:"bioc"` (or phys, …) on its row.
+
+Characters added Dec 27, biochemistry run: Tetra = hemoglobin with four seats, tense with yellow clips or relaxed (b-hb; also myoglobin brother, CO thief), Trix = collagen rope with a face (b-collagen), Addy = alcohol dehydrogenase with one seat and a zinc badge (b-enzyme), Snip = trypsinogen, scissors with a yellow safety cap (b-enzreg), Gus = G protein switch with a stopwatch and the twins beta and gamma (b-signal).
+Reusable biochemistry drawings: oxygen curve plot/curve and pulse oximeter sensor() (b-hb), braided rope() of any length and scissors snip() (b-collagen), Michaelis-Menten ax/mm and Lineweaver-Burk lbp() (b-enzyme), enzyme machine on/off mach() (b-enzreg), membrane mem(), seven-pass receptor r7(), gut cell gutCell() (b-signal).
+SAY replaces inside words: ("Gi", ...) would also change "Give"; look for such words first. First-principles chains of old lessons live in content/pfp*.js and win over a chain in b*.js: edit them there.

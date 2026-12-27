@@ -1,0 +1,411 @@
+1
+00:00:00,450 --> 00:00:04,327
+After a heavy dinner, a woman gets terrible pain in her belly.
+
+2
+00:00:04,327 --> 00:00:07,892
+It goes straight through to her back. She can't lie down.
+
+3
+00:00:07,892 --> 00:00:11,957
+She vomits again and again. The scan shows something frightening.
+
+4
+00:00:11,957 --> 00:00:16,271
+Her own pancreas is digesting itself! Why now, and why not every day?
+
+5
+00:00:16,771 --> 00:00:19,428
+This is Snip. His full name is trypsinogen.
+
+6
+00:00:19,428 --> 00:00:23,321
+He's a pair of scissors for protein, and he wears a safety cap.
+
+7
+00:00:23,321 --> 00:00:27,028
+In the pancreas, he must sleep. Only in the gut, he may cut.
+
+8
+00:00:27,028 --> 00:00:31,415
+Your cells have thousands of enzymes. If all of them worked at the same
+
+9
+00:00:31,415 --> 00:00:34,875
+time, it would be chaos. So who tells them when to work?
+
+10
+00:00:36,026 --> 00:00:38,705
+There are five ways to control an enzyme.
+
+11
+00:00:38,705 --> 00:00:42,365
+Change its shape. Add a phosphate. Cut off a safety cap.
+
+12
+00:00:42,365 --> 00:00:45,436
+Make more of it. Or keep it in a separate room.
+
+13
+00:00:45,436 --> 00:00:48,507
+Some take less than a second. Others take days.
+
+14
+00:00:49,657 --> 00:00:54,240
+Number one: change the shape. It's called allosteric control, and that
+
+15
+00:00:54,240 --> 00:00:58,822
+means: at another place. A small molecule sits down, not at the active
+
+16
+00:00:58,822 --> 00:01:02,488
+site, but at a second one. And the whole enzyme changes.
+
+17
+00:01:02,488 --> 00:01:05,303
+Look at PFK-1, the main gate of glycolysis.
+
+18
+00:01:05,303 --> 00:01:10,082
+A lot of ATP, or citrate? The cell has enough energy, so the gate closes.
+
+19
+00:01:10,082 --> 00:01:13,486
+A lot of AMP? The battery is low, so the gate opens.
+
+20
+00:01:14,636 --> 00:01:18,043
+Very often, the end product closes the first gate.
+
+21
+00:01:18,043 --> 00:01:21,315
+This is feedback inhibition. It's like a bakery:
+
+22
+00:01:21,315 --> 00:01:24,245
+when the shelves are full, the baker stops.
+
+23
+00:01:24,245 --> 00:01:27,380
+Heme slows the first enzyme of heme synthesis.
+
+24
+00:01:27,380 --> 00:01:32,151
+Cholesterol slows HMG-CoA reductase. So the cell never makes too much.
+
+25
+00:01:33,301 --> 00:01:36,048
+Number two: a phosphate. Kinases put it on.
+
+26
+00:01:36,048 --> 00:01:39,752
+Phosphatases take it off. It works in seconds, or minutes.
+
+27
+00:01:39,752 --> 00:01:42,499
+When you fast, glucagon puts phosphates on.
+
+28
+00:01:42,499 --> 00:01:46,267
+After a meal, insulin takes them off. Now look at glycogen.
+
+29
+00:01:46,267 --> 00:01:50,929
+A phosphate switches the breaking enzyme on, and the building enzyme off.
+
+30
+00:01:50,929 --> 00:01:55,081
+One signal, two opposite answers. So they never fight each other.
+
+31
+00:01:56,231 --> 00:01:58,748
+Quick check. You haven't eaten all night.
+
+32
+00:01:58,748 --> 00:02:03,046
+Glucagon is high. What happens to glycogen phosphorylase, the breaking
+
+33
+00:02:03,046 --> 00:02:03,475
+enzyme?
+
+34
+00:02:08,475 --> 00:02:12,452
+It gets a phosphate, and it's active. So the liver breaks glycogen, and
+
+35
+00:02:12,452 --> 00:02:13,460
+gives you glucose.
+
+36
+00:02:15,610 --> 00:02:18,738
+Number three: the safety cap. Snip is a zymogen:
+
+37
+00:02:18,738 --> 00:02:23,625
+an enzyme that's born asleep. When he reaches the gut, enteropeptidase cuts
+
+38
+00:02:23,625 --> 00:02:26,362
+off his cap. Now he's trypsin, wide awake!
+
+39
+00:02:26,362 --> 00:02:31,119
+And he wakes up all the others: chymotrypsin, elastase, carboxypeptidase.
+
+40
+00:02:31,119 --> 00:02:34,833
+One becomes thousands. Blood clotting works the same way.
+
+41
+00:02:34,833 --> 00:02:38,221
+But remember: a cap that's cut off never comes back.
+
+42
+00:02:39,371 --> 00:02:43,733
+So the pancreas has a guard: a small protein that grabs Snip, if he wakes
+
+43
+00:02:43,733 --> 00:02:47,258
+up too early. In our patient, a gallstone blocked the exit.
+
+44
+00:02:47,258 --> 00:02:50,424
+Too many scissors woke up inside, and the guard lost.
+
+45
+00:02:50,424 --> 00:02:54,666
+They cut tissue and vessels. Lipase attacks the fat, and the free fatty
+
+46
+00:02:54,666 --> 00:02:58,131
+acids catch calcium. So the calcium in the blood can fall.
+
+47
+00:02:58,131 --> 00:03:02,612
+In some families, trypsin can't be switched off, and pancreatitis starts in
+
+48
+00:03:02,612 --> 00:03:03,210
+childhood.
+
+49
+00:03:04,360 --> 00:03:07,487
+Quick check. Which enzyme cuts off Snip's cap in the gut?
+
+50
+00:03:12,488 --> 00:03:16,777
+Enteropeptidase. It sits on the cells of the small bowel, and starts the
+
+51
+00:03:16,777 --> 00:03:17,611
+whole cascade.
+
+52
+00:03:19,761 --> 00:03:22,562
+Number four: make more enzyme. This is slow.
+
+53
+00:03:22,562 --> 00:03:25,682
+It takes days. The drug rifampin tells the liver:
+
+54
+00:03:25,682 --> 00:03:29,693
+make more cytochrome P450! Then other drugs disappear too fast.
+
+55
+00:03:29,693 --> 00:03:33,259
+The birth control pill can fail, and warfarin gets weak.
+
+56
+00:03:33,259 --> 00:03:38,034
+Number five: separate rooms. Fat is built in the cytosol, and burned in the
+
+57
+00:03:38,034 --> 00:03:42,300
+mitochondria. So the cell doesn't build and burn in the same place.
+
+58
+00:03:43,450 --> 00:03:46,208
+Some enzymes have twins in other organs:
+
+59
+00:03:46,208 --> 00:03:51,242
+isoenzymes. They do the same job, but they're built a little differently.
+
+60
+00:03:51,242 --> 00:03:55,517
+Creatine kinase is a good example. MM is from skeletal muscle.
+
+61
+00:03:55,517 --> 00:03:58,964
+MB is mostly from the heart. BB is from the brain.
+
+62
+00:03:58,964 --> 00:04:02,343
+So a blood test can tell you which organ is hurt.
+
+63
+00:04:03,493 --> 00:04:06,546
+Most of these enzymes belong inside a cell.
+
+64
+00:04:06,546 --> 00:04:09,955
+If you find many in the blood, cells are broken.
+
+65
+00:04:09,955 --> 00:04:13,292
+It's like finding kitchen knives on the street.
+
+66
+00:04:13,292 --> 00:04:16,275
+Lipase: the pancreas. ALT: the liver. AST:
+
+67
+00:04:16,275 --> 00:04:21,458
+the liver too, but also muscle. In alcoholic hepatitis, AST is often more
+
+68
+00:04:21,458 --> 00:04:23,660
+than two times higher than ALT.
+
+69
+00:04:24,160 --> 00:04:28,098
+Alkaline phosphatase comes from bile ducts, or from bone.
+
+70
+00:04:28,098 --> 00:04:31,414
+Then check GGT. If it's high too, think of bile.
+
+71
+00:04:31,414 --> 00:04:36,458
+Creatine kinase: muscle. LDH: almost every tissue, also broken red cells.
+
+72
+00:04:36,458 --> 00:04:41,502
+And troponin? It isn't an enzyme. It's a protein of the heart muscle, and
+
+73
+00:04:41,502 --> 00:04:43,782
+the best test for a heart attack.
+
+74
+00:04:44,931 --> 00:04:48,850
+Quick check. Alkaline phosphatase is high, but GGT is normal.
+
+75
+00:04:48,850 --> 00:04:50,392
+Where does it come from?
+
+76
+00:04:55,392 --> 00:04:59,538
+From bone. If it came from the bile ducts, GGT would be high, too.
+
+77
+00:05:01,689 --> 00:05:04,510
+Every slow gate is a chance for a drug.
+
+78
+00:05:04,510 --> 00:05:09,068
+Statins block HMG-CoA reductase. Aspirin blocks cyclooxygenase.
+
+79
+00:05:09,068 --> 00:05:13,119
+Lisinopril blocks the enzyme that makes angiotensin two.
+
+80
+00:05:13,119 --> 00:05:17,243
+Allopurinol blocks xanthine oxidase, and uric acid falls.
+
+81
+00:05:17,243 --> 00:05:22,235
+A small molecule, in the right place, and a whole pathway slows down.
+
+82
+00:05:23,385 --> 00:05:27,168
+Now, three patients. Case one. A man drinks a lot of alcohol.
+
+83
+00:05:27,168 --> 00:05:31,074
+He has strong pain in the upper belly, and it goes to his back.
+
+84
+00:05:31,074 --> 00:05:34,857
+Bending forward helps a little. Which blood test is the best?
+
+85
+00:05:39,856 --> 00:05:44,585
+Lipase. More than three times the normal limit, with this pain, means acute
+
+86
+00:05:44,585 --> 00:05:45,405
+pancreatitis.
+
+87
+00:05:47,555 --> 00:05:51,217
+Case two. A woman takes the birth control pill every day.
+
+88
+00:05:51,217 --> 00:05:55,007
+For three months, she also takes rifampin for tuberculosis.
+
+89
+00:05:55,007 --> 00:05:57,706
+Now she's pregnant. Why did the pill fail?
+
+90
+00:06:02,705 --> 00:06:05,057
+Rifampin made more enzyme in her liver.
+
+91
+00:06:05,057 --> 00:06:07,590
+So the hormones were broken down too fast.
+
+92
+00:06:09,740 --> 00:06:14,382
+Case three. A boy of four falls often. To stand up, he climbs up his own
+
+93
+00:06:14,382 --> 00:06:17,992
+legs with his hands. His calves look big, but he's weak.
+
+94
+00:06:17,992 --> 00:06:20,507
+Which enzyme is very high in his blood?
+
+95
+00:06:25,506 --> 00:06:28,594
+Creatine kinase. His muscle cells break and leak.
+
+96
+00:06:28,594 --> 00:06:30,925
+Think of Duchenne muscular dystrophy.
+
+97
+00:06:33,075 --> 00:06:36,825
+So remember Snip. Allosteric: fast, at another place.
+
+98
+00:06:36,825 --> 00:06:40,362
+Phosphate: on with kinases, off with phosphatases.
+
+99
+00:06:40,362 --> 00:06:43,758
+Zymogens: born asleep, and cut awake. Induction:
+
+100
+00:06:43,758 --> 00:06:48,710
+slow, it takes days. And enzymes in the blood tell you which cells are
+
+101
+00:06:48,710 --> 00:06:49,206
+broken.
+
+102
+00:06:49,705 --> 00:06:52,716
+This is MedPath Academy. Next: cell signaling.
+
+103
+00:06:52,716 --> 00:06:55,006
+How does a message get into a cell?
