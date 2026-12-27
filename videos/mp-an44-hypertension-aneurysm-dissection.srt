@@ -1,0 +1,491 @@
+1
+00:00:00,450 --> 00:00:03,020
+This woman is twenty-nine. She feels fine.
+
+2
+00:00:03,020 --> 00:00:07,486
+But her blood pressure is one hundred and seventy-eight, over one hundred
+
+3
+00:00:07,486 --> 00:00:10,240
+and four. She takes two drugs. Nothing helps!
+
+4
+00:00:10,240 --> 00:00:13,421
+And in her belly, the doctor hears a strange whoosh.
+
+5
+00:00:13,421 --> 00:00:17,888
+Somebody inside her is calling for more pressure, all day, and all night.
+
+6
+00:00:17,888 --> 00:00:18,133
+Who?
+
+7
+00:00:18,633 --> 00:00:22,920
+It's Rena. Rena is a kidney, and she runs the waterworks of the body.
+
+8
+00:00:22,920 --> 00:00:26,027
+She checks the flow, and she has a big red button.
+
+9
+00:00:26,027 --> 00:00:28,699
+She isn't bad. She's trying to save a life.
+
+10
+00:00:28,699 --> 00:00:31,805
+But today, she believes something that isn't true.
+
+11
+00:00:32,955 --> 00:00:36,439
+Start with one line. Pressure is flow, times resistance.
+
+12
+00:00:36,439 --> 00:00:39,051
+Think of a garden hose. Open the tap more:
+
+13
+00:00:39,051 --> 00:00:42,286
+more pressure. Squeeze the end: more pressure again.
+
+14
+00:00:42,286 --> 00:00:45,023
+The tap is the heart. That's cardiac output:
+
+15
+00:00:45,023 --> 00:00:48,507
+how fast it beats, and how much it pumps with each beat.
+
+16
+00:00:48,507 --> 00:00:52,240
+And the squeeze is in the smallest arteries, the arterioles.
+
+17
+00:00:52,240 --> 00:00:53,608
+That's the resistance.
+
+18
+00:00:54,108 --> 00:00:56,497
+Who controls it? For seconds and minutes:
+
+19
+00:00:56,497 --> 00:01:00,751
+the nerves. Stretch sensors in the neck and in the aorta feel every beat.
+
+20
+00:01:00,751 --> 00:01:04,131
+Too low? The heart goes faster, and the vessels get tight.
+
+21
+00:01:04,131 --> 00:01:07,744
+Too high? The opposite. But for years, the boss is the kidney.
+
+22
+00:01:07,744 --> 00:01:11,649
+If the pressure is high, Rena lets out more salt and water, and the
+
+23
+00:01:11,649 --> 00:01:14,854
+pressure falls. So high blood pressure for years means:
+
+24
+00:01:14,854 --> 00:01:17,476
+the kidney works with a new, wrong set point.
+
+25
+00:01:18,627 --> 00:01:23,466
+Now, her red button. Rena feels low flow, or too little salt in her tubes,
+
+26
+00:01:23,466 --> 00:01:26,539
+or a nerve says: hurry! So she sends out renin.
+
+27
+00:01:26,539 --> 00:01:31,117
+Renin makes angiotensin one. An enzyme called ACE, mostly in the lung,
+
+28
+00:01:31,117 --> 00:01:34,844
+turns it into angiotensin two. And that's the strong one.
+
+29
+00:01:34,844 --> 00:01:38,048
+It squeezes the arterioles. It makes you thirsty.
+
+30
+00:01:38,048 --> 00:01:39,683
+And it calls aldosterone.
+
+31
+00:01:40,183 --> 00:01:42,649
+Aldosterone comes from the adrenal gland.
+
+32
+00:01:42,649 --> 00:01:46,679
+It holds salt and water back, and it throws out potassium and acid.
+
+33
+00:01:46,679 --> 00:01:50,649
+So now there's more water in the pipes, and the pipes are tighter.
+
+34
+00:01:50,649 --> 00:01:54,619
+Both sides of our equation go up. That's good, if you're bleeding.
+
+35
+00:01:54,619 --> 00:01:56,062
+It's bad, if you're not.
+
+36
+00:01:57,213 --> 00:01:59,641
+Quick check. A man loses a lot of blood.
+
+37
+00:01:59,641 --> 00:02:02,980
+His kidneys feel low flow. What do they send out first?
+
+38
+00:02:07,980 --> 00:02:09,834
+Renin. It starts the whole chain.
+
+39
+00:02:11,985 --> 00:02:15,512
+In most people, about nine out of ten, there's no single cause.
+
+40
+00:02:15,512 --> 00:02:18,144
+We call it essential, or primary, hypertension.
+
+41
+00:02:18,144 --> 00:02:22,232
+Many genes, and many years. Age, salt, weight, alcohol, no sport, stress.
+
+42
+00:02:22,232 --> 00:02:25,423
+The arterioles slowly get too tight. And here's the trap:
+
+43
+00:02:25,423 --> 00:02:29,119
+you feel nothing! So measure it, more than once, and also at home.
+
+44
+00:02:29,119 --> 00:02:33,150
+In the United States, high starts at one hundred and thirty over eighty.
+
+45
+00:02:33,150 --> 00:02:36,622
+In many other countries, at one hundred and forty over ninety.
+
+46
+00:02:37,772 --> 00:02:40,234
+But sometimes, there's a thief behind it.
+
+47
+00:02:40,234 --> 00:02:44,679
+That's secondary hypertension. Think of it when the patient is very young,
+
+48
+00:02:44,679 --> 00:02:48,042
+when it starts suddenly, or when three drugs don't work.
+
+49
+00:02:48,042 --> 00:02:50,384
+The first thief: a narrow renal artery.
+
+50
+00:02:50,384 --> 00:02:52,846
+Behind the narrow place, the flow is low.
+
+51
+00:02:52,846 --> 00:02:57,111
+And Rena thinks: the body is dry! She hits the button, again and again.
+
+52
+00:02:57,111 --> 00:02:59,693
+But the body isn't dry. She's been tricked.
+
+53
+00:03:00,193 --> 00:03:04,269
+Who gets it? An old smoker: a plaque, right where the artery begins.
+
+54
+00:03:04,269 --> 00:03:08,586
+Or a young woman: the wall itself grows wrong, farther along the artery.
+
+55
+00:03:08,586 --> 00:03:12,422
+It looks like a string of beads. That's fibromuscular dysplasia.
+
+56
+00:03:12,422 --> 00:03:15,899
+The whoosh is the blood, rushing through the narrow place.
+
+57
+00:03:15,899 --> 00:03:20,335
+And be careful: if both arteries are narrow, an ACE inhibitor can make the
+
+58
+00:03:20,335 --> 00:03:21,714
+kidneys suddenly worse.
+
+59
+00:03:22,864 --> 00:03:27,522
+The next thieves are hormones. The adrenal gland makes aldosterone on its
+
+60
+00:03:27,522 --> 00:03:31,989
+own. Potassium is often low, and renin is low, because Rena is already
+
+61
+00:03:31,989 --> 00:03:36,265
+full. That's primary aldosteronism. Or it throws out adrenaline, in
+
+62
+00:03:36,265 --> 00:03:39,072
+attacks: headache, sweating, a racing heart.
+
+63
+00:03:39,072 --> 00:03:42,518
+That's pheochromocytoma. Or there's too much cortisol:
+
+64
+00:03:42,518 --> 00:03:45,134
+a round face, purple stripes, high sugar.
+
+65
+00:03:45,134 --> 00:03:46,666
+That's Cushing syndrome.
+
+66
+00:03:47,166 --> 00:03:51,979
+Then look at the aorta. In coarctation, it's narrow after the arm arteries.
+
+67
+00:03:51,979 --> 00:03:56,664
+So the pressure is high in the arms, and the pulses are weak in the legs.
+
+68
+00:03:56,664 --> 00:04:00,515
+Next, sleep: a man who snores, and stops breathing at night.
+
+69
+00:04:00,515 --> 00:04:05,135
+And always read the medicine list. The pill, steroids, pain killers like
+
+70
+00:04:05,135 --> 00:04:08,344
+ibuprofen, cold medicines, cocaine. Even licorice!
+
+71
+00:04:09,494 --> 00:04:13,775
+Quick check. A patient has high blood pressure, low potassium, and low
+
+72
+00:04:13,775 --> 00:04:14,876
+renin. What is it?
+
+73
+00:04:19,876 --> 00:04:24,689
+Primary aldosteronism. Aldosterone is high, so renin goes to sleep.
+
+74
+00:04:26,839 --> 00:04:29,530
+So what does the pressure break? Four organs.
+
+75
+00:04:29,530 --> 00:04:32,640
+First, the heart. It pushes against a wall, all day.
+
+76
+00:04:32,640 --> 00:04:36,108
+So its muscle gets thick, and stiff, and one day it fails.
+
+77
+00:04:36,108 --> 00:04:40,354
+Second, the kidney. The small arteries get narrow, and the filters turn
+
+78
+00:04:40,354 --> 00:04:44,660
+into scars. So the kidney makes the pressure, and the pressure hurts the
+
+79
+00:04:44,660 --> 00:04:45,976
+kidney. It's a circle.
+
+80
+00:04:46,476 --> 00:04:51,004
+Third, the eye. Thin arteries, crossing marks, and small bleeds, like
+
+81
+00:04:51,004 --> 00:04:55,269
+flames. It's the window where you can see small vessels directly.
+
+82
+00:04:55,269 --> 00:04:59,929
+So look inside! And fourth, the brain. One artery closes, or one artery
+
+83
+00:04:59,929 --> 00:05:01,569
+breaks. Both are strokes.
+
+84
+00:05:02,719 --> 00:05:07,558
+And sometimes, it isn't slow. The pressure shoots up, and organs fail in
+
+85
+00:05:07,558 --> 00:05:10,851
+hours. The brain swells: headache, and confusion.
+
+86
+00:05:10,851 --> 00:05:13,607
+The nerve in the eye swells: papilledema.
+
+87
+00:05:13,607 --> 00:05:16,967
+The kidneys stop. That's a hypertensive emergency.
+
+88
+00:05:16,967 --> 00:05:19,588
+The old name is malignant hypertension.
+
+89
+00:05:19,588 --> 00:05:22,546
+The number is scary, but the damage decides.
+
+90
+00:05:23,046 --> 00:05:25,617
+Under the microscope, you see two things.
+
+91
+00:05:25,617 --> 00:05:29,067
+The small artery looks like an onion, ring around ring.
+
+92
+00:05:29,067 --> 00:05:32,391
+And its wall dies, and fills with bright pink fibrin:
+
+93
+00:05:32,391 --> 00:05:37,032
+fibrinoid necrosis. Red cells are cut into pieces there, and platelets are
+
+94
+00:05:37,032 --> 00:05:41,673
+used up. The treatment? Bring the pressure down, but usually not too fast.
+
+95
+00:05:41,673 --> 00:05:42,990
+The brain needs time.
+
+96
+00:05:44,140 --> 00:05:47,428
+Quick check. A man had mild high pressure for years.
+
+97
+00:05:47,428 --> 00:05:51,728
+In his kidney, the walls of the small arteries are pink, and glassy.
+
+98
+00:05:51,728 --> 00:05:52,424
+What is it?
+
+99
+00:05:57,424 --> 00:06:01,131
+Hyaline arteriolosclerosis. Slow pressure makes glass.
+
+100
+00:06:01,131 --> 00:06:03,328
+Extreme pressure makes an onion.
+
+101
+00:06:05,478 --> 00:06:09,566
+Now, three patients. Case one is the young woman from the beginning.
+
+102
+00:06:09,566 --> 00:06:12,692
+Two drugs don't help. There's a whoosh in her belly.
+
+103
+00:06:12,692 --> 00:06:15,879
+The scan shows a string of beads in the renal artery.
+
+104
+00:06:15,879 --> 00:06:16,540
+What is it?
+
+105
+00:06:21,541 --> 00:06:26,206
+Fibromuscular dysplasia. A balloon can open the artery, and Rena calms
+
+106
+00:06:26,206 --> 00:06:26,540
+down.
+
+107
+00:06:28,690 --> 00:06:31,001
+Case two. A woman of forty has attacks.
+
+108
+00:06:31,001 --> 00:06:34,558
+Her heart races, she sweats, her head hurts, and she's pale.
+
+109
+00:06:34,558 --> 00:06:38,115
+Between the attacks, she feels normal. What do you think of?
+
+110
+00:06:43,115 --> 00:06:47,624
+Pheochromocytoma. A tumor that throws out adrenaline and noradrenaline.
+
+111
+00:06:49,775 --> 00:06:53,526
+Case three. A boy of sixteen has high pressure in his arms.
+
+112
+00:06:53,526 --> 00:06:56,196
+The pulses in his legs are weak, and late.
+
+113
+00:06:56,196 --> 00:06:58,803
+The X-ray shows little bites in his ribs.
+
+114
+00:06:58,803 --> 00:06:59,503
+What is it?
+
+115
+00:07:04,503 --> 00:07:08,568
+Coarctation of the aorta. The blood takes a detour along the ribs.
+
+116
+00:07:10,718 --> 00:07:15,479
+So, pressure is flow times resistance. Nerves for seconds, kidneys for
+
+117
+00:07:15,479 --> 00:07:18,131
+years. Renin, angiotensin, aldosterone:
+
+118
+00:07:18,131 --> 00:07:23,095
+more water, and tighter pipes. Most patients have no single cause, and no
+
+119
+00:07:23,095 --> 00:07:26,971
+symptoms. Young, sudden, or stubborn? Look for the thief.
+
+120
+00:07:26,971 --> 00:07:30,644
+And remember: glass means slow, an onion means danger.
+
+121
+00:07:31,143 --> 00:07:35,708
+This is MedPath Academy. And Rena? Her artery is open, and she finally
+
+122
+00:07:35,708 --> 00:07:40,534
+takes her hand off the button. But what happens when the wall of the aorta
+
+123
+00:07:40,534 --> 00:07:43,208
+gives up? Next: aneurysms and dissection.
