@@ -1,0 +1,443 @@
+1
+00:00:00,450 --> 00:00:04,025
+Day five after a heart attack. The artery is open again.
+
+2
+00:00:04,025 --> 00:00:08,622
+The pain is gone. He's packing his bag, because tomorrow he can go home.
+
+3
+00:00:08,622 --> 00:00:11,240
+And suddenly, his blood pressure crashes.
+
+4
+00:00:11,240 --> 00:00:15,837
+There's a loud new sound in his chest. Ten minutes later, he's in shock.
+
+5
+00:00:15,837 --> 00:00:17,625
+Why now? Why not on day one?
+
+6
+00:00:18,125 --> 00:00:22,465
+Ask Troy. Troy is troponin. He lives inside the heart muscle, and he should
+
+7
+00:00:22,465 --> 00:00:26,341
+never leave it. If you find him in the blood, heart cells are hurt.
+
+8
+00:00:26,341 --> 00:00:29,582
+He's seen everything, from the first minute to the scar.
+
+9
+00:00:29,582 --> 00:00:30,970
+And he keeps a calendar.
+
+10
+00:00:32,120 --> 00:00:36,533
+First, the blood tests. When a cell dies, it breaks open, and Troy floats
+
+11
+00:00:36,533 --> 00:00:38,890
+out. He rises after three to six hours.
+
+12
+00:00:38,890 --> 00:00:43,122
+He's highest after one or two days. And he stays for seven to fourteen
+
+13
+00:00:43,122 --> 00:00:46,688
+days! That's good, because you can find an infarction late.
+
+14
+00:00:46,688 --> 00:00:51,162
+But it's also a problem. If a second infarction comes on day four, Troy is
+
+15
+00:00:51,162 --> 00:00:53,036
+still there from the first one.
+
+16
+00:00:53,536 --> 00:00:58,153
+So look at his cousin, CK-MB. He rises at the same time, but after two or
+
+17
+00:00:58,153 --> 00:01:02,328
+three days, he's gone. If he goes up again, it's a new infarction.
+
+18
+00:01:02,328 --> 00:01:06,249
+Today, many hospitals simply check if troponin jumps up again.
+
+19
+00:01:06,249 --> 00:01:09,475
+And be careful: Troy tells you that cells are hurt.
+
+20
+00:01:09,475 --> 00:01:13,966
+He doesn't tell you why. Myocarditis, a clot in the lung, or sepsis can
+
+21
+00:01:13,966 --> 00:01:15,168
+also bring him out.
+
+22
+00:01:16,318 --> 00:01:19,220
+Quick check. It's day four after an infarction.
+
+23
+00:01:19,220 --> 00:01:23,295
+The chest pain is back. Troponin is still high from the first day.
+
+24
+00:01:23,295 --> 00:01:27,185
+Which marker, back to normal by now, can show a new infarction?
+
+25
+00:01:32,186 --> 00:01:37,327
+CK-MB. It's gone after two or three days, so a new rise means new damage.
+
+26
+00:01:39,476 --> 00:01:43,620
+Now, the calendar of the tissue. In the first hours, you see almost
+
+27
+00:01:43,620 --> 00:01:46,465
+nothing. Maybe some wavy fibers at the border.
+
+28
+00:01:46,465 --> 00:01:49,867
+Then, during the first day, comes coagulative necrosis.
+
+29
+00:01:49,867 --> 00:01:53,268
+The cells turn bright pink, and their nuclei fade away.
+
+30
+00:01:53,268 --> 00:01:56,175
+The shape is still there, but the cell is dead.
+
+31
+00:01:56,675 --> 00:02:00,545
+Days one to three: the neutrophils arrive, in huge crowds.
+
+32
+00:02:00,545 --> 00:02:05,549
+Days three to seven: Inspector Mac and his macrophages eat the dead muscle.
+
+33
+00:02:05,549 --> 00:02:08,952
+Now stop, and think. The dead muscle is taken away.
+
+34
+00:02:08,952 --> 00:02:13,555
+But the scar isn't there yet. So in this week, the wall is as soft as
+
+35
+00:02:13,555 --> 00:02:14,022
+butter.
+
+36
+00:02:14,522 --> 00:02:19,039
+Then the builders come. In the first two weeks, granulation tissue grows,
+
+37
+00:02:19,039 --> 00:02:23,370
+with new vessels and fibroblasts. And after about six weeks, there's a
+
+38
+00:02:23,370 --> 00:02:25,969
+firm, white scar of collagen. It's strong.
+
+39
+00:02:25,969 --> 00:02:27,764
+But it will never beat again.
+
+40
+00:02:28,914 --> 00:02:33,077
+Quick check. Under the microscope, the dead heart muscle is full of
+
+41
+00:02:33,077 --> 00:02:36,495
+neutrophils. There are no macrophages yet, and no scar.
+
+42
+00:02:36,495 --> 00:02:37,925
+How old is the infarct?
+
+43
+00:02:42,925 --> 00:02:44,370
+About one to three days.
+
+44
+00:02:46,520 --> 00:02:49,088
+Now, let's put the dangers on the calendar.
+
+45
+00:02:49,088 --> 00:02:53,328
+The first hours belong to electricity. Dying cells leak, and the rhythm
+
+46
+00:02:53,328 --> 00:02:57,567
+breaks. Ventricular fibrillation! The heart only trembles, and it pumps
+
+47
+00:02:57,567 --> 00:03:01,747
+nothing. It's the most common early killer, often before the hospital.
+
+48
+00:03:01,747 --> 00:03:06,047
+So get a defibrillator, fast. An infarction at the bottom can also block
+
+49
+00:03:06,047 --> 00:03:10,048
+the AV node. And if a big part of the wall is lost, the pump fails.
+
+50
+00:03:10,048 --> 00:03:11,541
+That's cardiogenic shock.
+
+51
+00:03:12,690 --> 00:03:16,637
+Days three to seven: the soft wall can tear, in three places.
+
+52
+00:03:16,637 --> 00:03:21,490
+Place one is the free wall. Blood rushes into the sac around the heart, and
+
+53
+00:03:21,490 --> 00:03:26,342
+squeezes it. That's tamponade. The ECG still shows a rhythm, but there's no
+
+54
+00:03:26,342 --> 00:03:26,731
+pulse.
+
+55
+00:03:27,231 --> 00:03:31,075
+Place two is the septum. Suddenly, there's a hole between the two
+
+56
+00:03:31,075 --> 00:03:35,511
+ventricles. You hear a harsh new murmur, and blood runs from left to right.
+
+57
+00:03:35,511 --> 00:03:39,888
+And place three is a papillary muscle. It holds the mitral valve, like the
+
+58
+00:03:39,888 --> 00:03:44,087
+cords of a parachute. If it breaks, the valve flaps open, and the lungs
+
+59
+00:03:44,087 --> 00:03:48,346
+fill with water in minutes. It's usually the one at the back, because it
+
+60
+00:03:48,346 --> 00:03:49,884
+often has only one artery.
+
+61
+00:03:51,034 --> 00:03:53,879
+The sac around the heart can also get inflamed.
+
+62
+00:03:53,879 --> 00:03:58,297
+In the first days, the dead wall irritates it from inside, and you hear a
+
+63
+00:03:58,297 --> 00:04:00,779
+rub. Weeks later, it's a different story.
+
+64
+00:04:00,779 --> 00:04:05,137
+The immune system has seen proteins of the heart, and now it attacks the
+
+65
+00:04:05,137 --> 00:04:08,708
+sac. Fever, and a sharp pain, better when he leans forward.
+
+66
+00:04:08,708 --> 00:04:10,222
+That's Dressler syndrome.
+
+67
+00:04:11,372 --> 00:04:15,732
+Quick check. Three weeks after an infarction, a man has fever, and a sharp
+
+68
+00:04:15,732 --> 00:04:18,442
+chest pain. It's better when he leans forward.
+
+69
+00:04:18,442 --> 00:04:20,033
+You hear a rub. What is it?
+
+70
+00:04:25,033 --> 00:04:28,023
+Dressler syndrome. The immune system attacks the sac.
+
+71
+00:04:30,173 --> 00:04:34,168
+And after weeks and months? The scar gets thin, and it stretches.
+
+72
+00:04:34,168 --> 00:04:37,979
+With every beat, it bulges out. That's a ventricular aneurysm.
+
+73
+00:04:37,979 --> 00:04:40,437
+It rarely bursts, because scar is tough.
+
+74
+00:04:40,437 --> 00:04:43,449
+But inside, the blood stands still, and it clots.
+
+75
+00:04:43,449 --> 00:04:48,058
+A piece can fly to the brain. The edge of the scar can also start dangerous
+
+76
+00:04:48,058 --> 00:04:51,438
+rhythms. And the rest of the heart gets big, and tired:
+
+77
+00:04:51,438 --> 00:04:52,790
+chronic heart failure.
+
+78
+00:04:53,940 --> 00:04:57,698
+There's one more surprise. Opening the artery saves the heart.
+
+79
+00:04:57,698 --> 00:05:00,183
+But the blood that comes back also hurts.
+
+80
+00:05:00,183 --> 00:05:04,426
+Oxygen makes free radicals. Calcium floods the damaged cells, and they
+
+81
+00:05:04,426 --> 00:05:07,092
+cramp so hard that dark pink stripes appear:
+
+82
+00:05:07,092 --> 00:05:10,123
+contraction bands. That's the sign of reperfusion.
+
+83
+00:05:10,123 --> 00:05:12,547
+So should we keep the artery closed? No!
+
+84
+00:05:12,547 --> 00:05:16,183
+Open it fast. The bands only prove that the blood came back.
+
+85
+00:05:17,333 --> 00:05:21,103
+And sometimes, the very first sign is sudden cardiac death.
+
+86
+00:05:21,103 --> 00:05:25,383
+It's unexpected, often within one hour, and mostly it's ventricular
+
+87
+00:05:25,383 --> 00:05:29,983
+fibrillation. In older people, think of coronary disease, and old scars.
+
+88
+00:05:29,983 --> 00:05:34,519
+In young people, think of a thick heart muscle, sick ion channels, or a
+
+89
+00:05:34,519 --> 00:05:37,650
+coronary artery that was born in the wrong place.
+
+90
+00:05:38,800 --> 00:05:41,367
+Now, three patients. Case one is our man.
+
+91
+00:05:41,367 --> 00:05:45,563
+Day five. Sudden shock, water in the lungs, and a harsh new murmur.
+
+92
+00:05:45,563 --> 00:05:49,697
+The echo shows blood flowing from the left ventricle to the right.
+
+93
+00:05:49,697 --> 00:05:50,323
+What tore?
+
+94
+00:05:55,323 --> 00:05:58,476
+The septum. The wall was soft, and the scar wasn't ready.
+
+95
+00:06:00,627 --> 00:06:03,881
+Case two. Day four after a first, big infarction.
+
+96
+00:06:03,881 --> 00:06:08,863
+A woman collapses. Her neck veins are full, and her heart sounds are quiet.
+
+97
+00:06:08,863 --> 00:06:11,853
+The ECG shows a rhythm, but there's no pulse.
+
+98
+00:06:11,853 --> 00:06:12,783
+What happened?
+
+99
+00:06:17,783 --> 00:06:19,792
+The free wall tore. It's tamponade.
+
+100
+00:06:21,942 --> 00:06:26,565
+Case three. Six months after a big infarction of the front wall, a man has
+
+101
+00:06:26,565 --> 00:06:31,188
+a stroke. The ST never came down. On the echo, the tip of the heart bulges
+
+102
+00:06:31,188 --> 00:06:34,312
+out with every beat. Where did the clot come from?
+
+103
+00:06:39,312 --> 00:06:43,435
+From a ventricular aneurysm. The blood stands still there, and it clots.
+
+104
+00:06:45,585 --> 00:06:49,320
+So, the calendar tells you the danger. The first hours:
+
+105
+00:06:49,320 --> 00:06:52,309
+electricity. Days one to three: neutrophils.
+
+106
+00:06:52,309 --> 00:06:56,995
+Days three to seven: macrophages, a soft wall, and the wall can tear.
+
+107
+00:06:56,995 --> 00:06:59,983
+Weeks: Dressler syndrome. Six weeks: a scar.
+
+108
+00:06:59,983 --> 00:07:03,787
+And months later: an aneurysm, clots, and a tired heart.
+
+109
+00:07:04,287 --> 00:07:08,596
+This is MedPath Academy. And our man? The surgeons closed the hole, and
+
+110
+00:07:08,596 --> 00:07:13,086
+three weeks later, he went home. Next: sick valves, and a sore throat that
+
+111
+00:07:13,086 --> 00:07:14,178
+attacks the heart.
