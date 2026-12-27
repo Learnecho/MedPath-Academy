@@ -3,6 +3,8 @@ import sys,json,re,subprocess as sp,time,os
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))));os.chdir(R);ep=sys.argv[1];I=json.load(open(sys.argv[2]));W=f'/home/claude/w/{ep}';run=lambda *a,**k:sp.run(a,check=True,**k)
 assert len(I['title'])<=100
 run('git','pull','-q','--rebase','--autostash')
+if not I.get('part') and I['slug'] in open('content/rvx.js').read() and I['slug'] not in sp.check_output(['git','show','HEAD:content/rvx.js'],text=True):  # an earlier pub.py was cut off: undo it, or the film appears twice
+    run('git','checkout','--','content/rvx.js','upload/list.js');[os.remove(f) for f in sp.check_output(['git','ls-files','-o','videos'],text=True).split() if I['slug'] in f]
 ids=[int(x) for f in('content/rv.js','content/rvx.js') for x in re.findall(r'"?id"?:\s*"an(\d+)-',open(f).read())];N=max(ids)+1
 v=json.load(open('version.json'))['v'];v=v[:-1]+chr(ord(v[-1])+1);
 d=time.strftime('%Y.%m.%d');
