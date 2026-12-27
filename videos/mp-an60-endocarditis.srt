@@ -1,0 +1,455 @@
+1
+00:00:00,450 --> 00:00:02,989
+Six weeks ago, a dentist pulled her tooth.
+
+2
+00:00:02,989 --> 00:00:05,346
+That was all. Then came a little fever.
+
+3
+00:00:05,346 --> 00:00:08,126
+Then she was tired, and her clothes got loose.
+
+4
+00:00:08,126 --> 00:00:12,116
+Twice, she got antibiotics. The fever went away, and it came back.
+
+5
+00:00:12,116 --> 00:00:14,896
+And this morning, she can't move her left arm.
+
+6
+00:00:14,896 --> 00:00:17,495
+What does a tooth have to do with a stroke?
+
+7
+00:00:17,995 --> 00:00:20,427
+Meet Enda. Enda is an endothelial cell.
+
+8
+00:00:20,427 --> 00:00:24,729
+She lies on the heart valve like a tile, flat and smooth, and nothing
+
+9
+00:00:24,729 --> 00:00:29,342
+sticks to her. But on a sick valve, the blood whirls, and it hits her, day
+
+10
+00:00:29,342 --> 00:00:31,524
+after day. And one day, she breaks.
+
+11
+00:00:32,675 --> 00:00:35,030
+Infective endocarditis needs two things.
+
+12
+00:00:35,030 --> 00:00:39,152
+Number one: a wound. Platelets and fibrin cover it with a small, clean
+
+13
+00:00:39,152 --> 00:00:43,509
+patch. Number two: germs in the blood. They come from the mouth, the skin,
+
+14
+00:00:43,509 --> 00:00:47,219
+the gut, a catheter, or a needle. Most of them are washed away.
+
+15
+00:00:47,219 --> 00:00:50,634
+But some have sticky hands, and they hold on to the patch.
+
+16
+00:00:50,634 --> 00:00:53,107
+Now fibrin grows over them like a blanket.
+
+17
+00:00:53,107 --> 00:00:56,816
+Neutrophils can't reach them, and antibiotics have a hard time.
+
+18
+00:00:56,816 --> 00:00:59,348
+This house of germs is called a vegetation.
+
+19
+00:01:00,498 --> 00:01:04,650
+Where do they build? On the low-pressure side, where the blood whirls.
+
+20
+00:01:04,650 --> 00:01:08,980
+That's the atrial side of the mitral valve, and the ventricle side of the
+
+21
+00:01:08,980 --> 00:01:13,429
+aortic valve. And who is at risk? People with rheumatic scars, a valve with
+
+22
+00:01:13,429 --> 00:01:17,641
+only two leaflets, a prolapse that leaks, or a heart defect from birth.
+
+23
+00:01:17,641 --> 00:01:20,428
+And above all, people with an artificial valve.
+
+24
+00:01:21,578 --> 00:01:24,786
+The germs have two styles. Style one is a bomb:
+
+25
+00:01:24,786 --> 00:01:28,129
+Staph aureus. It can attack even a healthy valve.
+
+26
+00:01:28,129 --> 00:01:32,633
+High fever, shaking chills, and in a few days, the valve is eaten.
+
+27
+00:01:32,633 --> 00:01:34,407
+That's acute endocarditis.
+
+28
+00:01:34,907 --> 00:01:39,222
+Style two is a slow fire: the viridans streptococci from the mouth.
+
+29
+00:01:39,222 --> 00:01:41,862
+They need a valve that's already damaged.
+
+30
+00:01:41,862 --> 00:01:46,498
+For weeks or months, there's a low fever, weight loss, anemia, and a big
+
+31
+00:01:46,498 --> 00:01:51,070
+spleen. That's subacute endocarditis. And now you know the way from the
+
+32
+00:01:51,070 --> 00:01:52,294
+tooth to the heart.
+
+33
+00:01:53,444 --> 00:01:56,906
+Quick check. Three days of high fever and shaking chills.
+
+34
+00:01:56,906 --> 00:02:00,550
+The mitral valve was healthy before, and now it's destroyed.
+
+35
+00:02:00,550 --> 00:02:01,583
+Which germ is it?
+
+36
+00:02:06,583 --> 00:02:09,146
+Staph aureus. It can attack a healthy valve.
+
+37
+00:02:11,296 --> 00:02:14,512
+The story tells you the germ. A person injects drugs.
+
+38
+00:02:14,512 --> 00:02:18,820
+Staph from the skin travels in the vein, and the vein goes to the right
+
+39
+00:02:18,820 --> 00:02:22,824
+heart. So it's the tricuspid valve. The pieces fly into the lungs:
+
+40
+00:02:22,824 --> 00:02:25,312
+fever, cough, and many spots on the scan.
+
+41
+00:02:25,312 --> 00:02:29,863
+Next, an artificial valve. In the first two months, the germs come from the
+
+42
+00:02:29,863 --> 00:02:32,654
+operation: Staph epidermidis, or Staph aureus.
+
+43
+00:02:32,654 --> 00:02:35,930
+Later, it's more often the usual germs from the blood.
+
+44
+00:02:36,430 --> 00:02:40,144
+Strep gallolyticus in the blood? Then look into the colon!
+
+45
+00:02:40,144 --> 00:02:43,283
+This germ often comes together with colon cancer.
+
+46
+00:02:43,283 --> 00:02:46,164
+HACEK germs are slow bacteria from the mouth.
+
+47
+00:02:46,164 --> 00:02:50,840
+And if the cultures stay negative? Most often, antibiotics were given too
+
+48
+00:02:50,840 --> 00:02:54,106
+early. Or the germ doesn't grow in a normal bottle:
+
+49
+00:02:54,106 --> 00:02:58,140
+Coxiella, from farm animals, or Bartonella, from cats and lice.
+
+50
+00:02:58,140 --> 00:03:00,766
+Then search with antibodies, or with PCR.
+
+51
+00:03:01,916 --> 00:03:04,838
+Quick check. A man of sixty has endocarditis.
+
+52
+00:03:04,838 --> 00:03:07,631
+The blood cultures grow Strep gallolyticus.
+
+53
+00:03:07,631 --> 00:03:10,877
+The antibiotics work well. What else does he need?
+
+54
+00:03:15,877 --> 00:03:18,489
+A colonoscopy. Look for colon cancer.
+
+55
+00:03:20,640 --> 00:03:24,902
+Now look at the hands and the eyes. There are two kinds of signs.
+
+56
+00:03:24,902 --> 00:03:27,591
+Kind one: tiny pieces fly, and get stuck.
+
+57
+00:03:27,591 --> 00:03:31,460
+Janeway lesions are flat, red spots on the palms and soles.
+
+58
+00:03:31,460 --> 00:03:36,181
+They don't hurt. And splinter hemorrhages are thin, dark lines under the
+
+59
+00:03:36,181 --> 00:03:40,968
+nails. Kind two: antibodies and germ pieces stick together, and they land
+
+60
+00:03:40,968 --> 00:03:45,755
+in small vessels. Osler nodes are bumps on the fingertips, and they hurt.
+
+61
+00:03:45,755 --> 00:03:50,083
+Osler: ouch! Roth spots are bleeds in the eye, with a pale center.
+
+62
+00:03:50,083 --> 00:03:52,903
+And in the kidney, it's glomerulonephritis.
+
+63
+00:03:54,053 --> 00:03:56,620
+How do you prove it? With the Duke criteria.
+
+64
+00:03:56,620 --> 00:04:00,938
+There are two major ones. First: a typical germ in several blood cultures.
+
+65
+00:04:00,938 --> 00:04:04,614
+Second: the echo shows a vegetation, an abscess, or a new leak.
+
+66
+00:04:04,614 --> 00:04:08,816
+The minor ones are a known risk, fever, flying pieces, immune signs, and
+
+67
+00:04:08,816 --> 00:04:12,900
+weaker culture results. It's definite with two major, or one major and
+
+68
+00:04:12,900 --> 00:04:15,701
+three minor, or five minor. And the golden rule:
+
+69
+00:04:15,701 --> 00:04:18,968
+if the patient is stable, take the blood cultures first.
+
+70
+00:04:18,968 --> 00:04:20,485
+Then give the antibiotics.
+
+71
+00:04:21,635 --> 00:04:25,913
+Quick check. A patient has painful bumps on the fingertips, and painless
+
+72
+00:04:25,913 --> 00:04:29,656
+red spots on the palms. Which one comes from the immune system?
+
+73
+00:04:34,655 --> 00:04:37,560
+The painful one: the Osler node. Osler, ouch!
+
+74
+00:04:39,710 --> 00:04:43,096
+Why is it so dangerous? Danger one: the valve is eaten.
+
+75
+00:04:43,096 --> 00:04:47,653
+There's a hole, or a string tears. The valve leaks suddenly, and the lungs
+
+76
+00:04:47,653 --> 00:04:51,901
+fill with water. Danger two: the germs dig into the ring, and make an
+
+77
+00:04:51,901 --> 00:04:55,165
+abscess. Next door is the electric wire of the heart.
+
+78
+00:04:55,165 --> 00:04:58,551
+So if the PR interval gets longer, think of an abscess.
+
+79
+00:04:58,551 --> 00:05:01,938
+Do an echo through the esophagus, and call the surgeon.
+
+80
+00:05:02,438 --> 00:05:06,870
+Danger three: pieces fly. From the left heart, they go to the brain, the
+
+81
+00:05:06,870 --> 00:05:11,241
+spleen, the kidneys, and the legs. From the right heart, they go to the
+
+82
+00:05:11,241 --> 00:05:14,504
+lungs. A piece can also infect the wall of an artery.
+
+83
+00:05:14,504 --> 00:05:18,937
+The wall gets weak, and it bulges. That's a mycotic aneurysm, and it can
+
+84
+00:05:18,937 --> 00:05:23,554
+burst. So remember: a stroke with fever is endocarditis, until you prove it
+
+85
+00:05:23,554 --> 00:05:23,923
+isn't.
+
+86
+00:05:25,073 --> 00:05:29,754
+And some houses have no germs at all. Number one is marantic endocarditis.
+
+87
+00:05:29,754 --> 00:05:34,055
+A cancer, often of the pancreas or the lung, makes the blood sticky.
+
+88
+00:05:34,055 --> 00:05:36,775
+Small, loose clots sit on the closing line.
+
+89
+00:05:36,775 --> 00:05:40,380
+The cultures are negative, and the valve isn't destroyed.
+
+90
+00:05:40,380 --> 00:05:43,100
+But the clots fly easily, and make strokes.
+
+91
+00:05:43,100 --> 00:05:47,781
+Number two is Libman-Sacks, in lupus. These warts sit on both sides of the
+
+92
+00:05:47,781 --> 00:05:48,287
+leaflet.
+
+93
+00:05:49,437 --> 00:05:52,993
+Now, three patients. Case one is our woman with the tooth.
+
+94
+00:05:52,993 --> 00:05:57,286
+She has a leaking mitral prolapse, six weeks of low fever, and painful
+
+95
+00:05:57,286 --> 00:06:00,904
+bumps on her fingertips. What will the blood cultures grow?
+
+96
+00:06:05,904 --> 00:06:08,843
+Viridans strep. It's subacute endocarditis.
+
+97
+00:06:10,993 --> 00:06:15,960
+Case two. A man injects heroin. He has high fever, a cough, and many small
+
+98
+00:06:15,960 --> 00:06:20,727
+abscesses in both lungs. A soft murmur gets louder when he breathes in.
+
+99
+00:06:20,727 --> 00:06:22,338
+Where is the vegetation?
+
+100
+00:06:27,338 --> 00:06:31,152
+On the tricuspid valve. From there, the pieces fly into the lungs.
+
+101
+00:06:33,301 --> 00:06:36,718
+Case three. A man with pancreatic cancer has a stroke.
+
+102
+00:06:36,718 --> 00:06:39,944
+He has no fever, and all the cultures are negative.
+
+103
+00:06:39,944 --> 00:06:44,372
+The echo shows small, loose masses on the mitral valve, and it doesn't
+
+104
+00:06:44,372 --> 00:06:45,448
+leak. What is it?
+
+105
+00:06:50,447 --> 00:06:53,993
+Marantic endocarditis. Sticky blood, and no germs.
+
+106
+00:06:56,143 --> 00:06:59,330
+So, a wound, and germs in the blood. A bomb:
+
+107
+00:06:59,330 --> 00:07:02,372
+Staph aureus. A slow fire: viridans strep.
+
+108
+00:07:02,372 --> 00:07:05,631
+A needle: the tricuspid valve, and the lungs.
+
+109
+00:07:05,631 --> 00:07:10,555
+Gallolyticus: look into the colon. Janeway doesn't hurt, Osler does.
+
+110
+00:07:10,555 --> 00:07:13,670
+A longer PR: an abscess. And without germs:
+
+111
+00:07:13,670 --> 00:07:15,553
+think of cancer, or lupus.
+
+112
+00:07:16,053 --> 00:07:20,816
+This is MedPath Academy. After six weeks of antibiotics, our patient can
+
+113
+00:07:20,816 --> 00:07:24,389
+move her arm again. And Enda? She's smooth, and shiny.
+
+114
+00:07:24,389 --> 00:07:27,233
+Next: when the heart muscle itself is sick.
