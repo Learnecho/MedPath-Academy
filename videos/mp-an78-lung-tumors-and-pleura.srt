@@ -1,0 +1,399 @@
+1
+00:00:00,450 --> 00:00:04,269
+He's twenty, tall, and thin. He takes a book from the top shelf.
+
+2
+00:00:04,269 --> 00:00:07,611
+Pop. A sharp pain in his side, and he's short of breath.
+
+3
+00:00:07,611 --> 00:00:12,027
+Ten minutes later, he's gray. His neck veins are thick, and you can hardly
+
+4
+00:00:12,027 --> 00:00:16,204
+feel his pulse. Nobody touched him! What can stop a healthy heart from
+
+5
+00:00:16,204 --> 00:00:17,636
+outside, in ten minutes?
+
+6
+00:00:18,136 --> 00:00:21,481
+Ask the twins, Vis and Par. They're two thin skins.
+
+7
+00:00:21,481 --> 00:00:25,612
+Vis sits on the lung. Par sits on the inside of the chest wall.
+
+8
+00:00:25,612 --> 00:00:29,743
+Between them, there's almost nothing: a few teaspoons of water.
+
+9
+00:00:29,743 --> 00:00:33,481
+And this tiny space holds your lungs open, all your life.
+
+10
+00:00:34,632 --> 00:00:38,856
+Here's the trick. Take two wet pieces of glass, and press them together.
+
+11
+00:00:38,856 --> 00:00:41,789
+You can slide them, but you can't pull them apart.
+
+12
+00:00:41,789 --> 00:00:44,899
+That's Vis and Par. The chest wall wants to move out.
+
+13
+00:00:44,899 --> 00:00:48,947
+The lung wants to shrink. So between them, the pressure is lower than
+
+14
+00:00:48,947 --> 00:00:53,113
+outside. It works like a suction cup. And only two things can break it:
+
+15
+00:00:53,113 --> 00:00:55,225
+air that gets in, or too much fluid.
+
+16
+00:00:56,375 --> 00:01:00,823
+First, air. That's a pneumothorax. In tall, thin, young people, there can
+
+17
+00:01:00,823 --> 00:01:03,322
+be a small bubble at the top of the lung.
+
+18
+00:01:03,322 --> 00:01:06,795
+It bursts, air runs into the space, and the lung shrinks.
+
+19
+00:01:06,795 --> 00:01:11,244
+That's the primary kind. In the secondary kind, the lung was sick before:
+
+20
+00:01:11,244 --> 00:01:15,692
+COPD, scars, an infection. The hole can be small, but this patient has no
+
+21
+00:01:15,692 --> 00:01:18,434
+reserve. So he gets into trouble much faster.
+
+22
+00:01:18,935 --> 00:01:22,843
+And now, our young man. In him, the hole works like a one-way valve.
+
+23
+00:01:22,843 --> 00:01:25,889
+With every breath, air goes in, and it can't get out.
+
+24
+00:01:25,889 --> 00:01:29,854
+The pressure climbs. The lung is flat. The heart and the windpipe are
+
+25
+00:01:29,854 --> 00:01:33,360
+pushed to the other side, and the big veins are pressed shut.
+
+26
+00:01:33,360 --> 00:01:37,038
+No blood comes back to the heart. That's a tension pneumothorax.
+
+27
+00:01:37,038 --> 00:01:40,199
+You hear nothing on that side. Don't wait for an X-ray!
+
+28
+00:01:40,199 --> 00:01:41,406
+Let the air out, now.
+
+29
+00:01:42,555 --> 00:01:46,957
+Quick check. No breath sounds on the left, the windpipe is pushed to the
+
+30
+00:01:46,957 --> 00:01:49,463
+right, thick neck veins, almost no pulse.
+
+31
+00:01:49,463 --> 00:01:53,376
+What do you do first: an X-ray, antibiotics, or let the air out?
+
+32
+00:01:58,375 --> 00:02:01,513
+Let the air out, at once. It's a tension pneumothorax.
+
+33
+00:02:03,663 --> 00:02:05,995
+Second, fluid. That's a pleural effusion.
+
+34
+00:02:05,995 --> 00:02:09,011
+Ask only one question: are the skins healthy or sick?
+
+35
+00:02:09,011 --> 00:02:13,050
+If they're healthy, the fluid is pushed out by pressure, or there's too
+
+36
+00:02:13,050 --> 00:02:16,122
+little protein to hold it back. It's thin, like water.
+
+37
+00:02:16,122 --> 00:02:19,933
+That's a transudate. Heart failure, a sick liver, a leaking kidney.
+
+38
+00:02:19,933 --> 00:02:23,915
+Often it's on both sides. If the skins are sick, they leak protein and
+
+39
+00:02:23,915 --> 00:02:28,182
+cells. That's an exudate. Pneumonia, tuberculosis, cancer, or a clot in the
+
+40
+00:02:28,182 --> 00:02:29,832
+lung. Often it's on one side.
+
+41
+00:02:30,332 --> 00:02:33,558
+How do you tell them apart? With the Light criteria.
+
+42
+00:02:33,558 --> 00:02:36,164
+Take the fluid and the blood, and compare.
+
+43
+00:02:36,164 --> 00:02:40,570
+Is the protein in the fluid more than half of the protein in the blood?
+
+44
+00:02:40,570 --> 00:02:43,920
+Is the LDH more than sixty percent of the blood's LDH?
+
+45
+00:02:43,920 --> 00:02:48,202
+Or is the LDH in the fluid higher than two thirds of the normal upper
+
+46
+00:02:48,202 --> 00:02:50,808
+limit? One yes is enough: it's an exudate.
+
+47
+00:02:50,808 --> 00:02:52,917
+Three times no: it's a transudate.
+
+48
+00:02:54,067 --> 00:02:57,502
+Quick check. The blood has seven grams of protein.
+
+49
+00:02:57,502 --> 00:03:01,899
+The fluid has four point nine. So the ratio is zero point seven.
+
+50
+00:03:01,899 --> 00:03:04,166
+Is it a transudate or an exudate?
+
+51
+00:03:09,166 --> 00:03:12,306
+An exudate. It's more than half, and one yes is enough.
+
+52
+00:03:14,455 --> 00:03:18,174
+Some fluids have their own name. Pus: that's an empyema.
+
+53
+00:03:18,174 --> 00:03:22,888
+It comes after pneumonia. The germs eat the sugar and make acid, so the
+
+54
+00:03:22,888 --> 00:03:27,802
+sugar is low, and the pH is low. Antibiotics alone can't clean a pocket of
+
+55
+00:03:27,802 --> 00:03:32,516
+pus. You must drain it. Blood: that's a hemothorax, after an injury, or
+
+56
+00:03:32,516 --> 00:03:37,496
+from a tumor. The fluid holds at least half as many red cells as the blood.
+
+57
+00:03:37,496 --> 00:03:41,016
+And milk! That's a chylothorax. It isn't really milk.
+
+58
+00:03:41,016 --> 00:03:45,996
+It's lymph, full of fat, from a broken duct, after an operation, or because
+
+59
+00:03:45,996 --> 00:03:47,722
+a lymphoma blocks the way.
+
+60
+00:03:48,872 --> 00:03:53,101
+Quick check. Three days after a chest operation, the drain fills with
+
+61
+00:03:53,101 --> 00:03:56,472
+something white, like milk. It's full of triglycerides.
+
+62
+00:03:56,472 --> 00:03:57,146
+What broke?
+
+63
+00:04:02,146 --> 00:04:04,669
+The thoracic duct. It's a chylothorax.
+
+64
+00:04:06,820 --> 00:04:09,196
+And the twins themselves can get cancer.
+
+65
+00:04:09,196 --> 00:04:13,533
+Mesothelioma. Remember asbestos? The fiber goes in, and then it waits for
+
+66
+00:04:13,533 --> 00:04:17,216
+twenty, thirty, forty years. The tumor doesn't grow as a ball.
+
+67
+00:04:17,216 --> 00:04:20,840
+It grows like a rind, around the whole lung, and locks it in.
+
+68
+00:04:20,840 --> 00:04:24,167
+Pain, short of breath, and fluid that always comes back.
+
+69
+00:04:24,167 --> 00:04:28,207
+Smoking doesn't cause it. And the white plaques from asbestos aren't
+
+70
+00:04:28,207 --> 00:04:30,584
+cancer. They only say that he was there.
+
+71
+00:04:31,084 --> 00:04:36,012
+Under the microscope, it can look like glands, like spindles, or like both.
+
+72
+00:04:36,012 --> 00:04:40,020
+The first one is called epithelioid, and it looks almost like
+
+73
+00:04:40,020 --> 00:04:44,160
+adenocarcinoma. So we use colors. Calretinin says mesothelioma.
+
+74
+00:04:44,160 --> 00:04:46,920
+And there's a second tumor, a gentler one:
+
+75
+00:04:46,920 --> 00:04:51,651
+the solitary fibrous tumor. One round mass, often on a stalk, and it has
+
+76
+00:04:51,651 --> 00:04:55,265
+nothing to do with asbestos. Its cells stain for STAT6.
+
+77
+00:04:55,265 --> 00:05:00,127
+A big one can make a hormone like insulin, and then the blood sugar falls.
+
+78
+00:05:00,127 --> 00:05:03,281
+Mostly, the surgeon takes it out, and that's it.
+
+79
+00:05:03,281 --> 00:05:05,055
+But check again, for years.
+
+80
+00:05:06,205 --> 00:05:11,407
+Three patients. Case one. A woman with a weak heart has fluid on both sides
+
+81
+00:05:11,407 --> 00:05:16,401
+of her chest. The protein ratio is zero point three, and the LDH is low,
+
+82
+00:05:16,401 --> 00:05:17,996
+too. What do you treat?
+
+83
+00:05:22,996 --> 00:05:26,223
+The heart. It's a transudate, and the skins are healthy.
+
+84
+00:05:28,373 --> 00:05:33,299
+Case two. A man had pneumonia. He gets antibiotics, but the fever stays.
+
+85
+00:05:33,299 --> 00:05:37,883
+The fluid is thick and yellow, the pH is low, and the sugar is low.
+
+86
+00:05:37,883 --> 00:05:39,115
+What does he need?
+
+87
+00:05:44,115 --> 00:05:47,137
+A drain. It's an empyema, and pus must come out.
+
+88
+00:05:49,287 --> 00:05:53,371
+Case three. A man of seventy-five built ships when he was young.
+
+89
+00:05:53,371 --> 00:05:58,156
+Now a thick rind grows around his lung, and the cells stain for calretinin.
+
+90
+00:05:58,156 --> 00:05:58,858
+What is it?
+
+91
+00:06:03,858 --> 00:06:07,159
+Mesothelioma. The asbestos waited for fifty years.
+
+92
+00:06:09,309 --> 00:06:13,246
+So, air in the space: pneumothorax. A one-way valve:
+
+93
+00:06:13,246 --> 00:06:17,335
+tension, and you act first. Thin water, healthy skins:
+
+94
+00:06:17,335 --> 00:06:20,667
+transudate. One yes: exudate. Pus: drain it.
+
+95
+00:06:20,667 --> 00:06:23,772
+Blood, or milk: look for the broken pipe.
+
+96
+00:06:23,772 --> 00:06:26,498
+A rind after asbestos: mesothelioma.
+
+97
+00:06:26,998 --> 00:06:31,327
+This is MedPath Academy. For our young man, somebody let the air out.
+
+98
+00:06:31,327 --> 00:06:33,962
+One long hiss, and his heart filled again.
+
+99
+00:06:33,962 --> 00:06:38,667
+Next week, he takes the stairs. Next: the mouth, and the spots you must not
+
+100
+00:06:38,667 --> 00:06:39,106
+ignore.
