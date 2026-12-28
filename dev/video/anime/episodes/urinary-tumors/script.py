@@ -1,0 +1,35 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A man of sixty has a scan, because his back hurts. The back is fine. But in his right kidney, there's a yellow lump, as big as an orange. And something strange: a piece of it is growing inside a vein, up toward his heart! His blood has too many red cells. His calcium is too high. Can one lump really do all of this?"),
+("hook","b","Yes. Because one little helper is gone. Meet Vicky. She's the VHL protein, and she works with a sticker gun. In every cell, there's an alarm called HIF. HIF shouts: no oxygen, build new vessels! When oxygen is fine, Vicky puts a sticker on HIF, and the shredder eats him. No Vicky, no sticker. And the alarm never stops."),
+("rcc","a","That's clear cell renal cell carcinoma, the most common kidney cancer in adults. It starts in the cells of the proximal tubule. Without VHL, HIF switches on VEGF, a signal that grows vessels. So the tumor is full of blood. Why clear? The cells are stuffed with fat and sugar. On the slide, both get washed out, and the cells look empty. The lump is yellow, with spots of blood."),
+("rcc","b","Usually, one kidney cell loses both copies of the gene during life. But some people are born with one broken copy: von Hippel-Lindau disease. They get tumors young, and in both kidneys. And also in the brain, in the eye, and in the adrenal gland. Other risks for kidney cancer are smoking, being overweight, high blood pressure, and long dialysis."),
+("par","a","The classic three signs are blood in the urine, pain in the side, and a lump you can feel. But all three together come late. Today, most are found by chance. And this tumor is a great actor. It makes erythropoietin, so there are too many red cells. It makes a copy of PTH, so calcium goes up. Fever, weight loss, and even a sick liver without any metastases."),
+("par","b","And it loves veins. It crawls into the renal vein, then into the big vein, the vena cava, sometimes as far as the heart. From there, it flies to the lungs, the bones, the liver, and the brain. So before surgery, always look at the veins. If it's small, you take out only the lump. If it has spread, drugs that block the vessels, and drugs that wake up the immune system can help."),
+("ck1","a","Quick check. A man has a kidney tumor, and his hemoglobin is very high. Which hormone does the tumor make?"),
+("ck1","b","Erythropoietin. That means too many red cells."),
+("wilms","a","Now, a mother washes her son. He's three years old. And under her hand, she feels a big, smooth lump in his belly. He feels fine! This is a Wilms tumor, or nephroblastoma, the most common kidney tumor in children. It's a kidney that never grew up. Under the microscope, you see three things: small blue baby cells, called blastema, little tubes, and stroma."),
+("wilms","b","It usually stays on one side, and doesn't cross the middle. Neuroblastoma often does. The gene is WT1, on chromosome eleven. And some children have more signs. WAGR: Wilms, no iris in the eye, problems of the genitals and urinary tract, and slow development. Denys-Drash also belongs to WT1. And Beckwith-Wiedemann: a big baby, with a big tongue. These children get regular ultrasounds. Don't press on the belly again and again, because it could tear. And good news: most of these children can be cured."),
+("ck2","a","Quick check. A girl of four has a smooth lump on the left side of her belly. She also has no iris in her eyes. Which gene is missing?"),
+("ck2","b","WT1, on chromosome eleven."),
+("blad","a","Last stop: the bladder. It has a special skin that can stretch, the urothelium. When a cancer grows there, it's called urothelial carcinoma. The sign you must never forget: red urine, without any pain, in an older adult. Look inside with a camera! Why the bladder? Because poison from the blood is collected there, and it waits there for hours."),
+("blad","b","Number one is smoking. Then the old dye factories, with aromatic amines, rubber, leather, and paint. The drug cyclophosphamide, and radiation. And because the whole skin was bathed in poison, tumors can grow in many places, and they like to come back. So keep looking, for years. The most important question is: has it reached the muscle?"),
+("squa","a","And in some countries, there's a worm in the water: Schistosoma haematobium. Its eggs get stuck in the wall of the bladder. The wall is on fire, for years. The skin changes, and becomes squamous, like the skin in your mouth. And then, it can become a squamous cell carcinoma. Old stones, and a catheter for many years can do the same."),
+("ck3","a","Quick check. A farmer from the Nile valley has blood in his urine. The biopsy shows squamous cell carcinoma of the bladder. Who's behind it?"),
+("ck3","b","Schistosoma haematobium. The eggs in the wall."),
+("case1","a","Three patients. Case one. A woman of twenty-eight has clear cell cancer in both kidneys, and a tumor in her cerebellum. Her father had the same. Which gene is broken?"),
+("case1","b","VHL. It's von Hippel-Lindau disease."),
+("case2","a","Case two. A man of sixty-five worked in a dye factory, and he smokes. His urine is red, but nothing hurts. What do you do next?"),
+("case2","b","Look into the bladder with a camera. Think of urothelial carcinoma."),
+("case3","a","Case three. A smoker of sixty has a kidney tumor. Now, his legs are swollen, both of them. Where has the tumor grown?"),
+("case3","b","Into the vena cava. The blood can't get back to the heart."),
+("end","a","So remember. Adult, clear cells, VHL: renal cell carcinoma. It loves veins, and it plays with hormones. Child, smooth lump, WT1: Wilms tumor. Red urine without pain, and smoking: urothelial carcinoma. And worm eggs: squamous cell carcinoma."),
+("end","b","This is MedPath Academy. The surgeon took out the lump, and the piece in the vein. The man's blood is normal again. And Vicky says: never ignore red urine, even when nothing hurts! Next: the vulva, the vagina, and the cervix."),
+]
+SAY=[("MedPath","Med Path"),("VHL","V H L"),("VEGF","vej-eff"),("PTH","P T H"),("WT1","W T one"),("WAGR","wagger"),("HIF","hiff")]
+IPA={"vicky":"vˈɪki","hiff":"hˈɪf","vej-eff":"vˈɛdʒɛf","wagger":"wˈæɡɚ","erythropoietin":"ɪɹˌɪθɹoʊpˈɔɪətɪn","carcinoma":"kˌɑːɹsɪnˈoʊmə","proximal":"pɹˈɑːksɪməl","hippel-lindau":"hˈɪpəl lˈɪndaʊ","metastases":"mətˈæstəsˌiːz","cava":"kˈeɪvə","wilms":"wˈɪlmz","nephroblastoma":"nˌɛfɹoʊblæstˈoʊmə","neuroblastoma":"nˌʊɹoʊblæstˈoʊmə","blastema":"blæstˈiːmə","denys-drash":"dˈɛnɪs dɹˈæʃ","beckwith-wiedemann":"bˈɛkwɪθ wˈiːdəmən","urothelium":"jˌʊɹoʊθˈiːliəm","urothelial":"jˌʊɹoʊθˈiːliəl","aromatic":"ˌæɹəmˈæɾɪk","amines":"əmˈiːnz","cyclophosphamide":"sˌaɪkloʊfˈɑːsfəmˌaɪd","schistosoma":"ʃˌɪstəsˈoʊmə","haematobium":"hˌiːmətˈoʊbiəm","squamous":"skwˈeɪməs","cerebellum":"sˌɛɹəbˈɛləm","dialysis":"daɪˈæləsɪs","catheter":"kˈæθɪɾɚ","iris":"ˈaɪɹɪs","stroma":"stɹˈoʊmə","tubule":"tˈuːbjuːl","hemoglobin":"hˈiːməɡlˌoʊbɪn"}
+MED=1
+KEY=3
+BPM=96
+POPS=[("wilms","a",.7),("wilms","a",.82),("par","a",.03),("par","a",.1),("par","a",.17)]
+HITS=[("hook","a",.35),("hook","b",.4),("squa","a",.15)]
