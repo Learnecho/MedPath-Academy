@@ -1,0 +1,39 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A nurse feels a tiny sting. A needle has gone through her glove, and it was used a second ago. One drop of a stranger's blood. She washes her hand, and her heart beats fast. Who is in that drop? The answer is a few letters on a sheet of paper from the lab. And today, you'll learn to read them."),
+("hook","b","Meet Livia, the liver. Livia has a superpower. Cut away half of her, and in a few weeks she has grown back. So she isn't afraid of one small fire. She's afraid of a fire that never goes out. And five viruses are at the door: A, B, C, D, and E."),
+("how","a","First, a surprise. Most of these viruses don't kill the liver cells. They just move in. It's your own T cells that attack the infected cells. The cells burst, and the enzyme ALT runs into the blood, often more than a thousand. The patient is tired and sick, and he hates the smell of food. Then come dark urine and yellow eyes."),
+("ae","a","A and E are the travelers. They come through the mouth, with dirty water or food. Remember: the vowels go through the bowels. They come fast, and then they leave. In healthy people, they don't become chronic. IgM antibodies show a fresh infection, and there's a good vaccine against A. But one warning. In pregnancy, E can destroy the liver in a few days."),
+("bid","a","B is different. He comes with blood, with sex, and from mother to baby. Learn his ID card. He wears a coat, the surface antigen, HBsAg. If the coat is in the blood, he's here now. Under the coat is the core. And when he copies himself at full speed, a third sign appears, HBeAg. That means: very infectious."),
+("bid","b","Your body answers with antibodies. Anti-HBs is the shield. You're protected. Anti-HBc is the memory of a real meeting with the virus. The vaccine contains only the coat. So after a vaccine, you have only the shield. If you had the real virus and won, you have both: the shield and the memory."),
+("win","a","But there's a trap. After some weeks, the coat disappears. And the shield isn't there yet. HBsAg is negative. Anti-HBs is negative. So he never had B? Wrong! This is the window period. Only one light is still on: IgM against the core. So never forget to look for it."),
+("ck1","a","Quick check. Anti-HBs is positive. HBsAg is negative, and anti-HBc is negative. What happened to this person?"),
+("ck1","b","She got the vaccine. A shield, but no memory of the virus."),
+("chb","a","If the coat is still there after six months, it's chronic. Adults usually win. But a baby who gets B at birth nearly always keeps it. So babies get the vaccine on the first day of life. Chronic B can be quiet for years. The T cells burn a little here and a little there, and scar follows. And B has one more dirty trick. He puts his own DNA into yours. So he can cause liver cancer, even without cirrhosis."),
+("d","a","And D? D is a thief without a coat. He can only live if B lends him one. If both arrive on the same day, the body often throws out both. But if D comes to somebody who already carries B, that's a disaster: a sudden, severe attack, and soon cirrhosis. The good news? The vaccine against B stops D too."),
+("c","a","C is the quiet one. C for chronic. He comes with blood. Most people feel nothing, and about three out of four keep him. Twenty years later: scar, cirrhosis, cancer. But he leaves clues outside the liver. Purple spots on the legs, from proteins called cryoglobulins. A sick kidney. And hands that blister in the sun, called porphyria cutanea tarda."),
+("c","b","Now the test. Antibodies against C only say: you two have met. They stay for years, even after a cure, and they don't protect you. Only the RNA says: he's here now. And here's the best news of this film. Tablets for two or three months cure almost everybody."),
+("ck2","a","Quick check. A man has antibodies against hepatitis C. But the RNA is negative, two times. Does he have hepatitis C today?"),
+("ck2","b","No. The antibodies are only a memory. RNA shows the virus."),
+("alc","a","Not every fire is a virus. Take alcohol. Look at the numbers. AST is about twice as high as ALT, and both usually stay below three hundred. With a virus, it's ALT that leads, often far above a thousand. Under the microscope, you see swollen cells with pink ropes inside, the Mallory-Denk bodies, and many neutrophils."),
+("aih","a","Next, autoimmune hepatitis. Often it's a woman, and her own immune system has set the fire. IgG is high. In type one, you find ANA, or antibodies against smooth muscle. In type two, more often in children, anti-LKM1. The microscope shows plasma cells that eat the border of the lobule. That's interface hepatitis. Steroids and azathioprine put the fire out."),
+("tox","a","And the fastest fire of all: too much paracetamol, also called acetaminophen. The liver turns it into a poison, NAPQI. Glutathione catches the poison. But when glutathione runs out, the cells around the central vein die. The antidote is N-acetylcysteine, and it works best early. So don't wait for yellow eyes."),
+("tox","b","Now the alarm of all alarms. The liver was healthy before. Now the blood doesn't clot, and the patient is confused. That's acute liver failure. The sugar falls, the kidneys stop, and the brain swells. Call a transplant center, right away."),
+("ck3","a","Quick check. A heavy drinker has fever, yellow eyes, and a painful liver. AST is a hundred and eighty, and ALT is eighty. What is it?"),
+("ck3","b","Alcoholic hepatitis. AST leads, two to one."),
+("case1","a","Three patients. Case one. A man had yellow eyes, and now he feels better. HBsAg is negative, and anti-HBs is negative. His friend says: so it wasn't B! Which test is missing?"),
+("case1","b","IgM against the core. He can be in the window period."),
+("case2","a","Case two. A pregnant woman comes home from a long trip. She drank water from a river. Now she's yellow, and she's confused. The test for A is negative. Which virus do you fear?"),
+("case2","b","Hepatitis E. In pregnancy, it's an emergency."),
+("case3","a","Case three. A man had a bad toothache. For two days, he took far too many paracetamol tablets. His eyes are white, and he feels almost well. What do you do?"),
+("case3","b","Start N-acetylcysteine now. Yellow eyes come too late."),
+("end","a","So, A and E: mouth, water, and gone. B: the coat says he's here, the shield protects, and the core is memory. The window: only IgM against the core. D needs B. C is quiet, and RNA proves him. Alcohol: AST leads. And too much paracetamol: the antidote, at once."),
+("end","b","This is MedPath Academy. And the nurse? She had her shield against B. Her tests for C stayed negative. She's back at work, and she checks every needle twice. Next: fat, iron, copper, and a cell called Stella who builds a wall of scar."),
+]
+SAY=[("MedPath","Med Path"),("ALT","A L T"),("AST","A S T"),("a needle","a needle"),("viruses are at the door: A, B, C, D, and E","viruses are at the door: ay, bee, see, dee, and ee"),("NAPQI","nap key"),("ID card","I D card")]
+IPA={"rna":"ˌɑːɹ ˌɛn ˈeɪ","dna":"dˌiː ˌɛn ˈeɪ","livia":"lˈɪviə","hbsag":"ˌeɪtʃ bˌiː ˌɛs ˈæɡ","hbeag":"ˌeɪtʃ bˌiː ˌiː ˈæɡ","anti-hbs":"ˈæntaɪ ˌeɪtʃ bˌiː ˈɛs","anti-hbc":"ˈæntaɪ ˌeɪtʃ bˌiː sˈiː","igm":"ˌaɪ dʒˌiː ˈɛm","igg":"ˌaɪ dʒˌiː dʒˈiː","ana":"ˌeɪ ˌɛn ˈeɪ","anti-lkm1":"ˈæntaɪ ˌɛl kˌeɪ ˌɛm wˈʌn","hepatitis":"hˌɛpətˈaɪɾɪs","cirrhosis":"sɚɹˈoʊsɪs","cryoglobulins":"kɹˌaɪoʊɡlˈɑːbjəlɪnz","porphyria":"pɔːɹfˈɪɹiə","cutanea":"kjuːtˈeɪniə","tarda":"tˈɑːɹdə","mallory-denk":"mˈælɚɹi dˈɛŋk","neutrophils":"nˈuːtɹəfˌɪlz","azathioprine":"ˌæzəθˈaɪəpɹˌiːn","autoimmune":"ˌɔːɾoʊɪmjˈuːn","antigen":"ˈæntɪdʒən","lobule":"lˈɑːbjuːl"}
+MED=1
+KEY=-4
+BPM=96
+POPS=[("bid","a",.3),("bid","a",.55),("bid","a",.72),("bid","b",.12),("bid","b",.28)]
+HITS=[("hook","a",.05),("win","a",.55),("tox","b",.02)]

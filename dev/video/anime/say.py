@@ -54,7 +54,8 @@ cytochrome sˈaɪɾoʊkɹˌoʊm""".splitlines())}
 try:
     import script;MED.update({k.lower():v for k,v in getattr(script,"IPA",{}).items()}) # per-episode words: IPA={"AA":"..."}
 except ImportError:pass
-RX=re.compile(r"(?<![\w-])("+"|".join(sorted(map(re.escape,MED),key=len,reverse=True))+r")(?![\w])",re.I)
+# the letter A in a spelled abbreviation ("A L T", "C E A") is said "ay", not "uh"
+RX=re.compile(r"((?<![\w-])(?:"+"|".join(sorted(map(re.escape,MED),key=len,reverse=True))+r")(?![\w])|(?-i:\bA(?= (?:[A-Z]|one|two)\b)|(?<=\b[A-Z] )A\b))",re.I);MED["a"]="ˈeɪ"
 def phon(tok,s):
     """text -> phonemes, with MED words replaced"""
     o=''
