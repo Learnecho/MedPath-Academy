@@ -1,0 +1,427 @@
+1
+00:00:00,450 --> 00:00:05,078
+Grace is forty five. After a flight of eleven hours, her left leg is thick,
+
+2
+00:00:05,078 --> 00:00:08,349
+warm, and painful. Two days later, she can't breathe!
+
+3
+00:00:08,349 --> 00:00:10,879
+A clot from her leg is stuck in her lung.
+
+4
+00:00:10,879 --> 00:00:14,705
+Tonight, her life hangs on one small protein in her own blood.
+
+5
+00:00:14,705 --> 00:00:17,297
+And on a chain of sugar that wakes him up.
+
+6
+00:00:17,797 --> 00:00:21,649
+Meet Andy. He is antithrombin, the policeman of the blood.
+
+7
+00:00:21,649 --> 00:00:25,035
+He catches the two most dangerous clotting factors:
+
+8
+00:00:25,035 --> 00:00:28,887
+ten A, and thrombin. But Andy is slow. He yawns, he walks.
+
+9
+00:00:28,887 --> 00:00:33,735
+Then comes heparin, a chain of sugar. It takes his hand, and suddenly, he
+
+10
+00:00:33,735 --> 00:00:35,528
+is a thousand times faster!
+
+11
+00:00:36,678 --> 00:00:41,203
+Look at the crime scene. A vessel is hurt, or the blood stands still.
+
+12
+00:00:41,203 --> 00:00:44,416
+One factor wakes the next, like falling dominoes.
+
+13
+00:00:44,416 --> 00:00:47,891
+All roads meet at factor ten A. Ten A makes thrombin.
+
+14
+00:00:47,891 --> 00:00:52,547
+And Rin, the thrombin flame, turns fibrinogen into fibrin, the net that
+
+15
+00:00:52,547 --> 00:00:53,531
+holds the clot.
+
+16
+00:00:54,031 --> 00:00:58,478
+People say: blood thinner. But these drugs don't make blood thin, and they
+
+17
+00:00:58,478 --> 00:01:01,543
+don't dissolve the clot. They take one domino away.
+
+18
+00:01:01,543 --> 00:01:05,210
+So the clot can't grow, and the body has time to clean it up.
+
+19
+00:01:06,359 --> 00:01:10,928
+Drug one: heparin into the vein. The long chain holds Andy and thrombin
+
+20
+00:01:10,928 --> 00:01:14,016
+together. So thrombin and ten A are both caught.
+
+21
+00:01:14,016 --> 00:01:17,041
+It works at once, and it's gone in a few hours.
+
+22
+00:01:17,041 --> 00:01:20,515
+That's good before an operation, or with sick kidneys.
+
+23
+00:01:20,515 --> 00:01:24,376
+We measure it with the a P T T, or with the anti ten A test.
+
+24
+00:01:24,876 --> 00:01:28,288
+The short chains, like enoxaparin, can't hold thrombin.
+
+25
+00:01:28,288 --> 00:01:32,629
+So they mostly stop ten A. One or two injections a day under the skin,
+
+26
+00:01:32,629 --> 00:01:36,165
+usually without tests. But they leave through the kidney.
+
+27
+00:01:36,165 --> 00:01:40,631
+And the antidote? Protamine. It's positive, heparin is negative, so they
+
+28
+00:01:40,631 --> 00:01:44,352
+stick together. For the short chains, it works only in part.
+
+29
+00:01:45,502 --> 00:01:50,407
+And now, a strange trap. Between day five and ten of heparin, the platelets
+
+30
+00:01:50,407 --> 00:01:54,462
+fall by half. You expect bleeding. But the patient gets clots!
+
+31
+00:01:54,462 --> 00:01:59,172
+Antibodies grab heparin, together with a platelet protein, P F four, and
+
+32
+00:01:59,172 --> 00:02:02,180
+wake up all the platelets. This is called HIT.
+
+33
+00:02:02,680 --> 00:02:05,790
+So stop every heparin, even the flush in the line.
+
+34
+00:02:05,790 --> 00:02:09,709
+And give another blood thinner, like argatroban or bivalirudin.
+
+35
+00:02:09,709 --> 00:02:14,312
+No platelets, if there's no bleeding. And no warfarin, until the platelets
+
+36
+00:02:14,312 --> 00:02:14,872
+are back.
+
+37
+00:02:16,022 --> 00:02:20,192
+Quick check. Day seven of heparin. The platelets fall from two hundred and
+
+38
+00:02:20,192 --> 00:02:23,121
+forty to ninety, and the leg swells. What do you do?
+
+39
+00:02:28,121 --> 00:02:33,079
+Stop all heparin, and give argatroban. This is HIT, until you prove it's
+
+40
+00:02:33,079 --> 00:02:33,354
+not.
+
+41
+00:02:35,504 --> 00:02:40,118
+Drug two: warfarin. The liver gives four factors a hook, so they can hold
+
+42
+00:02:40,118 --> 00:02:42,773
+on to the clot: two, seven, nine, and ten.
+
+43
+00:02:42,773 --> 00:02:47,514
+For this hook, it needs vitamin K. Warfarin blocks the recycling of vitamin
+
+44
+00:02:47,514 --> 00:02:50,169
+K. So new factors come out without a hook.
+
+45
+00:02:50,169 --> 00:02:54,720
+But the old ones are still there! That's why the full effect needs about
+
+46
+00:02:54,720 --> 00:02:55,352
+five days.
+
+47
+00:02:55,852 --> 00:03:00,265
+And the start is dangerous. Protein C, one of the brakes, needs the same
+
+48
+00:03:00,265 --> 00:03:04,677
+hook, and it disappears early. So in the first days, blood can clot more
+
+49
+00:03:04,677 --> 00:03:09,273
+easily, and even skin can die. That's why we give heparin together with it,
+
+50
+00:03:09,273 --> 00:03:13,257
+for at least five days, until the I N R is between two and three.
+
+51
+00:03:14,406 --> 00:03:19,212
+Warfarin is a diva. Many antibiotics, amiodarone, and azole antifungals
+
+52
+00:03:19,212 --> 00:03:24,153
+push the I N R up. Rifampin, carbamazepine, and Saint John's wort push it
+
+53
+00:03:24,153 --> 00:03:26,793
+down. So does a sudden pile of spinach.
+
+54
+00:03:26,793 --> 00:03:29,433
+And in pregnancy, it can harm the baby.
+
+55
+00:03:29,433 --> 00:03:33,765
+Pregnant women get heparin, because it can't cross the placenta.
+
+56
+00:03:34,915 --> 00:03:38,277
+Quick check. Why do we give heparin during the first days of warfarin?
+
+57
+00:03:43,277 --> 00:03:46,246
+Because protein C, a natural brake, falls early.
+
+58
+00:03:46,246 --> 00:03:49,772
+Heparin protects the patient until warfarin really works.
+
+59
+00:03:51,922 --> 00:03:56,738
+Drug three: the direct ones. Rivaroxaban, apixaban, and edoxaban sit right
+
+60
+00:03:56,738 --> 00:03:59,537
+in factor ten A. It's in the name: X A ban!
+
+61
+00:03:59,537 --> 00:04:04,092
+Dabigatran sits in thrombin. Just tablets, no I N R, few problems with
+
+62
+00:04:04,092 --> 00:04:08,973
+food, and less bleeding in the brain. So they are the first choice for most
+
+63
+00:04:08,973 --> 00:04:12,682
+vein clots, and for most people with atrial fibrillation.
+
+64
+00:04:13,182 --> 00:04:16,739
+But not for everyone! Not with a mechanical heart valve.
+
+65
+00:04:16,739 --> 00:04:20,169
+Not with a very narrow mitral valve. Not in pregnancy.
+
+66
+00:04:20,169 --> 00:04:22,964
+And not in severe antiphospholipid syndrome.
+
+67
+00:04:22,964 --> 00:04:27,410
+Check the kidney. And don't stop them without a plan, because then the
+
+68
+00:04:27,410 --> 00:04:28,426
+clots come back.
+
+69
+00:04:29,576 --> 00:04:33,979
+And when it bleeds? Stop the drug, press, and give blood if needed.
+
+70
+00:04:33,979 --> 00:04:38,777
+After warfarin: vitamin K, and PCC, a concentrate of the missing factors.
+
+71
+00:04:38,777 --> 00:04:41,669
+Vitamin K needs hours. PCC works in minutes.
+
+72
+00:04:41,669 --> 00:04:45,612
+After dabigatran: idarucizumab, an antibody that catches it.
+
+73
+00:04:45,612 --> 00:04:50,476
+After the X A bans: PCC. The decoy, andexanet, left the American market at
+
+74
+00:04:50,476 --> 00:04:54,222
+the end of twenty twenty five, because of too many clots.
+
+75
+00:04:55,372 --> 00:04:59,411
+Quick check. A man on warfarin falls, and bleeds into his brain.
+
+76
+00:04:59,411 --> 00:05:01,684
+His I N R is six. What does he need?
+
+77
+00:05:06,683 --> 00:05:11,583
+Vitamin K into the vein, and PCC. One is for later, and one is for right
+
+78
+00:05:11,583 --> 00:05:11,855
+now.
+
+79
+00:05:14,005 --> 00:05:16,738
+Back to Grace. Heparin at once, and Andy runs!
+
+80
+00:05:16,738 --> 00:05:21,016
+Her pressure is stable, so she doesn't need a drug that dissolves clots.
+
+81
+00:05:21,016 --> 00:05:24,759
+The next day, she breathes better, and she changes to apixaban.
+
+82
+00:05:24,759 --> 00:05:27,551
+At least three months. And then, her team asks:
+
+83
+00:05:27,551 --> 00:05:31,889
+how high is the risk of a new clot? And how high is the risk of bleeding?
+
+84
+00:05:32,388 --> 00:05:36,705
+Half a year later, she flies again. She stands up, she walks, she drinks
+
+85
+00:05:36,705 --> 00:05:41,082
+water. Her leg is thin. And Andy? He walks through her blood, slowly, and
+
+86
+00:05:41,082 --> 00:05:43,240
+yawns. A quiet night for the police.
+
+87
+00:05:44,391 --> 00:05:48,831
+Now, three patients. Case one. A woman has a mechanical heart valve.
+
+88
+00:05:48,831 --> 00:05:53,468
+She is tired of blood tests, and asks for apixaban instead of warfarin.
+
+89
+00:05:53,468 --> 00:05:54,513
+What do you say?
+
+90
+00:05:59,513 --> 00:06:03,004
+No. With a mechanical valve, only warfarin is proven.
+
+91
+00:06:03,004 --> 00:06:05,508
+The direct drugs let clots grow on it.
+
+92
+00:06:07,658 --> 00:06:12,335
+Case two. A man takes warfarin, and his I N R was always fine.
+
+93
+00:06:12,335 --> 00:06:16,937
+Five days ago, he started trimethoprim with sulfamethoxazole.
+
+94
+00:06:16,937 --> 00:06:20,181
+Now his gums bleed, and the I N R is seven.
+
+95
+00:06:20,181 --> 00:06:20,482
+Why?
+
+96
+00:06:25,482 --> 00:06:29,123
+The antibiotic blocks the enzyme that breaks down warfarin.
+
+97
+00:06:29,123 --> 00:06:30,358
+So the level climbs.
+
+98
+00:06:32,508 --> 00:06:36,773
+Case three. A woman takes dabigatran. She has a car accident, and bleeds
+
+99
+00:06:36,773 --> 00:06:40,505
+into her belly. Which drug brings her clotting back in minutes?
+
+100
+00:06:45,505 --> 00:06:49,208
+Idarucizumab. It catches dabigatran, and holds it tight.
+
+101
+00:06:51,358 --> 00:06:54,208
+So remember Andy. Heparin makes him fast:
+
+102
+00:06:54,208 --> 00:06:57,962
+antidote, protamine. Falling platelets with new clots:
+
+103
+00:06:57,962 --> 00:07:01,577
+HIT, stop all heparin. Warfarin takes the hook away:
+
+104
+00:07:01,577 --> 00:07:05,192
+watch the I N R. Its antidote is vitamin K with PCC.
+
+105
+00:07:05,192 --> 00:07:08,945
+The X A bans and dabigatran go straight to the target.
+
+106
+00:07:08,945 --> 00:07:12,143
+And all of them have the same price: bleeding.
+
+107
+00:07:12,643 --> 00:07:16,909
+This is MedPath Academy. Next: the drugs that calm the platelets.
