@@ -1,0 +1,443 @@
+1
+00:00:00,450 --> 00:00:03,817
+A little girl eats a hamburger. It's still pink inside.
+
+2
+00:00:03,817 --> 00:00:07,734
+Two days later, she has cramps, and there's blood in the toilet.
+
+3
+00:00:07,734 --> 00:00:12,325
+Her father wants to help. He finds an old box of antibiotics, and he puts a
+
+4
+00:00:12,325 --> 00:00:15,937
+pill on a spoon. Stop! That pill could destroy her kidneys.
+
+5
+00:00:15,937 --> 00:00:18,324
+But wait. Don't antibiotics kill germs?
+
+6
+00:00:18,324 --> 00:00:21,385
+Yes. And in this case, that's exactly the problem.
+
+7
+00:00:21,885 --> 00:00:25,673
+Ask Potts. Potts is a sample pot, and he has seen everything.
+
+8
+00:00:25,673 --> 00:00:28,716
+He says: before you treat a diarrhea, look at it.
+
+9
+00:00:28,716 --> 00:00:32,380
+He asks only two questions. Is it water, or is there blood?
+
+10
+00:00:32,380 --> 00:00:34,926
+And: where did you eat, drink, or travel?
+
+11
+00:00:34,926 --> 00:00:39,397
+With these two questions, you can name almost every germ in this lesson.
+
+12
+00:00:40,547 --> 00:00:44,401
+First, the river. Lots of water, no blood, almost no fever.
+
+13
+00:00:44,401 --> 00:00:48,452
+The germ stays outside the wall, and it only sends in a toxin.
+
+14
+00:00:48,452 --> 00:00:53,351
+The big one is cholera. Its toxin switches a pump on, and nobody can switch
+
+15
+00:00:53,351 --> 00:00:56,553
+it off. The signal inside the cell is cyclic AMP.
+
+16
+00:00:56,553 --> 00:01:00,603
+Chloride runs out into the bowel, and the water runs after it.
+
+17
+00:01:00,603 --> 00:01:03,478
+It looks like rice water, many liters a day.
+
+18
+00:01:03,478 --> 00:01:06,156
+It doesn't stop, even if he eats nothing.
+
+19
+00:01:06,156 --> 00:01:10,011
+He doesn't die from the germ. He dies because he dries out.
+
+20
+00:01:10,011 --> 00:01:13,016
+So the medicine is water, with salt and sugar.
+
+21
+00:01:13,516 --> 00:01:17,616
+The same trick, but milder: E. coli in travelers, called ETEC.
+
+22
+00:01:17,616 --> 00:01:22,047
+And two viruses. Norovirus loves ships, schools, and nursing homes.
+
+23
+00:01:22,047 --> 00:01:25,883
+Suddenly, everybody vomits, and after two days, it's over.
+
+24
+00:01:25,883 --> 00:01:30,710
+Rotavirus dries out small children. There's a vaccine, so today we see it
+
+25
+00:01:30,710 --> 00:01:31,372
+much less.
+
+26
+00:01:32,522 --> 00:01:36,072
+Quick check. A man has liters of stool like rice water.
+
+27
+00:01:36,072 --> 00:01:39,300
+No blood, no fever. His eyes are deep in his head.
+
+28
+00:01:39,300 --> 00:01:40,850
+What does he need first?
+
+29
+00:01:45,850 --> 00:01:49,971
+Water, with salt and sugar. In cholera, drying out is what kills.
+
+30
+00:01:52,121 --> 00:01:56,522
+Now, blood. The germs go into the wall, or their toxin kills it.
+
+31
+00:01:56,522 --> 00:01:59,479
+Back to our girl. It's EHEC, a dangerous E.
+
+32
+00:01:59,479 --> 00:02:04,362
+coli, from pink beef or raw milk. It makes a toxin, called Shiga toxin.
+
+33
+00:02:04,362 --> 00:02:09,108
+If you hit the germ with antibiotics, it can let out even more toxin.
+
+34
+00:02:09,108 --> 00:02:13,784
+The toxin runs in the blood to the kidneys, and it damages the small
+
+35
+00:02:13,784 --> 00:02:17,567
+vessels. Clots form, and red cells are cut into pieces.
+
+36
+00:02:17,567 --> 00:02:22,037
+So you see three things: anemia, low platelets, and sick kidneys.
+
+37
+00:02:22,037 --> 00:02:27,057
+That's HUS. So: fluids, no antibiotics, and no pills that stop the bowel.
+
+38
+00:02:27,557 --> 00:02:31,630
+Two more. Shigella: only a few germs are enough, from hand to hand.
+
+39
+00:02:31,630 --> 00:02:36,068
+High fever, small stools with blood and slime, and a terrible urge to go,
+
+40
+00:02:36,068 --> 00:02:40,628
+again and again. And Campylobacter, from chicken that isn't cooked through.
+
+41
+00:02:40,628 --> 00:02:44,458
+The stool gets better. But some weeks later, the legs get weak.
+
+42
+00:02:44,458 --> 00:02:48,836
+That's Guillain-Barre syndrome. The antibodies against the germ also hit
+
+43
+00:02:48,836 --> 00:02:49,504
+the nerves.
+
+44
+00:02:50,655 --> 00:02:53,150
+The family of Salmonella has two faces.
+
+45
+00:02:53,150 --> 00:02:57,117
+The common one comes from eggs, chicken, and even pet turtles.
+
+46
+00:02:57,117 --> 00:03:01,020
+Fever, diarrhea, and mostly it goes away without antibiotics.
+
+47
+00:03:01,020 --> 00:03:05,692
+The other face is typhoid fever. That one travels through the whole body.
+
+48
+00:03:05,692 --> 00:03:09,851
+Fever for weeks, a slow pulse, and small pink spots on the belly.
+
+49
+00:03:09,851 --> 00:03:14,522
+In the ileum, it eats holes into the lymph patches, and they can bleed or
+
+50
+00:03:14,522 --> 00:03:19,065
+burst. And some people carry it for years, quietly, in the gallbladder.
+
+51
+00:03:19,065 --> 00:03:22,712
+And Yersinia, often from pork, hurts at the bottom right.
+
+52
+00:03:22,712 --> 00:03:24,760
+It looks just like appendicitis!
+
+53
+00:03:25,910 --> 00:03:30,410
+Quick check. Three weeks ago, a student ate chicken that was pink inside,
+
+54
+00:03:30,410 --> 00:03:33,061
+and he had diarrhea. Now his legs are weak.
+
+55
+00:03:33,061 --> 00:03:34,171
+Which germ was it?
+
+56
+00:03:39,172 --> 00:03:42,169
+Campylobacter. And now, Guillain-Barre syndrome.
+
+57
+00:03:44,318 --> 00:03:46,946
+Sometimes, we make the river ourselves.
+
+58
+00:03:46,946 --> 00:03:51,394
+In a healthy colon, trillions of good bacteria sit on every chair.
+
+59
+00:03:51,394 --> 00:03:54,629
+Then come antibiotics, and the chairs are empty.
+
+60
+00:03:54,629 --> 00:03:58,268
+One germ was sleeping as a spore, and now it wakes up:
+
+61
+00:03:58,268 --> 00:04:02,917
+Clostridioides difficile. Its toxins break the skeleton of the cells.
+
+62
+00:04:02,917 --> 00:04:06,691
+Yellow plates grow on the colon, called pseudomembranes.
+
+63
+00:04:06,691 --> 00:04:09,521
+It can get so bad that the colon blows up.
+
+64
+00:04:09,521 --> 00:04:14,171
+So stop the old antibiotic. Give vancomycin by mouth, or fidaxomicin.
+
+65
+00:04:14,171 --> 00:04:18,147
+And wash your hands with soap! Alcohol doesn't kill spores.
+
+66
+00:04:19,297 --> 00:04:23,465
+Next, tiny animals. Giardia, from a cold, clear mountain stream.
+
+67
+00:04:23,465 --> 00:04:28,219
+It sticks to the wall with a suction cup, like a carpet, and nothing gets
+
+68
+00:04:28,219 --> 00:04:31,410
+in. No blood. But gas, and fat stool that floats.
+
+69
+00:04:31,410 --> 00:04:34,667
+Cryptosporidium: a few watery days for you and me.
+
+70
+00:04:34,667 --> 00:04:37,988
+But in a patient with advanced HIV, it never stops.
+
+71
+00:04:37,988 --> 00:04:41,831
+The dye is acid-fast. And the ameba. This one goes in deep.
+
+72
+00:04:41,831 --> 00:04:46,585
+It digs an ulcer like a bottle, it eats red cells, and it can swim up the
+
+73
+00:04:46,585 --> 00:04:51,274
+portal vein, into the liver. There, it makes a hole full of brown paste.
+
+74
+00:04:51,274 --> 00:04:56,093
+Give metronidazole, and then a second drug, for the cysts that stay in the
+
+75
+00:04:56,093 --> 00:04:56,484
+bowel.
+
+76
+00:04:57,634 --> 00:05:00,302
+And the worms. Learn one picture for each.
+
+77
+00:05:00,302 --> 00:05:02,842
+Pinworm: a child who scratches at night.
+
+78
+00:05:02,842 --> 00:05:05,446
+Press on some tape, and you see the eggs.
+
+79
+00:05:05,446 --> 00:05:09,638
+Ascaris: long like a noodle, and many of them can block the bowel.
+
+80
+00:05:09,638 --> 00:05:14,211
+Hookworm: it comes in through bare feet, and it drinks blood, so iron is
+
+81
+00:05:14,211 --> 00:05:18,784
+low. Strongyloides stays for decades. If you give steroids, it can flood
+
+82
+00:05:18,784 --> 00:05:21,832
+the whole body. The fish tapeworm eats your B12.
+
+83
+00:05:21,832 --> 00:05:26,214
+And the pork tapeworm: if you swallow its eggs, it makes holes in the
+
+84
+00:05:26,214 --> 00:05:30,216
+brain. One clue for all of them: many eosinophils in the blood.
+
+85
+00:05:31,366 --> 00:05:34,573
+Quick check. A hiker drank from a mountain stream.
+
+86
+00:05:34,573 --> 00:05:37,268
+Now he has gas, and fat stool that floats.
+
+87
+00:05:37,268 --> 00:05:40,283
+No blood, no fever. Who sits on his bowel wall?
+
+88
+00:05:45,283 --> 00:05:48,226
+Giardia. It sticks to the wall and blocks the way in.
+
+89
+00:05:50,376 --> 00:05:55,208
+Three patients. Case one. An old man in the hospital got clindamycin for a
+
+90
+00:05:55,208 --> 00:05:59,975
+week. Now he has watery diarrhea and fever, and his colon is covered with
+
+91
+00:05:59,975 --> 00:06:02,064
+yellow plates. What do you give?
+
+92
+00:06:07,064 --> 00:06:10,261
+Vancomycin by mouth, or fidaxomicin. It's C.
+
+93
+00:06:10,261 --> 00:06:10,987
+difficile.
+
+94
+00:06:13,137 --> 00:06:15,887
+Case two. A woman comes home from a long trip.
+
+95
+00:06:15,887 --> 00:06:20,071
+She has had a fever for two weeks, a slow pulse, and pink spots on her
+
+96
+00:06:20,071 --> 00:06:21,146
+belly. What is it?
+
+97
+00:06:26,146 --> 00:06:29,469
+Typhoid fever. This Salmonella needs antibiotics.
+
+98
+00:06:31,619 --> 00:06:36,106
+Case three. A farmer has bloody diarrhea, and pain under his right ribs.
+
+99
+00:06:36,106 --> 00:06:39,159
+In the liver, there's a hole full of brown paste.
+
+100
+00:06:39,159 --> 00:06:42,337
+In the stool, there's a cell with red cells inside.
+
+101
+00:06:42,337 --> 00:06:43,023
+What is it?
+
+102
+00:06:48,023 --> 00:06:50,675
+An ameba. It swam from the colon to the liver.
+
+103
+00:06:52,825 --> 00:06:55,852
+So, water: think of toxins, and give water.
+
+104
+00:06:55,852 --> 00:06:58,739
+Blood and fever: the germ is in the wall.
+
+105
+00:06:58,739 --> 00:07:01,766
+Blood without fever, and then sick kidneys:
+
+106
+00:07:01,766 --> 00:07:04,864
+EHEC, and no antibiotics. After antibiotics:
+
+107
+00:07:04,864 --> 00:07:09,511
+C. difficile. A clear stream: Giardia. And bare feet and low iron:
+
+108
+00:07:09,511 --> 00:07:10,145
+hookworm.
+
+109
+00:07:10,645 --> 00:07:14,081
+This is MedPath Academy. The father threw the pill away.
+
+110
+00:07:14,081 --> 00:07:17,947
+The girl got fluids in the hospital, and her kidneys came back.
+
+111
+00:07:17,947 --> 00:07:21,322
+Next: when the bowel burns, and there's no germ at all.
