@@ -22,7 +22,7 @@ S=[
 ("ck3","b","Stop it, and change to labetalol or nifedipine. The baby's kidney needs angiotensin."),
 ("rescue","a","Back to our neighbors. Paul changes from a pril to a sartan, and sleeps. Rosa gets less of the dipine, and a little pril with it. The pril opens the veins, and her ankles get thin. Victor stops the thiazide, and takes losartan. His toe is quiet."),
 ("rescue","b","Three neighbors, three screws, one goal: under one hundred and thirty, over eighty. And if you think now of your own tablets: never stop them alone. Ask your doctor. Manny is happy!"),
-("case1","a","Now, three patients. Case one. Since two weeks, a man takes ramipril. Tonight, his lips and his tongue swell, and he can hardly speak. No itching, no hives. What's happening?"),
+("case1","a","Now, three patients. Case one. For two weeks, a man has taken ramipril. Tonight, his lips and his tongue swell, and he can hardly speak. No itching, no hives. What's happening?"),
 ("case1","b","Angioedema from bradykinin. Protect the airway, and never give him a pril again."),
 ("case2","a","Case two. A woman takes a pril, spironolactone, and now ibuprofen for her knee. She is weak, and her heart tracing shows tall, pointed T waves. What is too high?"),
 ("case2","b","Potassium. All three drugs hold it back. Treat the heart first, with calcium."),
