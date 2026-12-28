@@ -1,0 +1,423 @@
+1
+00:00:00,450 --> 00:00:04,921
+A farmer lies beside his field. This morning, he sprayed his plants.
+
+2
+00:00:04,921 --> 00:00:08,471
+Now water runs from his eyes, his nose, and his mouth.
+
+3
+00:00:08,471 --> 00:00:11,364
+His pupils are as small as the tip of a pen.
+
+4
+00:00:11,364 --> 00:00:14,125
+His heart beats only forty times a minute.
+
+5
+00:00:14,125 --> 00:00:17,938
+And his lungs fill with water. He is drowning on dry land!
+
+6
+00:00:17,938 --> 00:00:18,858
+What happened?
+
+7
+00:00:19,358 --> 00:00:22,189
+One small machine has stopped. This is Esta.
+
+8
+00:00:22,189 --> 00:00:26,693
+She is an enzyme, acetylcholinesterase, and she works like a shredder.
+
+9
+00:00:26,693 --> 00:00:29,395
+Nerves send letters, called acetylcholine.
+
+10
+00:00:29,395 --> 00:00:32,484
+Esta destroys every letter within a millisecond.
+
+11
+00:00:32,484 --> 00:00:37,181
+But the poison put glue into her slot. Now the letters pile up, and every
+
+12
+00:00:37,181 --> 00:00:39,368
+organ reads them, again and again!
+
+13
+00:00:40,519 --> 00:00:43,408
+Who reads these letters? Two kinds of readers.
+
+14
+00:00:43,408 --> 00:00:46,799
+The muscarinic receptors are slow, and use G proteins.
+
+15
+00:00:46,799 --> 00:00:50,064
+M two slows the heart. M three makes the glands wet.
+
+16
+00:00:50,064 --> 00:00:54,649
+It squeezes the gut, the bladder, and the airways, and it makes the pupil
+
+17
+00:00:54,649 --> 00:00:57,475
+small. The nicotinic receptor is a fast door.
+
+18
+00:00:57,475 --> 00:01:00,614
+It sits on the muscles, and in the nerve stations.
+
+19
+00:01:01,764 --> 00:01:05,270
+So there are only three ways to play with this system.
+
+20
+00:01:05,270 --> 00:01:08,645
+One: write a false letter. That is a direct agonist.
+
+21
+00:01:08,645 --> 00:01:12,020
+Two: stop the shredder. That is an indirect agonist.
+
+22
+00:01:12,020 --> 00:01:15,526
+Three: cover the reader's eyes. That is an antagonist.
+
+23
+00:01:15,526 --> 00:01:17,408
+And that is the whole lesson!
+
+24
+00:01:18,558 --> 00:01:22,228
+First, the false letters. Bethanechol wakes up the bladder.
+
+25
+00:01:22,228 --> 00:01:25,836
+After an operation, when the urine doesn't come, it helps.
+
+26
+00:01:25,836 --> 00:01:30,378
+But never push against a closed pipe! Pilocarpine brings saliva back to a
+
+27
+00:01:30,378 --> 00:01:34,981
+dry mouth, and it works in the eye. And methacholine is a test for asthma.
+
+28
+00:01:34,981 --> 00:01:37,469
+Sensitive airways close at a small dose.
+
+29
+00:01:38,619 --> 00:01:43,005
+Look into this eye from the side. Behind the iris, clear water is made.
+
+30
+00:01:43,005 --> 00:01:47,267
+It flows through the pupil, and leaves through a drain in the corner.
+
+31
+00:01:47,267 --> 00:01:50,540
+In angle closure glaucoma, the iris covers the drain.
+
+32
+00:01:50,540 --> 00:01:55,050
+The eye gets hard as a stone. It hurts, and the patient sees rings around
+
+33
+00:01:55,050 --> 00:01:59,682
+lights. A wide pupil can start this. Pilocarpine makes the pupil small, and
+
+34
+00:01:59,682 --> 00:02:01,844
+pulls the iris away from the drain.
+
+35
+00:02:02,994 --> 00:02:06,495
+Quick check. After surgery, a woman can't empty her bladder.
+
+36
+00:02:06,495 --> 00:02:09,762
+Nothing blocks the way. Which drug wakes up the bladder?
+
+37
+00:02:14,762 --> 00:02:18,008
+Bethanechol. It looks like a letter, but Esta can't shred it.
+
+38
+00:02:20,158 --> 00:02:24,787
+Now, stop the shredder. Neostigmine and pyridostigmine sit in Esta's slot
+
+39
+00:02:24,787 --> 00:02:29,036
+for some hours. They carry a charge, so they stay out of the brain.
+
+40
+00:02:29,036 --> 00:02:33,285
+In myasthenia gravis, antibodies destroy the readers on the muscle.
+
+41
+00:02:33,285 --> 00:02:37,090
+With more letters, the few readers that are left get enough.
+
+42
+00:02:37,090 --> 00:02:38,549
+The eyelids open again!
+
+43
+00:02:39,050 --> 00:02:41,900
+Others have no charge, and enter the brain.
+
+44
+00:02:41,900 --> 00:02:46,407
+Donepezil, rivastigmine, and galantamine help the memory a little in
+
+45
+00:02:46,407 --> 00:02:49,588
+Alzheimer disease. The price is always the same:
+
+46
+00:02:49,588 --> 00:02:53,763
+nausea, diarrhea, and a slow heart. And remember physostigmine.
+
+47
+00:02:53,763 --> 00:02:56,547
+It is the antidote that reaches the brain.
+
+48
+00:02:57,697 --> 00:03:02,311
+Back to the farmer. Some insecticides are organophosphates, and nerve gas
+
+49
+00:03:02,311 --> 00:03:05,535
+is one too. They glue a phosphate into Esta's slot.
+
+50
+00:03:05,535 --> 00:03:08,253
+Now there are too many letters, everywhere.
+
+51
+00:03:08,253 --> 00:03:12,930
+Muscarinic means wet: tears, saliva, sweat, urine, diarrhea, and vomiting.
+
+52
+00:03:12,930 --> 00:03:15,712
+The pupils are small, and the heart is slow.
+
+53
+00:03:15,712 --> 00:03:19,567
+Nicotinic means muscle: first it twitches, and then it stops.
+
+54
+00:03:20,068 --> 00:03:22,932
+What kills him is the lung. It fills with water.
+
+55
+00:03:22,932 --> 00:03:26,572
+The airways get narrow. And the diaphragm can't pull anymore.
+
+56
+00:03:27,721 --> 00:03:30,704
+Quick check. The farmer's muscles twitch, and get weak.
+
+57
+00:03:30,704 --> 00:03:31,952
+Which receptor is that?
+
+58
+00:03:36,952 --> 00:03:41,077
+The nicotinic receptor. And remember: atropine can't touch this one.
+
+59
+00:03:43,227 --> 00:03:47,525
+So he needs two antidotes. Atropine covers the eyes of the muscarinic
+
+60
+00:03:47,525 --> 00:03:50,952
+readers. The doctors repeat it until the lungs are dry.
+
+61
+00:03:50,952 --> 00:03:54,004
+Not until the pupils are wide! Look at the lungs.
+
+62
+00:03:54,004 --> 00:03:57,929
+But the muscles are still weak. For them, there is pralidoxime.
+
+63
+00:03:57,929 --> 00:04:00,732
+It pulls the glue out of the slot. But hurry!
+
+64
+00:04:00,732 --> 00:04:03,162
+After some time, the glue becomes hard.
+
+65
+00:04:03,162 --> 00:04:06,152
+This is called aging. Then Esta is lost forever.
+
+66
+00:04:06,652 --> 00:04:11,422
+The team protects itself, takes off his wet clothes, and washes his skin.
+
+67
+00:04:11,422 --> 00:04:16,257
+He gets oxygen, a breathing tube, and a benzodiazepine if he has seizures.
+
+68
+00:04:16,257 --> 00:04:19,198
+Slowly, the lungs get dry. Esta shreds again.
+
+69
+00:04:19,198 --> 00:04:22,138
+And the next morning, he breathes on his own!
+
+70
+00:04:23,288 --> 00:04:26,254
+Now, the third way: cover the reader's eyes.
+
+71
+00:04:26,254 --> 00:04:30,838
+Atropine speeds up a slow heart. Ipratropium and tiotropium keep the
+
+72
+00:04:30,838 --> 00:04:34,883
+airways open in C O P D. Oxybutynin calms a nervous bladder.
+
+73
+00:04:34,883 --> 00:04:39,737
+Scopolamine stops motion sickness. Benztropine helps when antipsychotics
+
+74
+00:04:39,737 --> 00:04:44,658
+make the muscles stiff. And glycopyrrolate dries the mouth, but stays out
+
+75
+00:04:44,658 --> 00:04:45,535
+of the brain.
+
+76
+00:04:46,685 --> 00:04:49,734
+Too much of it turns the farmer's picture around.
+
+77
+00:04:49,734 --> 00:04:53,218
+No sweat, so the body gets hot. The skin is red and dry.
+
+78
+00:04:53,218 --> 00:04:56,019
+The pupils are wide, and the bladder is full.
+
+79
+00:04:56,019 --> 00:04:59,939
+The heart runs. And the patient sees things that are not there.
+
+80
+00:04:59,939 --> 00:05:04,420
+Some allergy tablets, old antidepressants, and wild berries can do this.
+
+81
+00:05:04,420 --> 00:05:08,091
+Cocaine also gives wide pupils, but there, the skin is wet!
+
+82
+00:05:09,241 --> 00:05:12,848
+Quick check. An old man gets a new tablet for his bladder.
+
+83
+00:05:12,848 --> 00:05:16,704
+Now he is confused, his mouth is dry, and he can't pass urine.
+
+84
+00:05:16,704 --> 00:05:18,135
+What did the tablet do?
+
+85
+00:05:23,135 --> 00:05:27,506
+It blocked the muscarinic receptors. In old age, the brain pays the price.
+
+86
+00:05:29,656 --> 00:05:34,569
+Now, three patients. Case one. A woman gets eye drops to widen her pupils.
+
+87
+00:05:34,569 --> 00:05:37,822
+Two hours later, one eye is red and very painful.
+
+88
+00:05:37,822 --> 00:05:40,810
+She sees rings around lights, and she vomits.
+
+89
+00:05:40,810 --> 00:05:41,740
+What happened?
+
+90
+00:05:46,740 --> 00:05:51,433
+The wide pupil closed the drain. Angle closure glaucoma is an emergency!
+
+91
+00:05:53,583 --> 00:05:57,935
+Case two. A woman with myasthenia takes more and more pyridostigmine.
+
+92
+00:05:57,935 --> 00:06:02,539
+Now she is weaker than ever. She sweats, she has diarrhea, and her pupils
+
+93
+00:06:02,539 --> 00:06:04,432
+are small. What does she need?
+
+94
+00:06:09,432 --> 00:06:11,698
+Less of the drug, and help with breathing.
+
+95
+00:06:11,698 --> 00:06:13,911
+Too many letters also make a muscle weak.
+
+96
+00:06:16,061 --> 00:06:19,041
+Case three. A child ate berries in a garden.
+
+97
+00:06:19,041 --> 00:06:22,902
+He is hot, red, and dry, and he sees insects on the wall.
+
+98
+00:06:22,902 --> 00:06:25,814
+His heart tracing shows only a fast rhythm.
+
+99
+00:06:25,814 --> 00:06:28,185
+Which antidote can reach his brain?
+
+100
+00:06:33,185 --> 00:06:37,902
+Physostigmine. More letters push the blocker away, also inside the brain.
+
+101
+00:06:40,053 --> 00:06:44,285
+So remember Esta. False letters: bethanechol and pilocarpine.
+
+102
+00:06:44,285 --> 00:06:47,894
+Stop the shredder: the stigmines. Cover the readers:
+
+103
+00:06:47,894 --> 00:06:50,808
+atropine and its family. Too many letters:
+
+104
+00:06:50,808 --> 00:06:54,694
+wet, slow, and twitching. Give atropine and pralidoxime.
+
+105
+00:06:54,694 --> 00:06:56,567
+Too few: hot, red, and dry.
+
+106
+00:06:57,068 --> 00:07:01,445
+This is MedPath Academy. Next: the drugs that stop every muscle.

@@ -1,0 +1,39 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","The operation is over. Lina is awake. She hears the voices. She wants to open her eyes, but the eyelids don't move. She wants to lift her hand. Nothing! She wants to breathe in deeply, and only a little air comes. Her brain is awake, but her muscles are not. Who holds them?"),
+("hook","b","It was Rocco! Rocuronium, a big, quiet guy, who loves to sit. He sits on the chairs of the muscle, does absolutely nothing, and lets nobody else sit down. For the surgeon, he is a gift. But at the end, he has to leave. All of him! Today you learn how to put him in, and how to get him out."),
+("plate","a","First, a normal muscle. The nerve ends on a small field, the end plate. A signal comes, calcium flows in, and the nerve throws out acetylcholine. Two molecules sit down on one chair, and a door opens. Sodium rushes in. The muscle fires, once. Then an enzyme cleans the field, in a millisecond. One signal, one twitch."),
+("two","a","So you can stop a muscle in two ways. You can take the chair, and do nothing. That is Rocco's way. Or you can sit down, open the door, and never leave. Then the muscle fires once, and gets stuck. That is the way of succinylcholine."),
+("sux","a","Succinylcholine is two acetylcholines, holding hands. It opens the doors, and the enzyme at the end plate can't cut it. First, the whole body twitches. Then the sodium channels fall asleep, and the muscle is limp. It starts in one minute, and it's over in about ten, because another enzyme waits in the blood. That is why it is used to place a breathing tube fast."),
+("suxbad","a","But an open door also lets potassium out. In a healthy person, a little. After big burns, a crush injury, a stroke, or many days without movement, the muscle grows new doors, everywhere. Then succinylcholine opens them all. Potassium floods the blood, and the heart can stop! In children with a hidden muscle disease, it's the same danger. This is a boxed warning."),
+("ck1","a","Quick check. A man was burned badly ten days ago. Now he needs a breathing tube. Why is succinylcholine forbidden?"),
+("ck1","b","Potassium! New receptors all over the muscle would open, all at once."),
+("nondep","a","Now Rocco's family. Rocuronium and vecuronium end in curonium. Cisatracurium and atracurium end in curium. They are all competitive: they fight for the chair, and there is no twitching. Rocuronium works fast, almost like succinylcholine. The liver removes him. But cisatracurium falls apart by itself, in the warm blood. So it's a good choice when the liver or the kidney is sick. And no blocker takes away pain or sleep. These need other drugs!"),
+("tof","a","How do you know if Rocco is still there? Give the nerve four small shocks, and watch the thumb. This is the train of four. With Rocco, each twitch is weaker than the one before. This is called fade. With succinylcholine, all four are equally small. Before the tube comes out, the fourth twitch must have at least ninety percent of the first."),
+("neo","a","Now, get him out. Way number one: neostigmine. It stops the enzyme, so acetylcholine piles up, and pushes Rocco from his chair. But acetylcholine now rises everywhere. The heart gets slow, and the lungs get wet. So always give glycopyrrolate with it. And it only works when Rocco is already leaving. Against a full block, it's too weak."),
+("suga","a","Way number two is Suga. Sugammadex is a ring of sugars, with a hole in the middle. The hole fits Rocco perfectly. Suga swallows him, right there in the blood, and carries him out through the kidney. The chairs are free in minutes, even after a deep block. But Suga only catches rocuronium and vecuronium. Watch for allergy, and a slow heart. And it can weaken birth control pills for a week."),
+("ck2","a","Quick check. The patient got cisatracurium. Can Suga help?"),
+("ck2","b","No. He doesn't fit into the ring. Here, neostigmine with glycopyrrolate is the way."),
+("mh","a","And now, the most dangerous minute in the operating room. In a few families, a calcium gate in the muscle has a weak lock. It is called R Y R one. Anesthesia gas, or succinylcholine, breaks it open. Calcium floods the muscle. The jaw gets hard. Carbon dioxide climbs. The body burns, over forty degrees!"),
+("mh","b","This is malignant hyperthermia. Stop the gas, call for help, and give dantrolene. It closes the gate. Cool the body, and watch the potassium. And ask the family, before the next operation!"),
+("nerve","a","You can also stop the muscle one step earlier. Botulinum toxin cuts the machine that throws out the acetylcholine. In tiny amounts, it relaxes a spasm, sweating, or a migraine. Magnesium and some antibiotics, the aminoglycosides, also make the signal weaker. So together with Rocco, the block gets deeper."),
+("ck3","a","Quick check. During an operation, the carbon dioxide climbs, the jaw is stiff, and the body gets very hot. Which drug saves the patient?"),
+("ck3","b","Dantrolene. It keeps the calcium inside its store."),
+("rescue","a","Back to Lina. The nurse sees small, shaking movements, and the oxygen falls. She doesn't say: Lina is only sleepy. She measures. The fourth twitch has only half of the first. Rocco is still there! They help her breathing, and talk to her: you're safe. Then Suga comes."),
+("rescue","b","Two minutes later, four strong twitches. Lina opens her eyes, lifts her head, and takes the deepest breath of her life. So before you wake the brain, always free the muscles!"),
+("case1","a","Now, three patients. Case one. A healthy man gets succinylcholine for a short operation. Two hours later, he still can't move or breathe. His brother had the same problem. What is missing?"),
+("case1","b","The enzyme in his blood, pseudocholinesterase. Keep him asleep and ventilated until the drug is gone."),
+("case2","a","Case two. A woman with myasthenia gravis needs surgery. How will she react to rocuronium?"),
+("case2","b","Very strongly. She has only a few chairs left, so a small dose is enough. Measure the twitches!"),
+("case3","a","Case three. After neostigmine alone, the heart rate falls to thirty-five, and the lungs fill with fluid. What was forgotten?"),
+("case3","b","Glycopyrrolate. It protects the heart and the lungs from too much acetylcholine."),
+("end","a","So remember Rocco. Succinylcholine opens the door and gets stuck: fast, short, but watch the potassium. Rocco only takes the chair: fade in the train of four. Neostigmine pushes him away, together with glycopyrrolate. Suga swallows him. And for malignant hyperthermia: dantrolene."),
+("end","b","This is MedPath Academy. Next: the drugs of fight or flight."),
+]
+SAY=[("R Y R one","ar why ar one")]
+IPA={"lina":"lˈiːnə","rocco":"ɹˈɑːkoʊ","rocco's":"ɹˈɑːkoʊz","suga":"sˈuːɡə","rocuronium":"ɹˌoʊkjʊɹˈoʊniəm","vecuronium":"vˌɛkjʊɹˈoʊniəm","curonium":"kjʊɹˈoʊniəm","cisatracurium":"sˌɪsætɹəkjˈʊɹiəm","atracurium":"ˌætɹəkjˈʊɹiəm","curium":"kjˈʊɹiəm","acetylcholine":"əsˌiːtəlkˈoʊliːn","acetylcholines":"əsˌiːtəlkˈoʊliːnz","succinylcholine":"sˌʌksɪnəlkˈoʊliːn","sugammadex":"suːɡˈæmədˌɛks","neostigmine":"nˌiːoʊstˈɪɡmiːn","glycopyrrolate":"ɡlˌaɪkoʊpˈaɪɹəlˌeɪt","dantrolene":"dˈæntɹəlˌiːn","botulinum":"bˌɑːtʃəlˈaɪnəm","aminoglycosides":"əmˌiːnoʊɡlˈaɪkəsˌaɪdz","pseudocholinesterase":"sˌuːdoʊkˌoʊlɪnˈɛstɚɹˌeɪs","myasthenia":"mˌaɪəsθˈiːniə","gravis":"ɡɹˈævɪs","hyperthermia":"hˌaɪpɚθˈɜːmiə","anesthesia":"ˌænəsθˈiːʒə","magnesium":"mæɡnˈiːziəm","ventilated":"vˈɛntɪlˌeɪɾᵻd","potassium":"pətˈæsiəm"}
+MED=1
+KEY=-3
+BPM=96
+POPS=[("plate","a",.2),("plate","a",.5),("two","a",.25),("two","a",.55),("nondep","a",.1),("nondep","a",.25),("suga","a",.2),("tof","a",.3)]
+HITS=[("hook","a",.4),("hook","b",.03),("suxbad","a",.68),("suga","a",.32),("mh","a",.62),("mh","a",.95),("rescue","b",.3)]
