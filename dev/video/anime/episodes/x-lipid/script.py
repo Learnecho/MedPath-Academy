@@ -1,0 +1,42 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","Samir is thirty four. He runs, he's slim, and he doesn't smoke. But on the back of his heels, there are hard, yellow lumps. His father died of a heart attack, at forty one. And Samir's LDL cholesterol is three hundred and ten! What's broken in his body? Not his will. A net."),
+("hook","b","Meet Lara. She is an LDL receptor, a net on the liver cell. She fishes LDL, the cholesterol carrier, out of the blood, pulls it inside, and comes back for the next one. Again and again! Samir has only half of the Laras he needs. And here's the secret: almost every drug in this lesson does one thing. It gives us more Laras!"),
+("road","a","First, the normal road. The liver packs fat and cholesterol into big carriers, called VLDL. On the way, muscle and fat take out the triglycerides. What's left is LDL: small, and full of cholesterol. If Lara doesn't catch it, it creeps into the artery wall, and builds a plaque. The lower the LDL, and the longer it's low, the fewer heart attacks."),
+("statin","a","Drug one: the statins. The liver cell makes its own cholesterol, with an enzyme called H M G CoA reductase. A statin blocks it. Now the cell gets hungry. And a hungry cell does something smart: it puts more Laras on its surface! That's the real trick. Atorvastatin and rosuvastatin are the strongest. They can cut the LDL in half."),
+("statin","b","The plaque gets calm and firm, too. So statins prevent heart attacks and strokes, and people live longer. That's why they are the first step."),
+("muscle","a","The price? Some people feel muscle pain. Often, the statin isn't even the reason. But very rarely, muscle really breaks down. The enzyme C K is sky high, the urine turns dark, and the kidneys are in danger. This is rhabdomyolysis: stop the statin at once!"),
+("muscle","b","The danger grows when other drugs keep the statin in the body. Clarithromycin, azole antifungals, and grapefruit do it with some statins. And gemfibrozil is the worst partner. Liver enzymes and blood sugar can rise a little. For most people, the benefit is much bigger. In pregnancy, statins are usually stopped."),
+("ck1","a","Quick check. What is the main way statins pull LDL out of the blood?"),
+("ck1","b","The hungry liver cell makes more LDL receptors. More Laras, less LDL."),
+("gut","a","Not enough? Then we add. Ezetimibe closes a cholesterol door in the gut. Less cholesterol comes to the liver, the liver gets hungry again, and makes more Laras. One small tablet, few side effects, and the LDL falls by about twenty percent more."),
+("pax","a","Now, the bad guy. This is Pax: PCSK nine. He clamps himself to Lara. She dives into the cell with her fish, but she can't come back. She lands in the shredder! Fewer Laras, more LDL. But some people are born with almost no Pax. Their LDL is very low, and their hearts stay healthy. What an idea for a drug!"),
+("pax","b","Antibodies, like evolocumab and alirocumab, catch Pax in the blood. An injection every two or four weeks, and the LDL falls by about sixty percent. Inclisiran works earlier: it destroys his message in the liver. After the start, only two injections a year! And since twenty twenty six, there's even a tablet, called enlicitide."),
+("bemp","a","And if the muscles really can't stand a statin? Bempedoic acid blocks the same factory, one step earlier. It's a sleeping drug, and only the liver can wake it up. The muscle can't! But uric acid goes up, so gout can come. And sometimes, a tendon tears."),
+("bemp","b","An old one: cholestyramine. It holds bile acids in the gut. The liver must make new ones out of cholesterol, so again: more Laras. But it also holds vitamins and other drugs, and it raises triglycerides."),
+("ck2","a","Quick check. What does Pax, PCSK nine, do to the LDL receptor?"),
+("ck2","b","He sends her to the shredder. Without him, she comes back, and fishes again."),
+("milk","a","Now a different problem: triglycerides. When they are very high, the blood looks like milk, and the pancreas can get inflamed. First: no alcohol, little sugar, little fat, and treat the diabetes. Fibrates, like fenofibrate, wake up the enzyme that empties the big carriers. They can cause gallstones, and muscle pain."),
+("milk","b","Strong omega three capsules help, too. And new injections, like olezarsen, switch off a protein called apo C three, the brake of that enzyme. And niacin? It lifts the HDL, but it makes the skin hot and red, and raises sugar and uric acid. And on top of a statin, it didn't save hearts. So we hardly use it."),
+("goal","a","How low should it go? Doctors don't treat a number. They treat a risk. After a heart attack, many patients need an LDL below fifty five. So: a strong statin first. Measure again after four to twelve weeks. Not there? Add ezetimibe, or a Pax blocker. And always: food, movement, and no smoking."),
+("ck3","a","Quick check. A man takes simvastatin. Now he gets clarithromycin for his lungs. His muscles hurt, and his urine is dark. What is it?"),
+("ck3","b","Rhabdomyolysis. The antibiotic blocked the breakdown of his statin."),
+("samir","a","Back to Samir. He has familial hypercholesterolemia. Most often, it's one broken gene for the net. About one in two hundred and fifty people have it, and most don't know it. He gets a strong statin, then ezetimibe, then an antibody against Pax. His LDL falls from three hundred and ten to fifty two!"),
+("samir","b","And now the most important step: his family. His sister has it, too. And his little son! Each child has a chance of one in two. Found early, they can have a long and normal life. His father never had this chance."),
+("case1","a","Now, three patients. Case one. A woman has triglycerides of fifteen hundred, and she already had one inflamed pancreas. Which drug helps to prevent the next attack?"),
+("case1","b","Fenofibrate. It empties the big triglyceride carriers. And no alcohol!"),
+("case2","a","Case two. A man had a heart attack. He takes the strongest statin and ezetimibe. His LDL is still one hundred and five. What comes next?"),
+("case2","b","An antibody against PCSK nine. It saves the nets, and the LDL falls by more than half."),
+("case3","a","Case three. A woman gets a new cholesterol tablet, because statins hurt her muscles. Three weeks later, her big toe is red, hot, and very painful. Which drug was it?"),
+("case3","b","Bempedoic acid. It raises uric acid, and that can start gout."),
+("end","a","So remember Lara. Statins make the liver hungry: more nets. Ezetimibe closes the door in the gut. Pax destroys nets, so we catch Pax. Bempedoic acid spares the muscle, but watch out for gout. Fibrates are for very high triglycerides. And one high LDL in a young person means: look at the whole family."),
+("end","b","This is MedPath Academy. Next: the drugs that stop a clot."),
+]
+SAY=[("LDL","ell-dee-ell"),("PCSK nine","pee-see-ess-kay nine"),("CoA","co-ay"),("Laras","larahs"),("HDL","aitch-dee-ell")]
+SAY=[("VLDL","vee-ell-dee-ell")]+SAY
+IPA={"ell-dee-ell":"ˌɛldˌiːˈɛl","vee-ell-dee-ell":"vˌiːˌɛldˌiːˈɛl","aitch-dee-ell":"ˌeɪtʃdˌiːˈɛl","pee-see-ess-kay":"pˌiːsˌiːˌɛskˈeɪ","co-ay":"kˌoʊˈeɪ","lara":"lˈɑːɹə","larahs":"lˈɑːɹəz","samir":"səmˈɪɹ","samir's":"səmˈɪɹz","pax":"pˈæks","reductase":"ɹɪdˈʌkteɪs","statin":"stˈætɪn","statins":"stˈætɪnz","atorvastatin":"ətˌɔːɹvəstˈætɪn","rosuvastatin":"ɹoʊsˌuːvəstˈætɪn","simvastatin":"sˌɪmvəstˈætɪn","rhabdomyolysis":"ɹˌæbdoʊmaɪˈɑːlɪsɪs","clarithromycin":"klɐɹˌɪθɹoʊmˈaɪsɪn","azole":"ˈeɪzoʊl","gemfibrozil":"dʒɛmfˈaɪbɹəzˌɪl","ezetimibe":"ɛzˈɛtɪmˌaɪb","evolocumab":"ˌɛvəlˈoʊkjuːmˌæb","alirocumab":"ˌælɪɹˈoʊkjuːmˌæb","inclisiran":"ɪnklˈɪsəɹˌæn","enlicitide":"ɛnlˈɪsɪtˌaɪd","bempedoic":"bˌɛmpədˈoʊɪk","cholestyramine":"koʊlˈɛstɪɹəmˌiːn","triglycerides":"tɹaɪɡlˈɪsɚɹˌaɪdz","triglyceride":"tɹaɪɡlˈɪsɚɹˌaɪd","fibrates":"fˈaɪbɹeɪts","fenofibrate":"fˌɛnoʊfˈaɪbɹeɪt","olezarsen":"ˌoʊləzˈɑːɹsən","apo":"ˈæpoʊ","niacin":"nˈaɪəsɪn","omega":"oʊmˈeɪɡə","familial":"fəmˈɪliəl","hypercholesterolemia":"hˌaɪpɚkəlˌɛstɚɹəlˈiːmiə","plaque":"plˈæk","cholesterol":"kəlˈɛstɚɹˌɔːl","uric":"jˈʊɹɪk","pancreas":"pˈæŋkɹiəs"}
+MED=1
+KEY=2
+BPM=110
+POPS=[("statin","a",.62),("statin","a",.66),("statin","a",.7),("gut","a",.6),("goal","a",.42),("goal","a",.6),("goal","a",.75)]
+HITS=[("hook","a",.92),("hook","b",.03),("statin","a",.6),("pax","a",.05),("pax","a",.42),("samir","a",.92),("milk","a",.12)]
