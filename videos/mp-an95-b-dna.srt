@@ -1,0 +1,371 @@
+1
+00:00:00,450 --> 00:00:03,146
+This man is only 27, but his hair is gray.
+
+2
+00:00:03,146 --> 00:00:07,254
+His nails split and break. On his tongue, there's a white patch.
+
+3
+00:00:07,254 --> 00:00:11,876
+And now his blood is running out: red cells, white cells, platelets, all
+
+4
+00:00:11,876 --> 00:00:15,406
+too low. His bone marrow can't make new cells any more.
+
+5
+00:00:15,406 --> 00:00:20,028
+Why does a young man grow old so fast? The answer is at the very ends of
+
+6
+00:00:20,028 --> 00:00:20,541
+his DNA.
+
+7
+00:00:21,041 --> 00:00:24,328
+This is Copa. She's a DNA polymerase: the copy hand.
+
+8
+00:00:24,328 --> 00:00:28,943
+Before a cell divides, she and her team must copy six billion letters, in
+
+9
+00:00:28,943 --> 00:00:32,988
+about eight hours. One wrong letter can be enough for a disease.
+
+10
+00:00:32,988 --> 00:00:36,781
+So she's fast, she's careful, and she has two strange rules.
+
+11
+00:00:37,931 --> 00:00:42,817
+First, the idea. DNA is two strands, and each strand knows its partner.
+
+12
+00:00:42,817 --> 00:00:47,909
+A calls for T. G calls for C. So open the zip, and build a new partner for
+
+13
+00:00:47,909 --> 00:00:53,002
+each old strand. You get two DNA molecules, and each one is half old, half
+
+14
+00:00:53,002 --> 00:00:55,617
+new. This is called semi-conservative.
+
+15
+00:00:56,767 --> 00:01:00,167
+The copy starts at an origin. A bacterium has one.
+
+16
+00:01:00,167 --> 00:01:04,657
+Human cells have tens of thousands, so the work gets done in time.
+
+17
+00:01:04,657 --> 00:01:09,486
+Helicase opens the zip. Small proteins hold the single strands, so they
+
+18
+00:01:09,486 --> 00:01:14,587
+can't close again. In front, the DNA gets too tight, and topoisomerase lets
+
+19
+00:01:14,587 --> 00:01:15,132
+it turn.
+
+20
+00:01:16,282 --> 00:01:19,500
+Now Copa's rules. Rule one: she can't start alone.
+
+21
+00:01:19,500 --> 00:01:22,397
+She needs a short piece that's already there.
+
+22
+00:01:22,397 --> 00:01:24,908
+Primase makes it, from RNA: the primer.
+
+23
+00:01:24,908 --> 00:01:29,736
+Rule two: she adds a new letter only at the three prime end, at the free OH
+
+24
+00:01:29,736 --> 00:01:34,178
+group. So the new strand always grows from five prime to three prime.
+
+25
+00:01:34,178 --> 00:01:35,466
+Never the other way!
+
+26
+00:01:36,616 --> 00:01:40,635
+Quick check. What does DNA polymerase need, before it can add the first
+
+27
+00:01:40,635 --> 00:01:41,031
+letter?
+
+28
+00:01:46,031 --> 00:01:49,379
+A primer, with a free OH group at its three prime end.
+
+29
+00:01:51,529 --> 00:01:54,642
+But the two old strands run in opposite directions.
+
+30
+00:01:54,642 --> 00:01:59,160
+So there's a problem! On one side, Copa simply follows the fork, without a
+
+31
+00:01:59,160 --> 00:02:03,616
+stop. This is the leading strand. On the other side, her sister must work
+
+32
+00:02:03,616 --> 00:02:08,011
+away from the fork. She writes a short piece, jumps back, and writes the
+
+33
+00:02:08,011 --> 00:02:12,345
+next one. This is the lagging strand, and the pieces are called Okazaki
+
+34
+00:02:12,345 --> 00:02:12,955
+fragments.
+
+35
+00:02:14,105 --> 00:02:17,914
+Now it looks messy: pieces of RNA between pieces of DNA.
+
+36
+00:02:17,914 --> 00:02:21,791
+So the primers are cut out. The gaps are filled with DNA.
+
+37
+00:02:21,791 --> 00:02:24,512
+And ligase closes the last little break.
+
+38
+00:02:24,512 --> 00:02:28,932
+She's the glue. Without ligase, the new strand falls into pieces.
+
+39
+00:02:30,082 --> 00:02:34,448
+Now, the mistakes. About once in a hundred thousand letters, Copa takes the
+
+40
+00:02:34,448 --> 00:02:37,592
+wrong one. She feels it, because the pair doesn't fit.
+
+41
+00:02:37,592 --> 00:02:41,725
+She goes one step back, from three prime to five prime, cuts the letter
+
+42
+00:02:41,725 --> 00:02:44,752
+out, and writes the right one. This is proofreading.
+
+43
+00:02:44,752 --> 00:02:47,372
+Then mismatch repair checks everything again.
+
+44
+00:02:47,372 --> 00:02:51,097
+At the end, there's only about one mistake in a billion letters.
+
+45
+00:02:52,247 --> 00:02:56,074
+Quick check. In which direction does Copa write, and in which direction
+
+46
+00:02:56,074 --> 00:02:56,882
+does she erase?
+
+47
+00:03:01,882 --> 00:03:04,478
+She writes from five prime to three prime.
+
+48
+00:03:04,478 --> 00:03:07,753
+She erases backwards: from three prime to five prime.
+
+49
+00:03:09,903 --> 00:03:14,047
+But what about the very end? When the last primer is cut out, there's
+
+50
+00:03:14,047 --> 00:03:16,689
+nothing before it. Copa can't fill this gap!
+
+51
+00:03:16,689 --> 00:03:20,232
+So with each division, the chromosome loses a little piece.
+
+52
+00:03:20,232 --> 00:03:23,115
+That's why the ends have no genes, only repeats:
+
+53
+00:03:23,115 --> 00:03:26,357
+the telomeres. And telomerase makes them longer again.
+
+54
+00:03:26,357 --> 00:03:30,381
+It carries its own little RNA as a pattern, and writes DNA from it.
+
+55
+00:03:30,381 --> 00:03:32,303
+So it's a reverse transcriptase.
+
+56
+00:03:33,453 --> 00:03:37,912
+In our patient, telomerase is weak. His stem cells have run out of
+
+57
+00:03:37,912 --> 00:03:41,831
+telomeres. So the tissues that divide the most fail first:
+
+58
+00:03:41,831 --> 00:03:46,628
+bone marrow, skin, nails, and mouth. Later, his lungs and his liver can
+
+59
+00:03:46,628 --> 00:03:50,074
+scar. The disease is called dyskeratosis congenita.
+
+60
+00:03:51,224 --> 00:03:54,763
+If you want to stop a cell or a virus, stop the copy!
+
+61
+00:03:54,763 --> 00:03:59,572
+Acyclovir and zidovudine look like letters, but the next letter can't be
+
+62
+00:03:59,572 --> 00:04:04,047
+added. The chain ends. Cytarabine stops the polymerase in leukemia.
+
+63
+00:04:04,047 --> 00:04:07,187
+Ciprofloxacin blocks topoisomerase in bacteria.
+
+64
+00:04:07,187 --> 00:04:12,062
+And hydroxyurea takes away the letters, because it blocks the enzyme that
+
+65
+00:04:12,062 --> 00:04:12,797
+makes them.
+
+66
+00:04:13,947 --> 00:04:17,394
+And when DNA breaks later? Then repair teams come.
+
+67
+00:04:17,394 --> 00:04:22,082
+One changes a single base. One cuts out a big bulge, after sunlight.
+
+68
+00:04:22,082 --> 00:04:26,149
+One checks fresh copies. And two teams join broken strands.
+
+69
+00:04:26,149 --> 00:04:29,114
+When a team is missing, cancer comes early.
+
+70
+00:04:29,114 --> 00:04:30,768
+This is our next lesson.
+
+71
+00:04:31,918 --> 00:04:35,118
+Quick check. Which enzyme joins the Okazaki fragments?
+
+72
+00:04:40,118 --> 00:04:43,043
+Ligase. She closes the last break in the backbone.
+
+73
+00:04:45,193 --> 00:04:50,219
+Now, three patients. Case one. A man has a fever, he's confused, and he has
+
+74
+00:04:50,219 --> 00:04:53,435
+a seizure. It's a herpes infection of the brain.
+
+75
+00:04:53,435 --> 00:04:56,517
+He gets acyclovir. How does it stop the virus?
+
+76
+00:05:01,517 --> 00:05:05,745
+It has no three prime OH group. So the viral DNA chain ends.
+
+77
+00:05:05,745 --> 00:05:10,677
+And only the infected cells switch it on, with an enzyme of the virus.
+
+78
+00:05:12,827 --> 00:05:15,557
+Case two. A woman has a kidney infection.
+
+79
+00:05:15,557 --> 00:05:19,353
+She gets ciprofloxacin. Two days later, she has no fever.
+
+80
+00:05:19,353 --> 00:05:22,017
+Which enzyme of the bacteria is blocked?
+
+81
+00:05:27,017 --> 00:05:32,223
+Topoisomerase two, also called gyrase. The DNA in front of the fork can't
+
+82
+00:05:32,223 --> 00:05:33,720
+relax, and it breaks.
+
+83
+00:05:35,871 --> 00:05:39,914
+Case three. A woman with sickle cell disease takes hydroxyurea.
+
+84
+00:05:39,914 --> 00:05:43,572
+It raises her fetal hemoglobin, but her white cells fall.
+
+85
+00:05:43,572 --> 00:05:45,754
+What's missing in her bone marrow?
+
+86
+00:05:50,754 --> 00:05:54,903
+DNA letters. Hydroxyurea blocks ribonucleotide reductase.
+
+87
+00:05:54,903 --> 00:05:57,233
+So always check the blood count.
+
+88
+00:05:59,383 --> 00:06:02,974
+So remember Copa. Helicase opens. Primase starts.
+
+89
+00:06:02,974 --> 00:06:06,199
+Copa writes, from five prime to three prime.
+
+90
+00:06:06,199 --> 00:06:09,790
+Ligase joins. Proofreading goes back, and erases.
+
+91
+00:06:09,790 --> 00:06:12,062
+And telomerase guards the ends.
+
+92
+00:06:12,562 --> 00:06:15,381
+This is MedPath Academy. Next: mutations.
+
+93
+00:06:15,381 --> 00:06:18,063
+What happens when a letter stays wrong?
