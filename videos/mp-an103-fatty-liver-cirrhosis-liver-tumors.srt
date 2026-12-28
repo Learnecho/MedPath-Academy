@@ -1,0 +1,447 @@
+1
+00:00:00,450 --> 00:00:04,865
+A bus driver goes to a check-up. He's forty-eight, with a big belly and
+
+2
+00:00:04,865 --> 00:00:09,466
+diabetes. He never drinks alcohol. But on the ultrasound, his liver shines
+
+3
+00:00:09,466 --> 00:00:13,259
+white, like snow. The doctor says: your liver is full of fat.
+
+4
+00:00:13,259 --> 00:00:16,430
+He laughs. But I feel fine! And that's the problem.
+
+5
+00:00:16,430 --> 00:00:20,348
+Deep in his liver, somebody has just picked up the first brick.
+
+6
+00:00:20,848 --> 00:00:24,184
+Her name is Stella. She's a stellate cell, a little star.
+
+7
+00:00:24,184 --> 00:00:27,930
+She lives in a narrow gap between the liver cells and the blood.
+
+8
+00:00:27,930 --> 00:00:30,271
+On good days, she only stores vitamin A.
+
+9
+00:00:30,271 --> 00:00:32,904
+But when her neighbors get hurt, she changes.
+
+10
+00:00:32,904 --> 00:00:35,772
+She throws the vitamin away, and she builds scar.
+
+11
+00:00:35,772 --> 00:00:39,225
+A little scar can heal. Too much of it is called cirrhosis.
+
+12
+00:00:39,225 --> 00:00:41,976
+Five visitors can wake her up. Let's meet them.
+
+13
+00:00:43,126 --> 00:00:47,838
+Visitor number one: fat. Too much weight, too much sugar, and insulin that
+
+14
+00:00:47,838 --> 00:00:51,786
+doesn't work well. So the liver cells store fat, drop by drop.
+
+15
+00:00:51,786 --> 00:00:56,053
+The name is MASLD, metabolic dysfunction-associated steatotic liver
+
+16
+00:00:56,053 --> 00:01:00,001
+disease. The old name was NAFLD. At this stage, it's only fat.
+
+17
+00:01:00,001 --> 00:01:02,867
+No pain. Maybe the enzymes are a little high.
+
+18
+00:01:02,867 --> 00:01:05,351
+And if he loses weight, it can go away.
+
+19
+00:01:05,851 --> 00:01:08,408
+But in some people, the fat catches fire.
+
+20
+00:01:08,408 --> 00:01:12,462
+The cells swell like balloons. Pink ropes appear inside them, the
+
+21
+00:01:12,462 --> 00:01:15,332
+Mallory-Denk bodies, and immune cells move in.
+
+22
+00:01:15,332 --> 00:01:18,638
+Now it's called MASH, and now Stella starts to build.
+
+23
+00:01:18,638 --> 00:01:21,133
+So what decides his future? Not the fat.
+
+24
+00:01:21,133 --> 00:01:25,686
+The scar. And don't forget his heart. Heart disease is one of the biggest
+
+25
+00:01:25,686 --> 00:01:26,497
+killers here.
+
+26
+00:01:27,647 --> 00:01:32,543
+Visitor number two: alcohol. The liver turns it into acetaldehyde, and
+
+27
+00:01:32,543 --> 00:01:35,411
+that's a poison. Step one: a fatty liver.
+
+28
+00:01:35,411 --> 00:01:38,489
+Stop drinking, and in a few weeks it's gone.
+
+29
+00:01:38,489 --> 00:01:43,666
+Step two: alcoholic hepatitis. After a heavy week come fever, yellow skin,
+
+30
+00:01:43,666 --> 00:01:48,912
+and a painful liver. AST is about twice as high as ALT, and neutrophils are
+
+31
+00:01:48,912 --> 00:01:53,458
+everywhere. Step three: cirrhosis, often with many small nodules.
+
+32
+00:01:53,458 --> 00:01:56,816
+And the best medicine is the same at every step.
+
+33
+00:01:56,816 --> 00:01:59,194
+Stop. It helps even at step three.
+
+34
+00:02:00,344 --> 00:02:03,531
+Quick check. One liver has a lot of fat, but no scar.
+
+35
+00:02:03,531 --> 00:02:05,936
+Another has less fat, but a lot of scar.
+
+36
+00:02:05,936 --> 00:02:07,799
+Which patient worries you more?
+
+37
+00:02:12,799 --> 00:02:15,903
+The one with the scar. Fibrosis decides the future.
+
+38
+00:02:18,053 --> 00:02:22,124
+Visitor number three: iron. The body has no way to throw iron out.
+
+39
+00:02:22,124 --> 00:02:24,591
+It can only close the door in the bowel.
+
+40
+00:02:24,591 --> 00:02:27,860
+The doorkeeper is a hormone from the liver, hepcidin.
+
+41
+00:02:27,860 --> 00:02:32,486
+In hereditary hemochromatosis, a gene called HFE is broken, and hepcidin is
+
+42
+00:02:32,486 --> 00:02:35,508
+too low. So the door stays open, for forty years.
+
+43
+00:02:35,508 --> 00:02:39,949
+Iron fills the liver, the pancreas, the skin, the heart, and the joints.
+
+44
+00:02:39,949 --> 00:02:42,539
+Cirrhosis, diabetes, and skin like bronze:
+
+45
+00:02:42,539 --> 00:02:44,883
+bronze diabetes. And painful knuckles.
+
+46
+00:02:45,383 --> 00:02:49,823
+Women often get sick later, because they lose iron with their periods.
+
+47
+00:02:49,823 --> 00:02:53,375
+The first tests are transferrin saturation and ferritin.
+
+48
+00:02:53,375 --> 00:02:55,848
+Both are high. Then check the HFE gene.
+
+49
+00:02:55,848 --> 00:02:58,575
+The treatment is very simple, and very old:
+
+50
+00:02:58,575 --> 00:03:02,127
+take blood, again and again. Every bag carries iron out.
+
+51
+00:03:02,127 --> 00:03:06,694
+And test the brothers and sisters. But if there's already cirrhosis, the
+
+52
+00:03:06,694 --> 00:03:09,928
+cancer risk stays. So keep looking with ultrasound.
+
+53
+00:03:11,078 --> 00:03:15,486
+Visitor number four: copper. A healthy liver pushes copper into the bile,
+
+54
+00:03:15,486 --> 00:03:17,962
+and loads it on a carrier, ceruloplasmin.
+
+55
+00:03:17,962 --> 00:03:22,189
+Both jobs need one pump, ATP7B. In Wilson disease, the pump is broken.
+
+56
+00:03:22,189 --> 00:03:26,598
+Copper fills the liver, spills into the blood, and lands in the brain and
+
+57
+00:03:26,598 --> 00:03:30,462
+in the eyes. Think of a young person. Hepatitis without a virus.
+
+58
+00:03:30,462 --> 00:03:33,361
+Shaking hands, slurred speech, strange behavior.
+
+59
+00:03:33,361 --> 00:03:37,166
+And in the eye, a golden brown ring, the Kayser-Fleischer ring.
+
+60
+00:03:37,666 --> 00:03:40,444
+In the blood, ceruloplasmin is usually low.
+
+61
+00:03:40,444 --> 00:03:44,836
+In the urine, copper is high. The treatment catches the copper, with
+
+62
+00:03:44,836 --> 00:03:49,100
+penicillamine or trientine. And zinc closes the door in the bowel.
+
+63
+00:03:49,100 --> 00:03:52,072
+If you start early, he can live a normal life.
+
+64
+00:03:52,072 --> 00:03:56,658
+Iron and copper are both recessive, so the parents are usually healthy.
+
+65
+00:03:57,808 --> 00:04:00,741
+Quick check. A girl of nineteen has liver disease.
+
+66
+00:04:00,741 --> 00:04:03,263
+Her hands shake, and her speech is slurred.
+
+67
+00:04:03,263 --> 00:04:06,547
+There's a brown ring around her iris. Which metal is it?
+
+68
+00:04:11,547 --> 00:04:13,356
+Copper. It's Wilson disease.
+
+69
+00:04:15,506 --> 00:04:20,222
+Visitor number five is a prisoner. The liver makes a protein called alpha-1
+
+70
+00:04:20,222 --> 00:04:24,750
+antitrypsin. It should travel to the lungs, and stop elastase, an enzyme
+
+71
+00:04:24,750 --> 00:04:29,466
+that eats the walls. But with the gene type ZZ, the protein folds the wrong
+
+72
+00:04:29,466 --> 00:04:32,799
+way. It sticks together, and it can't leave the cell.
+
+73
+00:04:32,799 --> 00:04:35,377
+Under the microscope, you see pink balls.
+
+74
+00:04:35,377 --> 00:04:38,709
+They're PAS positive, and diastase can't remove them.
+
+75
+00:04:39,209 --> 00:04:42,264
+So the liver is sick because there's too much of it.
+
+76
+00:04:42,264 --> 00:04:45,085
+And the lung is sick because there's too little.
+
+77
+00:04:45,085 --> 00:04:48,375
+Emphysema at the bottom of the lungs, in a young person.
+
+78
+00:04:48,375 --> 00:04:51,841
+Cigarettes make it much worse. So, liver and lung together?
+
+79
+00:04:51,841 --> 00:04:53,134
+Think of this protein.
+
+80
+00:04:54,284 --> 00:04:56,900
+Different visitors, the same ending. Cells die.
+
+81
+00:04:56,900 --> 00:05:00,184
+Stella wakes up, and turns into a builder, a myofibroblast.
+
+82
+00:05:00,184 --> 00:05:02,577
+She lays collagen along the blood channels.
+
+83
+00:05:02,577 --> 00:05:04,803
+The little windows in their walls close.
+
+84
+00:05:04,803 --> 00:05:07,641
+Now blood and liver cells can't talk to each other.
+
+85
+00:05:07,641 --> 00:05:11,593
+The cells that survive grow back as round islands, called nodules, with
+
+86
+00:05:11,593 --> 00:05:15,767
+scar all around them. When the whole liver looks like this, it's cirrhosis.
+
+87
+00:05:15,767 --> 00:05:19,830
+If you stop the visitor early, Stella can calm down, and some of the scar
+
+88
+00:05:19,830 --> 00:05:20,331
+can melt.
+
+89
+00:05:21,481 --> 00:05:24,314
+Quick check. A man of thirty-five never smoked.
+
+90
+00:05:24,314 --> 00:05:28,655
+But he has emphysema at the bottom of his lungs, and his liver tests are
+
+91
+00:05:28,655 --> 00:05:31,186
+high. Which protein is stuck in his liver?
+
+92
+00:05:36,186 --> 00:05:40,338
+Alpha-1 antitrypsin. A prisoner in the liver, missing in the lung.
+
+93
+00:05:42,488 --> 00:05:46,583
+Three patients. Case one. A man of fifty-four has new diabetes.
+
+94
+00:05:46,583 --> 00:05:49,832
+His skin looks like bronze, and his knuckles hurt.
+
+95
+00:05:49,832 --> 00:05:52,692
+Ferritin is very high. How do you treat him?
+
+96
+00:05:57,692 --> 00:06:00,840
+Take blood, again and again. It's hemochromatosis.
+
+97
+00:06:02,990 --> 00:06:07,632
+Case two. A woman with diabetes and a fatty liver never drinks alcohol.
+
+98
+00:06:07,632 --> 00:06:11,816
+Her biopsy shows swollen cells, inflammation, and a little scar.
+
+99
+00:06:11,816 --> 00:06:13,778
+What's the name of this stage?
+
+100
+00:06:18,778 --> 00:06:20,534
+MASH. The fat has caught fire.
+
+101
+00:06:22,684 --> 00:06:26,310
+Case three. A boy of sixteen suddenly gets hepatitis.
+
+102
+00:06:26,310 --> 00:06:31,305
+All virus tests are negative. His red cells break, but the Coombs test is
+
+103
+00:06:31,305 --> 00:06:35,752
+negative. Ceruloplasmin is low. What do you look for in his eyes?
+
+104
+00:06:40,752 --> 00:06:43,556
+A Kayser-Fleischer ring. It's Wilson disease.
+
+105
+00:06:45,706 --> 00:06:49,001
+So, fat: harmless until it burns, then it's MASH.
+
+106
+00:06:49,001 --> 00:06:53,238
+Alcohol: stop, at every step. Iron: no hepcidin, so take blood.
+
+107
+00:06:53,238 --> 00:06:55,928
+Copper: a broken pump, and a brown ring.
+
+108
+00:06:55,928 --> 00:06:59,223
+Alpha-1: stuck in the liver, missing in the lung.
+
+109
+00:06:59,223 --> 00:07:01,375
+And Stella: she builds the wall.
+
+110
+00:07:01,875 --> 00:07:05,639
+This is MedPath Academy. The bus driver lost twelve kilos.
+
+111
+00:07:05,639 --> 00:07:09,857
+His liver isn't white anymore, and Stella has put her brick down.
+
+112
+00:07:09,857 --> 00:07:12,777
+Next: what happens when the wall is finished.
