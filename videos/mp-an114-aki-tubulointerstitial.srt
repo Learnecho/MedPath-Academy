@@ -1,0 +1,455 @@
+1
+00:00:00,450 --> 00:00:03,220
+A woman drinks eight liters of water a day.
+
+2
+00:00:03,220 --> 00:00:07,923
+She gets up six times every night. If she stops drinking, she's in danger
+
+3
+00:00:07,923 --> 00:00:12,561
+after a few hours. Her pancreas is healthy, her sugar is normal, and her
+
+4
+00:00:12,561 --> 00:00:16,104
+kidneys filter perfectly. But one tiny door is missing.
+
+5
+00:00:16,104 --> 00:00:16,749
+Which one?
+
+6
+00:00:17,249 --> 00:00:21,450
+Let's go and look for it. This is Flo. Flo is a drop of fresh filtrate.
+
+7
+00:00:21,450 --> 00:00:25,650
+Every day, your kidneys make about a hundred and eighty liters of drops
+
+8
+00:00:25,650 --> 00:00:29,259
+like her. And almost all of it has to go back into the blood.
+
+9
+00:00:29,259 --> 00:00:33,519
+So climb into the boat with Flo. We're going down the river, through the
+
+10
+00:00:33,519 --> 00:00:36,832
+whole tubule. And at every station, somebody is missing.
+
+11
+00:00:37,982 --> 00:00:41,466
+Station one: the proximal tubule. This is the big market.
+
+12
+00:00:41,466 --> 00:00:45,318
+Workers with a brush border take back nearly everything useful:
+
+13
+00:00:45,318 --> 00:00:49,597
+glucose, amino acids, phosphate, bicarbonate, and most of the salt and
+
+14
+00:00:49,597 --> 00:00:52,103
+water. What if the whole station is sick?
+
+15
+00:00:52,103 --> 00:00:55,771
+Then everything stays in the river. That's Fanconi syndrome.
+
+16
+00:00:55,771 --> 00:01:00,356
+And here's the clue: glucose in the urine, while the blood sugar is normal!
+
+17
+00:01:00,857 --> 00:01:05,505
+Without phosphate, the bones get soft. That's rickets in children, and
+
+18
+00:01:05,505 --> 00:01:09,821
+osteomalacia in adults. Without bicarbonate, the blood gets sour.
+
+19
+00:01:09,821 --> 00:01:12,410
+Who does this? In children, cystinosis:
+
+20
+00:01:12,410 --> 00:01:17,191
+crystals in the cells. In adults, light chains from a myeloma, the drugs
+
+21
+00:01:17,191 --> 00:01:20,246
+tenofovir and ifosfamide, and lead or cadmium.
+
+22
+00:01:20,246 --> 00:01:23,101
+Treat the cause, and give back what's lost.
+
+23
+00:01:24,250 --> 00:01:26,664
+Station two: the thick limb of the loop.
+
+24
+00:01:26,664 --> 00:01:30,768
+Here's a strong pump for salt: sodium, potassium, and two chlorides.
+
+25
+00:01:30,768 --> 00:01:33,906
+Water pills like furosemide block exactly this pump.
+
+26
+00:01:33,906 --> 00:01:37,044
+And in Bartter syndrome, you're born with it broken.
+
+27
+00:01:37,044 --> 00:01:40,302
+So it's like taking furosemide, every day, from birth.
+
+28
+00:01:40,302 --> 00:01:44,044
+Salt is lost, potassium is low, and the blood is too alkaline.
+
+29
+00:01:44,044 --> 00:01:48,449
+The pressure is normal or low. And there's a lot of calcium in the urine.
+
+30
+00:01:49,599 --> 00:01:52,336
+Station three: the distal convoluted tubule.
+
+31
+00:01:52,336 --> 00:01:56,441
+Here works a smaller salt pump, the one that thiazide pills block.
+
+32
+00:01:56,441 --> 00:01:59,178
+Broken from birth? That's Gitelman syndrome.
+
+33
+00:01:59,178 --> 00:02:02,786
+Again, low potassium, alkaline blood, and normal pressure.
+
+34
+00:02:02,786 --> 00:02:07,265
+But it's milder, and often found in teenagers or adults, with cramps and
+
+35
+00:02:07,265 --> 00:02:09,939
+salt hunger. And there are two differences:
+
+36
+00:02:09,939 --> 00:02:14,169
+calcium in the urine is low, and magnesium in the blood is low, too.
+
+37
+00:02:15,319 --> 00:02:18,063
+Quick check. A woman of nineteen has cramps.
+
+38
+00:02:18,063 --> 00:02:22,614
+Potassium and magnesium are low. There's little calcium in the urine, and
+
+39
+00:02:22,614 --> 00:02:25,295
+her pressure is normal. She takes no pills.
+
+40
+00:02:25,295 --> 00:02:26,292
+Which one is it?
+
+41
+00:02:31,292 --> 00:02:34,031
+Gitelman syndrome. It looks like a thiazide.
+
+42
+00:02:36,181 --> 00:02:39,604
+Station four: the collecting duct. The last chance!
+
+43
+00:02:39,604 --> 00:02:42,557
+Here's a small door for sodium, called ENaC.
+
+44
+00:02:42,557 --> 00:02:47,456
+The hormone aldosterone opens it. When sodium goes in, potassium and acid
+
+45
+00:02:47,456 --> 00:02:51,281
+go out. Now, in Liddle syndrome, this door is stuck open.
+
+46
+00:02:51,281 --> 00:02:56,314
+Too much sodium comes back. So even a young person has high blood pressure,
+
+47
+00:02:56,314 --> 00:03:01,280
+with low potassium and alkaline blood. It looks like too much aldosterone.
+
+48
+00:03:01,280 --> 00:03:04,971
+But aldosterone is low! So spironolactone doesn't help.
+
+49
+00:03:04,971 --> 00:03:08,327
+Amiloride does, because it closes the door itself.
+
+50
+00:03:09,477 --> 00:03:14,242
+Now let's talk about acid. Every day, your body makes acid, and the tubule
+
+51
+00:03:14,242 --> 00:03:19,008
+has to throw it out. If it can't, the blood gets sour, with a normal anion
+
+52
+00:03:19,008 --> 00:03:21,584
+gap. That's renal tubular acidosis, RTA.
+
+53
+00:03:21,584 --> 00:03:25,255
+Type one: the acid pump in the collecting duct is broken.
+
+54
+00:03:25,255 --> 00:03:29,441
+The urine can never get sour. Its pH stays above five point five.
+
+55
+00:03:29,441 --> 00:03:32,661
+Potassium is low. And calcium phosphate falls out:
+
+56
+00:03:32,661 --> 00:03:34,979
+stones, and chalk inside the kidney.
+
+57
+00:03:35,479 --> 00:03:39,431
+Type two: the proximal tubule loses bicarbonate, often as a part of
+
+58
+00:03:39,431 --> 00:03:43,795
+Fanconi. When little bicarbonate is left in the blood, the urine can still
+
+59
+00:03:43,795 --> 00:03:47,039
+get sour. Potassium is low again, and the bones suffer.
+
+60
+00:03:47,039 --> 00:03:51,463
+And type four is the most common one: too little aldosterone, or it doesn't
+
+61
+00:03:51,463 --> 00:03:55,533
+work. Think of diabetes, or drugs like trimethoprim, heparin, and ACE
+
+62
+00:03:55,533 --> 00:03:58,659
+inhibitors. Here, potassium is high! So the trick is:
+
+63
+00:03:58,659 --> 00:04:01,254
+look at the potassium. High means type four.
+
+64
+00:04:02,404 --> 00:04:07,698
+Quick check. A man with diabetes has sour blood, a normal anion gap, and a
+
+65
+00:04:07,698 --> 00:04:10,560
+high potassium. Which type of RTA is it?
+
+66
+00:04:15,560 --> 00:04:18,850
+Type four. Too little aldosterone. Potassium is high.
+
+67
+00:04:21,000 --> 00:04:24,175
+And the last door is for water. The hormone ADH says:
+
+68
+00:04:24,175 --> 00:04:28,669
+save water! Then the cells put channels into their wall, called aquaporins,
+
+69
+00:04:28,669 --> 00:04:33,102
+and water goes back into the blood. But what if the kidney doesn't listen?
+
+70
+00:04:33,102 --> 00:04:35,679
+Then the water runs out, liter after liter.
+
+71
+00:04:35,679 --> 00:04:38,615
+That's our woman: nephrogenic diabetes insipidus.
+
+72
+00:04:38,615 --> 00:04:42,928
+She takes lithium, for many years. High calcium and low potassium can do
+
+73
+00:04:42,928 --> 00:04:45,445
+it, too. And some babies are born with it.
+
+74
+00:04:45,945 --> 00:04:50,084
+How do you prove it? Give her desmopressin, which is a copy of ADH.
+
+75
+00:04:50,084 --> 00:04:53,235
+If the urine gets thick, the brain was the problem.
+
+76
+00:04:53,235 --> 00:04:56,077
+If it stays thin, it's the kidney. What helps?
+
+77
+00:04:56,077 --> 00:04:59,537
+Enough water, always. Little salt. And, it sounds crazy:
+
+78
+00:04:59,537 --> 00:05:04,170
+a thiazide pill! She loses a little salt, so the proximal tubule takes back
+
+79
+00:05:04,170 --> 00:05:08,618
+more, and less water reaches the end. With lithium, amiloride helps too.
+
+80
+00:05:09,768 --> 00:05:12,854
+At the end of the river stands the tip of the medulla:
+
+81
+00:05:12,854 --> 00:05:15,426
+the papilla. There's very little oxygen here.
+
+82
+00:05:15,426 --> 00:05:18,512
+And if it gets even less, the tip dies, and falls off.
+
+83
+00:05:18,512 --> 00:05:20,855
+That's papillary necrosis. Who's at risk?
+
+84
+00:05:20,855 --> 00:05:23,884
+Sickle cell disease, because the red cells get stuck.
+
+85
+00:05:23,884 --> 00:05:27,313
+Too many painkillers, for years. Diabetes with an infection.
+
+86
+00:05:27,313 --> 00:05:29,542
+And a blocked kidney with an infection.
+
+87
+00:05:29,542 --> 00:05:33,599
+The dead tip slides down like a stone: pain in the side, and red urine.
+
+88
+00:05:33,599 --> 00:05:35,371
+On the picture, you see a ring.
+
+89
+00:05:36,521 --> 00:05:41,247
+Quick check. A young man with sickle cell disease has pain in his side, and
+
+90
+00:05:41,247 --> 00:05:45,533
+red urine. There's no stone on the scan, but there's a ring around a
+
+91
+00:05:45,533 --> 00:05:46,982
+papilla. What fell off?
+
+92
+00:05:51,982 --> 00:05:54,886
+The tip of the papilla. It's papillary necrosis.
+
+93
+00:05:57,036 --> 00:06:00,214
+Three patients. Case one. A man takes tenofovir.
+
+94
+00:06:00,214 --> 00:06:04,715
+His bones hurt. There's glucose in his urine, but his blood sugar is
+
+95
+00:06:04,715 --> 00:06:06,701
+normal. Which station is sick?
+
+96
+00:06:11,700 --> 00:06:14,369
+The proximal tubule. It's Fanconi syndrome.
+
+97
+00:06:16,519 --> 00:06:21,172
+Case two. A boy of fifteen has high blood pressure and low potassium.
+
+98
+00:06:21,172 --> 00:06:24,679
+Renin and aldosterone are both low. Which drug fits?
+
+99
+00:06:29,680 --> 00:06:33,058
+Amiloride. It's Liddle syndrome: the door is stuck open.
+
+100
+00:06:35,208 --> 00:06:38,851
+Case three. A woman has kidney stones again and again.
+
+101
+00:06:38,851 --> 00:06:41,820
+Her blood is sour, and her potassium is low.
+
+102
+00:06:41,820 --> 00:06:44,653
+But the pH of her urine is six point five.
+
+103
+00:06:44,653 --> 00:06:45,395
+What is it?
+
+104
+00:06:50,395 --> 00:06:53,497
+RTA, type one. The acid pump is broken.
+
+105
+00:06:55,647 --> 00:07:00,100
+So, the map of the river. Proximal: Fanconi, and RTA type two.
+
+106
+00:07:00,100 --> 00:07:02,901
+Loop: Bartter, like furosemide. Distal:
+
+107
+00:07:02,901 --> 00:07:05,989
+Gitelman, like a thiazide. Collecting duct:
+
+108
+00:07:05,989 --> 00:07:09,508
+Liddle, high pressure. RTA type one, with stones.
+
+109
+00:07:09,508 --> 00:07:13,171
+Type four, with high potassium. And the water door:
+
+110
+00:07:13,171 --> 00:07:13,745
+lithium.
+
+111
+00:07:14,245 --> 00:07:18,629
+This is MedPath Academy. Our woman gets a new plan with her doctors, and
+
+112
+00:07:18,629 --> 00:07:23,134
+she sleeps through the night again. Flo is back in the blood, and the ride
+
+113
+00:07:23,134 --> 00:07:27,274
+is over. But what happens when the river slowly dries up, for years?
+
+114
+00:07:27,274 --> 00:07:29,771
+Next: chronic kidney disease, and stones.
