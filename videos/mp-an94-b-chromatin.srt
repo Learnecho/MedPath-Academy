@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:03,326
+A woman wakes up with swollen, painful fingers.
+
+2
+00:00:03,326 --> 00:00:06,080
+She has a fever, and every deep breath hurts.
+
+3
+00:00:06,080 --> 00:00:09,874
+Seven months ago, she got a new tablet for her blood pressure.
+
+4
+00:00:09,874 --> 00:00:13,607
+Now her blood is full of antibodies. And what do they attack?
+
+5
+00:00:13,607 --> 00:00:15,382
+The spools that hold her DNA!
+
+6
+00:00:15,882 --> 00:00:20,187
+This is Otto. He's a spool, made of eight proteins called histones.
+
+7
+00:00:20,187 --> 00:00:23,978
+His job looks impossible. One cell holds two meters of DNA.
+
+8
+00:00:23,978 --> 00:00:27,834
+But the nucleus is smaller than a hundredth of a millimeter.
+
+9
+00:00:27,834 --> 00:00:31,496
+It's like twenty kilometers of thread in one tennis ball!
+
+10
+00:00:31,496 --> 00:00:34,131
+And still, the cell must find every word.
+
+11
+00:00:34,131 --> 00:00:35,609
+So how does Otto do it?
+
+12
+00:00:36,759 --> 00:00:40,494
+First, look at the thread. One link is a nucleotide:
+
+13
+00:00:40,494 --> 00:00:45,810
+a phosphate, a sugar, and a base. Take the phosphate away, and it's called
+
+14
+00:00:45,810 --> 00:00:49,114
+a nucleoside. The sugar of DNA is deoxyribose.
+
+15
+00:00:49,114 --> 00:00:53,855
+At carbon two, one oxygen is missing. That's why DNA is so stable.
+
+16
+00:00:53,855 --> 00:00:57,303
+RNA still has this oxygen, and it breaks easily.
+
+17
+00:00:58,453 --> 00:01:02,892
+The text has only four letters. Adenine and guanine are purines:
+
+18
+00:01:02,892 --> 00:01:06,916
+big, with two rings. Cytosine and thymine are pyrimidines:
+
+19
+00:01:06,916 --> 00:01:12,118
+small, with one ring. A big one always holds a small one, so the ladder has
+
+20
+00:01:12,118 --> 00:01:16,003
+the same width everywhere. A with T: two hydrogen bonds.
+
+21
+00:01:16,003 --> 00:01:20,859
+G with C: three. So DNA with a lot of G and C needs more heat to open.
+
+22
+00:01:22,009 --> 00:01:24,644
+The two strands run in opposite directions.
+
+23
+00:01:24,644 --> 00:01:28,138
+Together they turn to the right, like a spiral staircase.
+
+24
+00:01:28,138 --> 00:01:32,245
+The phosphates stand outside, and every one carries a minus charge.
+
+25
+00:01:32,245 --> 00:01:35,494
+Remember this minus! Now open the rope in the middle.
+
+26
+00:01:35,494 --> 00:01:38,068
+In front, it gets too tight, and it knots:
+
+27
+00:01:38,068 --> 00:01:42,665
+supercoils! Topoisomerases cut the strand, let it turn, and close it again.
+
+28
+00:01:43,166 --> 00:01:48,538
+This is a chance for medicine. Etoposide holds topoisomerase two on the cut
+
+29
+00:01:48,538 --> 00:01:52,477
+DNA. So the breaks stay open, and the cancer cell dies.
+
+30
+00:01:52,477 --> 00:01:55,343
+Ciprofloxacin does the same to bacteria.
+
+31
+00:01:56,492 --> 00:01:59,812
+Quick check. One piece of DNA is rich in G and C.
+
+32
+00:01:59,812 --> 00:02:04,690
+The other is rich in A and T. Which one opens first, when you heat them?
+
+33
+00:02:09,690 --> 00:02:13,946
+The one with A and T. It has only two hydrogen bonds in every pair.
+
+34
+00:02:16,097 --> 00:02:21,904
+Now, back to the packing. DNA is full of minus charges, so it pushes itself
+
+35
+00:02:21,904 --> 00:02:27,634
+away. But histones are full of lysine and arginine, and both are positive.
+
+36
+00:02:27,634 --> 00:02:32,125
+Plus meets minus. Click! Two each of H2A, H2B, H3, and H4:
+
+37
+00:02:32,125 --> 00:02:36,849
+that makes eight. The DNA winds almost two times around Otto:
+
+38
+00:02:36,849 --> 00:02:40,179
+147 pairs of letters. This is a nucleosome.
+
+39
+00:02:40,179 --> 00:02:45,986
+And H1? He isn't in the spool. He's the clip outside, where the DNA goes in
+
+40
+00:02:45,986 --> 00:02:46,606
+and out.
+
+41
+00:02:47,756 --> 00:02:50,687
+About thirty million spools sit in one nucleus.
+
+42
+00:02:50,687 --> 00:02:55,176
+They look like beads on a string. The string folds, and makes big loops,
+
+43
+00:02:55,176 --> 00:02:59,666
+held by protein rings. And before the cell divides, everything is packed
+
+44
+00:02:59,666 --> 00:03:04,094
+very tight: a chromosome. It's ten thousand times shorter than its DNA.
+
+45
+00:03:04,094 --> 00:03:06,588
+Now it can be moved, and nothing breaks.
+
+46
+00:03:07,738 --> 00:03:12,252
+But a closed book can't be read. Loose chromatin is called euchromatin.
+
+47
+00:03:12,252 --> 00:03:16,383
+It's light under the electron microscope, and its genes are busy.
+
+48
+00:03:16,383 --> 00:03:19,752
+Tight chromatin is heterochromatin: dark, and silent.
+
+49
+00:03:19,752 --> 00:03:24,011
+What opens it? Acetyl groups! They cover the plus charge of lysine.
+
+50
+00:03:24,011 --> 00:03:26,681
+So Otto lets go, and the gene can be read.
+
+51
+00:03:26,681 --> 00:03:29,351
+Take the acetyl away, and it closes again.
+
+52
+00:03:29,851 --> 00:03:32,691
+Methyl groups on DNA usually mean silence.
+
+53
+00:03:32,691 --> 00:03:37,357
+And cells with two X chromosomes close one of them almost completely.
+
+54
+00:03:37,357 --> 00:03:40,400
+You can see it as a dark spot: the Barr body.
+
+55
+00:03:41,550 --> 00:03:45,655
+Quick check. An enzyme puts acetyl groups on the histones of a gene.
+
+56
+00:03:45,655 --> 00:03:47,225
+What happens to this gene?
+
+57
+00:03:52,225 --> 00:03:55,086
+It opens, and it can be read. Acetyl means:
+
+58
+00:03:55,086 --> 00:03:55,552
+active.
+
+59
+00:03:57,702 --> 00:04:01,993
+Every chromosome has special places. The centromere holds the two copies
+
+60
+00:04:01,993 --> 00:04:05,629
+together, and here the ropes pull. At the ends are telomeres:
+
+61
+00:04:05,629 --> 00:04:08,072
+the same six letters, thousands of times.
+
+62
+00:04:08,072 --> 00:04:11,529
+They protect the ends, like the plastic tip of a shoelace.
+
+63
+00:04:11,529 --> 00:04:15,462
+With every division, they get shorter. Stem cells have telomerase.
+
+64
+00:04:15,462 --> 00:04:19,634
+It makes them longer again. Most cancers switch it on too, and so they
+
+65
+00:04:19,634 --> 00:04:20,826
+never stop dividing.
+
+66
+00:04:21,976 --> 00:04:25,415
+Now, back to our patient. Her tablet is hydralazine.
+
+67
+00:04:25,415 --> 00:04:29,317
+In some people, it makes the immune system attack histones.
+
+68
+00:04:29,317 --> 00:04:31,963
+Normally, Otto is hidden in the nucleus.
+
+69
+00:04:31,963 --> 00:04:34,740
+But when cells die, their spools come out.
+
+70
+00:04:34,740 --> 00:04:39,436
+Antibodies grab them, and the joints and the lining of the lungs become
+
+71
+00:04:39,436 --> 00:04:44,065
+inflamed. This is drug-induced lupus. The antibody against histones is
+
+72
+00:04:44,065 --> 00:04:46,843
+positive in more than ninety-five percent.
+
+73
+00:04:46,843 --> 00:04:51,737
+The kidneys are mostly healthy. Procainamide and isoniazid can do it, too.
+
+74
+00:04:51,737 --> 00:04:56,234
+And the treatment? Stop the drug! In some weeks, the pain goes away.
+
+75
+00:04:56,734 --> 00:05:00,051
+So learn three targets. Histones: ask for a drug.
+
+76
+00:05:00,051 --> 00:05:04,383
+Double-stranded DNA: think of real lupus, and watch the kidneys.
+
+77
+00:05:04,383 --> 00:05:09,121
+Centromere: think of limited scleroderma, with white and blue fingers.
+
+78
+00:05:10,270 --> 00:05:14,258
+Quick check. Which histone isn't part of the spool, but closes it from
+
+79
+00:05:14,258 --> 00:05:14,714
+outside?
+
+80
+00:05:19,713 --> 00:05:22,376
+H1. The other four are inside, two of each.
+
+81
+00:05:24,526 --> 00:05:28,984
+Now, three patients. Case one. A man takes procainamide for his heart
+
+82
+00:05:28,984 --> 00:05:33,506
+rhythm. After one year, his joints hurt, and he has chest pain when he
+
+83
+00:05:33,506 --> 00:05:37,577
+breathes in. His urine is normal. Which antibody do you expect?
+
+84
+00:05:42,577 --> 00:05:45,942
+Against histones. Stop procainamide, and he gets better.
+
+85
+00:05:48,091 --> 00:05:52,995
+Case two. A woman of 47 has fingers that turn white, and then blue, in the
+
+86
+00:05:52,995 --> 00:05:55,580
+cold. The skin of her fingers is tight.
+
+87
+00:05:55,580 --> 00:05:59,224
+She often has heartburn. What do her antibodies attack?
+
+88
+00:06:04,224 --> 00:06:06,776
+The centromere. This is limited scleroderma.
+
+89
+00:06:06,776 --> 00:06:09,387
+Check the pressure in her lung arteries, too.
+
+90
+00:06:11,537 --> 00:06:14,554
+Case three. A man has a lymphoma of the skin.
+
+91
+00:06:14,554 --> 00:06:19,381
+He gets vorinostat. This drug blocks the enzyme that takes acetyl groups
+
+92
+00:06:19,381 --> 00:06:23,068
+away. What happens to the chromatin in the tumor cells?
+
+93
+00:06:28,068 --> 00:06:32,530
+It stays open. Silent genes can be read again, and they can stop the tumor
+
+94
+00:06:32,530 --> 00:06:32,831
+cell.
+
+95
+00:06:34,981 --> 00:06:39,973
+So remember Otto. The thread: minus outside, and G with C is stronger.
+
+96
+00:06:39,973 --> 00:06:42,826
+The spool: eight histones, full of plus.
+
+97
+00:06:42,826 --> 00:06:46,249
+The clip: H1, outside. The switch: acetyl opens.
+
+98
+00:06:46,249 --> 00:06:50,884
+The ends: telomeres get shorter. And antibodies against histones:
+
+99
+00:06:50,884 --> 00:06:52,096
+ask for the drug.
+
+100
+00:06:52,596 --> 00:06:56,001
+This is MedPath Academy. Next: DNA replication.
+
+101
+00:06:56,001 --> 00:06:59,913
+How does a cell copy six billion letters in one night?
