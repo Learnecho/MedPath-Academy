@@ -1,0 +1,435 @@
+1
+00:00:00,450 --> 00:00:02,892
+A baker eats for two. Bread, pasta, cake.
+
+2
+00:00:02,892 --> 00:00:06,168
+And she gets thinner every month. She's tired and pale.
+
+3
+00:00:06,168 --> 00:00:10,159
+Her stool is fat, and it floats. And on her elbows, there are small
+
+4
+00:00:10,159 --> 00:00:14,209
+blisters that itch like fire. She eats enough for a football player!
+
+5
+00:00:14,209 --> 00:00:18,557
+So where does all that food go? The answer is on the end of her own fork.
+
+6
+00:00:19,057 --> 00:00:23,605
+Ask Villy. Villy is a villus, one of millions of tiny fingers in the small
+
+7
+00:00:23,605 --> 00:00:28,091
+bowel. On his head, he has a brush, and with that brush he grabs the food
+
+8
+00:00:28,091 --> 00:00:32,517
+and gives it to the blood. All the fingers together are as big as half a
+
+9
+00:00:32,517 --> 00:00:36,634
+badminton court! If the fingers are gone, the food just walks past.
+
+10
+00:00:37,784 --> 00:00:42,000
+Food needs four steps. Cut it: that's the pancreas, with its enzymes.
+
+11
+00:00:42,000 --> 00:00:44,994
+Wash the fat: that's bile. Grab it: that's Villy.
+
+12
+00:00:44,994 --> 00:00:48,049
+And send it away: by blood, or, for fat, by lymph.
+
+13
+00:00:48,049 --> 00:00:51,532
+Now the map. Iron is taken at the start, in the duodenum.
+
+14
+00:00:51,532 --> 00:00:55,748
+Folate, a little further. And at the very end, in the terminal ileum,
+
+15
+00:00:55,748 --> 00:01:00,147
+vitamin B12 and the bile salts. So look at what is missing, and you know
+
+16
+00:01:00,147 --> 00:01:01,247
+where it's broken.
+
+17
+00:01:02,397 --> 00:01:06,794
+Our baker has celiac disease. Gluten, from wheat, barley, and rye, goes
+
+18
+00:01:06,794 --> 00:01:11,067
+into the wall. An enzyme there, tissue transglutaminase, changes it a
+
+19
+00:01:11,067 --> 00:01:15,463
+little. And in people with the genes DQ2 or DQ8, the T cells now think:
+
+20
+00:01:15,463 --> 00:01:19,798
+enemy! They attack. Villy gets shorter and shorter, until the field is
+
+21
+00:01:19,798 --> 00:01:22,709
+flat. The crypts below grow deep, to repair it.
+
+22
+00:01:22,709 --> 00:01:26,734
+And lymphocytes sit between the cells. That's the classic biopsy.
+
+23
+00:01:27,234 --> 00:01:30,110
+The damage is worst at the start of the bowel.
+
+24
+00:01:30,110 --> 00:01:34,738
+So iron goes first, then folate. The test is an antibody, anti-tTG, of the
+
+25
+00:01:34,738 --> 00:01:39,428
+type IgA. But some of these patients can't make IgA at all, so always check
+
+26
+00:01:39,428 --> 00:01:42,867
+the total, too. The blisters? Dermatitis herpetiformis.
+
+27
+00:01:42,867 --> 00:01:47,244
+It's the same disease, in the skin. The treatment is simple, and hard:
+
+28
+00:01:47,244 --> 00:01:51,871
+no gluten, for life. If someone does that, and still gets sick, think of a
+
+29
+00:01:51,871 --> 00:01:52,872
+T-cell lymphoma.
+
+30
+00:01:54,022 --> 00:01:57,860
+Quick check. The fingers are flat, and the crypts are deep.
+
+31
+00:01:57,860 --> 00:02:00,592
+Anti-tTG is positive, and the elbows itch.
+
+32
+00:02:00,592 --> 00:02:02,284
+What must she stop eating?
+
+33
+00:02:07,284 --> 00:02:10,704
+Gluten: wheat, barley, and rye. It's celiac disease.
+
+34
+00:02:12,854 --> 00:02:17,909
+Three look-alikes. Tropical sprue: also flat fingers, but after a long time
+
+35
+00:02:17,909 --> 00:02:21,886
+in the tropics, and in the whole bowel, so B12 is low, too.
+
+36
+00:02:21,886 --> 00:02:24,851
+It needs antibiotics and folate, not a diet.
+
+37
+00:02:24,851 --> 00:02:29,839
+Whipple disease: a man in his fifties, with fat stool, painful joints that
+
+38
+00:02:29,839 --> 00:02:34,422
+change places, and big lymph nodes. The wall is full of macrophages,
+
+39
+00:02:34,422 --> 00:02:38,331
+stuffed with a germ, and they shine pink in the PAS stain.
+
+40
+00:02:38,331 --> 00:02:42,577
+A long antibiotic treatment saves him. And lactose intolerance:
+
+41
+00:02:42,577 --> 00:02:45,745
+one glass of milk, then gas, cramps, and water.
+
+42
+00:02:45,745 --> 00:02:50,800
+Here, Villy looks normal. Only one enzyme on his brush is missing, lactase.
+
+43
+00:02:51,950 --> 00:02:55,028
+And when Villy is fine, but food is still lost?
+
+44
+00:02:55,028 --> 00:02:57,845
+Then ask about the other steps. No enzymes:
+
+45
+00:02:57,845 --> 00:03:00,530
+chronic pancreatitis, or cystic fibrosis.
+
+46
+00:03:00,530 --> 00:03:04,460
+The fat goes straight through. Give enzymes with every meal.
+
+47
+00:03:04,460 --> 00:03:09,307
+No bile: fat stays in big drops. And if the end of the ileum is gone, bile
+
+48
+00:03:09,307 --> 00:03:12,517
+runs into the colon, and the water runs after it.
+
+49
+00:03:12,517 --> 00:03:16,774
+Too many bacteria in the small bowel eat the B12 but make folate.
+
+50
+00:03:16,774 --> 00:03:20,115
+That's a nice clue. Too little bowel after surgery:
+
+51
+00:03:20,115 --> 00:03:24,830
+short bowel. And very rare: the fat goes in, but it can't leave, because
+
+52
+00:03:24,830 --> 00:03:27,581
+its wrapper, apolipoprotein B, is missing.
+
+53
+00:03:27,581 --> 00:03:29,546
+Then the red cells get spikes.
+
+54
+00:03:30,696 --> 00:03:34,447
+Quick check. After surgery, the last part of the ileum is gone.
+
+55
+00:03:34,447 --> 00:03:37,126
+Which vitamin will be missing in a few years?
+
+56
+00:03:42,125 --> 00:03:45,902
+Vitamin B12. Only the terminal ileum can take it in.
+
+57
+00:03:48,052 --> 00:03:50,829
+Now, the pipe itself. What if it's blocked?
+
+58
+00:03:50,829 --> 00:03:55,157
+The pain comes in waves, because the bowel pushes against the wall.
+
+59
+00:03:55,157 --> 00:03:58,515
+He vomits, his belly blows up, and no gas comes out.
+
+60
+00:03:58,515 --> 00:04:01,939
+On the X-ray, you see wide loops with lines of water.
+
+61
+00:04:01,939 --> 00:04:06,072
+Why? If he had surgery before, think of scars, called adhesions.
+
+62
+00:04:06,072 --> 00:04:10,787
+If not, look for a hernia, or a tumor. But there's only one question that
+
+63
+00:04:10,787 --> 00:04:13,306
+can't wait. Is the blood still flowing?
+
+64
+00:04:13,306 --> 00:04:17,246
+Pain that never stops, a hard belly, fever, and high lactate.
+
+65
+00:04:17,246 --> 00:04:19,054
+The bowel is dying. Operate.
+
+66
+00:04:20,204 --> 00:04:23,221
+Three ways to trap a bowel. It twists: volvulus.
+
+67
+00:04:23,221 --> 00:04:26,301
+The pipe and its blood vessels turn like a towel.
+
+68
+00:04:26,301 --> 00:04:30,764
+In an old man, it's the sigmoid colon, and it looks like a coffee bean.
+
+69
+00:04:30,764 --> 00:04:35,164
+In a newborn with green vomit, it's the whole midgut, and every minute
+
+70
+00:04:35,164 --> 00:04:38,181
+counts. It slides into itself, like a telescope:
+
+71
+00:04:38,181 --> 00:04:42,706
+intussusception. A baby screams, pulls up his legs, and then he's quiet.
+
+72
+00:04:42,706 --> 00:04:45,660
+And then again. The stool looks like red jelly.
+
+73
+00:04:45,660 --> 00:04:48,300
+A puff of air from below can push it back.
+
+74
+00:04:48,300 --> 00:04:51,883
+In adults, look for a tumor. And it slips through a hole:
+
+75
+00:04:51,883 --> 00:04:55,277
+a hernia. If it's hard, red, and it hurts, don't push.
+
+76
+00:04:55,277 --> 00:04:56,345
+Call the surgeon.
+
+77
+00:04:57,495 --> 00:05:01,447
+Quick check. A baby has waves of pain, and a stool like red jelly.
+
+78
+00:05:01,447 --> 00:05:05,039
+You feel a sausage in his belly. What happened to the bowel?
+
+79
+00:05:10,038 --> 00:05:13,599
+It slid into itself. Intussusception. Air can push it back.
+
+80
+00:05:15,749 --> 00:05:20,347
+Last, four babies and four clues. A little boy bleeds from below, a lot,
+
+81
+00:05:20,347 --> 00:05:24,753
+and nothing hurts. Meckel diverticulum, a leftover from before birth.
+
+82
+00:05:24,753 --> 00:05:28,521
+It has some stomach skin inside, and the acid burns a hole.
+
+83
+00:05:28,521 --> 00:05:32,735
+Two percent of people have it, two feet from the end of the ileum.
+
+84
+00:05:32,735 --> 00:05:35,226
+Next, a newborn who has no first stool:
+
+85
+00:05:35,226 --> 00:05:39,951
+Hirschsprung disease. The last part of the colon has no nerve cells, so it
+
+86
+00:05:39,951 --> 00:05:44,485
+can't relax. A baby of four weeks who vomits like a fountain, but never
+
+87
+00:05:44,485 --> 00:05:47,487
+green: pyloric stenosis. You can feel an olive.
+
+88
+00:05:47,487 --> 00:05:51,191
+And green vomit on day one, with two bubbles on the X-ray:
+
+89
+00:05:51,191 --> 00:05:53,809
+duodenal atresia. Think of Down syndrome.
+
+90
+00:05:54,959 --> 00:05:59,775
+Three patients. Case one. A man in his fifties has fat stool, painful
+
+91
+00:05:59,775 --> 00:06:04,451
+joints, and big lymph nodes. The wall of his bowel is full of pink,
+
+92
+00:06:04,451 --> 00:06:07,034
+PAS-positive macrophages. What is it?
+
+93
+00:06:12,034 --> 00:06:15,454
+Whipple disease. Long antibiotics can save his life.
+
+94
+00:06:17,604 --> 00:06:21,037
+Case two. A woman had her appendix out ten years ago.
+
+95
+00:06:21,037 --> 00:06:24,923
+Now she has pain in waves, she vomits, and her belly is big.
+
+96
+00:06:24,923 --> 00:06:27,514
+No gas comes out. What blocks the bowel?
+
+97
+00:06:32,514 --> 00:06:35,516
+Adhesions. Old scars are the most common cause.
+
+98
+00:06:37,666 --> 00:06:42,169
+Case three. A two-year-old boy has a lot of dark red blood in his diaper,
+
+99
+00:06:42,169 --> 00:06:45,747
+and he plays as if nothing happened. What is in his bowel?
+
+100
+00:06:50,747 --> 00:06:53,785
+A Meckel diverticulum, with stomach skin inside.
+
+101
+00:06:55,935 --> 00:06:59,097
+So, cut, wash, grab, send. Low iron first:
+
+102
+00:06:59,097 --> 00:07:02,033
+think of the start, and celiac disease.
+
+103
+00:07:02,033 --> 00:07:06,625
+Low B12: think of the end. Normal fingers and gas after milk:
+
+104
+00:07:06,625 --> 00:07:10,766
+lactase. Waves of pain: a block. Pain that never stops:
+
+105
+00:07:10,766 --> 00:07:13,928
+the bowel is dying. A baby with red jelly:
+
+106
+00:07:13,928 --> 00:07:14,831
+a telescope.
+
+107
+00:07:15,331 --> 00:07:19,643
+This is MedPath Academy. The baker now bakes with rice and corn.
+
+108
+00:07:19,643 --> 00:07:23,012
+After some months, Villy grew back, brush and all.
+
+109
+00:07:23,012 --> 00:07:26,313
+Next: the germs that turn the bowel into a river.

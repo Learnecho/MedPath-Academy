@@ -1,0 +1,35 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","After a wedding, a man wakes up with a pain like a knife. In the upper belly, straight through to the back. He can't lie down. He sits, bent forward, and he vomits. Inside him, an organ that digests a steak every day has just started to digest itself. In the next forty-eight hours, it can heal, or it can take his lungs, his kidneys, and his life."),
+("hook","b","Ask Pia. Pia is the pancreas. She lives behind the stomach, and she makes the strongest scissors in the body. So she has one holy rule. The scissors leave the house with a cap on. The cap only comes off in the bowel. Today, somebody broke that rule. The cap came off at home."),
+("safe","a","How does the rule work? The cells make trypsinogen. That's trypsin with a safety cap. It swims through the duct, into the duodenum. There, an enzyme cuts off the cap, and trypsin wakes up. And trypsin is the boss. It takes off the caps of all the others. That's perfect in the bowel, next to your steak. But if one trypsin wakes up inside Pia, it opens all the scissors at once."),
+("why","a","Who breaks the rule? Number one: a gallstone. It gets stuck at the last gate, where the bile duct and the pancreatic duct meet. The juice can't get out, and the pressure climbs. Number two: alcohol. It hurts the cells, and it makes the juice thick, like glue. Those two make most of the attacks. And the rest? Very high fat in the blood, high calcium, some drugs, a hit in the belly, and an endoscopy of the bile duct, called ERCP. So after a first attack, always look at the gallbladder."),
+("ck1","a","Quick check. Which enzyme wakes up first, and then takes the cap off all the others?"),
+("ck1","b","Trypsin. The boss of the scissors."),
+("fat","a","Now watch the damage, one pair of scissors at a time. Lipase cuts fat. It runs out and eats the yellow fat around Pia. Fatty acids come free, and they grab calcium. Fat plus calcium: that's soap! White, hard spots, like candle wax. Doctors call it fat necrosis with saponification. And because the calcium sits in the soap, it's missing in the blood. The lips tingle, and the muscles cramp. So a low calcium means a lot of damage."),
+("fat","b","Elastase cuts the walls of the vessels. They break, and blood runs into the tissue. Days later, you can see it on the skin. Blue flanks: the Grey Turner sign. A blue belly button: the Cullen sign. They're rare, but they mean danger."),
+("body","a","And the fire doesn't stay at home. Alarm signals run through the blood, and all the vessels start to leak. Water goes into the tissue, and the blood pressure falls. The lungs fill with fluid: ARDS. The kidneys stop. The gut stands still. If an organ fails for more than forty-eight hours, it's severe. So: fluids early, but with care, not like a flood. Oxygen, strong pain relief, and food again as soon as he can eat."),
+("ck2","a","Quick check. A patient with a bad attack has tingling lips and cramps. Which number is low in the blood, and where did it go?"),
+("ck2","b","Calcium. It went into the soap, in the dead fat."),
+("dx","a","How do you prove it? Two out of three. The typical pain. Lipase or amylase in the blood, more than three times too high. Or a picture that shows it. Lipase is better: it stays up longer, and it's more special for the pancreas. But be careful. A very high lipase doesn't mean a very bad attack. And you don't need a CT for everybody. First, an ultrasound, to look for the stone."),
+("cyst","a","Four weeks later, he can't eat much. He's full after three bites. Something presses on his stomach. The juice that leaked has built its own bag. A wall of scar tissue, but no real skin inside. So it's not a true cyst. It's a pseudocyst. Pseudo means false. Small ones, we only watch. If it hurts, gets infected, or bleeds, it needs a drain."),
+("chr","a","And if it happens again and again? Then Pia turns to stone. That's chronic pancreatitis. Alcohol is the most common reason. In children, think of cystic fibrosis, with thick juice, or a broken gene, PRSS1. There, the trypsin can't be switched off. Under the microscope, the working cells are gone, and scar has taken their place. The ducts are wide and crooked, with stones inside. On the X-ray, you see white dots, right where Pia lives."),
+("chr","b","First, she loses her scissors. Without lipase, fat runs straight through: big, pale stool that floats. And with the fat, vitamins A, D, E, and K. Give enzymes with every meal. Much later, she also loses her islets. No insulin: diabetes. And here's a trap. The lipase in the blood can be normal now, because there's almost no Pia left to leak. Watch out for new yellow skin, or fast weight loss. That can be cancer."),
+("ck3","a","Quick check. A man has drunk a lot for twenty years. His stool is pale and floats, his belly always hurts, and there are white dots on the X-ray. His lipase is normal. Is his pancreas healthy?"),
+("ck3","b","No. It's chronic pancreatitis. There's almost nothing left to leak."),
+("case1","a","Three patients. Case one. A woman of forty-five has a knife-like pain that goes through to her back. Her lipase is ten times too high, and there are stones in her gallbladder. What started it?"),
+("case1","b","A gallstone, stuck at the last gate. The gallbladder must come out."),
+("case2","a","Case two. A man has severe pancreatitis since yesterday. Now he breathes fast, and even with oxygen, his blood has too little. Both lungs are white on the X-ray. What is it?"),
+("case2","b","ARDS. The alarm signals made his lungs leak."),
+("case3","a","Case three. Five weeks after an attack, a man is full after three bites. The CT shows a round bag of fluid behind his stomach. What's missing in its wall?"),
+("case3","b","Real skin, an epithelium. That's why it's a pseudocyst."),
+("end","a","So, the cap comes off at home: trypsin. Stones and alcohol break the rule. Lipase makes soap, and calcium falls. Elastase makes blood. Leaky vessels: shock and ARDS. A bag without skin: a pseudocyst. And after years: scar, white dots, floating stool, and diabetes."),
+("end","b","This is MedPath Academy. The wedding guest got his fluids, and then a surgeon took out his gallbladder. Pia healed. And the caps are back on. Next: the cysts and tumors of the pancreas."),
+]
+SAY=[("MedPath","Med Path"),("X-ray","x-ray"),("ERCP","E R C P"),("PRSS1","P R S S one"),("CT","C T")]
+IPA={"pia":"pˈiːə","pancreas":"pˈæŋkɹiəs","pancreatic":"pˌæŋkɹiˈæɾɪk","pancreatitis":"pˌæŋkɹiətˈaɪɾɪs","trypsinogen":"tɹɪpsˈɪnədʒən","trypsin":"tɹˈɪpsɪn","duodenum":"dˌuːoʊdˈiːnəm","elastase":"ɪlˈæsteɪs","amylase":"ˈæmɪlˌeɪs","cullen":"kˈʌlən","ards":"ˈɑːɹdz","pseudocyst":"sˈuːdoʊsˌɪst","pseudo":"sˈuːdoʊ","cyst":"sˈɪst","cysts":"sˈɪsts","cystic":"sˈɪstɪk","fibrosis":"faɪbɹˈoʊsɪs","islets":"ˈaɪləts","epithelium":"ˌɛpəθˈiːliəm","endoscopy":"ɛndˈɑːskəpi","necrosis":"nɛkɹˈoʊsɪs"}
+MED=1
+KEY=-2
+BPM=86
+POPS=[("why","a",.08),("why","a",.38),("why","a",.62),("dx","a",.12),("dx","a",.18),("dx","a",.32)]
+HITS=[("hook","a",.18),("safe","a",.9),("fat","b",.1)]
