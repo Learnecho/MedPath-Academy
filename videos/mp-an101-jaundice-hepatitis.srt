@@ -1,0 +1,419 @@
+1
+00:00:00,450 --> 00:00:03,925
+Two people sit in a waiting room. Both have yellow eyes.
+
+2
+00:00:03,925 --> 00:00:08,392
+A student, in his exam week. And a woman who couldn't sleep, because her
+
+3
+00:00:08,392 --> 00:00:11,990
+skin itches so much. One of them can go home with a smile.
+
+4
+00:00:11,990 --> 00:00:14,596
+The other one needs help today. Which one?
+
+5
+00:00:14,596 --> 00:00:18,505
+The doctor asks one strange question. What color is your urine?
+
+6
+00:00:19,005 --> 00:00:21,391
+To understand that question, meet Amber.
+
+7
+00:00:21,391 --> 00:00:25,447
+Amber is bilirubin. When you're sick, she's the yellow in your eyes.
+
+8
+00:00:25,447 --> 00:00:28,489
+When you're healthy, she's the brown in your stool.
+
+9
+00:00:28,489 --> 00:00:32,784
+Her life is one long journey. And wherever the road is blocked, the skin
+
+10
+00:00:32,784 --> 00:00:33,559
+turns yellow.
+
+11
+00:00:34,709 --> 00:00:37,366
+Amber is born when a red blood cell dies.
+
+12
+00:00:37,366 --> 00:00:42,159
+After about a hundred and twenty days, a macrophage in the spleen eats it.
+
+13
+00:00:42,159 --> 00:00:46,306
+Out comes the heme. The iron is saved, and the ring is cut open.
+
+14
+00:00:46,306 --> 00:00:49,350
+First it's green: biliverdin. Then it's yellow:
+
+15
+00:00:49,350 --> 00:00:52,719
+Amber! You can see the same colors in an old bruise.
+
+16
+00:00:53,218 --> 00:00:57,587
+But Amber has a problem. She loves fat, and she can't swim in water.
+
+17
+00:00:57,587 --> 00:01:02,083
+So in the blood, she needs a taxi. The taxi is albumin, a big protein.
+
+18
+00:01:02,083 --> 00:01:04,781
+It's too big for the filter of the kidney.
+
+19
+00:01:04,781 --> 00:01:08,636
+So remember this. Amber on a taxi never gets into the urine.
+
+20
+00:01:08,636 --> 00:01:10,241
+We call her unconjugated.
+
+21
+00:01:11,392 --> 00:01:16,502
+The taxi stops at the liver. An enzyme with a difficult name, UGT1A1, puts
+
+22
+00:01:16,502 --> 00:01:21,266
+two swim wings on her. They're made of a sugar acid, glucuronic acid.
+
+23
+00:01:21,266 --> 00:01:26,238
+Now she can swim! She's conjugated. A pump pushes her into the bile, and
+
+24
+00:01:26,238 --> 00:01:28,585
+the bile carries her to the bowel.
+
+25
+00:01:29,085 --> 00:01:33,689
+There, bacteria change her into urobilinogen, and then into stercobilin.
+
+26
+00:01:33,689 --> 00:01:38,356
+That's the brown color of stool. A little urobilinogen goes back into the
+
+27
+00:01:38,356 --> 00:01:40,466
+blood, and leaves with the urine.
+
+28
+00:01:41,617 --> 00:01:44,026
+Now you own the big rule. No swim wings:
+
+29
+00:01:44,026 --> 00:01:48,243
+she can't get into the urine. So yellow eyes and normal urine mean the
+
+30
+00:01:48,243 --> 00:01:52,580
+problem is before the wings. With swim wings, she can leak back into the
+
+31
+00:01:52,580 --> 00:01:54,929
+blood, and swim out through the kidney.
+
+32
+00:01:54,929 --> 00:01:57,820
+Dark urine means the problem is after the wings.
+
+33
+00:01:57,820 --> 00:02:02,278
+And if no bile reaches the bowel, the stool gets pale, and bile salts make
+
+34
+00:02:02,278 --> 00:02:03,121
+the skin itch.
+
+35
+00:02:04,271 --> 00:02:08,573
+Quick check. A man's eyes are yellow, but there's no bilirubin in his
+
+36
+00:02:08,573 --> 00:02:11,191
+urine. Does his bilirubin wear swim wings?
+
+37
+00:02:16,191 --> 00:02:19,874
+No. It's unconjugated, and it sits on its taxi, albumin.
+
+38
+00:02:22,024 --> 00:02:24,785
+Problem number one: too many Ambers at once.
+
+39
+00:02:24,785 --> 00:02:29,239
+Red cells break much too fast. Sickle cells, a weak membrane, a missing
+
+40
+00:02:29,239 --> 00:02:32,376
+enzyme, antibodies, malaria, or a bad heart valve.
+
+41
+00:02:32,376 --> 00:02:35,200
+The liver can't keep up. How do you prove it?
+
+42
+00:02:35,200 --> 00:02:38,964
+Hemoglobin falls. Young red cells, the reticulocytes, go up.
+
+43
+00:02:38,964 --> 00:02:43,670
+LDH goes up. And haptoglobin falls, because it catches the free hemoglobin.
+
+44
+00:02:43,670 --> 00:02:47,058
+After years, black stones can grow in the gallbladder.
+
+45
+00:02:48,208 --> 00:02:50,985
+Problem number two: the wing maker is slow.
+
+46
+00:02:50,985 --> 00:02:54,859
+In Gilbert syndrome, only about a third of the enzyme works.
+
+47
+00:02:54,859 --> 00:02:59,702
+Nobody notices. But when he skips meals, gets sick, or has stress, his eyes
+
+48
+00:02:59,702 --> 00:03:02,931
+turn a little yellow. A few days later, it's gone.
+
+49
+00:03:02,931 --> 00:03:04,933
+It's common, and it's harmless.
+
+50
+00:03:05,433 --> 00:03:09,661
+But in Crigler-Najjar type one, the enzyme is missing completely.
+
+51
+00:03:09,661 --> 00:03:13,173
+The baby is deeply yellow from the first days of life.
+
+52
+00:03:13,173 --> 00:03:17,271
+Type two has a little enzyme left, so it's milder, and the drug
+
+53
+00:03:17,271 --> 00:03:18,767
+phenobarbital can help.
+
+54
+00:03:19,917 --> 00:03:24,176
+Why is that so dangerous? Amber without wings loves fat, and the brain is
+
+55
+00:03:24,176 --> 00:03:28,319
+full of fat. In a newborn, the wall between blood and brain isn't tight
+
+56
+00:03:28,319 --> 00:03:31,878
+yet. She moves in, deep in the brain, into the basal ganglia.
+
+57
+00:03:31,878 --> 00:03:35,670
+That's kernicterus. Stiff movements, loss of hearing, even death.
+
+58
+00:03:35,670 --> 00:03:39,987
+So the baby lies under blue light. The light bends Amber into a new shape,
+
+59
+00:03:39,987 --> 00:03:42,963
+and now she can leave the body, even without wings.
+
+60
+00:03:44,113 --> 00:03:48,711
+Quick check. A healthy student gets yellow eyes every time he skips meals.
+
+61
+00:03:48,711 --> 00:03:51,755
+His blood count and his liver enzymes are normal.
+
+62
+00:03:51,755 --> 00:03:52,439
+What is it?
+
+63
+00:03:57,439 --> 00:04:00,958
+Gilbert syndrome. The wing maker is slow, and it's harmless.
+
+64
+00:04:03,108 --> 00:04:07,603
+Now the problems after the wings. In Dubin-Johnson syndrome, the pump into
+
+65
+00:04:07,603 --> 00:04:11,613
+the bile is broken. Conjugated bilirubin goes back into the blood.
+
+66
+00:04:11,613 --> 00:04:15,318
+And a dark pigment stays in the cells, so the liver is black!
+
+67
+00:04:15,318 --> 00:04:17,931
+It looks terrible, but the patient is fine.
+
+68
+00:04:17,931 --> 00:04:22,426
+Rotor syndrome is its cousin. The liver can't take the bilirubin back from
+
+69
+00:04:22,426 --> 00:04:26,435
+the blood. But this liver isn't black. Both are rare, and both are
+
+70
+00:04:26,435 --> 00:04:26,982
+harmless.
+
+71
+00:04:27,482 --> 00:04:32,029
+Much more often, the liver cells are sick, for example in hepatitis.
+
+72
+00:04:32,029 --> 00:04:35,037
+Then both kinds rise. Or the pipe is blocked:
+
+73
+00:04:35,037 --> 00:04:39,116
+by a stone, a tumor, or a scar. Then you see all three signs.
+
+74
+00:04:39,116 --> 00:04:41,523
+Dark urine, pale stool, and itching.
+
+75
+00:04:42,673 --> 00:04:45,483
+So how do you find the place? Three steps.
+
+76
+00:04:45,483 --> 00:04:48,828
+Step one: split the bilirubin. Which kind is high?
+
+77
+00:04:48,828 --> 00:04:53,578
+Step two: look at the enzymes. ALT and AST live inside the liver cells.
+
+78
+00:04:53,578 --> 00:04:58,461
+If they're very high, cells are dying. ALP and GGT sit at the bile ducts.
+
+79
+00:04:58,461 --> 00:05:01,405
+If they lead, the bile is stuck. Step three:
+
+80
+00:05:01,405 --> 00:05:05,753
+an ultrasound. If the ducts are wide, something is blocking them.
+
+81
+00:05:06,903 --> 00:05:10,309
+Quick check. Yellow skin, dark urine, pale stool.
+
+82
+00:05:10,309 --> 00:05:13,645
+ALP is very high, and ALT is only a little high.
+
+83
+00:05:13,645 --> 00:05:15,314
+Where do you look first?
+
+84
+00:05:20,313 --> 00:05:22,280
+At the bile ducts, with an ultrasound.
+
+85
+00:05:24,431 --> 00:05:28,802
+Three patients. Case one. A woman is tired, pale, and yellow.
+
+86
+00:05:28,802 --> 00:05:33,745
+Her reticulocytes are high, LDH is high, and haptoglobin is very low.
+
+87
+00:05:33,745 --> 00:05:36,970
+Her urine has no bilirubin. What's happening?
+
+88
+00:05:41,970 --> 00:05:44,656
+Hemolysis. Her red cells break too fast.
+
+89
+00:05:46,806 --> 00:05:51,574
+Case two. A man of thirty feels fine. His conjugated bilirubin is a bit
+
+90
+00:05:51,574 --> 00:05:56,477
+high, but his enzymes are normal. During an operation, the surgeon sees a
+
+91
+00:05:56,477 --> 00:05:58,089
+black liver. What is it?
+
+92
+00:06:03,089 --> 00:06:06,212
+Dubin-Johnson. The pump is broken, and it's harmless.
+
+93
+00:06:08,362 --> 00:06:11,406
+Case three. A newborn gets more and more yellow.
+
+94
+00:06:11,406 --> 00:06:16,163
+He drinks badly, and he's very sleepy. His bilirubin is very high, and it's
+
+95
+00:06:16,163 --> 00:06:18,447
+unconjugated. What are we afraid of?
+
+96
+00:06:23,447 --> 00:06:25,775
+Kernicterus. He needs blue light, right now.
+
+97
+00:06:27,925 --> 00:06:32,842
+So, follow Amber. She's born from old red cells, and rides on albumin.
+
+98
+00:06:32,842 --> 00:06:36,214
+The liver gives her swim wings. Too many Ambers:
+
+99
+00:06:36,214 --> 00:06:40,078
+hemolysis. A slow wing maker: Gilbert. No wings at all:
+
+100
+00:06:40,078 --> 00:06:43,239
+Crigler-Najjar. A broken pump: Dubin-Johnson.
+
+101
+00:06:43,239 --> 00:06:46,892
+And a blocked pipe: dark urine, pale stool, itching.
+
+102
+00:06:47,392 --> 00:06:51,146
+This is MedPath Academy. The student's urine was normal.
+
+103
+00:06:51,146 --> 00:06:54,364
+He has Gilbert, and he should eat his breakfast.
+
+104
+00:06:54,364 --> 00:06:59,326
+The woman's urine was dark. She had a stone in her bile duct, and now it's
+
+105
+00:06:59,326 --> 00:07:02,946
+out. Next: hepatitis, and a gang called A, B, C, D, E.
