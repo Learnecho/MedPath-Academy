@@ -1,0 +1,435 @@
+1
+00:00:00,450 --> 00:00:04,147
+The operation is over. Lina is awake. She hears the voices.
+
+2
+00:00:04,147 --> 00:00:07,593
+She wants to open her eyes, but the eyelids don't move.
+
+3
+00:00:07,593 --> 00:00:12,105
+She wants to lift her hand. Nothing! She wants to breathe in deeply, and
+
+4
+00:00:12,105 --> 00:00:16,428
+only a little air comes. Her brain is awake, but her muscles are not.
+
+5
+00:00:16,428 --> 00:00:17,368
+Who holds them?
+
+6
+00:00:17,868 --> 00:00:21,665
+It was Rocco! Rocuronium, a big, quiet guy, who loves to sit.
+
+7
+00:00:21,665 --> 00:00:26,022
+He sits on the chairs of the muscle, does absolutely nothing, and lets
+
+8
+00:00:26,022 --> 00:00:29,258
+nobody else sit down. For the surgeon, he is a gift.
+
+9
+00:00:29,258 --> 00:00:31,997
+But at the end, he has to leave. All of him!
+
+10
+00:00:31,997 --> 00:00:35,607
+Today you learn how to put him in, and how to get him out.
+
+11
+00:00:36,757 --> 00:00:41,524
+First, a normal muscle. The nerve ends on a small field, the end plate.
+
+12
+00:00:41,524 --> 00:00:46,425
+A signal comes, calcium flows in, and the nerve throws out acetylcholine.
+
+13
+00:00:46,425 --> 00:00:50,051
+Two molecules sit down on one chair, and a door opens.
+
+14
+00:00:50,051 --> 00:00:52,804
+Sodium rushes in. The muscle fires, once.
+
+15
+00:00:52,804 --> 00:00:56,162
+Then an enzyme cleans the field, in a millisecond.
+
+16
+00:00:56,162 --> 00:00:57,706
+One signal, one twitch.
+
+17
+00:00:58,856 --> 00:01:03,099
+So you can stop a muscle in two ways. You can take the chair, and do
+
+18
+00:01:03,099 --> 00:01:07,779
+nothing. That is Rocco's way. Or you can sit down, open the door, and never
+
+19
+00:01:07,779 --> 00:01:10,899
+leave. Then the muscle fires once, and gets stuck.
+
+20
+00:01:10,899 --> 00:01:13,083
+That is the way of succinylcholine.
+
+21
+00:01:14,233 --> 00:01:17,446
+Succinylcholine is two acetylcholines, holding hands.
+
+22
+00:01:17,446 --> 00:01:21,386
+It opens the doors, and the enzyme at the end plate can't cut it.
+
+23
+00:01:21,386 --> 00:01:25,811
+First, the whole body twitches. Then the sodium channels fall asleep, and
+
+24
+00:01:25,811 --> 00:01:30,176
+the muscle is limp. It starts in one minute, and it's over in about ten,
+
+25
+00:01:30,176 --> 00:01:32,722
+because another enzyme waits in the blood.
+
+26
+00:01:32,722 --> 00:01:35,996
+That is why it is used to place a breathing tube fast.
+
+27
+00:01:37,146 --> 00:01:39,693
+But an open door also lets potassium out.
+
+28
+00:01:39,693 --> 00:01:44,228
+In a healthy person, a little. After big burns, a crush injury, a stroke,
+
+29
+00:01:44,228 --> 00:01:48,577
+or many days without movement, the muscle grows new doors, everywhere.
+
+30
+00:01:48,577 --> 00:01:53,051
+Then succinylcholine opens them all. Potassium floods the blood, and the
+
+31
+00:01:53,051 --> 00:01:57,462
+heart can stop! In children with a hidden muscle disease, it's the same
+
+32
+00:01:57,462 --> 00:01:59,450
+danger. This is a boxed warning.
+
+33
+00:02:00,600 --> 00:02:03,642
+Quick check. A man was burned badly ten days ago.
+
+34
+00:02:03,642 --> 00:02:07,615
+Now he needs a breathing tube. Why is succinylcholine forbidden?
+
+35
+00:02:12,615 --> 00:02:16,668
+Potassium! New receptors all over the muscle would open, all at once.
+
+36
+00:02:18,818 --> 00:02:22,609
+Now Rocco's family. Rocuronium and vecuronium end in curonium.
+
+37
+00:02:22,609 --> 00:02:25,239
+Cisatracurium and atracurium end in curium.
+
+38
+00:02:25,239 --> 00:02:29,336
+They are all competitive: they fight for the chair, and there is no
+
+39
+00:02:29,336 --> 00:02:33,127
+twitching. Rocuronium works fast, almost like succinylcholine.
+
+40
+00:02:33,127 --> 00:02:37,714
+The liver removes him. But cisatracurium falls apart by itself, in the warm
+
+41
+00:02:37,714 --> 00:02:41,750
+blood. So it's a good choice when the liver or the kidney is sick.
+
+42
+00:02:41,750 --> 00:02:44,196
+And no blocker takes away pain or sleep.
+
+43
+00:02:44,196 --> 00:02:45,602
+These need other drugs!
+
+44
+00:02:46,752 --> 00:02:49,117
+How do you know if Rocco is still there?
+
+45
+00:02:49,117 --> 00:02:52,308
+Give the nerve four small shocks, and watch the thumb.
+
+46
+00:02:52,308 --> 00:02:56,623
+This is the train of four. With Rocco, each twitch is weaker than the one
+
+47
+00:02:56,623 --> 00:03:00,820
+before. This is called fade. With succinylcholine, all four are equally
+
+48
+00:03:00,820 --> 00:03:04,957
+small. Before the tube comes out, the fourth twitch must have at least
+
+49
+00:03:04,957 --> 00:03:06,612
+ninety percent of the first.
+
+50
+00:03:07,762 --> 00:03:10,706
+Now, get him out. Way number one: neostigmine.
+
+51
+00:03:10,706 --> 00:03:15,377
+It stops the enzyme, so acetylcholine piles up, and pushes Rocco from his
+
+52
+00:03:15,377 --> 00:03:18,320
+chair. But acetylcholine now rises everywhere.
+
+53
+00:03:18,320 --> 00:03:21,071
+The heart gets slow, and the lungs get wet.
+
+54
+00:03:21,071 --> 00:03:25,550
+So always give glycopyrrolate with it. And it only works when Rocco is
+
+55
+00:03:25,550 --> 00:03:28,942
+already leaving. Against a full block, it's too weak.
+
+56
+00:03:30,092 --> 00:03:34,477
+Way number two is Suga. Sugammadex is a ring of sugars, with a hole in the
+
+57
+00:03:34,477 --> 00:03:38,743
+middle. The hole fits Rocco perfectly. Suga swallows him, right there in
+
+58
+00:03:38,743 --> 00:03:41,706
+the blood, and carries him out through the kidney.
+
+59
+00:03:41,706 --> 00:03:45,024
+The chairs are free in minutes, even after a deep block.
+
+60
+00:03:45,024 --> 00:03:47,868
+But Suga only catches rocuronium and vecuronium.
+
+61
+00:03:47,868 --> 00:03:52,253
+Watch for allergy, and a slow heart. And it can weaken birth control pills
+
+62
+00:03:52,253 --> 00:03:52,905
+for a week.
+
+63
+00:03:54,055 --> 00:03:56,732
+Quick check. The patient got cisatracurium.
+
+64
+00:03:56,732 --> 00:03:57,604
+Can Suga help?
+
+65
+00:04:02,604 --> 00:04:07,347
+No. He doesn't fit into the ring. Here, neostigmine with glycopyrrolate is
+
+66
+00:04:07,347 --> 00:04:07,859
+the way.
+
+67
+00:04:10,009 --> 00:04:13,931
+And now, the most dangerous minute in the operating room.
+
+68
+00:04:13,931 --> 00:04:18,335
+In a few families, a calcium gate in the muscle has a weak lock.
+
+69
+00:04:18,335 --> 00:04:23,496
+It is called R Y R one. Anesthesia gas, or succinylcholine, breaks it open.
+
+70
+00:04:23,496 --> 00:04:26,593
+Calcium floods the muscle. The jaw gets hard.
+
+71
+00:04:26,593 --> 00:04:30,584
+Carbon dioxide climbs. The body burns, over forty degrees!
+
+72
+00:04:31,084 --> 00:04:35,625
+This is malignant hyperthermia. Stop the gas, call for help, and give
+
+73
+00:04:35,625 --> 00:04:40,298
+dantrolene. It closes the gate. Cool the body, and watch the potassium.
+
+74
+00:04:40,298 --> 00:04:43,326
+And ask the family, before the next operation!
+
+75
+00:04:44,475 --> 00:04:47,614
+You can also stop the muscle one step earlier.
+
+76
+00:04:47,614 --> 00:04:52,186
+Botulinum toxin cuts the machine that throws out the acetylcholine.
+
+77
+00:04:52,186 --> 00:04:56,348
+In tiny amounts, it relaxes a spasm, sweating, or a migraine.
+
+78
+00:04:56,348 --> 00:05:01,329
+Magnesium and some antibiotics, the aminoglycosides, also make the signal
+
+79
+00:05:01,329 --> 00:05:05,014
+weaker. So together with Rocco, the block gets deeper.
+
+80
+00:05:06,164 --> 00:05:10,778
+Quick check. During an operation, the carbon dioxide climbs, the jaw is
+
+81
+00:05:10,778 --> 00:05:14,938
+stiff, and the body gets very hot. Which drug saves the patient?
+
+82
+00:05:19,938 --> 00:05:22,829
+Dantrolene. It keeps the calcium inside its store.
+
+83
+00:05:24,978 --> 00:05:29,263
+Back to Lina. The nurse sees small, shaking movements, and the oxygen
+
+84
+00:05:29,263 --> 00:05:31,995
+falls. She doesn't say: Lina is only sleepy.
+
+85
+00:05:31,995 --> 00:05:35,658
+She measures. The fourth twitch has only half of the first.
+
+86
+00:05:35,658 --> 00:05:39,570
+Rocco is still there! They help her breathing, and talk to her:
+
+87
+00:05:39,570 --> 00:05:41,371
+you're safe. Then Suga comes.
+
+88
+00:05:41,870 --> 00:05:44,301
+Two minutes later, four strong twitches.
+
+89
+00:05:44,301 --> 00:05:48,675
+Lina opens her eyes, lifts her head, and takes the deepest breath of her
+
+90
+00:05:48,675 --> 00:05:52,321
+life. So before you wake the brain, always free the muscles!
+
+91
+00:05:53,471 --> 00:05:58,175
+Now, three patients. Case one. A healthy man gets succinylcholine for a
+
+92
+00:05:58,175 --> 00:06:02,481
+short operation. Two hours later, he still can't move or breathe.
+
+93
+00:06:02,481 --> 00:06:05,793
+His brother had the same problem. What is missing?
+
+94
+00:06:10,793 --> 00:06:13,664
+The enzyme in his blood, pseudocholinesterase.
+
+95
+00:06:13,664 --> 00:06:17,035
+Keep him asleep and ventilated until the drug is gone.
+
+96
+00:06:19,184 --> 00:06:22,884
+Case two. A woman with myasthenia gravis needs surgery.
+
+97
+00:06:22,884 --> 00:06:25,104
+How will she react to rocuronium?
+
+98
+00:06:30,103 --> 00:06:34,520
+Very strongly. She has only a few chairs left, so a small dose is enough.
+
+99
+00:06:34,520 --> 00:06:35,791
+Measure the twitches!
+
+100
+00:06:37,941 --> 00:06:42,574
+Case three. After neostigmine alone, the heart rate falls to thirty-five,
+
+101
+00:06:42,574 --> 00:06:45,747
+and the lungs fill with fluid. What was forgotten?
+
+102
+00:06:50,747 --> 00:06:54,850
+Glycopyrrolate. It protects the heart and the lungs from too much
+
+103
+00:06:54,850 --> 00:06:55,734
+acetylcholine.
+
+104
+00:06:57,884 --> 00:07:02,395
+So remember Rocco. Succinylcholine opens the door and gets stuck:
+
+105
+00:07:02,395 --> 00:07:06,906
+fast, short, but watch the potassium. Rocco only takes the chair:
+
+106
+00:07:06,906 --> 00:07:11,695
+fade in the train of four. Neostigmine pushes him away, together with
+
+107
+00:07:11,695 --> 00:07:16,275
+glycopyrrolate. Suga swallows him. And for malignant hyperthermia:
+
+108
+00:07:16,275 --> 00:07:17,039
+dantrolene.
+
+109
+00:07:17,538 --> 00:07:21,486
+This is MedPath Academy. Next: the drugs of fight or flight.
