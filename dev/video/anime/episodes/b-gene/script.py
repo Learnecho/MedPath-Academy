@@ -1,0 +1,36 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A boy of nine can't swallow. His neck is thick and swollen. In his throat, there's a gray skin, and it bleeds when you touch it. He never got his vaccines. Now a toxin is entering his cells. And one single molecule can be enough to kill a cell! How is that possible? It breaks the road from gene to protein."),
+("hook","b","This is Lumi. She's a gene, and she has a lamp. When her lamp is on, the cell can read her. Every cell in your body has the same twenty thousand genes. But a muscle cell isn't a nerve cell. Why? Because other lamps are on. Let's follow one message, all the way to the protein. And then we'll find the place where the toxin hits."),
+("road","a","The road has two parts. In the nucleus, the gene is copied into messenger RNA. This is transcription. Then the message goes out to the ribosome, and here it becomes a protein. This is translation, because the language changes: from letters to amino acids."),
+("lac","a","But who switches the lamp on? Look at a simple example: a gut bacterium. It likes glucose best. It makes the tools for milk sugar only when it needs them. A guard sits on the DNA, and blocks the road: the repressor. Now lactose arrives. It takes the guard by the hand, and he falls off. The road is free!"),
+("lac","b","But the lamp is still weak. The cell asks a second question: is glucose missing? If yes, cyclic AMP goes up, and a helper sits down. Now the lamp is bright! So remember the rule: lactose yes, glucose no. This is the lac operon."),
+("ck1","a","Quick check. A bacterium has lactose, but also a lot of glucose. How bright is the lamp of the milk sugar genes?"),
+("ck1","b","Only very weak. The guard is gone, but the helper is missing. Why work for milk sugar, when glucose is on the table?"),
+("human","a","Our cells use the same idea, with more hands on the switch. Transcription factors sit down near the gene. Hormones can do it, too. Cortisol enters the cell, finds its receptor, and together they go to the DNA. This takes hours. And a lamp can also be made darker: a micro RNA catches the message, before anyone reads it."),
+("code","a","Now, the language. Three letters make one word, a codon. There are 64 words, but only twenty amino acids. So most amino acids have several words, and the third letter is often free. This is called wobble. One word means start: A U G, methionine. Three words mean stop."),
+("trna","a","Who can speak both languages? Transfer RNA. At one end, three letters fit the codon. At the other end sits the amino acid. A special enzyme loads it, and checks it twice. That's important, because the ribosome never looks at the amino acid. It only checks the letters."),
+("ribo","a","And here's the factory: the ribosome. It has three seats. A: arrival. P: the protein chain. E: exit. A loaded transfer RNA arrives. The chain jumps over to it, and this bond is made by RNA itself, not by a protein! Then the ribosome takes one step, and the empty one leaves. Arrival, chain, exit. Again and again, until a stop comes. Then the protein is free."),
+("ck2","a","Quick check. A new transfer RNA brings the next amino acid. Which seat does it take?"),
+("ck2","b","The A seat. A for arrival. Then it moves to P, and leaves from E."),
+("toxin","a","Now, back to our boy. This is diphtheria. The bacteria stay in his throat, but their toxin travels. For every step, the ribosome needs a helper: elongation factor two. The toxin puts a lock on it. No step, no protein. One toxin molecule locks thousands of helpers, one after the other. So the cells of the throat die, and make this gray skin."),
+("toxin","b","Later, it can stop the heart and the nerves. So don't wait for the laboratory! Give antitoxin at once. It catches only the toxin that is still outside. An antibiotic stops the bacteria. And the vaccine prevents it all."),
+("drug","a","But we can use the same trick against bacteria. Their ribosome is a little smaller: seventy S. Ours is eighty S. So some drugs hit only theirs. Gentamicin and doxycycline sit on the small part: thirty S. Azithromycin, clindamycin and linezolid sit on the big part: fifty S. But be careful: our mitochondria have ribosomes like bacteria."),
+("ck3","a","Quick check. A patient takes doxycycline. Which part of the bacterial ribosome is blocked?"),
+("ck3","b","The small part, thirty S. Transfer RNA can't enter the A seat any more."),
+("case1","a","Now, three patients. Case one. A girl of four had bloody diarrhea after a barbecue. Now she's pale, and she makes almost no urine. What did the Shiga toxin damage?"),
+("case1","b","The big part of our ribosome, sixty S. The cells of the small kidney vessels die. This is hemolytic uremic syndrome."),
+("case2","a","Case two. A man has taken linezolid for six weeks. The infection is better. But his feet are numb, and his lactate is high. Where is the problem?"),
+("case2","b","In his mitochondria. Their ribosomes are blocked too, so the cells make less energy, and more lactate."),
+("case3","a","Case three. A woman has a bad asthma attack. She gets a steroid tablet. Her husband asks: why doesn't it work at once?"),
+("case3","b","Because it works on genes. New messages and new proteins need hours. So she also needs a fast inhaler now."),
+("end","a","So remember Lumi. The switch: lactose yes, glucose no. The message: copied in the nucleus. The code: three letters, one amino acid. The ribosome: arrival, chain, exit. Diphtheria: no step, no protein. And antibiotics: thirty S and fifty S."),
+("end","b","This is MedPath Academy. Next: from ribosome to the right address. How does a protein find its place in the cell?"),
+]
+SAY=[("DNA","deenay"),("messenger RNA","messenger arrenay"),("Transfer RNA","Transfer arrenay"),("transfer RNA","transfer arrenay"),("micro RNA","micro arrenay"),("RNA","arrenay"),("cyclic AMP","cyclic ayem-pee"),("A U G","ayx you jee"),("seventy S","seventy ess"),("eighty S","eighty ess"),("thirty S","thirty ess"),("fifty S","fifty ess"),("sixty S","sixty ess"),("A: arrival. P: the protein chain. E: exit.","ayx: arrival. pee: the protein chain. ee: exit."),("The A seat. A for arrival. Then it moves to P, and leaves from E.","The ayx seat. ayx for arrival. Then it moves to pee, and leaves from ee."),("the A seat","the ayx seat")]
+IPA={"deenay":"dˌiːˌɛnˈeɪ","arrenay":"ˌɑːɹˌɛnˈeɪ","ayx":"ˈeɪ","ayem-pee":"ˌeɪˌɛmpˈiː","ess":"ˈɛs","ee":"ˈiː","pee":"pˈiː","lumi":"lˈuːmi","lac":"lˈæk","operon":"ˈɑːpɚɹˌɑːn","repressor":"ɹɪpɹˈɛsɚ","ribosome":"ɹˈaɪbəsˌoʊm","ribosomes":"ɹˈaɪbəsˌoʊmz","codon":"kˈoʊdɑːn","methionine":"məθˈaɪənˌiːn","wobble":"wˈɑːbəl","diphtheria":"dɪfθˈɪɹiə","gentamicin":"dʒˌɛntəmˈaɪsɪn","doxycycline":"dˌɑːksisˈaɪkliːn","azithromycin":"əzˌɪθɹoʊmˈaɪsɪn","clindamycin":"klˌɪndəmˈaɪsɪn","linezolid":"lɪnˈɛzəlɪd","mitochondria":"mˌaɪɾəkˈɑːndɹiə","shiga":"ʃˈiːɡə","hemolytic":"hˌiːməlˈɪɾɪk","uremic":"jʊɹˈiːmɪk","lactate":"lˈækteɪt","antitoxin":"ˌæntitˈɑːksɪn","cortisol":"kˈɔːɹɾɪsˌɑːl","lactose":"lˈæktoʊs","steroid":"stˈɛɹɔɪd"}
+MED=1
+KEY=-5
+BPM=100
+POPS=[("ribo","a",.17),("ribo","a",.21),("ribo","a",.27),("code","a",.85),("drug","a",.4)]
+HITS=[("hook","a",.72),("lac","a",.95),("lac","b",.6),("toxin","a",.48),("toxin","b",.3)]

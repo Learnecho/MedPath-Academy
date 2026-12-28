@@ -1,0 +1,359 @@
+1
+00:00:00,450 --> 00:00:04,933
+A little girl plays in the garden. After ten minutes, her face is red and
+
+2
+00:00:04,933 --> 00:00:09,539
+full of blisters. She's only four, but her skin is covered with hundreds of
+
+3
+00:00:09,539 --> 00:00:12,548
+brown spots. And now, there's a lump on her nose.
+
+4
+00:00:12,548 --> 00:00:17,093
+It's skin cancer! In a child of four? Other children play in the same sun.
+
+5
+00:00:17,093 --> 00:00:18,997
+So what's missing in her cells?
+
+6
+00:00:19,497 --> 00:00:24,251
+This is Fixa, a toolbox. She lives in the nucleus, and she repairs DNA.
+
+7
+00:00:24,251 --> 00:00:29,006
+Every day, each of your cells gets tens of thousands of damaged places.
+
+8
+00:00:29,006 --> 00:00:33,224
+Fixa has four teams. If one team is missing, the mistakes stay.
+
+9
+00:00:33,224 --> 00:00:36,305
+And a mistake that stays is called a mutation.
+
+10
+00:00:37,454 --> 00:00:42,202
+What can one wrong letter do? The cell reads three letters at a time, like
+
+11
+00:00:42,202 --> 00:00:46,949
+a sentence with short words. Change one letter, and maybe nothing happens:
+
+12
+00:00:46,949 --> 00:00:51,247
+silent. Or one word changes: missense. This is sickle cell disease:
+
+13
+00:00:51,247 --> 00:00:54,326
+one wrong amino acid. Or a stop comes too early:
+
+14
+00:00:54,326 --> 00:00:56,571
+nonsense. The protein is too short.
+
+15
+00:00:57,071 --> 00:01:01,311
+But what if one letter is lost? Then every word behind it is wrong.
+
+16
+00:01:01,311 --> 00:01:04,348
+This is a frameshift, and the protein is ruined.
+
+17
+00:01:04,348 --> 00:01:07,638
+If three letters are lost, only one word is missing.
+
+18
+00:01:07,638 --> 00:01:10,991
+That's why a big hole can be milder than a small one.
+
+19
+00:01:12,141 --> 00:01:16,098
+Quick check. A gene loses two letters. What type of mutation is it?
+
+20
+00:01:21,097 --> 00:01:25,528
+A frameshift. Two isn't a multiple of three, so everything behind it is
+
+21
+00:01:25,528 --> 00:01:26,339
+read wrongly.
+
+22
+00:01:28,489 --> 00:01:31,625
+Now, team one: base excision. The damage is small.
+
+23
+00:01:31,625 --> 00:01:35,199
+Water takes a piece from cytosine, and it becomes uracil.
+
+24
+00:01:35,199 --> 00:01:39,276
+Uracil doesn't belong in DNA. So a glycosylase cuts out the base.
+
+25
+00:01:39,276 --> 00:01:43,792
+A second enzyme opens the backbone. Polymerase puts in the right letter,
+
+26
+00:01:43,792 --> 00:01:47,116
+and ligase closes. The partner strand is the pattern.
+
+27
+00:01:47,116 --> 00:01:51,631
+That's the trick of all these teams: one strand is broken, but the other
+
+28
+00:01:51,631 --> 00:01:53,325
+one still knows the answer.
+
+29
+00:01:54,475 --> 00:01:57,881
+Team two: nucleotide excision. Now the damage is big.
+
+30
+00:01:57,881 --> 00:02:00,646
+Sunlight joins two neighbors, two thymines.
+
+31
+00:02:00,646 --> 00:02:05,017
+We call this a dimer. The strand bends, and it can't be copied well.
+
+32
+00:02:05,017 --> 00:02:08,874
+So the team cuts on both sides, and takes out a whole piece:
+
+33
+00:02:08,874 --> 00:02:12,538
+about thirty letters. Then the gap is filled, and closed.
+
+34
+00:02:13,688 --> 00:02:18,314
+In our girl, this team is missing. The disease is xeroderma pigmentosum.
+
+35
+00:02:18,314 --> 00:02:21,013
+Every ray of sun leaves a mark that stays.
+
+36
+00:02:21,013 --> 00:02:24,611
+So the mutations pile up, and cancer comes in childhood.
+
+37
+00:02:24,611 --> 00:02:28,081
+She needs clothes, special windows, and a face shield.
+
+38
+00:02:28,081 --> 00:02:31,358
+And she plays outside after sunset, under the moon.
+
+39
+00:02:32,508 --> 00:02:35,151
+Quick check. Sunlight has joined two thymines.
+
+40
+00:02:35,151 --> 00:02:36,588
+Which team cuts them out?
+
+41
+00:02:41,588 --> 00:02:46,339
+Nucleotide excision repair. Without it, you get xeroderma pigmentosum.
+
+42
+00:02:48,489 --> 00:02:53,101
+Team three: mismatch repair. She reads every fresh copy, and looks for
+
+43
+00:02:53,101 --> 00:02:57,515
+wrong pairs. When this team is lost, short repeats become longer or
+
+44
+00:02:57,515 --> 00:03:00,875
+shorter. This is called microsatellite instability.
+
+45
+00:03:00,875 --> 00:03:03,444
+In a family, we call it Lynch syndrome:
+
+46
+00:03:03,444 --> 00:03:06,870
+colon cancer before fifty, and cancer of the uterus.
+
+47
+00:03:08,020 --> 00:03:12,000
+Team four has the hardest job. X-rays can break both strands.
+
+48
+00:03:12,000 --> 00:03:15,326
+Now the backup is gone, too! First, an alarm rings:
+
+49
+00:03:15,326 --> 00:03:18,262
+ATM. The cell stops. Then there are two ways.
+
+50
+00:03:18,262 --> 00:03:22,567
+In recombination, the cell copies the text from the sister strand.
+
+51
+00:03:22,567 --> 00:03:25,307
+It's exact, and it needs BRCA one and two.
+
+52
+00:03:25,307 --> 00:03:28,112
+The other way is quick: just join the ends.
+
+53
+00:03:28,112 --> 00:03:30,004
+But some letters can be lost.
+
+54
+00:03:30,504 --> 00:03:34,297
+Without good BRCA, breast and ovarian cancers come early.
+
+55
+00:03:34,297 --> 00:03:38,289
+But the tumor has a weak point. It lives with one team less.
+
+56
+00:03:38,289 --> 00:03:42,348
+Now block another repair enzyme, PARP. Healthy cells survive.
+
+57
+00:03:42,348 --> 00:03:45,609
+The tumor cells don't! That's how olaparib works.
+
+58
+00:03:46,759 --> 00:03:49,027
+Quick check. A tumor has lost BRCA two.
+
+59
+00:03:49,027 --> 00:03:51,004
+Which damage can't it repair well?
+
+60
+00:03:56,004 --> 00:03:59,157
+Breaks of both strands. It has lost the exact way.
+
+61
+00:04:01,307 --> 00:04:04,092
+One more kind of mistake: words that grow.
+
+62
+00:04:04,092 --> 00:04:06,876
+In some genes, three letters are repeated:
+
+63
+00:04:06,876 --> 00:04:10,390
+C A G, C A G, C A G. The copy can slip, and add more.
+
+64
+00:04:10,390 --> 00:04:13,506
+In Huntington disease, there are forty or more.
+
+65
+00:04:13,506 --> 00:04:16,357
+And from parent to child, the row can grow.
+
+66
+00:04:16,357 --> 00:04:19,871
+So the disease starts earlier in the next generation.
+
+67
+00:04:19,871 --> 00:04:21,727
+This is called anticipation.
+
+68
+00:04:22,877 --> 00:04:27,738
+Now, three patients. Case one. A man of 41 has cancer in the right side of
+
+69
+00:04:27,738 --> 00:04:30,825
+his colon. His mother had cancer of the uterus.
+
+70
+00:04:30,825 --> 00:04:33,978
+The repeats in his tumor have different lengths.
+
+71
+00:04:33,978 --> 00:04:35,424
+Which team is missing?
+
+72
+00:04:40,424 --> 00:04:42,996
+Mismatch repair. This is Lynch syndrome.
+
+73
+00:04:42,996 --> 00:04:45,953
+His family needs tests, and early colonoscopy.
+
+74
+00:04:48,103 --> 00:04:51,229
+Case two. A girl of five walks like on a ship.
+
+75
+00:04:51,229 --> 00:04:55,987
+She has fine red vessels in her eyes, and one infection after another.
+
+76
+00:04:55,987 --> 00:04:58,774
+A doctor wants a CT scan. Why do you say:
+
+77
+00:04:58,774 --> 00:04:59,114
+wait?
+
+78
+00:05:04,114 --> 00:05:09,463
+She may have ataxia telangiectasia. ATM is missing, so radiation is
+
+79
+00:05:09,463 --> 00:05:13,695
+dangerous for her. Use ultrasound or MRI, if you can.
+
+80
+00:05:15,846 --> 00:05:20,590
+Case three. A man of 36 makes quick movements that he can't control.
+
+81
+00:05:20,590 --> 00:05:23,799
+His father had the same, but it started at 55.
+
+82
+00:05:23,799 --> 00:05:25,822
+Which mutation do you expect?
+
+83
+00:05:30,822 --> 00:05:35,715
+A long row of C A G. This is Huntington disease, and it came earlier than
+
+84
+00:05:35,715 --> 00:05:36,653
+in his father.
+
+85
+00:05:38,803 --> 00:05:42,431
+So remember Fixa. One small base: base excision.
+
+86
+00:05:42,431 --> 00:05:45,606
+A bulge from the sun: nucleotide excision.
+
+87
+00:05:45,606 --> 00:05:49,083
+A copying mistake: mismatch repair, and Lynch.
+
+88
+00:05:49,083 --> 00:05:54,374
+Both strands broken: ATM and BRCA. And repeats can grow from parent to
+
+89
+00:05:54,374 --> 00:05:54,827
+child.
+
+90
+00:05:55,327 --> 00:06:00,288
+This is MedPath Academy. Next: RNA. How does a gene send its message?
