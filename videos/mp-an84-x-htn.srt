@@ -1,0 +1,507 @@
+1
+00:00:00,450 --> 00:00:02,908
+Three neighbors get the same diagnosis:
+
+2
+00:00:02,908 --> 00:00:06,313
+high blood pressure. Each one gets a different tablet.
+
+3
+00:00:06,313 --> 00:00:09,464
+Four weeks later, all three pressures are perfect.
+
+4
+00:00:09,464 --> 00:00:12,679
+But Paul coughs all night. Rosa has swollen ankles.
+
+5
+00:00:12,679 --> 00:00:15,705
+And Victor wakes up with a red, burning big toe!
+
+6
+00:00:15,705 --> 00:00:19,109
+Same disease, same goal. Why three different troubles?
+
+7
+00:00:19,609 --> 00:00:23,179
+This is Manny, the pressure gauge. He only knows one rule.
+
+8
+00:00:23,179 --> 00:00:27,550
+Pressure is flow, times resistance. How much the heart pumps, times how
+
+9
+00:00:27,550 --> 00:00:31,181
+tight the vessels are. Every tablet turns one of these two.
+
+10
+00:00:31,181 --> 00:00:34,382
+And every side effect comes from the screw it turns.
+
+11
+00:00:34,382 --> 00:00:36,414
+Let's go, and look at the screws!
+
+12
+00:00:37,564 --> 00:00:42,186
+Think of a garden hose. The pressure rises if you open the tap, if you put
+
+13
+00:00:42,186 --> 00:00:44,684
+more water in, or if you press the hose.
+
+14
+00:00:44,684 --> 00:00:49,368
+In the body, the tap is the heart. The water is salt and water, held by the
+
+15
+00:00:49,368 --> 00:00:52,928
+kidney. And the small arteries are the hand that presses.
+
+16
+00:00:52,928 --> 00:00:55,239
+Heart, volume, vessels. Three screws!
+
+17
+00:00:56,389 --> 00:01:01,334
+The kidney has its own alarm. When it feels too little blood, it throws out
+
+18
+00:01:01,334 --> 00:01:05,554
+renin. Renin makes angiotensin one. An enzyme, called ACE, makes
+
+19
+00:01:05,554 --> 00:01:09,115
+angiotensin two. And angiotensin two is a strong boss!
+
+20
+00:01:09,115 --> 00:01:13,797
+It squeezes the vessels, and it calls aldosterone, which keeps salt and
+
+21
+00:01:13,797 --> 00:01:15,182
+throws out potassium.
+
+22
+00:01:16,332 --> 00:01:19,270
+ACE inhibitors end in pril, like lisinopril.
+
+23
+00:01:19,270 --> 00:01:23,411
+No angiotensin two, so the vessels relax, and less salt stays.
+
+24
+00:01:23,411 --> 00:01:26,683
+But ACE has a second job. It destroys bradykinin.
+
+25
+00:01:26,683 --> 00:01:30,022
+Now bradykinin piles up in the lungs, and tickles.
+
+26
+00:01:30,022 --> 00:01:34,296
+That's Paul's cough! More rarely, the lips and the tongue swell.
+
+27
+00:01:34,296 --> 00:01:37,501
+This is angioedema, and it can close the throat.
+
+28
+00:01:38,001 --> 00:01:41,674
+So Paul gets an ARB. They end in sartan, like losartan.
+
+29
+00:01:41,674 --> 00:01:46,416
+They only block the receptor of angiotensin two, and bradykinin is left
+
+30
+00:01:46,416 --> 00:01:51,425
+alone. No cough! Both groups protect the kidney, because they open its exit
+
+31
+00:01:51,425 --> 00:01:54,231
+vessel, and the filter gets less pressure.
+
+32
+00:01:54,231 --> 00:01:58,371
+Both can raise potassium. And both are forbidden in pregnancy.
+
+33
+00:01:58,371 --> 00:02:00,776
+The baby's kidney needs angiotensin.
+
+34
+00:02:01,926 --> 00:02:05,766
+Quick check. Which substance piles up, when an ACE inhibitor makes a
+
+35
+00:02:05,766 --> 00:02:06,557
+patient cough?
+
+36
+00:02:11,557 --> 00:02:15,204
+Bradykinin. An ARB doesn't raise it, so the cough goes away.
+
+37
+00:02:17,354 --> 00:02:20,157
+Next screw: the muscle of the small arteries.
+
+38
+00:02:20,157 --> 00:02:24,828
+It squeezes when calcium comes in. Calcium channel blockers close the door.
+
+39
+00:02:24,828 --> 00:02:29,064
+Amlodipine and nifedipine end in dipine, and work mostly on vessels.
+
+40
+00:02:29,064 --> 00:02:31,493
+The arteries open, but the veins don't.
+
+41
+00:02:31,493 --> 00:02:35,977
+So the pressure in the small capillaries rises, and water is pushed into
+
+42
+00:02:35,977 --> 00:02:40,337
+the ankles. That's Rosa! It's not salt, so a water tablet doesn't help
+
+43
+00:02:40,337 --> 00:02:40,649
+much.
+
+44
+00:02:41,149 --> 00:02:44,153
+Verapamil and diltiazem work more on the heart.
+
+45
+00:02:44,153 --> 00:02:46,837
+They slow it down. Good for a fast rhythm.
+
+46
+00:02:46,837 --> 00:02:51,311
+Bad for a weak heart. And don't put them together with a beta blocker:
+
+47
+00:02:51,311 --> 00:02:54,890
+the heart can stop. Verapamil also makes the bowel lazy.
+
+48
+00:02:56,040 --> 00:03:00,846
+Third screw: salt and water. Thiazides, like chlorthalidone, block a salt
+
+49
+00:03:00,846 --> 00:03:03,545
+pump in the kidney. Salt and water leave.
+
+50
+00:03:03,545 --> 00:03:06,178
+After some weeks, the vessels relax too.
+
+51
+00:03:06,178 --> 00:03:10,589
+But sodium and potassium fall. And in the blood, four things go up:
+
+52
+00:03:10,589 --> 00:03:15,329
+sugar, fats, uric acid, and calcium. Uric acid makes crystals in the big
+
+53
+00:03:15,329 --> 00:03:16,580
+toe. That's Victor!
+
+54
+00:03:17,730 --> 00:03:21,337
+Quick check. Rosa's ankles are swollen from amlodipine.
+
+55
+00:03:21,337 --> 00:03:21,599
+Why?
+
+56
+00:03:26,599 --> 00:03:28,995
+The arteries are open, the veins are not.
+
+57
+00:03:28,995 --> 00:03:31,859
+The pressure pushes water out of the capillaries.
+
+58
+00:03:34,009 --> 00:03:37,521
+Now, choose! For most people, three groups come first:
+
+59
+00:03:37,521 --> 00:03:40,252
+a thiazide, a dipine, or a pril or sartan.
+
+60
+00:03:40,252 --> 00:03:44,675
+If the pressure is far too high, start with two of them, best in one
+
+61
+00:03:44,675 --> 00:03:48,057
+tablet. Beta blockers come first only with a reason:
+
+62
+00:03:48,057 --> 00:03:51,699
+angina, a heart attack, heart failure, or a fast rhythm.
+
+63
+00:03:51,699 --> 00:03:54,235
+And never combine a pril with a sartan.
+
+64
+00:03:54,235 --> 00:03:55,536
+It harms the kidney.
+
+65
+00:03:56,686 --> 00:03:59,533
+Look at the patient, not only at the number.
+
+66
+00:03:59,533 --> 00:04:02,121
+Protein in the urine, or kidney disease:
+
+67
+00:04:02,121 --> 00:04:05,421
+pril or sartan. Pregnant: labetalol, or nifedipine.
+
+68
+00:04:05,421 --> 00:04:08,786
+Gout: losartan, because it helps uric acid to leave.
+
+69
+00:04:08,786 --> 00:04:13,509
+A big prostate: add an alpha blocker. If three drugs are not enough, look
+
+70
+00:04:13,509 --> 00:04:16,680
+for too much aldosterone, and add spironolactone.
+
+71
+00:04:16,680 --> 00:04:19,915
+In twenty twenty-six, a new drug came, baxdrostat.
+
+72
+00:04:19,915 --> 00:04:22,180
+It stops the making of aldosterone.
+
+73
+00:04:23,330 --> 00:04:28,119
+Some drugs open the arteries directly. Hydralazine helps in pregnancy, but
+
+74
+00:04:28,119 --> 00:04:31,679
+it can imitate lupus. Minoxidil grows hair, everywhere!
+
+75
+00:04:31,679 --> 00:04:34,980
+Both make the heart race, and the body keeps water.
+
+76
+00:04:34,980 --> 00:04:37,827
+So they need a beta blocker, and a diuretic.
+
+77
+00:04:37,827 --> 00:04:40,740
+And clonidine presses the brake in the brain.
+
+78
+00:04:40,740 --> 00:04:43,588
+If you stop it suddenly, the pressure jumps.
+
+79
+00:04:44,738 --> 00:04:49,148
+And sometimes, it's an emergency. The pressure is two hundred and thirty,
+
+80
+00:04:49,148 --> 00:04:53,257
+and an organ is dying: the brain, the heart, the kidney, or the eye.
+
+81
+00:04:53,257 --> 00:04:56,097
+Now we need a drip, in the intensive care unit.
+
+82
+00:04:56,097 --> 00:04:58,453
+Labetalol, nicardipine, or clevidipine.
+
+83
+00:04:58,453 --> 00:05:02,079
+But slowly! In the first hour, not more than a quarter down.
+
+84
+00:05:02,079 --> 00:05:04,435
+The brain is used to the high pressure.
+
+85
+00:05:04,435 --> 00:05:06,731
+If you're too fast, you make a stroke.
+
+86
+00:05:07,232 --> 00:05:09,921
+One big exception: the main artery tears.
+
+87
+00:05:09,921 --> 00:05:14,644
+Here, be fast! First slow the heart with esmolol, then open the vessels.
+
+88
+00:05:14,644 --> 00:05:18,711
+And nitroprusside is strong and quick, but it carries cyanide.
+
+89
+00:05:18,711 --> 00:05:22,581
+A high number alone, without a sick organ, is no emergency.
+
+90
+00:05:22,581 --> 00:05:24,155
+Then tablets are enough.
+
+91
+00:05:25,304 --> 00:05:29,756
+Quick check. A woman takes lisinopril. Her pregnancy test is positive.
+
+92
+00:05:29,756 --> 00:05:30,328
+What now?
+
+93
+00:05:35,327 --> 00:05:38,814
+Stop it, and change to labetalol or nifedipine.
+
+94
+00:05:38,814 --> 00:05:41,484
+The baby's kidney needs angiotensin.
+
+95
+00:05:43,635 --> 00:05:48,391
+Back to our neighbors. Paul changes from a pril to a sartan, and sleeps.
+
+96
+00:05:48,391 --> 00:05:52,090
+Rosa gets less of the dipine, and a little pril with it.
+
+97
+00:05:52,090 --> 00:05:55,393
+The pril opens the veins, and her ankles get thin.
+
+98
+00:05:55,393 --> 00:05:58,432
+Victor stops the thiazide, and takes losartan.
+
+99
+00:05:58,432 --> 00:05:59,555
+His toe is quiet.
+
+100
+00:06:00,056 --> 00:06:02,439
+Three neighbors, three screws, one goal:
+
+101
+00:06:02,439 --> 00:06:04,941
+under one hundred and thirty, over eighty.
+
+102
+00:06:04,941 --> 00:06:07,384
+And if you think now of your own tablets:
+
+103
+00:06:07,384 --> 00:06:09,707
+never stop them alone. Ask your doctor.
+
+104
+00:06:09,707 --> 00:06:10,601
+Manny is happy!
+
+105
+00:06:11,750 --> 00:06:16,238
+Now, three patients. Case one. For two weeks, a man has taken ramipril.
+
+106
+00:06:16,238 --> 00:06:20,283
+Tonight, his lips and his tongue swell, and he can hardly speak.
+
+107
+00:06:20,283 --> 00:06:22,748
+No itching, no hives. What's happening?
+
+108
+00:06:27,748 --> 00:06:32,700
+Angioedema from bradykinin. Protect the airway, and never give him a pril
+
+109
+00:06:32,700 --> 00:06:33,107
+again.
+
+110
+00:06:35,257 --> 00:06:40,171
+Case two. A woman takes a pril, spironolactone, and now ibuprofen for her
+
+111
+00:06:40,171 --> 00:06:44,816
+knee. She is weak, and her heart tracing shows tall, pointed T waves.
+
+112
+00:06:44,816 --> 00:06:45,961
+What is too high?
+
+113
+00:06:50,960 --> 00:06:53,334
+Potassium. All three drugs hold it back.
+
+114
+00:06:53,334 --> 00:06:55,471
+Treat the heart first, with calcium.
+
+115
+00:06:57,621 --> 00:07:01,609
+Case three. A man has sudden, tearing pain in his chest and back.
+
+116
+00:07:01,609 --> 00:07:05,289
+His pressure is two hundred, and one arm has a weaker pulse.
+
+117
+00:07:05,289 --> 00:07:06,700
+Which drug comes first?
+
+118
+00:07:11,700 --> 00:07:15,964
+Esmolol. Slow the heart first, so that every beat pulls less on the torn
+
+119
+00:07:15,964 --> 00:07:16,260
+wall.
+
+120
+00:07:18,410 --> 00:07:22,282
+So remember Manny. Pressure is flow, times resistance.
+
+121
+00:07:22,282 --> 00:07:25,652
+Pril: cough, potassium, and never in pregnancy.
+
+122
+00:07:25,652 --> 00:07:28,592
+Sartan: the same help, without the cough.
+
+123
+00:07:28,592 --> 00:07:32,750
+Dipine: swollen ankles. Thiazide: low potassium, and gout.
+
+124
+00:07:32,750 --> 00:07:35,690
+In an emergency: a drip, and slowly down.
+
+125
+00:07:35,690 --> 00:07:37,913
+Only a torn artery needs speed.
+
+126
+00:07:38,413 --> 00:07:42,845
+This is MedPath Academy. Next: the diuretics, and a journey through the
+
+127
+00:07:42,845 --> 00:07:43,281
+kidney.

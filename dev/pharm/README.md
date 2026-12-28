@@ -13,6 +13,8 @@ Rules: check mechanisms, boxed warnings, contraindications and antidotes against
 Drawing rule: the drug at its target AND the effect on the organ (curve, action potential, synapse, vessel, nephron, bacterium).
 Do not repeat g-pharm (pharmacogenomics) or b-signal (second messengers): refer to them.
 
-Characters: Dot, Miko (with his ligands), Cypri, Libby, Syma and Para may come back as guests (Syma and Para in every autonomic, heart and eye lesson, Miko's ligands for every agonist or antagonist). Full list at the end of dev/video/anime/README.md.
+Characters: Dot, Miko (with his ligands), Cypri, Libby, Syma and Para, Esta, Rocco and Suga, Eppi and Nora, Manny, Nate may come back as guests (Syma and Para in every autonomic, heart and eye lesson, Miko's ligands for every agonist or antagonist). Full list at the end of dev/video/anime/README.md.
 Progress (done = film in content/rvx.js; `claim.py next 5 --pharm` prints how many are left):
-- Dec 27, run 1: x-pk (Dot), x-pd (Miko), x-metab (Cypri) deepened in rx1.js; x-pop (Libby), x-ans (Syma and Para) new in rx11.js. Next new lessons (x-nmj ...) also go to rx11.js until it holds 5, then rx12.js.
+- Dec 27, run 1: x-pk (Dot), x-pd (Miko), x-metab (Cypri) deepened in rx1.js; x-pop (Libby), x-ans (Syma and Para) new in rx11.js. 
+- Dec 27, run 2: x-chol (Esta), x-adren (Eppi and Nora), x-htn (Manny) deepened in rx2.js; x-diur (Nate) deepened in rx4.js and moved after x-htn in rx0.js; x-nmj (Rocco and Suga) new in rx11.js (rx11 now holds x-pop, x-ans, x-nmj; two more fit, then rx12.js). x-chol keeps one short paragraph about the muscle. Next: x-hfarr with x-arr (narrow the first when the second is written), x-angina with x-lipid, x-coag.
+Facts that changed lately and are already in the lessons: 2025 AHA/ACC blood pressure guideline (two drugs in one pill from 140/90, goal below 130/80, aldosterone test for all resistant hypertension); aprocitentan; baxdrostat (FDA, May 2026); finerenone for heart failure with EF 40% or more (2025); 2026 sepsis guideline (norepinephrine first, then vasopressin); 2023 ASA guideline (train-of-four ratio 0.9, measured at the thumb).
