@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:04,871
+A man of thirty-eight lifts a box. Suddenly, he has the worst headache of
+
+2
+00:00:04,871 --> 00:00:08,746
+his life. It hits like thunder. His father died the same way, at
+
+3
+00:00:08,746 --> 00:00:11,895
+forty-five. The doctors find blood around his brain.
+
+4
+00:00:11,895 --> 00:00:16,134
+Then somebody presses on his belly, and feels two huge lumps, left and
+
+5
+00:00:16,134 --> 00:00:20,555
+right. They're his kidneys. What does a kidney have to do with the brain?
+
+6
+00:00:21,055 --> 00:00:23,628
+The answer is a tiny antenna. Meet Tilly.
+
+7
+00:00:23,628 --> 00:00:28,336
+She's a primary cilium. She stands on the cells of the kidney tubules, like
+
+8
+00:00:28,336 --> 00:00:33,043
+a blade of grass in a stream. When urine flows by, she bends, and she tells
+
+9
+00:00:33,043 --> 00:00:35,554
+her cell: this pipe is fine, don't grow.
+
+10
+00:00:35,554 --> 00:00:39,822
+But when Tilly goes silent, the cells multiply, and they leak water.
+
+11
+00:00:39,822 --> 00:00:42,144
+And a pipe becomes a balloon. A cyst.
+
+12
+00:00:43,294 --> 00:00:47,802
+But first, how do you build a kidney? Before birth, a little bud grows up
+
+13
+00:00:47,802 --> 00:00:52,434
+from below, the ureteric bud. It knocks on the tissue above, and the tissue
+
+14
+00:00:52,434 --> 00:00:55,522
+answers: let's make a kidney! No knock, no kidney.
+
+15
+00:00:55,522 --> 00:00:59,721
+That's renal agenesis. If only one is missing, often nobody notices.
+
+16
+00:00:59,721 --> 00:01:01,698
+The other one just grows bigger.
+
+17
+00:01:02,198 --> 00:01:06,655
+But what if both are missing? A baby in the womb swims in its own urine.
+
+18
+00:01:06,655 --> 00:01:11,050
+No kidneys, no urine, almost no water. So the womb presses on the baby:
+
+19
+00:01:11,050 --> 00:01:15,507
+a flat face, low ears, bent legs. And the lungs need that water to grow.
+
+20
+00:01:15,507 --> 00:01:18,974
+They stay tiny, and after birth, the baby can't breathe.
+
+21
+00:01:18,974 --> 00:01:21,512
+This chain is called the Potter sequence.
+
+22
+00:01:21,512 --> 00:01:25,350
+And remember: it's the lungs that kill first, not the kidneys.
+
+23
+00:01:26,500 --> 00:01:29,697
+Sometimes both kidneys are there, but they hold hands.
+
+24
+00:01:29,697 --> 00:01:32,597
+The lower ends grow together: a horseshoe kidney.
+
+25
+00:01:32,597 --> 00:01:36,681
+It wants to climb up, but an artery stops it, the inferior mesenteric
+
+26
+00:01:36,681 --> 00:01:40,114
+artery. It usually works well. But the urine drains badly.
+
+27
+00:01:40,114 --> 00:01:43,488
+So look out for stones, infections, and a swollen kidney.
+
+28
+00:01:43,488 --> 00:01:46,152
+And an ectopic kidney never climbs up at all.
+
+29
+00:01:46,152 --> 00:01:49,289
+It stays in the pelvis, and it can look like a tumor.
+
+30
+00:01:50,439 --> 00:01:55,055
+Quick check. A newborn has no kidneys. His face is flat, and his legs are
+
+31
+00:01:55,055 --> 00:01:58,722
+bent. He dies soon after birth. What was the direct cause?
+
+32
+00:02:03,723 --> 00:02:06,589
+His lungs. Without water in the womb, they couldn't grow.
+
+33
+00:02:08,738 --> 00:02:13,992
+Now back to the man with the headache. He has ADPKD, autosomal dominant
+
+34
+00:02:13,992 --> 00:02:17,100
+polycystic kidney disease. Dominant means:
+
+35
+00:02:17,100 --> 00:02:20,060
+every child has a risk of fifty percent.
+
+36
+00:02:20,060 --> 00:02:24,352
+The gene is usually PKD1. PKD2 is milder, and comes later.
+
+37
+00:02:24,352 --> 00:02:28,495
+These genes build polycystin, a part of Tilly's antenna.
+
+38
+00:02:28,495 --> 00:02:33,379
+No signal, and cysts grow for decades, until the kidneys are huge.
+
+39
+00:02:33,379 --> 00:02:38,929
+High blood pressure comes early. Then pain in the side, blood in the urine,
+
+40
+00:02:38,929 --> 00:02:43,147
+infections, and stones. Many need dialysis in middle age.
+
+41
+00:02:43,647 --> 00:02:47,944
+But it's a disease of the whole body. The liver has cysts too, but it
+
+42
+00:02:47,944 --> 00:02:51,743
+usually works well. In the heart, a mitral valve that bulges.
+
+43
+00:02:51,743 --> 00:02:54,732
+In the colon, small pouches, called diverticula.
+
+44
+00:02:54,732 --> 00:02:58,904
+And in the brain, berry aneurysms, little balloons on the arteries.
+
+45
+00:02:58,904 --> 00:03:02,890
+If one bursts, that's the thunderclap. So always ask the family:
+
+46
+00:03:02,890 --> 00:03:04,447
+did anybody die suddenly?
+
+47
+00:03:05,597 --> 00:03:08,296
+And there's a form for children: ARPKD.
+
+48
+00:03:08,296 --> 00:03:11,895
+It's recessive, so both parents are usually healthy.
+
+49
+00:03:11,895 --> 00:03:16,048
+The gene is PKHD1, and its protein also sits in the antenna.
+
+50
+00:03:16,048 --> 00:03:21,101
+Here, the cysts are tiny, long tubes, from the collecting ducts, like the
+
+51
+00:03:21,101 --> 00:03:25,116
+rays of the sun. The kidneys are huge already in the womb.
+
+52
+00:03:25,116 --> 00:03:29,200
+In bad cases, you see Potter again. And the liver has scar:
+
+53
+00:03:29,200 --> 00:03:33,907
+congenital hepatic fibrosis. So later come a big spleen and varices.
+
+54
+00:03:33,907 --> 00:03:37,921
+And if this child has fever, think of infected bile ducts.
+
+55
+00:03:39,071 --> 00:03:43,267
+Quick check. A girl of six has big kidneys, a big spleen, and bleeding
+
+56
+00:03:43,267 --> 00:03:46,204
+veins in her esophagus. Both parents are healthy.
+
+57
+00:03:46,204 --> 00:03:47,343
+What does she have?
+
+58
+00:03:52,343 --> 00:03:56,542
+ARPKD. Tiny cysts in the kidneys, and scar in the liver.
+
+59
+00:03:58,692 --> 00:04:03,653
+Not every cyst is a bad story. In medullary sponge kidney, only the last
+
+60
+00:04:03,653 --> 00:04:08,752
+pipes are wide, deep in the medulla. Urine stands still there, and calcium
+
+61
+00:04:08,752 --> 00:04:13,093
+turns into stones. So: stones, infections, and sometimes blood.
+
+62
+00:04:13,093 --> 00:04:17,021
+But the kidney keeps working. The best medicine is water.
+
+63
+00:04:17,021 --> 00:04:17,848
+Drink a lot.
+
+64
+00:04:18,348 --> 00:04:23,214
+Then the acquired cysts. After years on dialysis, the old, small kidneys
+
+65
+00:04:23,214 --> 00:04:25,985
+fill up with cysts. Nobody inherits this.
+
+66
+00:04:25,985 --> 00:04:30,715
+But there's a danger. Between the cysts, a cancer can hide, renal cell
+
+67
+00:04:30,715 --> 00:04:34,095
+carcinoma. So blood in the urine, or a solid lump?
+
+68
+00:04:34,095 --> 00:04:35,446
+Look very carefully.
+
+69
+00:04:36,597 --> 00:04:39,625
+And the most common one of all: the simple cyst.
+
+70
+00:04:39,625 --> 00:04:42,401
+A thin, smooth wall, and clear water inside.
+
+71
+00:04:42,401 --> 00:04:45,430
+Many older people have one, and they never know.
+
+72
+00:04:45,430 --> 00:04:50,099
+Leave it alone. But if the wall is thick, if there are walls inside, or if
+
+73
+00:04:50,099 --> 00:04:54,011
+a solid part lights up with contrast, it isn't simple anymore.
+
+74
+00:04:54,011 --> 00:04:55,336
+Then think of cancer.
+
+75
+00:04:56,486 --> 00:05:00,210
+One more name you must know: von Hippel-Lindau disease, VHL.
+
+76
+00:05:00,210 --> 00:05:02,755
+A brake gene on chromosome three is lost.
+
+77
+00:05:02,755 --> 00:05:05,486
+Now the cell always thinks: help, no oxygen!
+
+78
+00:05:05,486 --> 00:05:08,093
+So it builds new vessels, and tumors grow.
+
+79
+00:05:08,093 --> 00:05:10,638
+Clear cell cancer, often in both kidneys.
+
+80
+00:05:10,638 --> 00:05:13,742
+Hemangioblastoma, in the cerebellum or in the eye.
+
+81
+00:05:13,742 --> 00:05:16,411
+And pheochromocytoma, in the adrenal gland.
+
+82
+00:05:16,411 --> 00:05:19,701
+There are cysts too, in the kidneys and the pancreas.
+
+83
+00:05:19,701 --> 00:05:23,549
+It's dominant. So test the family, and keep looking, for life.
+
+84
+00:05:24,699 --> 00:05:28,353
+So what can we do for Tilly? We can't take the cysts away.
+
+85
+00:05:28,353 --> 00:05:32,763
+But we can slow them down. The most important thing is blood pressure.
+
+86
+00:05:32,763 --> 00:05:37,236
+Treat infections early, and be careful with drugs that hurt the kidney.
+
+87
+00:05:37,236 --> 00:05:41,584
+For some adults with ADPKD, a drug called tolvaptan slows the growth.
+
+88
+00:05:41,584 --> 00:05:45,490
+And one golden rule for every scan. Water is usually harmless.
+
+89
+00:05:45,490 --> 00:05:46,750
+Solid is suspicious.
+
+90
+00:05:47,900 --> 00:05:51,401
+Quick check. A man has been on dialysis for nine years.
+
+91
+00:05:51,401 --> 00:05:55,858
+Now there's blood in his urine. The CT shows many small cysts, and one
+
+92
+00:05:55,858 --> 00:05:59,041
+solid lump that lights up. What are you afraid of?
+
+93
+00:06:04,042 --> 00:06:08,366
+Renal cell carcinoma. Water is harmless, solid is suspicious.
+
+94
+00:06:10,515 --> 00:06:15,236
+Three patients. Case one. A woman of thirty-four has kidney stones again
+
+95
+00:06:15,236 --> 00:06:20,088
+and again. The scan shows wide ducts, deep in the medulla of both kidneys.
+
+96
+00:06:20,088 --> 00:06:22,317
+Her kidneys work well. What is it?
+
+97
+00:06:27,316 --> 00:06:30,158
+Medullary sponge kidney. Drink a lot of water.
+
+98
+00:06:32,308 --> 00:06:35,671
+Case two. A man of seventy gets a scan for his back.
+
+99
+00:06:35,671 --> 00:06:38,386
+By chance, there's one cyst in his kidney.
+
+100
+00:06:38,386 --> 00:06:41,037
+The wall is thin, and the water is clear.
+
+101
+00:06:41,037 --> 00:06:42,201
+What does he need?
+
+102
+00:06:47,201 --> 00:06:48,844
+Nothing. It's a simple cyst.
+
+103
+00:06:50,994 --> 00:06:55,682
+Case three. A woman of twenty-six has tumors in both kidneys, and one in
+
+104
+00:06:55,682 --> 00:06:59,588
+her cerebellum. Her father had a tumor in his adrenal gland.
+
+105
+00:06:59,588 --> 00:07:01,216
+What runs in this family?
+
+106
+00:07:06,216 --> 00:07:09,080
+Von Hippel-Lindau disease. Test everybody.
+
+107
+00:07:11,229 --> 00:07:14,486
+So, no kidneys: no water, and tiny lungs.
+
+108
+00:07:14,486 --> 00:07:18,218
+Kidneys that hold hands: stones and infections.
+
+109
+00:07:18,218 --> 00:07:22,030
+ADPKD: adults, liver cysts, and brain aneurysms.
+
+110
+00:07:22,030 --> 00:07:25,128
+ARPKD: children, and scar in the liver.
+
+111
+00:07:25,128 --> 00:07:28,225
+Sponge: stones, but it works. Dialysis:
+
+112
+00:07:28,225 --> 00:07:32,276
+watch for cancer. And VHL: many tumors, one family.
+
+113
+00:07:32,775 --> 00:07:37,081
+This is MedPath Academy. The surgeon closed the aneurysm in time.
+
+114
+00:07:37,081 --> 00:07:41,851
+And the man's children were tested, and their blood pressure is watched.
+
+115
+00:07:41,851 --> 00:07:44,965
+Tilly likes that. Next: the glomerulus on fire.
