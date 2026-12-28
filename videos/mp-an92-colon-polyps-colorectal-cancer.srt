@@ -1,0 +1,451 @@
+1
+00:00:00,450 --> 00:00:03,041
+A bus driver, fifty-six years old. No pain.
+
+2
+00:00:03,041 --> 00:00:06,475
+No blood. He's just tired. He says: it's the early shift.
+
+3
+00:00:06,475 --> 00:00:10,151
+But his iron is low, and a man doesn't lose iron for nothing.
+
+4
+00:00:10,151 --> 00:00:14,609
+Deep in his colon, on the right side, something has been bleeding, drop by
+
+5
+00:00:14,609 --> 00:00:18,345
+drop. It started ten years ago, as a bump, smaller than a pea.
+
+6
+00:00:18,345 --> 00:00:21,780
+Back then, a doctor could have stopped it in two minutes.
+
+7
+00:00:21,780 --> 00:00:23,045
+With a piece of wire!
+
+8
+00:00:23,545 --> 00:00:27,514
+Meet that bump. This is Polly. Polly is a polyp, and she's sweet.
+
+9
+00:00:27,514 --> 00:00:31,849
+Today, she's harmless. But every birthday, she can lose one more safety
+
+10
+00:00:31,849 --> 00:00:35,086
+rule. We'll follow her for ten years. And you'll see:
+
+11
+00:00:35,086 --> 00:00:37,650
+most cancers of the colon aren't born bad.
+
+12
+00:00:37,650 --> 00:00:41,131
+They grow up bad. So there's a lot of time to catch them.
+
+13
+00:00:42,280 --> 00:00:45,709
+Not every bump is dangerous. The hyperplastic polyp:
+
+14
+00:00:45,709 --> 00:00:48,478
+small, on the left, with edges like a saw.
+
+15
+00:00:48,478 --> 00:00:51,445
+Harmless. The adenoma, that's Polly's family.
+
+16
+00:00:51,445 --> 00:00:54,016
+Her cells are already a little strange:
+
+17
+00:00:54,016 --> 00:00:57,313
+dysplasia. Some adenomas look like tubes, tubular.
+
+18
+00:00:57,313 --> 00:01:01,071
+Others have fingers, villous. When does the doctor worry?
+
+19
+00:01:01,071 --> 00:01:03,774
+Bigger than one centimeter. Many fingers.
+
+20
+00:01:03,774 --> 00:01:08,324
+Or very strange cells. And a big villous one makes so much slime that
+
+21
+00:01:08,324 --> 00:01:10,961
+potassium runs out. The third one hides.
+
+22
+00:01:10,961 --> 00:01:13,994
+Flat, pale, on the right: the serrated lesion.
+
+23
+00:01:13,994 --> 00:01:15,708
+It looks boring. It isn't.
+
+24
+00:01:16,858 --> 00:01:20,291
+Now Polly's birthdays. Think of a cell as a car.
+
+25
+00:01:20,291 --> 00:01:23,438
+Year one: the brake breaks. The gene is APC.
+
+26
+00:01:23,438 --> 00:01:27,514
+Normally, it holds back beta-catenin, a signal to divide.
+
+27
+00:01:27,514 --> 00:01:30,947
+Now the cell divides, and a small adenoma grows.
+
+28
+00:01:30,947 --> 00:01:34,022
+Some years later, the gas pedal gets stuck:
+
+29
+00:01:34,022 --> 00:01:38,742
+KRAS. Polly gets big. Then she loses more, on chromosome eighteen.
+
+30
+00:01:38,742 --> 00:01:41,603
+And last, the policeman goes home: TP53.
+
+31
+00:01:41,603 --> 00:01:44,535
+He was the one who stopped damaged cells.
+
+32
+00:01:44,535 --> 00:01:49,827
+Now nobody stops them. They break through the floor, and that's the moment
+
+33
+00:01:49,827 --> 00:01:53,832
+it's called cancer. APC, KRAS, TP53. Brake, gas, police.
+
+34
+00:01:54,982 --> 00:01:58,776
+Quick check. A normal colon cell turns into a small adenoma.
+
+35
+00:01:58,776 --> 00:02:00,294
+Which gene breaks first?
+
+36
+00:02:05,294 --> 00:02:09,853
+APC, the brake. KRAS comes later, and TP53 last.
+
+37
+00:02:12,003 --> 00:02:15,451
+There's a second road. Here, the brake isn't broken.
+
+38
+00:02:15,451 --> 00:02:20,423
+The spell-checker is! When a cell copies its DNA, it makes typing mistakes,
+
+39
+00:02:20,423 --> 00:02:25,196
+and repair proteins fix them. Without them, short repeats get longer and
+
+40
+00:02:25,196 --> 00:02:30,168
+shorter: microsatellite instability. The tumor is full of strange proteins,
+
+41
+00:02:30,168 --> 00:02:35,008
+so many lymphocytes come. That's why drugs that wake up the immune system
+
+42
+00:02:35,008 --> 00:02:39,781
+can work so well. In the flat, serrated lesion, it starts with BRAF, and
+
+43
+00:02:39,781 --> 00:02:43,162
+then the repair gene, MLH1, is simply switched off.
+
+44
+00:02:44,312 --> 00:02:47,067
+And sometimes, the mistake runs in the family.
+
+45
+00:02:47,067 --> 00:02:50,361
+Lynch syndrome: the repair genes are broken from birth.
+
+46
+00:02:50,361 --> 00:02:54,493
+Few polyps, but they turn bad fast, often on the right, before fifty.
+
+47
+00:02:54,493 --> 00:02:57,967
+And watch the uterus! FAP: one bad copy of APC from birth.
+
+48
+00:02:57,967 --> 00:03:01,200
+By twenty, the colon is a carpet of a thousand Pollys.
+
+49
+00:03:01,200 --> 00:03:04,854
+One of them will always turn bad, so the colon must come out.
+
+50
+00:03:04,854 --> 00:03:08,267
+With bony lumps on the jaw, it's called Gardner syndrome.
+
+51
+00:03:08,267 --> 00:03:10,423
+With a brain tumor, Turcot syndrome.
+
+52
+00:03:10,923 --> 00:03:13,964
+Two others make a different bump, a hamartoma:
+
+53
+00:03:13,964 --> 00:03:17,600
+normal tissue in a messy order. Peutz-Jeghers syndrome:
+
+54
+00:03:17,600 --> 00:03:22,293
+dark spots on the lips, and polyps that can pull the bowel into itself.
+
+55
+00:03:22,293 --> 00:03:25,465
+And juvenile polyps: one in a child is harmless.
+
+56
+00:03:25,465 --> 00:03:26,325
+Many are not.
+
+57
+00:03:27,474 --> 00:03:31,083
+Quick check. A woman of forty has a cancer in the right colon.
+
+58
+00:03:31,083 --> 00:03:34,749
+Her mother had cancer of the uterus. There are only two polyps.
+
+59
+00:03:34,749 --> 00:03:35,972
+Which syndrome is it?
+
+60
+00:03:40,971 --> 00:03:44,514
+Lynch syndrome. Broken repair, few polyps, fast cancer.
+
+61
+00:03:46,664 --> 00:03:51,297
+Why did the bus driver feel nothing? On the right, the colon is wide, and
+
+62
+00:03:51,297 --> 00:03:53,899
+the stool is liquid. The tumor has space.
+
+63
+00:03:53,899 --> 00:03:56,437
+It just bleeds, a little, for years. So:
+
+64
+00:03:56,437 --> 00:04:00,943
+low iron, and tired. On the left, the colon is narrow, and the stool is
+
+65
+00:04:00,943 --> 00:04:03,608
+solid. The tumor grows around like a ring.
+
+66
+00:04:03,608 --> 00:04:07,606
+So: thin stools, cramps, red blood, and one day, nothing moves.
+
+67
+00:04:07,606 --> 00:04:10,272
+On the X-ray, it looks like an apple core.
+
+68
+00:04:10,272 --> 00:04:14,968
+And one strange clue: if you find Streptococcus gallolyticus in the blood,
+
+69
+00:04:14,968 --> 00:04:18,014
+look at the heart, and then look into the colon.
+
+70
+00:04:19,164 --> 00:04:22,528
+The good news: Polly needs years. So look for her early.
+
+71
+00:04:22,528 --> 00:04:26,792
+From forty-five, for everybody. With a camera, you find her, and a wire
+
+72
+00:04:26,792 --> 00:04:31,056
+loop takes her out in the same minute. Or you test the stool for blood,
+
+73
+00:04:31,056 --> 00:04:34,119
+every year, and if it's positive, the camera comes.
+
+74
+00:04:34,119 --> 00:04:37,542
+If your father or mother had colon cancer, start earlier.
+
+75
+00:04:37,542 --> 00:04:40,005
+Because without Polly, there's no cancer.
+
+76
+00:04:40,504 --> 00:04:43,016
+And if it's already there? How deep is it?
+
+77
+00:04:43,016 --> 00:04:45,528
+Are the lymph nodes sick? Has it traveled?
+
+78
+00:04:45,528 --> 00:04:49,894
+The blood of the colon flows to the liver first, so that's where it goes.
+
+79
+00:04:49,894 --> 00:04:54,320
+There's a blood test called CEA. It's bad for finding cancer, but good for
+
+80
+00:04:54,320 --> 00:04:58,626
+watching. After surgery, it falls. If it climbs again, the cancer may be
+
+81
+00:04:58,626 --> 00:04:58,925
+back.
+
+82
+00:05:00,076 --> 00:05:02,883
+Quick check. After surgery, the CEA was normal.
+
+83
+00:05:02,883 --> 00:05:05,631
+A year later, it climbs. What do you think of?
+
+84
+00:05:10,631 --> 00:05:14,640
+The cancer may be back. CEA is for watching, not for finding.
+
+85
+00:05:16,790 --> 00:05:21,593
+Three more tumors, with other parents. The neuroendocrine tumor, often in
+
+86
+00:05:21,593 --> 00:05:24,619
+the ileum or the appendix. It makes serotonin.
+
+87
+00:05:24,619 --> 00:05:29,422
+The liver destroys it. But when the tumor sits in the liver, it goes into
+
+88
+00:05:29,422 --> 00:05:34,291
+the whole body: hot, red face, diarrhea, asthma, and the right side of the
+
+89
+00:05:34,291 --> 00:05:37,185
+heart gets stiff. That's carcinoid syndrome.
+
+90
+00:05:37,185 --> 00:05:41,922
+In the urine, you find 5-HIAA. Then GIST, from the pacemaker cells, with
+
+91
+00:05:41,922 --> 00:05:46,265
+KIT. And at the anus, squamous cell carcinoma, from the virus HPV.
+
+92
+00:05:46,265 --> 00:05:50,936
+There's a vaccine. So a sore at the anus that doesn't heal isn't just a
+
+93
+00:05:50,936 --> 00:05:51,660
+hemorrhoid.
+
+94
+00:05:52,810 --> 00:05:57,316
+Three patients. Case one. A man of nineteen has more than a thousand
+
+95
+00:05:57,316 --> 00:06:00,034
+polyps, and a hard, bony lump on his jaw.
+
+96
+00:06:00,034 --> 00:06:01,425
+Which gene is broken?
+
+97
+00:06:06,426 --> 00:06:09,677
+APC. It's FAP, here with Gardner syndrome.
+
+98
+00:06:11,826 --> 00:06:16,364
+Case two. A woman of sixty has thin stools, cramps, and red blood in the
+
+99
+00:06:16,364 --> 00:06:20,460
+stool. The X-ray shows an apple core. On which side is the tumor?
+
+100
+00:06:25,460 --> 00:06:28,700
+On the left. A narrow colon, solid stool, and a ring.
+
+101
+00:06:30,850 --> 00:06:35,035
+Case three. A man has a red, hot face, diarrhea, and a sick valve on the
+
+102
+00:06:35,035 --> 00:06:38,522
+right side of his heart. There are many tumors in his liver.
+
+103
+00:06:38,522 --> 00:06:40,498
+What do you look for in the urine?
+
+104
+00:06:45,498 --> 00:06:49,505
+5-HIAA, from serotonin. It's carcinoid syndrome.
+
+105
+00:06:51,654 --> 00:06:54,799
+So, brake, gas, police: APC, KRAS, TP53.
+
+106
+00:06:54,799 --> 00:06:58,808
+Broken repair: microsatellites, and Lynch syndrome.
+
+107
+00:06:58,808 --> 00:07:02,739
+A thousand polyps: FAP. Right bleeds, left blocks.
+
+108
+00:07:02,739 --> 00:07:05,962
+It travels to the liver, and CEA watches.
+
+109
+00:07:05,962 --> 00:07:09,971
+And the best medicine is a camera, from forty-five.
+
+110
+00:07:10,471 --> 00:07:14,694
+This is MedPath Academy. The bus driver had his operation in time.
+
+111
+00:07:14,694 --> 00:07:18,086
+And his daughter had her first camera test last week.
+
+112
+00:07:18,086 --> 00:07:21,413
+They found Polly, small and sweet, and took her out.
+
+113
+00:07:21,413 --> 00:07:25,316
+Next: the pancreas, and the enzymes that eat their own house.
