@@ -1,0 +1,379 @@
+1
+00:00:00,450 --> 00:00:04,237
+A boy of nine can't swallow. His neck is thick and swollen.
+
+2
+00:00:04,237 --> 00:00:08,602
+In his throat, there's a gray skin, and it bleeds when you touch it.
+
+3
+00:00:08,602 --> 00:00:12,518
+He never got his vaccines. Now a toxin is entering his cells.
+
+4
+00:00:12,518 --> 00:00:15,920
+And one single molecule can be enough to kill a cell!
+
+5
+00:00:15,920 --> 00:00:19,900
+How is that possible? It breaks the road from gene to protein.
+
+6
+00:00:20,400 --> 00:00:23,230
+This is Lumi. She's a gene, and she has a lamp.
+
+7
+00:00:23,230 --> 00:00:25,819
+When her lamp is on, the cell can read her.
+
+8
+00:00:25,819 --> 00:00:29,372
+Every cell in your body has the same twenty thousand genes.
+
+9
+00:00:29,372 --> 00:00:31,901
+But a muscle cell isn't a nerve cell. Why?
+
+10
+00:00:31,901 --> 00:00:36,237
+Because other lamps are on. Let's follow one message, all the way to the
+
+11
+00:00:36,237 --> 00:00:39,850
+protein. And then we'll find the place where the toxin hits.
+
+12
+00:00:41,000 --> 00:00:45,857
+The road has two parts. In the nucleus, the gene is copied into messenger
+
+13
+00:00:45,857 --> 00:00:50,781
+RNA. This is transcription. Then the message goes out to the ribosome, and
+
+14
+00:00:50,781 --> 00:00:55,306
+here it becomes a protein. This is translation, because the language
+
+15
+00:00:55,306 --> 00:00:57,767
+changes: from letters to amino acids.
+
+16
+00:00:58,917 --> 00:01:02,483
+But who switches the lamp on? Look at a simple example:
+
+17
+00:01:02,483 --> 00:01:05,012
+a gut bacterium. It likes glucose best.
+
+18
+00:01:05,012 --> 00:01:08,772
+It makes the tools for milk sugar only when it needs them.
+
+19
+00:01:08,772 --> 00:01:11,689
+A guard sits on the DNA, and blocks the road:
+
+20
+00:01:11,689 --> 00:01:16,487
+the repressor. Now lactose arrives. It takes the guard by the hand, and he
+
+21
+00:01:16,487 --> 00:01:18,302
+falls off. The road is free!
+
+22
+00:01:18,802 --> 00:01:22,914
+But the lamp is still weak. The cell asks a second question:
+
+23
+00:01:22,914 --> 00:01:27,779
+is glucose missing? If yes, cyclic AMP goes up, and a helper sits down.
+
+24
+00:01:27,779 --> 00:01:30,863
+Now the lamp is bright! So remember the rule:
+
+25
+00:01:30,863 --> 00:01:34,152
+lactose yes, glucose no. This is the lac operon.
+
+26
+00:01:35,302 --> 00:01:39,475
+Quick check. A bacterium has lactose, but also a lot of glucose.
+
+27
+00:01:39,475 --> 00:01:42,539
+How bright is the lamp of the milk sugar genes?
+
+28
+00:01:47,540 --> 00:01:51,329
+Only very weak. The guard is gone, but the helper is missing.
+
+29
+00:01:51,329 --> 00:01:54,683
+Why work for milk sugar, when glucose is on the table?
+
+30
+00:01:56,833 --> 00:02:00,800
+Our cells use the same idea, with more hands on the switch.
+
+31
+00:02:00,800 --> 00:02:03,826
+Transcription factors sit down near the gene.
+
+32
+00:02:03,826 --> 00:02:08,802
+Hormones can do it, too. Cortisol enters the cell, finds its receptor, and
+
+33
+00:02:08,802 --> 00:02:11,894
+together they go to the DNA. This takes hours.
+
+34
+00:02:11,894 --> 00:02:16,937
+And a lamp can also be made darker: a micro RNA catches the message, before
+
+35
+00:02:16,937 --> 00:02:18,013
+anyone reads it.
+
+36
+00:02:19,163 --> 00:02:23,092
+Now, the language. Three letters make one word, a codon.
+
+37
+00:02:23,092 --> 00:02:26,459
+There are 64 words, but only twenty amino acids.
+
+38
+00:02:26,459 --> 00:02:31,721
+So most amino acids have several words, and the third letter is often free.
+
+39
+00:02:31,721 --> 00:02:34,807
+This is called wobble. One word means start:
+
+40
+00:02:34,807 --> 00:02:37,684
+A U G, methionine. Three words mean stop.
+
+41
+00:02:38,834 --> 00:02:41,630
+Who can speak both languages? Transfer RNA.
+
+42
+00:02:41,630 --> 00:02:44,232
+At one end, three letters fit the codon.
+
+43
+00:02:44,232 --> 00:02:49,110
+At the other end sits the amino acid. A special enzyme loads it, and checks
+
+44
+00:02:49,110 --> 00:02:53,858
+it twice. That's important, because the ribosome never looks at the amino
+
+45
+00:02:53,858 --> 00:02:56,005
+acid. It only checks the letters.
+
+46
+00:02:57,155 --> 00:03:01,002
+And here's the factory: the ribosome. It has three seats.
+
+47
+00:03:01,002 --> 00:03:03,836
+A: arrival. P: the protein chain. E: exit.
+
+48
+00:03:03,836 --> 00:03:08,898
+A loaded transfer RNA arrives. The chain jumps over to it, and this bond is
+
+49
+00:03:08,898 --> 00:03:13,960
+made by RNA itself, not by a protein! Then the ribosome takes one step, and
+
+50
+00:03:13,960 --> 00:03:16,862
+the empty one leaves. Arrival, chain, exit.
+
+51
+00:03:16,862 --> 00:03:21,047
+Again and again, until a stop comes. Then the protein is free.
+
+52
+00:03:22,197 --> 00:03:25,946
+Quick check. A new transfer RNA brings the next amino acid.
+
+53
+00:03:25,946 --> 00:03:27,471
+Which seat does it take?
+
+54
+00:03:32,471 --> 00:03:36,596
+The A seat. A for arrival. Then it moves to P, and leaves from E.
+
+55
+00:03:38,746 --> 00:03:41,391
+Now, back to our boy. This is diphtheria.
+
+56
+00:03:41,391 --> 00:03:45,067
+The bacteria stay in his throat, but their toxin travels.
+
+57
+00:03:45,067 --> 00:03:47,905
+For every step, the ribosome needs a helper:
+
+58
+00:03:47,905 --> 00:03:51,194
+elongation factor two. The toxin puts a lock on it.
+
+59
+00:03:51,194 --> 00:03:55,773
+No step, no protein. One toxin molecule locks thousands of helpers, one
+
+60
+00:03:55,773 --> 00:04:00,481
+after the other. So the cells of the throat die, and make this gray skin.
+
+61
+00:04:00,981 --> 00:04:03,820
+Later, it can stop the heart and the nerves.
+
+62
+00:04:03,820 --> 00:04:07,498
+So don't wait for the laboratory! Give antitoxin at once.
+
+63
+00:04:07,498 --> 00:04:10,595
+It catches only the toxin that is still outside.
+
+64
+00:04:10,595 --> 00:04:14,854
+An antibiotic stops the bacteria. And the vaccine prevents it all.
+
+65
+00:04:16,004 --> 00:04:19,239
+But we can use the same trick against bacteria.
+
+66
+00:04:19,239 --> 00:04:22,405
+Their ribosome is a little smaller: seventy S.
+
+67
+00:04:22,405 --> 00:04:25,710
+Ours is eighty S. So some drugs hit only theirs.
+
+68
+00:04:25,710 --> 00:04:29,082
+Gentamicin and doxycycline sit on the small part:
+
+69
+00:04:29,082 --> 00:04:33,901
+thirty S. Azithromycin, clindamycin and linezolid sit on the big part:
+
+70
+00:04:33,901 --> 00:04:38,788
+fifty S. But be careful: our mitochondria have ribosomes like bacteria.
+
+71
+00:04:39,938 --> 00:04:42,496
+Quick check. A patient takes doxycycline.
+
+72
+00:04:42,496 --> 00:04:45,491
+Which part of the bacterial ribosome is blocked?
+
+73
+00:04:50,490 --> 00:04:55,108
+The small part, thirty S. Transfer RNA can't enter the A seat any more.
+
+74
+00:04:57,259 --> 00:05:02,158
+Now, three patients. Case one. A girl of four had bloody diarrhea after a
+
+75
+00:05:02,158 --> 00:05:05,917
+barbecue. Now she's pale, and she makes almost no urine.
+
+76
+00:05:05,917 --> 00:05:08,065
+What did the Shiga toxin damage?
+
+77
+00:05:13,065 --> 00:05:17,652
+The big part of our ribosome, sixty S. The cells of the small kidney
+
+78
+00:05:17,652 --> 00:05:20,823
+vessels die. This is hemolytic uremic syndrome.
+
+79
+00:05:22,972 --> 00:05:26,179
+Case two. A man has taken linezolid for six weeks.
+
+80
+00:05:26,179 --> 00:05:30,796
+The infection is better. But his feet are numb, and his lactate is high.
+
+81
+00:05:30,796 --> 00:05:32,143
+Where is the problem?
+
+82
+00:05:37,142 --> 00:05:41,516
+In his mitochondria. Their ribosomes are blocked too, so the cells make
+
+83
+00:05:41,516 --> 00:05:43,365
+less energy, and more lactate.
+
+84
+00:05:45,515 --> 00:05:48,272
+Case three. A woman has a bad asthma attack.
+
+85
+00:05:48,272 --> 00:05:51,029
+She gets a steroid tablet. Her husband asks:
+
+86
+00:05:51,029 --> 00:05:52,784
+why doesn't it work at once?
+
+87
+00:05:57,783 --> 00:06:02,124
+Because it works on genes. New messages and new proteins need hours.
+
+88
+00:06:02,124 --> 00:06:04,486
+So she also needs a fast inhaler now.
+
+89
+00:06:06,636 --> 00:06:10,628
+So remember Lumi. The switch: lactose yes, glucose no.
+
+90
+00:06:10,628 --> 00:06:13,954
+The message: copied in the nucleus. The code:
+
+91
+00:06:13,954 --> 00:06:17,206
+three letters, one amino acid. The ribosome:
+
+92
+00:06:17,206 --> 00:06:21,198
+arrival, chain, exit. Diphtheria: no step, no protein.
+
+93
+00:06:21,198 --> 00:06:24,006
+And antibiotics: thirty S and fifty S.
+
+94
+00:06:24,506 --> 00:06:28,765
+This is MedPath Academy. Next: from ribosome to the right address.
+
+95
+00:06:28,765 --> 00:06:31,734
+How does a protein find its place in the cell?
