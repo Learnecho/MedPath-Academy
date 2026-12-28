@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:04,492
+Samir is thirty four. He runs, he's slim, and he doesn't smoke.
+
+2
+00:00:04,492 --> 00:00:08,277
+But on the back of his heels, there are hard, yellow lumps.
+
+3
+00:00:08,277 --> 00:00:11,356
+His father died of a heart attack, at forty one.
+
+4
+00:00:11,356 --> 00:00:14,756
+And Samir's LDL cholesterol is three hundred and ten!
+
+5
+00:00:14,756 --> 00:00:17,322
+What's broken in his body? Not his will.
+
+6
+00:00:17,322 --> 00:00:17,707
+A net.
+
+7
+00:00:18,207 --> 00:00:21,999
+Meet Lara. She is an LDL receptor, a net on the liver cell.
+
+8
+00:00:21,999 --> 00:00:26,819
+She fishes LDL, the cholesterol carrier, out of the blood, pulls it inside,
+
+9
+00:00:26,819 --> 00:00:29,968
+and comes back for the next one. Again and again!
+
+10
+00:00:29,968 --> 00:00:32,667
+Samir has only half of the Laras he needs.
+
+11
+00:00:32,667 --> 00:00:37,230
+And here's the secret: almost every drug in this lesson does one thing.
+
+12
+00:00:37,230 --> 00:00:38,708
+It gives us more Laras!
+
+13
+00:00:39,858 --> 00:00:44,134
+First, the normal road. The liver packs fat and cholesterol into big
+
+14
+00:00:44,134 --> 00:00:48,032
+carriers, called VLDL. On the way, muscle and fat take out the
+
+15
+00:00:48,032 --> 00:00:52,182
+triglycerides. What's left is LDL: small, and full of cholesterol.
+
+16
+00:00:52,182 --> 00:00:56,583
+If Lara doesn't catch it, it creeps into the artery wall, and builds a
+
+17
+00:00:56,583 --> 00:01:00,796
+plaque. The lower the LDL, and the longer it's low, the fewer heart
+
+18
+00:01:00,796 --> 00:01:01,299
+attacks.
+
+19
+00:01:02,449 --> 00:01:07,205
+Drug one: the statins. The liver cell makes its own cholesterol, with an
+
+20
+00:01:07,205 --> 00:01:10,772
+enzyme called H M G CoA reductase. A statin blocks it.
+
+21
+00:01:10,772 --> 00:01:15,066
+Now the cell gets hungry. And a hungry cell does something smart:
+
+22
+00:01:15,066 --> 00:01:18,832
+it puts more Laras on its surface! That's the real trick.
+
+23
+00:01:18,832 --> 00:01:22,003
+Atorvastatin and rosuvastatin are the strongest.
+
+24
+00:01:22,003 --> 00:01:23,918
+They can cut the LDL in half.
+
+25
+00:01:24,419 --> 00:01:28,678
+The plaque gets calm and firm, too. So statins prevent heart attacks and
+
+26
+00:01:28,678 --> 00:01:32,701
+strokes, and people live longer. That's why they are the first step.
+
+27
+00:01:33,851 --> 00:01:36,618
+The price? Some people feel muscle pain.
+
+28
+00:01:36,618 --> 00:01:39,385
+Often, the statin isn't even the reason.
+
+29
+00:01:39,385 --> 00:01:42,360
+But very rarely, muscle really breaks down.
+
+30
+00:01:42,360 --> 00:01:47,342
+The enzyme C K is sky high, the urine turns dark, and the kidneys are in
+
+31
+00:01:47,342 --> 00:01:51,216
+danger. This is rhabdomyolysis: stop the statin at once!
+
+32
+00:01:51,716 --> 00:01:55,782
+The danger grows when other drugs keep the statin in the body.
+
+33
+00:01:55,782 --> 00:02:00,635
+Clarithromycin, azole antifungals, and grapefruit do it with some statins.
+
+34
+00:02:00,635 --> 00:02:05,291
+And gemfibrozil is the worst partner. Liver enzymes and blood sugar can
+
+35
+00:02:05,291 --> 00:02:09,161
+rise a little. For most people, the benefit is much bigger.
+
+36
+00:02:09,161 --> 00:02:11,915
+In pregnancy, statins are usually stopped.
+
+37
+00:02:13,065 --> 00:02:16,732
+Quick check. What is the main way statins pull LDL out of the blood?
+
+38
+00:02:21,732 --> 00:02:25,251
+The hungry liver cell makes more LDL receptors.
+
+39
+00:02:25,251 --> 00:02:26,823
+More Laras, less LDL.
+
+40
+00:02:28,973 --> 00:02:33,684
+Not enough? Then we add. Ezetimibe closes a cholesterol door in the gut.
+
+41
+00:02:33,684 --> 00:02:38,591
+Less cholesterol comes to the liver, the liver gets hungry again, and makes
+
+42
+00:02:38,591 --> 00:02:43,433
+more Laras. One small tablet, few side effects, and the LDL falls by about
+
+43
+00:02:43,433 --> 00:02:44,742
+twenty percent more.
+
+44
+00:02:45,892 --> 00:02:48,621
+Now, the bad guy. This is Pax: PCSK nine.
+
+45
+00:02:48,621 --> 00:02:53,479
+He clamps himself to Lara. She dives into the cell with her fish, but she
+
+46
+00:02:53,479 --> 00:02:56,341
+can't come back. She lands in the shredder!
+
+47
+00:02:56,341 --> 00:03:00,801
+Fewer Laras, more LDL. But some people are born with almost no Pax.
+
+48
+00:03:00,801 --> 00:03:04,328
+Their LDL is very low, and their hearts stay healthy.
+
+49
+00:03:04,328 --> 00:03:05,926
+What an idea for a drug!
+
+50
+00:03:06,426 --> 00:03:10,776
+Antibodies, like evolocumab and alirocumab, catch Pax in the blood.
+
+51
+00:03:10,776 --> 00:03:15,322
+An injection every two or four weeks, and the LDL falls by about sixty
+
+52
+00:03:15,322 --> 00:03:19,997
+percent. Inclisiran works earlier: it destroys his message in the liver.
+
+53
+00:03:19,997 --> 00:03:22,854
+After the start, only two injections a year!
+
+54
+00:03:22,854 --> 00:03:27,399
+And since twenty twenty six, there's even a tablet, called enlicitide.
+
+55
+00:03:28,549 --> 00:03:31,628
+And if the muscles really can't stand a statin?
+
+56
+00:03:31,628 --> 00:03:35,362
+Bempedoic acid blocks the same factory, one step earlier.
+
+57
+00:03:35,362 --> 00:03:39,030
+It's a sleeping drug, and only the liver can wake it up.
+
+58
+00:03:39,030 --> 00:03:42,830
+The muscle can't! But uric acid goes up, so gout can come.
+
+59
+00:03:42,830 --> 00:03:44,795
+And sometimes, a tendon tears.
+
+60
+00:03:45,295 --> 00:03:49,314
+An old one: cholestyramine. It holds bile acids in the gut.
+
+61
+00:03:49,314 --> 00:03:53,264
+The liver must make new ones out of cholesterol, so again:
+
+62
+00:03:53,264 --> 00:03:57,963
+more Laras. But it also holds vitamins and other drugs, and it raises
+
+63
+00:03:57,963 --> 00:03:58,917
+triglycerides.
+
+64
+00:04:00,066 --> 00:04:04,580
+Quick check. What does Pax, PCSK nine, do to the LDL receptor?
+
+65
+00:04:09,579 --> 00:04:13,422
+He sends her to the shredder. Without him, she comes back, and fishes
+
+66
+00:04:13,422 --> 00:04:13,756
+again.
+
+67
+00:04:15,906 --> 00:04:18,342
+Now a different problem: triglycerides.
+
+68
+00:04:18,342 --> 00:04:22,839
+When they are very high, the blood looks like milk, and the pancreas can
+
+69
+00:04:22,839 --> 00:04:27,336
+get inflamed. First: no alcohol, little sugar, little fat, and treat the
+
+70
+00:04:27,336 --> 00:04:31,896
+diabetes. Fibrates, like fenofibrate, wake up the enzyme that empties the
+
+71
+00:04:31,896 --> 00:04:35,456
+big carriers. They can cause gallstones, and muscle pain.
+
+72
+00:04:35,956 --> 00:04:40,851
+Strong omega three capsules help, too. And new injections, like olezarsen,
+
+73
+00:04:40,851 --> 00:04:45,217
+switch off a protein called apo C three, the brake of that enzyme.
+
+74
+00:04:45,217 --> 00:04:50,178
+And niacin? It lifts the HDL, but it makes the skin hot and red, and raises
+
+75
+00:04:50,178 --> 00:04:54,610
+sugar and uric acid. And on top of a statin, it didn't save hearts.
+
+76
+00:04:54,610 --> 00:04:55,933
+So we hardly use it.
+
+77
+00:04:57,083 --> 00:05:00,455
+How low should it go? Doctors don't treat a number.
+
+78
+00:05:00,455 --> 00:05:05,215
+They treat a risk. After a heart attack, many patients need an LDL below
+
+79
+00:05:05,215 --> 00:05:10,040
+fifty five. So: a strong statin first. Measure again after four to twelve
+
+80
+00:05:10,040 --> 00:05:13,346
+weeks. Not there? Add ezetimibe, or a Pax blocker.
+
+81
+00:05:13,346 --> 00:05:16,188
+And always: food, movement, and no smoking.
+
+82
+00:05:17,338 --> 00:05:22,046
+Quick check. A man takes simvastatin. Now he gets clarithromycin for his
+
+83
+00:05:22,046 --> 00:05:25,119
+lungs. His muscles hurt, and his urine is dark.
+
+84
+00:05:25,119 --> 00:05:25,838
+What is it?
+
+85
+00:05:30,837 --> 00:05:35,194
+Rhabdomyolysis. The antibiotic blocked the breakdown of his statin.
+
+86
+00:05:37,344 --> 00:05:40,780
+Back to Samir. He has familial hypercholesterolemia.
+
+87
+00:05:40,780 --> 00:05:43,754
+Most often, it's one broken gene for the net.
+
+88
+00:05:43,754 --> 00:05:48,644
+About one in two hundred and fifty people have it, and most don't know it.
+
+89
+00:05:48,644 --> 00:05:53,269
+He gets a strong statin, then ezetimibe, then an antibody against Pax.
+
+90
+00:05:53,269 --> 00:05:56,837
+His LDL falls from three hundred and ten to fifty two!
+
+91
+00:05:57,338 --> 00:06:00,080
+And now the most important step: his family.
+
+92
+00:06:00,080 --> 00:06:02,760
+His sister has it, too. And his little son!
+
+93
+00:06:02,760 --> 00:06:07,248
+Each child has a chance of one in two. Found early, they can have a long
+
+94
+00:06:07,248 --> 00:06:10,364
+and normal life. His father never had this chance.
+
+95
+00:06:11,514 --> 00:06:15,808
+Now, three patients. Case one. A woman has triglycerides of fifteen
+
+96
+00:06:15,808 --> 00:06:19,077
+hundred, and she already had one inflamed pancreas.
+
+97
+00:06:19,077 --> 00:06:21,898
+Which drug helps to prevent the next attack?
+
+98
+00:06:26,898 --> 00:06:30,583
+Fenofibrate. It empties the big triglyceride carriers.
+
+99
+00:06:30,583 --> 00:06:31,606
+And no alcohol!
+
+100
+00:06:33,756 --> 00:06:38,269
+Case two. A man had a heart attack. He takes the strongest statin and
+
+101
+00:06:38,269 --> 00:06:41,473
+ezetimibe. His LDL is still one hundred and five.
+
+102
+00:06:41,473 --> 00:06:42,519
+What comes next?
+
+103
+00:06:47,519 --> 00:06:53,152
+An antibody against PCSK nine. It saves the nets, and the LDL falls by more
+
+104
+00:06:53,152 --> 00:06:53,903
+than half.
+
+105
+00:06:56,053 --> 00:07:00,887
+Case three. A woman gets a new cholesterol tablet, because statins hurt her
+
+106
+00:07:00,887 --> 00:07:05,399
+muscles. Three weeks later, her big toe is red, hot, and very painful.
+
+107
+00:07:05,399 --> 00:07:06,559
+Which drug was it?
+
+108
+00:07:11,560 --> 00:07:15,643
+Bempedoic acid. It raises uric acid, and that can start gout.
+
+109
+00:07:17,792 --> 00:07:21,051
+So remember Lara. Statins make the liver hungry:
+
+110
+00:07:21,051 --> 00:07:24,310
+more nets. Ezetimibe closes the door in the gut.
+
+111
+00:07:24,310 --> 00:07:29,267
+Pax destroys nets, so we catch Pax. Bempedoic acid spares the muscle, but
+
+112
+00:07:29,267 --> 00:07:33,408
+watch out for gout. Fibrates are for very high triglycerides.
+
+113
+00:07:33,408 --> 00:07:36,192
+And one high LDL in a young person means:
+
+114
+00:07:36,192 --> 00:07:37,889
+look at the whole family.
+
+115
+00:07:38,389 --> 00:07:42,337
+This is MedPath Academy. Next: the drugs that stop a clot.
