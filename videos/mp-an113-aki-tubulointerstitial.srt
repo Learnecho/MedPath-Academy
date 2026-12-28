@@ -1,0 +1,479 @@
+1
+00:00:00,450 --> 00:00:03,114
+A woman of sixty-eight had a big operation.
+
+2
+00:00:03,114 --> 00:00:05,778
+For hours, her blood pressure was very low.
+
+3
+00:00:05,778 --> 00:00:08,195
+Now, her bag for urine is almost empty.
+
+4
+00:00:08,195 --> 00:00:12,780
+Her creatinine was normal on Monday. On Thursday, it's three times higher!
+
+5
+00:00:12,780 --> 00:00:15,258
+Two healthy kidneys, and they just stop.
+
+6
+00:00:15,258 --> 00:00:18,170
+What happened in there, and can they come back?
+
+7
+00:00:18,670 --> 00:00:23,121
+Ask Nelly. Nelly is a nephron. You have about a million like her in each
+
+8
+00:00:23,121 --> 00:00:26,954
+kidney. Her head is a glomerulus, where the blood is filtered.
+
+9
+00:00:26,954 --> 00:00:31,530
+Her body is a long tube, the tubule, which takes back everything you need.
+
+10
+00:00:31,530 --> 00:00:35,795
+She works hard, she needs a lot of oxygen, and she's easily insulted.
+
+11
+00:00:36,946 --> 00:00:41,174
+Acute kidney injury means: the filter gets slower, in hours or days.
+
+12
+00:00:41,174 --> 00:00:44,283
+Creatinine goes up, and often, there's less urine.
+
+13
+00:00:44,283 --> 00:00:46,770
+And there are only three places to look.
+
+14
+00:00:46,770 --> 00:00:49,569
+Before the kidney: not enough blood comes in.
+
+15
+00:00:49,569 --> 00:00:52,305
+In the kidney: something in there is broken.
+
+16
+00:00:52,305 --> 00:00:55,041
+Or after the kidney: the way out is blocked.
+
+17
+00:00:55,041 --> 00:00:58,150
+Before, in, after. Prerenal, intrinsic, postrenal.
+
+18
+00:00:59,300 --> 00:01:04,054
+Before. Somebody bleeds, vomits, has a weak heart, or a severe infection.
+
+19
+00:01:04,054 --> 00:01:07,700
+Little blood arrives, but Nelly's tube is still healthy.
+
+20
+00:01:07,700 --> 00:01:11,087
+And what does a healthy tube do when water is short?
+
+21
+00:01:11,087 --> 00:01:13,627
+It saves! It pulls back salt and water.
+
+22
+00:01:13,627 --> 00:01:16,687
+So the urine is dark, and has almost no sodium.
+
+23
+00:01:16,687 --> 00:01:21,246
+The FENa, the part of the sodium that gets lost, is under one percent.
+
+24
+00:01:21,246 --> 00:01:25,219
+Urea gets pulled back with the water, but creatinine doesn't.
+
+25
+00:01:25,219 --> 00:01:28,540
+So the ratio of BUN to creatinine goes over twenty.
+
+26
+00:01:28,540 --> 00:01:31,666
+Give back the blood flow, and Nelly works again.
+
+27
+00:01:32,816 --> 00:01:36,300
+After. A big prostate, a stone, or a tumor blocks the way.
+
+28
+00:01:36,300 --> 00:01:39,543
+The urine backs up. The kidney swells, like a balloon:
+
+29
+00:01:39,543 --> 00:01:42,547
+hydronephrosis. An ultrasound shows it in minutes.
+
+30
+00:01:42,547 --> 00:01:46,752
+One blocked side usually isn't enough, if the other kidney is healthy.
+
+31
+00:01:46,752 --> 00:01:51,137
+But a blocked bladder hits both. Open the way quickly, for example with a
+
+32
+00:01:51,137 --> 00:01:55,342
+catheter. If you wait too long, the kidney gets thin, and doesn't come
+
+33
+00:01:55,342 --> 00:01:55,642
+back.
+
+34
+00:01:56,792 --> 00:01:59,874
+Quick check. A man has vomited for three days.
+
+35
+00:01:59,874 --> 00:02:04,631
+BUN to creatinine is twenty-eight. The FENa is zero point four percent.
+
+36
+00:02:04,631 --> 00:02:05,971
+Where's the problem?
+
+37
+00:02:10,971 --> 00:02:13,200
+Before the kidney. The tube still works.
+
+38
+00:02:13,200 --> 00:02:14,036
+He needs fluid.
+
+39
+00:02:16,186 --> 00:02:20,413
+And now, in the kidney. If the low pressure lasts too long, Nelly's tube
+
+40
+00:02:20,413 --> 00:02:24,640
+starts to die. That's acute tubular necrosis, ATN, the most common cause
+
+41
+00:02:24,640 --> 00:02:28,925
+inside the kidney in hospital. Two parts die first, because they work the
+
+42
+00:02:28,925 --> 00:02:33,152
+hardest and get little oxygen: the straight part of the proximal tubule,
+
+43
+00:02:33,152 --> 00:02:37,378
+and the thick limb of the loop. Dead cells fall into the tube, and block
+
+44
+00:02:37,378 --> 00:02:40,313
+it. In the urine, you see them: muddy brown casts.
+
+45
+00:02:40,813 --> 00:02:45,435
+Now, the tube can't save anymore. Sodium runs out, so the FENa is over two
+
+46
+00:02:45,435 --> 00:02:48,683
+percent, and the urine is thin. Poisons do the same:
+
+47
+00:02:48,683 --> 00:02:53,055
+aminoglycoside antibiotics, cisplatin, contrast dye, and heavy metals.
+
+48
+00:02:53,055 --> 00:02:56,927
+They mostly hit the proximal tubule, because it sucks them in.
+
+49
+00:02:56,927 --> 00:03:00,487
+One warning: water pills also push sodium into the urine.
+
+50
+00:03:00,487 --> 00:03:03,734
+Then don't trust the FENa. Look at the urea instead.
+
+51
+00:03:04,884 --> 00:03:07,791
+Can Nelly come back? Yes! It goes in three acts.
+
+52
+00:03:07,791 --> 00:03:11,365
+Act one: the attack. If you're fast, you can still stop it.
+
+53
+00:03:11,365 --> 00:03:13,969
+Act two: the quiet time, for days or weeks.
+
+54
+00:03:13,969 --> 00:03:18,451
+There's little urine. Potassium goes up, acid goes up, and water fills the
+
+55
+00:03:18,451 --> 00:03:21,116
+lungs. This is the dangerous act. Act three:
+
+56
+00:03:21,116 --> 00:03:23,478
+the recovery. New cells cover the tube.
+
+57
+00:03:23,478 --> 00:03:27,899
+But they can't save water yet. So suddenly, there's a flood of urine, and
+
+58
+00:03:27,899 --> 00:03:30,866
+now potassium can fall too low. Watch it closely!
+
+59
+00:03:32,016 --> 00:03:35,563
+Quick check. After a long shock, a man makes little urine.
+
+60
+00:03:35,563 --> 00:03:38,621
+Under the microscope, there are muddy brown casts.
+
+61
+00:03:38,621 --> 00:03:41,128
+And the FENa is three percent. What died?
+
+62
+00:03:46,128 --> 00:03:49,136
+The tubule cells. It's acute tubular necrosis.
+
+63
+00:03:51,285 --> 00:03:55,379
+Next suspect: a new pill. In acute interstitial nephritis, the immune
+
+64
+00:03:55,379 --> 00:03:59,057
+system attacks the space between the tubes, because of a drug.
+
+65
+00:03:59,057 --> 00:04:03,270
+Penicillins, painkillers like ibuprofen, and stomach pills called PPIs.
+
+66
+00:04:03,270 --> 00:04:07,423
+It takes days or weeks. The book says: fever, a rash, and eosinophils.
+
+67
+00:04:07,423 --> 00:04:09,736
+But most patients don't have all three!
+
+68
+00:04:09,736 --> 00:04:14,127
+In the urine, there are white cells and white cell casts, but no bacteria.
+
+69
+00:04:14,127 --> 00:04:17,093
+Stop the drug. If you miss it, scars stay forever.
+
+70
+00:04:18,243 --> 00:04:22,818
+And two floods from outside. A man lies under a broken wall for hours.
+
+71
+00:04:22,818 --> 00:04:26,020
+His muscles are crushed, and myoglobin pours out.
+
+72
+00:04:26,020 --> 00:04:29,615
+In the tubule, it clumps, and its iron burns the cells.
+
+73
+00:04:29,615 --> 00:04:32,490
+The urine is brown like tea. The strip says:
+
+74
+00:04:32,490 --> 00:04:35,889
+blood! But the microscope finds almost no red cells.
+
+75
+00:04:35,889 --> 00:04:38,307
+That's the trick. And his CK is huge.
+
+76
+00:04:38,807 --> 00:04:43,393
+The second flood is tumor lysis. Chemotherapy kills a big, fast tumor in
+
+77
+00:04:43,393 --> 00:04:48,042
+one day. Potassium, phosphate, and uric acid pour out, and calcium falls.
+
+78
+00:04:48,042 --> 00:04:51,290
+Uric acid makes crystals, and they block the tubes.
+
+79
+00:04:51,290 --> 00:04:54,665
+For both floods, the answer is a lot of fluid, early.
+
+80
+00:04:54,665 --> 00:04:57,913
+Before the chemo, give allopurinol, or rasburicase.
+
+81
+00:04:57,913 --> 00:05:01,416
+And watch the potassium, because it can stop the heart.
+
+82
+00:05:02,566 --> 00:05:06,517
+So here's the plan at the bed. First: stop the harmful drugs.
+
+83
+00:05:06,517 --> 00:05:11,115
+Second: is the patient dry? Then give fluid, but don't drown the lungs.
+
+84
+00:05:11,115 --> 00:05:14,029
+Third: is the bladder full? Do an ultrasound.
+
+85
+00:05:14,029 --> 00:05:16,944
+Fourth: look at the urine. Muddy brown casts:
+
+86
+00:05:16,944 --> 00:05:19,534
+ATN. White cell casts, without bacteria:
+
+87
+00:05:19,534 --> 00:05:22,060
+interstitial nephritis. Red cell casts:
+
+88
+00:05:22,060 --> 00:05:25,428
+the glomerulus. And clean urine, with little sodium:
+
+89
+00:05:25,428 --> 00:05:26,594
+before the kidney.
+
+90
+00:05:27,094 --> 00:05:30,606
+And when do you need dialysis? Not at a magic number.
+
+91
+00:05:30,606 --> 00:05:34,781
+You need it when potassium, acid, or water can't be controlled.
+
+92
+00:05:34,781 --> 00:05:38,028
+Or some poisons. Or when the waste makes trouble:
+
+93
+00:05:38,028 --> 00:05:41,010
+confusion, or a rubbing sound over the heart.
+
+94
+00:05:41,010 --> 00:05:45,517
+Learn it as a word: A, E, I, O, U. Acid, electrolytes, intoxication,
+
+95
+00:05:45,517 --> 00:05:46,643
+overload, uremia.
+
+96
+00:05:47,793 --> 00:05:50,339
+Quick check. A builder's legs were crushed.
+
+97
+00:05:50,339 --> 00:05:54,485
+His urine is brown. The strip shows blood, but there are almost no red
+
+98
+00:05:54,485 --> 00:05:56,084
+cells. What's in his urine?
+
+99
+00:06:01,084 --> 00:06:04,146
+Myoglobin, from his muscles. Give a lot of fluid.
+
+100
+00:06:06,296 --> 00:06:11,019
+Three patients. Case one. A woman of fifty-four took penicillin for two
+
+101
+00:06:11,019 --> 00:06:14,943
+weeks. Now, she has a fever, a rash, and a high creatinine.
+
+102
+00:06:14,943 --> 00:06:17,803
+Her urine has white cells, but no bacteria.
+
+103
+00:06:17,803 --> 00:06:19,267
+What's the first step?
+
+104
+00:06:24,267 --> 00:06:27,449
+Stop the penicillin. It's acute interstitial nephritis.
+
+105
+00:06:29,599 --> 00:06:33,759
+Case two. A man of seventy-five hasn't passed urine since yesterday.
+
+106
+00:06:33,759 --> 00:06:37,186
+His belly is tense, and both kidneys look like balloons.
+
+107
+00:06:37,186 --> 00:06:38,532
+What does he need now?
+
+108
+00:06:43,531 --> 00:06:45,555
+A catheter. The way out is blocked.
+
+109
+00:06:47,706 --> 00:06:52,931
+Case three. A boy with a big lymphoma got his first chemotherapy yesterday.
+
+110
+00:06:52,931 --> 00:06:57,947
+Today, potassium, phosphate, and uric acid are high, and calcium is low.
+
+111
+00:06:57,947 --> 00:06:58,853
+What is this?
+
+112
+00:07:03,853 --> 00:07:07,878
+Tumor lysis syndrome. Fluid, rasburicase, and watch the heart.
+
+113
+00:07:10,029 --> 00:07:14,728
+So, three places. Before: the tube saves sodium, FENa under one.
+
+114
+00:07:14,728 --> 00:07:18,106
+In: muddy brown casts mean ATN, FENa over two.
+
+115
+00:07:18,106 --> 00:07:22,218
+White cell casts and a new pill: interstitial nephritis.
+
+116
+00:07:22,218 --> 00:07:27,065
+After: a balloon on the ultrasound. Brown urine without red cells:
+
+117
+00:07:27,065 --> 00:07:29,635
+muscle. And never forget potassium.
+
+118
+00:07:30,135 --> 00:07:34,736
+This is MedPath Academy. After two weeks, the bag of our patient fills up
+
+119
+00:07:34,736 --> 00:07:39,464
+again. Nelly has a new coat of cells. But what if only one little worker in
+
+120
+00:07:39,464 --> 00:07:43,120
+the tubule is missing? Next: a journey through the tubule.
