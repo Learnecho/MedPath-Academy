@@ -1,0 +1,367 @@
+1
+00:00:00,450 --> 00:00:03,110
+A family collects mushrooms in the forest.
+
+2
+00:00:03,110 --> 00:00:07,544
+The dinner is delicious. Ten hours later, they vomit, again and again.
+
+3
+00:00:07,544 --> 00:00:10,964
+The next day, they feel better, and everyone is happy.
+
+4
+00:00:10,964 --> 00:00:13,561
+But on day three, their eyes turn yellow.
+
+5
+00:00:13,561 --> 00:00:16,474
+The liver is dying! The poison didn't burn it.
+
+6
+00:00:16,474 --> 00:00:19,324
+It stopped just one small machine. Which one?
+
+7
+00:00:19,824 --> 00:00:24,536
+This is Milo. He's a messenger RNA. He carries a message from a gene to the
+
+8
+00:00:24,536 --> 00:00:28,180
+workshop, where proteins are made. No message, no protein.
+
+9
+00:00:28,180 --> 00:00:31,321
+And without new proteins, a liver cell can't live.
+
+10
+00:00:31,321 --> 00:00:34,902
+So let's see how Milo is born, and where the poison hits.
+
+11
+00:00:36,052 --> 00:00:40,545
+DNA is the only full book of plans, so it never leaves the nucleus.
+
+12
+00:00:40,545 --> 00:00:45,439
+But the workshops are outside. So the cell copies one page, and sends the
+
+13
+00:00:45,439 --> 00:00:49,932
+copy. RNA is a cheap copy: a single strand, with uracil in place of
+
+14
+00:00:49,932 --> 00:00:53,687
+thymine. It's used for some hours, and then thrown away.
+
+15
+00:00:54,837 --> 00:00:59,007
+The copy machine is RNA polymerase. Human cells have three.
+
+16
+00:00:59,007 --> 00:01:04,309
+Number one makes ribosomal RNA. Number two makes messenger RNA, so it makes
+
+17
+00:01:04,309 --> 00:01:08,975
+Milo. Number three makes transfer RNA. Bacteria have only one, for
+
+18
+00:01:08,975 --> 00:01:11,591
+everything. Remember this difference!
+
+19
+00:01:12,741 --> 00:01:15,337
+How does the machine find the right page?
+
+20
+00:01:15,337 --> 00:01:17,934
+In front of the gene, there's a bookmark:
+
+21
+00:01:17,934 --> 00:01:22,620
+the promoter. Often, it has a TATA box, about 25 letters before the start.
+
+22
+00:01:22,620 --> 00:01:27,307
+Helpers sit down here, the transcription factors, and they call polymerase
+
+23
+00:01:27,307 --> 00:01:31,740
+two. An enhancer can be far away. The DNA makes a loop, and it shouts:
+
+24
+00:01:31,740 --> 00:01:32,183
+faster!
+
+25
+00:01:33,333 --> 00:01:37,382
+Now it opens the DNA, and reads one strand, the template.
+
+26
+00:01:37,382 --> 00:01:42,424
+A gives U. T gives A. G gives C. The RNA grows from five prime to three
+
+27
+00:01:42,424 --> 00:01:45,975
+prime. And it needs no primer: it can start alone.
+
+28
+00:01:45,975 --> 00:01:49,029
+When the text ends, the raw copy comes off.
+
+29
+00:01:50,179 --> 00:01:52,691
+Quick check. The template says: T, A, C.
+
+30
+00:01:52,691 --> 00:01:54,449
+Which letters does Milo get?
+
+31
+00:01:59,449 --> 00:02:03,502
+A, U, G. And this is the famous start signal for the ribosome.
+
+32
+00:02:05,652 --> 00:02:09,996
+But Milo isn't ready. Outside, enzymes would eat him from both ends.
+
+33
+00:02:09,996 --> 00:02:12,488
+So he gets a cap at the five prime end:
+
+34
+00:02:12,488 --> 00:02:17,216
+a methyl guanosine. It protects him, and it's his ticket for the ribosome.
+
+35
+00:02:17,216 --> 00:02:19,964
+At the other end, a signal says: tail here!
+
+36
+00:02:19,964 --> 00:02:23,989
+And an enzyme adds about two hundred A's, without any template.
+
+37
+00:02:25,139 --> 00:02:29,639
+And now, the big cut. Between the useful parts, there are long pieces
+
+38
+00:02:29,639 --> 00:02:32,639
+without a message. The useful parts are exons.
+
+39
+00:02:32,639 --> 00:02:37,139
+The others are introns. The spliceosome finds them, because an intron
+
+40
+00:02:37,139 --> 00:02:41,965
+begins with GU, and ends with AG. It pulls the intron into a loop, cuts it
+
+41
+00:02:41,965 --> 00:02:45,487
+out, and joins the exons. Introns stay in the nucleus.
+
+42
+00:02:45,487 --> 00:02:46,205
+Exons exit!
+
+43
+00:02:47,355 --> 00:02:51,174
+And here's a clever trick. The cell can keep different exons.
+
+44
+00:02:51,174 --> 00:02:55,495
+So one gene gives different proteins. In the thyroid, this gene makes
+
+45
+00:02:55,495 --> 00:02:59,189
+calcitonin. In nerves, the same gene makes another protein.
+
+46
+00:02:59,189 --> 00:03:02,258
+It's like one recording, but two different films.
+
+47
+00:03:03,408 --> 00:03:05,785
+Quick check. Milo is still in the nucleus.
+
+48
+00:03:05,785 --> 00:03:08,728
+What three things does he need, before he may leave?
+
+49
+00:03:13,728 --> 00:03:16,841
+A cap, a tail, and the big cut. Then the door opens.
+
+50
+00:03:18,991 --> 00:03:22,782
+Now, back to the family. The mushroom is called death cap.
+
+51
+00:03:22,782 --> 00:03:25,853
+Its poison, amanitin, holds RNA polymerase two.
+
+52
+00:03:25,853 --> 00:03:30,624
+No new messages. The liver takes the poison up from the gut, and it makes
+
+53
+00:03:30,624 --> 00:03:34,088
+more proteins than any other organ. So it dies first.
+
+54
+00:03:34,088 --> 00:03:38,337
+Watch the clock! Vomiting after more than six hours is a warning.
+
+55
+00:03:38,337 --> 00:03:40,559
+And the good second day is a trap.
+
+56
+00:03:41,059 --> 00:03:46,099
+There's also a friendly blocker. Rifampin stops RNA polymerase, but only in
+
+57
+00:03:46,099 --> 00:03:49,324
+bacteria. So it kills tuberculosis, and not you.
+
+58
+00:03:49,324 --> 00:03:52,146
+Don't be afraid if the urine turns orange.
+
+59
+00:03:52,146 --> 00:03:54,431
+That's just the color of the drug.
+
+60
+00:03:55,581 --> 00:04:00,676
+Sometimes the cut goes wrong. If one letter of GU or AG changes, a piece of
+
+61
+00:04:00,676 --> 00:04:05,160
+intron can stay in the message. This happens in some forms of beta
+
+62
+00:04:05,160 --> 00:04:09,236
+thalassemia. And in spinal muscular atrophy, a gene is lost.
+
+63
+00:04:09,236 --> 00:04:12,905
+Its twin has the same text, but exon seven is skipped.
+
+64
+00:04:12,905 --> 00:04:15,962
+So motor neurons die, and babies become weak.
+
+65
+00:04:15,962 --> 00:04:20,649
+The drug nusinersen covers the wrong signal, and exon seven stays in!
+
+66
+00:04:21,799 --> 00:04:26,678
+And one more clue. In lupus, the immune system can attack the spliceosome
+
+67
+00:04:26,678 --> 00:04:29,552
+itself. This antibody is called anti-Smith.
+
+68
+00:04:29,552 --> 00:04:34,097
+It isn't found in every patient. But when you find it, lupus is very
+
+69
+00:04:34,097 --> 00:04:34,565
+likely.
+
+70
+00:04:35,715 --> 00:04:38,778
+Quick check. Where does an intron begin, and where does it end?
+
+71
+00:04:43,778 --> 00:04:46,446
+It begins with GU, and it ends with AG.
+
+72
+00:04:48,596 --> 00:04:52,738
+Now, three patients. Case one. A man has eaten wild mushrooms.
+
+73
+00:04:52,738 --> 00:04:57,547
+He vomits after twelve hours. On day two, he feels well, and wants to go
+
+74
+00:04:57,547 --> 00:04:58,950
+home. What do you do?
+
+75
+00:05:03,950 --> 00:05:08,199
+Keep him in the hospital. Think of the death cap, watch the liver, and call
+
+76
+00:05:08,199 --> 00:05:09,672
+a transplant center early.
+
+77
+00:05:11,822 --> 00:05:16,089
+Case two. A baby of four months is floppy, and his tongue twitches.
+
+78
+00:05:16,089 --> 00:05:18,573
+But his eyes are bright, and he smiles.
+
+79
+00:05:18,573 --> 00:05:21,120
+He gets nusinersen. What does it change?
+
+80
+00:05:26,120 --> 00:05:30,617
+The splicing. Exon seven stays in the message, and more good protein is
+
+81
+00:05:30,617 --> 00:05:32,327
+made for his motor neurons.
+
+82
+00:05:34,477 --> 00:05:39,289
+Case three. A woman of 24 has painful joints, a rash on her cheeks, and
+
+83
+00:05:39,289 --> 00:05:42,950
+protein in her urine. The laboratory finds anti-Smith.
+
+84
+00:05:42,950 --> 00:05:45,051
+What does this antibody attack?
+
+85
+00:05:50,051 --> 00:05:52,990
+The spliceosome. And it's very typical of lupus.
+
+86
+00:05:55,141 --> 00:05:58,275
+So remember Milo. Polymerase two writes him.
+
+87
+00:05:58,275 --> 00:06:02,122
+The cap protects the front. The tail protects the end.
+
+88
+00:06:02,122 --> 00:06:05,613
+The big cut takes out the introns, from GU to AG.
+
+89
+00:06:05,613 --> 00:06:10,314
+The death cap stops our polymerase. Rifampin stops only the one of
+
+90
+00:06:10,314 --> 00:06:10,955
+bacteria.
+
+91
+00:06:11,456 --> 00:06:14,940
+This is MedPath Academy. Next: from gene to protein.
+
+92
+00:06:14,940 --> 00:06:17,486
+Who decides which gene is switched on?
