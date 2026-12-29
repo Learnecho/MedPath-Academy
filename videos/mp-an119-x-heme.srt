@@ -1,0 +1,443 @@
+1
+00:00:00,450 --> 00:00:03,808
+Ines is sixty two. Ten steps, and she must sit down.
+
+2
+00:00:03,808 --> 00:00:07,942
+Her face is pale, her heart is racing, and her kidneys are weak.
+
+3
+00:00:07,942 --> 00:00:11,494
+In her blood, almost half of the red cells are missing!
+
+4
+00:00:11,494 --> 00:00:15,304
+She has taken iron tablets for months, and nothing happens.
+
+5
+00:00:15,304 --> 00:00:15,563
+Why?
+
+6
+00:00:16,063 --> 00:00:18,728
+Because the bakery is closed! Meet Marla.
+
+7
+00:00:18,728 --> 00:00:21,979
+She is the bone marrow, a baker inside your bones.
+
+8
+00:00:21,979 --> 00:00:25,620
+Every second, she bakes more than two million red cells.
+
+9
+00:00:25,620 --> 00:00:28,610
+But a baker needs flour, and she needs orders.
+
+10
+00:00:28,610 --> 00:00:30,236
+Today, Marla has neither.
+
+11
+00:00:31,385 --> 00:00:35,275
+So here is the whole logic. Marla needs three ingredients:
+
+12
+00:00:35,275 --> 00:00:39,969
+iron for the color, and vitamin B twelve and folate to copy the D N A.
+
+13
+00:00:39,969 --> 00:00:44,260
+And three bosses call her. The kidney calls with erythropoietin:
+
+14
+00:00:44,260 --> 00:00:47,479
+more red cells! G C S F calls: more neutrophils!
+
+15
+00:00:47,479 --> 00:00:50,161
+And the liver calls with thrombopoietin:
+
+16
+00:00:50,161 --> 00:00:51,167
+more platelets!
+
+17
+00:00:51,667 --> 00:00:54,947
+One question decides every treatment. What is missing:
+
+18
+00:00:54,947 --> 00:00:59,076
+an ingredient, or a call? Look at the size of the cells, look at the
+
+19
+00:00:59,076 --> 00:01:03,509
+ferritin, and look for bleeding. Because without the cause, even the best
+
+20
+00:01:03,509 --> 00:01:05,331
+drug is only half a treatment.
+
+21
+00:01:06,481 --> 00:01:11,029
+Ingredient one: iron. Tablets give ferrous iron, and the gut takes it best
+
+22
+00:01:11,029 --> 00:01:14,963
+on an empty stomach. Once a day, or every second day, is enough.
+
+23
+00:01:14,963 --> 00:01:19,327
+Why? After each dose, the liver sends hepcidin, and hepcidin closes the
+
+24
+00:01:19,327 --> 00:01:23,752
+door for a day. More tablets only bring more stomach pain, constipation,
+
+25
+00:01:23,752 --> 00:01:27,317
+and black stool. Antacids, calcium, and tea keep iron out.
+
+26
+00:01:27,317 --> 00:01:31,067
+And iron itself blocks some antibiotics, and thyroid tablets.
+
+27
+00:01:31,567 --> 00:01:36,075
+And now we understand Ines. Sick kidneys and inflammation keep hepcidin
+
+28
+00:01:36,075 --> 00:01:39,504
+high, all the time. The door is shut, so tablets fail.
+
+29
+00:01:39,504 --> 00:01:43,060
+The answer: iron into the vein! It goes around the door.
+
+30
+00:01:43,060 --> 00:01:46,869
+Watch the patient, because rarely, a serious reaction comes.
+
+31
+00:01:46,869 --> 00:01:49,473
+Don't give it during a serious infection.
+
+32
+00:01:49,473 --> 00:01:52,076
+And after some products, phosphate falls.
+
+33
+00:01:53,226 --> 00:01:57,482
+Quick check. A woman with bowel inflammation takes iron tablets, but
+
+34
+00:01:57,482 --> 00:01:59,861
+nothing changes. What closes the door?
+
+35
+00:02:04,860 --> 00:02:07,204
+Hepcidin. So give the iron into the vein.
+
+36
+00:02:09,355 --> 00:02:12,752
+Ingredients two and three: vitamin B twelve, and folate.
+
+37
+00:02:12,752 --> 00:02:16,696
+Without them, the D N A copy is slow, and the cells grow too big.
+
+38
+00:02:16,696 --> 00:02:21,186
+Here is a famous trap. Give only folate to a patient without B twelve, and
+
+39
+00:02:21,186 --> 00:02:24,280
+the blood looks better. But the nerves go on dying!
+
+40
+00:02:24,280 --> 00:02:28,588
+So always check B twelve first. And in the first days of treatment, new
+
+41
+00:02:28,588 --> 00:02:31,015
+cells pull potassium in, so it can fall.
+
+42
+00:02:32,165 --> 00:02:36,535
+Now the calls. When the kidney is sick, erythropoietin is missing.
+
+43
+00:02:36,535 --> 00:02:40,706
+So we send a copy: epoetin, or darbepoetin, which lasts longer.
+
+44
+00:02:40,706 --> 00:02:44,612
+It wakes the young red cells, over a switch called JAK two.
+
+45
+00:02:44,612 --> 00:02:49,047
+But fill the iron store first. A call without flour bakes no bread.
+
+46
+00:02:49,547 --> 00:02:54,016
+And don't bake too much! If hemoglobin climbs too high, or too fast, blood
+
+47
+00:02:54,016 --> 00:02:58,425
+gets thick, and the pressure goes up. Then come clots, strokes, and heart
+
+48
+00:02:58,425 --> 00:03:01,444
+attacks. In some cancers, tumors even grow faster.
+
+49
+00:03:01,444 --> 00:03:05,974
+So the goal is not a normal number. In kidney disease, we stop near eleven.
+
+50
+00:03:05,974 --> 00:03:10,382
+A newer tablet, vadadustat, makes the body think it's on a high mountain,
+
+51
+00:03:10,382 --> 00:03:12,496
+so it makes its own erythropoietin.
+
+52
+00:03:13,646 --> 00:03:18,356
+Quick check. A man on dialysis gets epoetin, but hemoglobin doesn't rise.
+
+53
+00:03:18,356 --> 00:03:19,904
+What do you check first?
+
+54
+00:03:24,904 --> 00:03:27,607
+The iron. A call without flour bakes no bread.
+
+55
+00:03:29,757 --> 00:03:34,233
+Call two: G C S F. After strong chemotherapy, the neutrophils disappear,
+
+56
+00:03:34,233 --> 00:03:38,646
+and a small germ can kill. Filgrastim and pegfilgrastim make Marla bake
+
+57
+00:03:38,646 --> 00:03:41,692
+neutrophils faster, and send them out. The price:
+
+58
+00:03:41,692 --> 00:03:44,365
+the bones ache, because the bakery is full.
+
+59
+00:03:44,365 --> 00:03:48,592
+Rarely, the spleen can tear. So left belly pain, or pain in the left
+
+60
+00:03:48,592 --> 00:03:53,191
+shoulder, is an alarm. It also pushes stem cells into the blood, so we can
+
+61
+00:03:53,191 --> 00:03:53,999
+collect them.
+
+62
+00:03:55,149 --> 00:03:59,971
+Call three: thrombopoietin. In immune thrombocytopenia, the body eats its
+
+63
+00:03:59,971 --> 00:04:04,595
+own platelets. Steroids come first. If that's not enough, romiplostim,
+
+64
+00:04:04,595 --> 00:04:08,624
+eltrombopag, or avatrombopag press the thrombopoietin switch.
+
+65
+00:04:08,624 --> 00:04:12,719
+Too many platelets make clots. Eltrombopag can hurt the liver.
+
+66
+00:04:12,719 --> 00:04:16,748
+And milk and calcium catch it in the gut, so keep them apart.
+
+67
+00:04:17,898 --> 00:04:20,557
+And sometimes, the recipe itself is wrong.
+
+68
+00:04:20,557 --> 00:04:25,307
+In sickle cell disease, hemoglobin S makes stiff chains, and red cells bend
+
+69
+00:04:25,307 --> 00:04:29,423
+like a sickle. They block small vessels, and that hurts terribly.
+
+70
+00:04:29,423 --> 00:04:33,539
+Hydroxyurea switches the baby hemoglobin, hemoglobin F, on again.
+
+71
+00:04:33,539 --> 00:04:36,768
+F breaks the chains. Fewer crises, and longer life.
+
+72
+00:04:36,768 --> 00:04:39,808
+It slows D N A building, so the marrow can fall.
+
+73
+00:04:39,808 --> 00:04:42,531
+Count the blood, and avoid it in pregnancy.
+
+74
+00:04:43,031 --> 00:04:45,784
+L glutamine helps red cells against stress.
+
+75
+00:04:45,784 --> 00:04:50,396
+Crizanlizumab makes the vessel wall less sticky, but in a large study it
+
+76
+00:04:50,396 --> 00:04:55,135
+didn't beat placebo. Voxelotor is gone from the market since twenty twenty
+
+77
+00:04:55,135 --> 00:04:59,938
+four, because of safety. And for some patients, gene therapy can now switch
+
+78
+00:04:59,938 --> 00:05:01,539
+hemoglobin F on for life.
+
+79
+00:05:02,689 --> 00:05:06,209
+Quick check. How does hydroxyurea help in sickle cell disease?
+
+80
+00:05:11,209 --> 00:05:14,489
+It brings back hemoglobin F, and F breaks the chains.
+
+81
+00:05:16,639 --> 00:05:21,033
+One last danger. Every bag of blood brings iron, and the body has no exit
+
+82
+00:05:21,033 --> 00:05:25,428
+for it. After many bags, iron rusts the heart, the liver, and the glands.
+
+83
+00:05:25,428 --> 00:05:29,702
+So we send claws, called chelators. Deferoxamine goes under the skin or
+
+84
+00:05:29,702 --> 00:05:32,231
+into the vein, and can hurt ears and eyes.
+
+85
+00:05:32,231 --> 00:05:36,445
+Deferasirox is a tablet: watch the kidney, the liver, and the stomach.
+
+86
+00:05:36,445 --> 00:05:40,839
+Deferiprone is good for the heart, but it can switch off the neutrophils.
+
+87
+00:05:41,989 --> 00:05:45,938
+Back to Ines. First, iron into the vein, and Marla has flour.
+
+88
+00:05:45,938 --> 00:05:49,498
+Then, a small dose of darbepoetin, and the phone rings.
+
+89
+00:05:49,498 --> 00:05:52,929
+After one week, young red cells come out of the oven.
+
+90
+00:05:52,929 --> 00:05:56,230
+After two months, her hemoglobin is ten and a half.
+
+91
+00:05:56,230 --> 00:05:59,402
+And her doctor says: perfect. We stop right here.
+
+92
+00:05:59,902 --> 00:06:03,949
+Now she climbs to the third floor, and she isn't even angry that the
+
+93
+00:06:03,949 --> 00:06:08,412
+elevator is broken. And Marla? She takes a tray out of the oven, and sings.
+
+94
+00:06:09,562 --> 00:06:14,266
+Now, three patients. Case one. A man after chemotherapy gets filgrastim.
+
+95
+00:06:14,266 --> 00:06:18,970
+On day five, he has strong pain in his left upper belly, and in his left
+
+96
+00:06:18,970 --> 00:06:20,734
+shoulder. What do you fear?
+
+97
+00:06:25,734 --> 00:06:29,197
+A torn spleen. Stop the drug, and do an ultrasound now.
+
+98
+00:06:31,347 --> 00:06:34,844
+Case two. An older woman has big red cells, and numb feet.
+
+99
+00:06:34,844 --> 00:06:39,247
+Someone gave her only folate. Her blood is better, but now she can't walk
+
+100
+00:06:39,247 --> 00:06:40,815
+straight. What was missed?
+
+101
+00:06:45,815 --> 00:06:49,650
+Vitamin B twelve. Folate repaired the blood, but not the nerves.
+
+102
+00:06:51,800 --> 00:06:55,759
+Case three. A boy with thalassemia has had many transfusions.
+
+103
+00:06:55,759 --> 00:07:00,107
+His tablet is deferiprone. Today he has a fever, and a sore throat.
+
+104
+00:07:00,107 --> 00:07:02,118
+Which test do you need at once?
+
+105
+00:07:07,118 --> 00:07:10,149
+The neutrophil count. Deferiprone can switch them off.
+
+106
+00:07:12,300 --> 00:07:15,410
+So remember Marla. An ingredient, or a call?
+
+107
+00:07:15,410 --> 00:07:19,228
+Hepcidin closes the iron door, so go through the vein.
+
+108
+00:07:19,228 --> 00:07:23,894
+B twelve before folate. Epoetin: iron first, and stop near eleven.
+
+109
+00:07:23,894 --> 00:07:26,793
+Filgrastim: aching bones, and the spleen.
+
+110
+00:07:26,793 --> 00:07:31,742
+Hydroxyurea brings hemoglobin F. And chelators carry the old iron out.
+
+111
+00:07:32,242 --> 00:07:36,992
+This is MedPath Academy. Next: drugs that open the vessels of the lung.
