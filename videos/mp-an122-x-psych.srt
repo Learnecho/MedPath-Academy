@@ -1,0 +1,475 @@
+1
+00:00:00,450 --> 00:00:04,727
+Daniel is forty one, a teacher. He used to sing on his way to school.
+
+2
+00:00:04,727 --> 00:00:07,145
+For two months now, everything is gray.
+
+3
+00:00:07,145 --> 00:00:11,112
+He wakes up at four, food has no taste, and music is only noise.
+
+4
+00:00:11,112 --> 00:00:14,397
+He thinks he is weak. But he's ill. And there's help.
+
+5
+00:00:14,897 --> 00:00:17,845
+Meet Toni. She is serotonin, a little firefly.
+
+6
+00:00:17,845 --> 00:00:22,588
+She jumps out of one nerve cell, lights up the next one, and then, whoosh,
+
+7
+00:00:22,588 --> 00:00:26,689
+a pump sucks her back in. In Daniel's brain, the garden is dark.
+
+8
+00:00:26,689 --> 00:00:31,239
+So the first idea is simple: let the fireflies stay outside for longer.
+
+9
+00:00:32,389 --> 00:00:35,131
+Look at the garden between two nerve cells.
+
+10
+00:00:35,131 --> 00:00:39,339
+Three kinds of fireflies live here: serotonin, norepinephrine, and
+
+11
+00:00:39,339 --> 00:00:42,719
+dopamine. After the flash, two things take them away.
+
+12
+00:00:42,719 --> 00:00:47,501
+Pumps bring them home. And inside, an enzyme called M A O breaks them down.
+
+13
+00:00:47,501 --> 00:00:51,709
+Block the pump, or block the enzyme, and more light stays outside.
+
+14
+00:00:52,209 --> 00:00:56,659
+But here's the puzzle. The pump is blocked after some hours, and the mood
+
+15
+00:00:56,659 --> 00:01:01,048
+gets better only after weeks. Why? First, the brain pulls its own brake.
+
+16
+00:01:01,048 --> 00:01:05,437
+After two to four weeks, this brake gets tired, and nerve cells grow new
+
+17
+00:01:05,437 --> 00:01:09,277
+branches. So side effects come first, and the help comes later.
+
+18
+00:01:09,277 --> 00:01:12,569
+Tell this to every patient, or they'll stop too early!
+
+19
+00:01:13,719 --> 00:01:17,795
+Group one: the S S R Is. Sertraline, escitalopram, fluoxetine.
+
+20
+00:01:17,795 --> 00:01:22,463
+They put a cork into the serotonin pump, and touch almost nothing else.
+
+21
+00:01:22,463 --> 00:01:27,262
+So they're the first choice in depression, in panic, and in long anxiety.
+
+22
+00:01:27,262 --> 00:01:31,075
+And they're quite safe, even when somebody takes too much.
+
+23
+00:01:31,575 --> 00:01:35,142
+But serotonin has many jobs, so the side effects follow.
+
+24
+00:01:35,142 --> 00:01:38,136
+The gut: nausea, mostly in the first two weeks.
+
+25
+00:01:38,136 --> 00:01:42,850
+Sex: less desire, and a late orgasm. Platelets need serotonin, so bleeding
+
+26
+00:01:42,850 --> 00:01:46,226
+is easier, above all with painkillers like ibuprofen.
+
+27
+00:01:46,226 --> 00:01:50,876
+In older people, sodium can fall. And citalopram can make the Q T longer.
+
+28
+00:01:50,876 --> 00:01:54,252
+Don't stop suddenly, or the body feels electric zaps.
+
+29
+00:01:54,252 --> 00:01:58,010
+Fluoxetine leaves so slowly that it stops almost by itself.
+
+30
+00:01:59,160 --> 00:02:02,420
+Quick check. After five days of sertraline, a woman says:
+
+31
+00:02:02,420 --> 00:02:05,851
+I feel sick, and my mood is no better. What do you tell her?
+
+32
+00:02:10,851 --> 00:02:13,543
+The nausea will pass, and the help needs weeks.
+
+33
+00:02:13,543 --> 00:02:14,288
+Please go on.
+
+34
+00:02:16,439 --> 00:02:20,933
+Group two: the S N R Is. Venlafaxine and duloxetine close two pumps,
+
+35
+00:02:20,933 --> 00:02:25,890
+serotonin and norepinephrine. Norepinephrine also closes the gate for pain,
+
+36
+00:02:25,890 --> 00:02:28,732
+so they help with burning feet in diabetes.
+
+37
+00:02:28,732 --> 00:02:31,640
+But more norepinephrine means more pressure.
+
+38
+00:02:31,640 --> 00:02:36,530
+So measure the blood pressure. And venlafaxine is the hardest one to stop.
+
+39
+00:02:37,680 --> 00:02:40,447
+Group three, the old ones: the tricyclics.
+
+40
+00:02:40,447 --> 00:02:45,322
+Amitriptyline, nortriptyline. They close the same two pumps, but they also
+
+41
+00:02:45,322 --> 00:02:48,682
+touch everything else. Histamine: sleepy and heavy.
+
+42
+00:02:48,682 --> 00:02:53,557
+Alpha one: dizzy. Acetylcholine: dry mouth, no stool, no urine, confusion.
+
+43
+00:02:53,557 --> 00:02:57,312
+In small doses, they're good for nerve pain and migraine.
+
+44
+00:02:57,812 --> 00:03:02,100
+And in an overdose, they block the sodium channels of the heart.
+
+45
+00:03:02,100 --> 00:03:06,589
+The Q R S gets wide. Then come seizures, coma, and a deadly rhythm.
+
+46
+00:03:06,589 --> 00:03:09,805
+The rescue is sodium bicarbonate, into the vein.
+
+47
+00:03:09,805 --> 00:03:13,891
+It brings more sodium, and it pulls the drug off the channel.
+
+48
+00:03:13,891 --> 00:03:16,102
+Watch the Q R S get narrow again!
+
+49
+00:03:17,252 --> 00:03:21,263
+Quick check. A young man is asleep after an unknown tablet.
+
+50
+00:03:21,263 --> 00:03:25,682
+His pupils are wide, his skin is dry, and his Q R S is very wide.
+
+51
+00:03:25,682 --> 00:03:26,837
+What do you give?
+
+52
+00:03:31,837 --> 00:03:35,298
+Sodium bicarbonate. A wide Q R S tells you:
+
+53
+00:03:35,298 --> 00:03:36,103
+tricyclic.
+
+54
+00:03:38,254 --> 00:03:41,440
+Group four: the M A O blockers, like phenelzine.
+
+55
+00:03:41,440 --> 00:03:46,287
+Strong, but they need care. Old cheese, dry sausage, and tap beer contain
+
+56
+00:03:46,287 --> 00:03:49,539
+tyramine. Normally, M A O in the gut destroys it.
+
+57
+00:03:49,539 --> 00:03:53,589
+But now, tyramine gets into the blood, and throws out all the
+
+58
+00:03:53,589 --> 00:03:58,369
+norepinephrine at once. The pressure explodes, with a terrible headache.
+
+59
+00:03:58,369 --> 00:03:59,630
+Phentolamine helps.
+
+60
+00:04:00,780 --> 00:04:03,510
+And the second danger is too much light.
+
+61
+00:04:03,510 --> 00:04:08,559
+Mix two drugs that raise serotonin, like an S S R I with an M A O blocker,
+
+62
+00:04:08,559 --> 00:04:11,835
+with tramadol, or with the antibiotic linezolid.
+
+63
+00:04:11,835 --> 00:04:16,816
+Within hours, the patient shakes and sweats, the pupils are wide, the gut
+
+64
+00:04:16,816 --> 00:04:19,478
+runs, and the foot jumps like a spring.
+
+65
+00:04:19,478 --> 00:04:22,139
+That's clonus. It's serotonin syndrome!
+
+66
+00:04:22,139 --> 00:04:27,257
+Stop the drugs, cool, give a benzodiazepine, and if needed, cyproheptadine.
+
+67
+00:04:27,257 --> 00:04:31,693
+So wait two weeks between them, and after fluoxetine, five weeks.
+
+68
+00:04:32,843 --> 00:04:37,373
+And then, the special ones. Bupropion raises dopamine and norepinephrine.
+
+69
+00:04:37,373 --> 00:04:41,779
+No problem with sex, no extra weight, and it helps people stop smoking.
+
+70
+00:04:41,779 --> 00:04:46,123
+But it makes seizures easier, so never in epilepsy, or with bulimia or
+
+71
+00:04:46,123 --> 00:04:49,101
+anorexia. Mirtazapine brings sleep and appetite.
+
+72
+00:04:49,101 --> 00:04:51,584
+Good for a thin patient who can't sleep.
+
+73
+00:04:51,584 --> 00:04:56,114
+Trazodone is mostly used for sleep. An erection that doesn't end is rare,
+
+74
+00:04:56,114 --> 00:04:57,479
+but it's an emergency.
+
+75
+00:04:57,979 --> 00:05:02,078
+And there are new, fast ones. Esketamine, a nasal spray, works on
+
+76
+00:05:02,078 --> 00:05:06,556
+glutamate, within hours or days. But only in the clinic, because it can
+
+77
+00:05:06,556 --> 00:05:09,646
+make people sleepy, and far away from themselves.
+
+78
+00:05:09,646 --> 00:05:14,313
+And zuranolone, for two weeks after a birth, helps the brake of the brain,
+
+79
+00:05:14,313 --> 00:05:17,466
+GABA. No driving for twelve hours after each dose.
+
+80
+00:05:18,616 --> 00:05:21,081
+Three questions before the first tablet.
+
+81
+00:05:21,081 --> 00:05:25,333
+One: was there ever a time with too much energy, and almost no sleep?
+
+82
+00:05:25,333 --> 00:05:29,770
+Then it may be bipolar disorder, and an antidepressant alone can start a
+
+83
+00:05:29,770 --> 00:05:34,269
+mania. Two: how old is the patient? In people under twenty five, thoughts
+
+84
+00:05:34,269 --> 00:05:36,673
+of suicide can rise in the first weeks.
+
+85
+00:05:36,673 --> 00:05:39,138
+So see them early, and often. And three:
+
+86
+00:05:39,138 --> 00:05:41,110
+what else does the patient take?
+
+87
+00:05:42,260 --> 00:05:46,689
+Quick check. A man wants to stop smoking, and he fears problems with sex.
+
+88
+00:05:46,689 --> 00:05:49,965
+He has never had a seizure. Which antidepressant fits?
+
+89
+00:05:54,965 --> 00:05:57,476
+Bupropion. It leaves serotonin alone.
+
+90
+00:05:59,626 --> 00:06:04,333
+Back to Daniel. He starts sertraline, and he talks with a therapist every
+
+91
+00:06:04,333 --> 00:06:07,363
+week. Week one: his stomach is upset. Week two:
+
+92
+00:06:07,363 --> 00:06:11,361
+nothing. He wants to stop. But his doctor told him the secret:
+
+93
+00:06:11,361 --> 00:06:13,875
+first the side effects, then the light.
+
+94
+00:06:13,875 --> 00:06:18,260
+In week four, he sleeps until six. In week six, he hears a bird, and
+
+95
+00:06:18,260 --> 00:06:18,711
+smiles.
+
+96
+00:06:19,211 --> 00:06:21,770
+He feels well now. Does he stop? Not yet!
+
+97
+00:06:21,770 --> 00:06:26,388
+He goes on for at least six more months, because the illness likes to come
+
+98
+00:06:26,388 --> 00:06:30,881
+back. And then, he goes down slowly. This morning, he sang on his way to
+
+99
+00:06:30,881 --> 00:06:33,627
+school. The children say: a little too loud.
+
+100
+00:06:34,777 --> 00:06:38,286
+Now, three patients. Case one. A woman takes phenelzine.
+
+101
+00:06:38,286 --> 00:06:40,855
+At a party, she eats a lot of old cheese.
+
+102
+00:06:40,855 --> 00:06:44,990
+Now her head explodes, and her pressure is two hundred and twenty.
+
+103
+00:06:44,990 --> 00:06:45,867
+What happened?
+
+104
+00:06:50,867 --> 00:06:54,076
+Tyramine from the cheese threw out all her norepinephrine.
+
+105
+00:06:56,226 --> 00:07:00,771
+Case two. A woman takes sertraline. For an infection, she gets linezolid.
+
+106
+00:07:00,771 --> 00:07:04,693
+A few hours later, she sweats, has diarrhea, and her feet jump.
+
+107
+00:07:04,693 --> 00:07:05,939
+Which illness is it?
+
+108
+00:07:10,939 --> 00:07:14,971
+Serotonin syndrome. Linezolid is a hidden M A O blocker.
+
+109
+00:07:17,121 --> 00:07:21,661
+Case three. An eighty year old woman started citalopram three weeks ago.
+
+110
+00:07:21,661 --> 00:07:26,139
+Now she is confused, and she falls. Which blood test do you need first?
+
+111
+00:07:31,139 --> 00:07:34,764
+Sodium. An S S R I can make the body hold too much water.
+
+112
+00:07:36,914 --> 00:07:40,065
+So remember Toni. S S R Is close one pump:
+
+113
+00:07:40,065 --> 00:07:43,965
+first choice, but nausea, sex, bleeding, low sodium.
+
+114
+00:07:43,965 --> 00:07:46,890
+S N R Is close two: watch the pressure.
+
+115
+00:07:46,890 --> 00:07:50,115
+Tricyclics: a wide Q R S needs bicarbonate.
+
+116
+00:07:50,115 --> 00:07:53,866
+M A O blockers: no old cheese. Too much serotonin:
+
+117
+00:07:53,866 --> 00:07:56,566
+clonus. And above all: give it time.
+
+118
+00:07:57,066 --> 00:08:01,633
+This is MedPath Academy. Next: the drugs that quiet the voices, the
+
+119
+00:08:01,633 --> 00:08:02,656
+antipsychotics.
