@@ -1,0 +1,491 @@
+1
+00:00:00,450 --> 00:00:04,930
+Marek is fifty six. He runs for the bus, and suddenly, it feels like an
+
+2
+00:00:04,930 --> 00:00:09,410
+elephant sits on his chest. In his heart, a small plaque has torn open.
+
+3
+00:00:09,410 --> 00:00:12,502
+And now, thousands of platelets run to the crack.
+
+4
+00:00:12,502 --> 00:00:16,035
+They only want to help. But they are closing the artery!
+
+5
+00:00:16,535 --> 00:00:19,269
+Meet Acey. He is aspirin, a little stapler.
+
+6
+00:00:19,269 --> 00:00:22,829
+He finds the busiest enzyme in the platelet, and, click!
+
+7
+00:00:22,829 --> 00:00:27,344
+He staples it shut, for ever. One staple, and this platelet never makes
+
+8
+00:00:27,344 --> 00:00:28,361
+that call again.
+
+9
+00:00:29,511 --> 00:00:32,470
+First, the normal job. A vessel wall is torn.
+
+10
+00:00:32,470 --> 00:00:36,941
+Platelets land on it, and hold on with a rope, called von Willebrand
+
+11
+00:00:36,941 --> 00:00:40,031
+factor. Then they wake up, and shout two words:
+
+12
+00:00:40,031 --> 00:00:42,924
+thromboxane, and A D P. More platelets come.
+
+13
+00:00:42,924 --> 00:00:47,264
+At last, every platelet opens its hands, called two B three A, and
+
+14
+00:00:47,264 --> 00:00:49,499
+fibrinogen ties them all together.
+
+15
+00:00:49,999 --> 00:00:52,799
+So we have three places to stop a platelet.
+
+16
+00:00:52,799 --> 00:00:55,794
+Block the first shout. Block the second shout.
+
+17
+00:00:55,794 --> 00:00:58,399
+Or hold the hands. And here is the rule:
+
+18
+00:00:58,399 --> 00:01:01,849
+in fast arteries, clots are white, full of platelets.
+
+19
+00:01:01,849 --> 00:01:06,538
+There, we use these drugs. In slow veins, clots are red, full of fibrin.
+
+20
+00:01:06,538 --> 00:01:08,491
+There, we need anticoagulants.
+
+21
+00:01:09,641 --> 00:01:14,429
+Door one: COX one. This enzyme turns arachidonic acid into thromboxane.
+
+22
+00:01:14,429 --> 00:01:17,801
+Aspirin puts an acetyl group on it, like a staple.
+
+23
+00:01:17,801 --> 00:01:21,443
+Other painkillers only sit in the door for some hours.
+
+24
+00:01:21,443 --> 00:01:26,298
+Aspirin locks it. And a platelet has no nucleus, so it can't build a new
+
+25
+00:01:26,298 --> 00:01:28,928
+enzyme. The block lasts its whole life:
+
+26
+00:01:28,928 --> 00:01:30,142
+seven to ten days.
+
+27
+00:01:30,641 --> 00:01:35,361
+But why such a small dose? Because the vessel wall also uses COX, to make a
+
+28
+00:01:35,361 --> 00:01:38,823
+brake, called prostacyclin. And the wall has a nucleus.
+
+29
+00:01:38,823 --> 00:01:43,543
+It simply makes new enzyme. So a low dose, once a day, stops the shout, and
+
+30
+00:01:43,543 --> 00:01:47,130
+spares the brake. And if a patient takes ibuprofen first?
+
+31
+00:01:47,130 --> 00:01:51,032
+Then ibuprofen sits in the door, and the stapler can't get in.
+
+32
+00:01:52,182 --> 00:01:56,500
+The price comes from the same door. The stomach needs COX one for its
+
+33
+00:01:56,500 --> 00:02:00,818
+mucus. So: ulcers, and bleeding. In some people with asthma and nasal
+
+34
+00:02:00,818 --> 00:02:05,137
+polyps, the blocked road pushes everything into leukotrienes, and the
+
+35
+00:02:05,137 --> 00:02:09,455
+airways close. And children with the flu or chickenpox should not get
+
+36
+00:02:09,455 --> 00:02:13,460
+aspirin, because Reye syndrome can hurt the liver and the brain.
+
+37
+00:02:13,960 --> 00:02:16,661
+So, does every healthy person need aspirin?
+
+38
+00:02:16,661 --> 00:02:21,310
+No! After a heart attack, a stroke from a clot, or a stent, the benefit is
+
+39
+00:02:21,310 --> 00:02:25,896
+clear. But in a healthy older person, it brings more bleeding, and little
+
+40
+00:02:25,896 --> 00:02:26,210
+help.
+
+41
+00:02:27,360 --> 00:02:30,411
+Quick check. Aspirin leaves the blood in less than an hour.
+
+42
+00:02:30,411 --> 00:02:31,859
+Why does it work for a week?
+
+43
+00:02:36,859 --> 00:02:40,673
+Because the enzyme is closed for ever, and a platelet can't make a new one.
+
+44
+00:02:42,823 --> 00:02:46,167
+Door two: the A D P receptor, called P two Y twelve.
+
+45
+00:02:46,167 --> 00:02:50,282
+Clopidogrel and prasugrel close it for the life of the platelet.
+
+46
+00:02:50,282 --> 00:02:54,076
+But both are prodrugs. The liver must switch them on first.
+
+47
+00:02:54,076 --> 00:02:57,163
+Clopidogrel needs the enzyme CYP two C nineteen.
+
+48
+00:02:57,163 --> 00:03:01,279
+Some people have a weak version, and then the drug hardly works.
+
+49
+00:03:01,279 --> 00:03:05,073
+Omeprazole blocks this enzyme, too. So choose pantoprazole.
+
+50
+00:03:05,573 --> 00:03:10,060
+Prasugrel is stronger. But never after a stroke or a T I A, because the
+
+51
+00:03:10,060 --> 00:03:14,610
+brain can bleed. Ticagrelor needs no switch in the liver, and it lets go
+
+52
+00:03:14,610 --> 00:03:18,465
+again. It can bring a strange short breath, and a slow pulse.
+
+53
+00:03:18,465 --> 00:03:23,015
+And cangrelor goes into the vein. It works in minutes, and an hour after
+
+54
+00:03:23,015 --> 00:03:24,279
+the drip, it's gone.
+
+55
+00:03:25,429 --> 00:03:27,827
+A new stent is bare metal in the blood.
+
+56
+00:03:27,827 --> 00:03:30,963
+Until the wall grows over it, it invites platelets.
+
+57
+00:03:30,963 --> 00:03:35,206
+So after a stent, we close both doors: aspirin, plus a P two Y twelve
+
+58
+00:03:35,206 --> 00:03:38,404
+blocker. After a heart attack, usually for one year.
+
+59
+00:03:38,404 --> 00:03:42,032
+If the bleeding risk is high, shorter. And the big mistake?
+
+60
+00:03:42,032 --> 00:03:46,582
+Stopping alone, after a few weeks. Then the stent can close in one moment!
+
+61
+00:03:47,732 --> 00:03:50,310
+Quick check. A man had a stroke last year.
+
+62
+00:03:50,310 --> 00:03:53,256
+Now he gets a stent. Which drug must he not get?
+
+63
+00:03:58,256 --> 00:04:02,487
+Prasugrel. After a stroke or a T I A, it can make the brain bleed.
+
+64
+00:04:04,637 --> 00:04:09,325
+Door three: the hands. Eptifibatide and tirofiban sit on two B three A, so
+
+65
+00:04:09,325 --> 00:04:12,112
+fibrinogen can't tie the platelets together.
+
+66
+00:04:12,112 --> 00:04:15,596
+It's the last step of all, so the block is very strong.
+
+67
+00:04:15,596 --> 00:04:19,271
+We use them only in the vein, around a catheter treatment.
+
+68
+00:04:19,271 --> 00:04:23,071
+And count the platelets, because they can fall within hours.
+
+69
+00:04:23,571 --> 00:04:28,347
+And then, the quiet ones. Dipyridamole and cilostazol keep cyclic A M P
+
+70
+00:04:28,347 --> 00:04:32,047
+high, and a platelet with much cyclic A M P stays calm.
+
+71
+00:04:32,047 --> 00:04:35,141
+They also open the vessels, so the head hurts.
+
+72
+00:04:35,141 --> 00:04:38,841
+Cilostazol helps people whose legs hurt when they walk.
+
+73
+00:04:38,841 --> 00:04:40,657
+But never in heart failure!
+
+74
+00:04:41,807 --> 00:04:46,183
+Sometimes, the clot is already there, and we can't reach it in time.
+
+75
+00:04:46,183 --> 00:04:49,786
+Then we need scissors. In every clot sleeps plasminogen.
+
+76
+00:04:49,786 --> 00:04:53,712
+Alteplase and tenecteplase sit on the fibrin, and wake it up.
+
+77
+00:04:53,712 --> 00:04:56,479
+Now it's plasmin, and plasmin cuts the net.
+
+78
+00:04:56,479 --> 00:05:00,340
+Tenecteplase lives longer, so one quick injection is enough.
+
+79
+00:05:00,840 --> 00:05:04,216
+But these scissors are blind. They cut the good clots, too.
+
+80
+00:05:04,216 --> 00:05:07,993
+So before you give them in a stroke, look at the brain with a C T.
+
+81
+00:05:07,993 --> 00:05:11,198
+No blood in the brain, and within four and a half hours.
+
+82
+00:05:11,198 --> 00:05:15,433
+Not with active bleeding, not after an earlier bleed in the brain, and not
+
+83
+00:05:15,433 --> 00:05:19,496
+with a torn aorta. In a heart attack, the catheter is better, if it can
+
+84
+00:05:19,496 --> 00:05:20,755
+come within two hours.
+
+85
+00:05:21,905 --> 00:05:25,351
+Quick check. For one hour, a woman can't move her right arm.
+
+86
+00:05:25,351 --> 00:05:27,993
+What must you do before you give tenecteplase?
+
+87
+00:05:32,993 --> 00:05:36,611
+Scan the brain. From outside, a bleed looks just like a clot.
+
+88
+00:05:38,761 --> 00:05:43,239
+And when the scissors cut too much? Tranexamic acid looks like lysine, the
+
+89
+00:05:43,239 --> 00:05:45,659
+place where plasmin holds on to the net.
+
+90
+00:05:45,659 --> 00:05:48,140
+So plasmin falls off, and the clot stays.
+
+91
+00:05:48,140 --> 00:05:51,771
+It helps after accidents, after birth, and in heavy periods.
+
+92
+00:05:51,771 --> 00:05:55,704
+After an accident, or a birth, give it early, within three hours.
+
+93
+00:05:55,704 --> 00:05:58,184
+Only into the vein, never near the spine.
+
+94
+00:05:58,184 --> 00:06:00,060
+That mistake has killed people.
+
+95
+00:06:01,210 --> 00:06:04,948
+Back to Marek. His E C G shows that an artery is closed.
+
+96
+00:06:04,948 --> 00:06:08,819
+He chews his aspirin, because chewed aspirin works faster.
+
+97
+00:06:08,819 --> 00:06:13,624
+He gets ticagrelor, and heparin. After forty minutes, the catheter opens
+
+98
+00:06:13,624 --> 00:06:18,430
+the artery, and a stent holds it open. The elephant stands up, and walks
+
+99
+00:06:18,430 --> 00:06:18,764
+away.
+
+100
+00:06:19,263 --> 00:06:23,617
+Three months later, he feels great, and wants to stop all his tablets.
+
+101
+00:06:23,617 --> 00:06:26,416
+But Acey shakes his head. Not yet, my friend!
+
+102
+00:06:26,416 --> 00:06:30,894
+So Marek stays on both. And now, he leaves home five minutes earlier for
+
+103
+00:06:30,894 --> 00:06:31,391
+the bus.
+
+104
+00:06:32,541 --> 00:06:36,805
+Now, three patients. Case one. A woman has asthma and nasal polyps.
+
+105
+00:06:36,805 --> 00:06:41,386
+She takes aspirin for a headache. Half an hour later, she can't breathe.
+
+106
+00:06:41,386 --> 00:06:42,277
+What happened?
+
+107
+00:06:47,277 --> 00:06:51,613
+Too many leukotrienes. COX is blocked, so everything takes the other road.
+
+108
+00:06:53,763 --> 00:06:57,044
+Case two. A man takes clopidogrel after a stent.
+
+109
+00:06:57,044 --> 00:06:59,778
+Then he gets omeprazole for his stomach.
+
+110
+00:06:59,778 --> 00:07:02,649
+Some weeks later, a clot closes the stent.
+
+111
+00:07:02,649 --> 00:07:02,923
+Why?
+
+112
+00:07:07,923 --> 00:07:11,536
+Omeprazole blocks the enzyme that switches clopidogrel on.
+
+113
+00:07:13,686 --> 00:07:16,583
+Case three. A woman gets alteplase for a stroke.
+
+114
+00:07:16,583 --> 00:07:21,110
+After forty minutes, her head hurts badly, she vomits, and she gets sleepy.
+
+115
+00:07:21,110 --> 00:07:22,378
+What do you do first?
+
+116
+00:07:27,378 --> 00:07:31,511
+Stop the drug, and scan the brain. If it bleeds, give back fibrinogen.
+
+117
+00:07:33,661 --> 00:07:38,438
+So remember Acey. Aspirin staples COX one, for the life of the platelet.
+
+118
+00:07:38,438 --> 00:07:43,347
+The grels close the A D P door: clopidogrel needs the liver, and prasugrel
+
+119
+00:07:43,347 --> 00:07:47,726
+never after a stroke. The hands are held only in the catheter lab.
+
+120
+00:07:47,726 --> 00:07:52,304
+Cilostazol, never in heart failure. Alteplase wakes the scissors, and
+
+121
+00:07:52,304 --> 00:07:54,427
+tranexamic acid holds them back.
+
+122
+00:07:54,926 --> 00:07:59,509
+This is MedPath Academy. Next: the drugs that help the body build new
+
+123
+00:07:59,509 --> 00:07:59,908
+blood.
