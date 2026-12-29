@@ -1,0 +1,35 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A woman of twenty-nine. Her last period was six weeks ago. There's a little blood, and pain, low on the left side. Then, suddenly, she faints. Her pressure is falling. And now, even the tip of her shoulder hurts. Why the shoulder? And where is all her blood?"),
+("hook","b","Ask Trudy. She's a trophoblast, the cell that builds the placenta. An embryo needs food. So Trudy digs into the wall of the uterus, until she reaches the mother's blood. And that's this whole lesson, in one question: where does she dig, and how deep? In the right place, and at the right depth, everything is fine. In the wrong place, too shallow, or too deep: trouble."),
+("ect","a","Wrong place, number one: the tube. It's called an ectopic pregnancy, and it mostly sits in the ampulla, the wide part. Usually, the tube was damaged before, by an infection, an operation, or smoking. So the embryo gets stuck, and Trudy starts to dig, right there. But the wall of the tube is thin! She digs into a vessel, and the tube bursts. Blood fills the belly, up to the diaphragm. And its nerve comes from the neck, just like the skin of the shoulder. That's why the shoulder hurts!"),
+("ect","b","So: a positive pregnancy test, pain, and nothing in the uterus? It's an ectopic pregnancy, until you've proved that it isn't. If she's stable, methotrexate can help. It stops cells that divide fast. If she's bleeding inside, she needs surgery, now. And check her blood group. If she's Rh negative, think of anti-D."),
+("mis","a","Sometimes Trudy digs in the right place, and the pregnancy ends anyway: a miscarriage. It's common, and it's almost never the woman's fault. The most frequent cause: the embryo has the wrong number of chromosomes. The risk rises with her age. If it happens again and again, look for a reason: antiphospholipid syndrome, the shape of the uterus, the thyroid, or diabetes."),
+("mis","b","And the names? Look at the cervix. She bleeds, but the cervix is closed, and the heart is beating: threatened. The cervix is open: inevitable. A part of the tissue stays inside: incomplete. No heartbeat, but everything is still inside: missed. And if there's fever, it's septic. That's an emergency!"),
+("ck1","a","Quick check. The pregnancy test is positive. She has pain on one side, and the uterus is empty. What is it, until you've proved that it isn't?"),
+("ck1","b","An ectopic pregnancy."),
+("prev","a","Wrong place, number two: too low. The placenta sits on the way out, right over the cervix. That's placenta previa. Late in pregnancy, the lower uterus stretches, and vessels tear. So the blood is bright red, there's no pain, and the uterus is soft. And remember: no finger in the vagina, until the ultrasound shows where the placenta is!"),
+("abr","a","And now the opposite. The placenta sits in the right place, but it comes off too early: placental abruption. Blood collects behind it. So it hurts, and the uterus gets as hard as a board. The baby is in danger. And be careful: a lot of the blood can stay hidden! The causes are high blood pressure, an accident, smoking, or cocaine. And it can use up the clotting factors. That's called DIC."),
+("acc","a","And what if Trudy digs too deep? Normally, a soft layer stops her, the decidua. But on the scar of an old cesarean, this layer is missing. So she grows on, into the muscle. Attached to the muscle: accreta. Into the muscle: increta. Right through it: percreta, sometimes into the bladder. After the birth, the placenta doesn't come off. If you pull, she can bleed to death. So the alarm is this: placenta previa, plus an old cesarean scar. Then plan the birth: the right hospital, and enough blood. Often, the uterus has to come out."),
+("pre","a","And now, the big one: too shallow. Normally, Trudy opens the spiral arteries, and makes them wide, like a river. In preeclampsia, she doesn't get far enough. The arteries stay narrow, and the placenta is hungry. So it sends an alarm into the mother's blood. The alarm is a protein that catches VEGF, the food for all vessel walls. And now, the vessels suffer everywhere. They get tight: high blood pressure. They leak: protein in the urine."),
+("pre","b","It starts after week twenty. Watch out for a bad headache, flickering eyes, and pain under the right ribs. If she has a seizure, it's eclampsia. Give magnesium. And then there's HELLP: red cells break, liver enzymes rise, and platelets fall. So what's the cure? The placenta has to come out. That means birth, at the right moment. Until then: lower the pressure, and protect the brain with magnesium. And the baby? It gets too little food, and stays too small."),
+("ck2","a","Quick check. Week thirty-six. Sudden pain, some blood, and the uterus is as hard as a board. What is it?"),
+("ck2","b","Placental abruption. Pain, and hard."),
+("ck3","a","Quick check. A woman has an old cesarean scar, and now the placenta sits right on top of it. What are you afraid of?"),
+("ck3","b","Placenta accreta. It won't come off."),
+("case1","a","Three patients. Case one. Week thirty-four. The pressure is one sixty-eight over one twelve. She has a headache, and pain under the right ribs. Platelets are low, liver enzymes are high, and red cells are broken. What is it?"),
+("case1","b","Severe preeclampsia, with HELLP."),
+("case2","a","Case two. Week thirty-two. Suddenly, there's bright red blood. She has no pain, and the uterus is soft. What do you do first?"),
+("case2","b","An ultrasound. No finger before that!"),
+("case3","a","Case three. Week eight. She bleeds a little. The cervix is closed. On the ultrasound, the heart is beating. What is it?"),
+("case3","b","A threatened miscarriage. It can still go well."),
+("end","a","So, Trudy's list. In the tube: ectopic. Too low, no pain: previa. Off too early, pain, and hard as a board: abruption. Too deep, on a scar: accreta. Too shallow: preeclampsia. And lost early: mostly chromosomes."),
+("end","b","This is MedPath Academy. Our patient was in surgery twenty minutes later, and she lived. Two years later, Trudy found the right place. So: a positive test, and pain? Find the pregnancy! Next: when the placenta grows, but there's no baby."),
+]
+SAY=[("MedPath","Med Path"),("DIC","D I C"),("VEGF","vedge-eff"),("HELLP","help"),("Rh ","R H ")]
+IPA={"trudy":"tɹˈuːdi","trophoblast":"tɹˈoʊfəblˌæst","ectopic":"ɛktˈɑːpɪk","ampulla":"æmpjˈuːlə","embryo":"ˈɛmbɹioʊ","diaphragm":"dˈaɪəfɹˌæm","methotrexate":"mˌɛθətɹˈɛkseɪt","antiphospholipid":"ˌæntifˌɑːsfoʊlˈɪpɪd","placenta":"pləsˈɛntə","previa":"pɹˈiːviə","abruption":"əbɹˈʌpʃən","decidua":"dɪsˈɪdʒuːə","cesarean":"sɪzˈɛɹiən","accreta":"əkɹˈiːɾə","increta":"ɪnkɹˈiːɾə","percreta":"pɚkɹˈiːɾə","eclampsia":"ɪklˈæmpsiə","vedge-eff":"vˈɛdʒˌɛf","cervix":"sˈɜːvɪks","magnesium":"mæɡnˈiːziəm","anti-d":"ˌænti dˈiː","septic":"sˈɛptɪk"}
+MED=1
+KEY=-4
+BPM=90
+POPS=[("acc","a",.33),("acc","a",.4),("acc","a",.46),("mis","b",.2),("mis","b",.35)]
+HITS=[("hook","a",.45),("ect","a",.62)]
