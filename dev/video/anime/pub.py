@@ -20,5 +20,5 @@ for i in range(60):
     q=sp.check_output(['gh','api','repos/Learnecho/MedPath-Academy/actions/runs?per_page=5','-q','[.workflow_runs[]|select(.status!="completed")]|length'],text=True).strip()
     if q=='0':break
     time.sleep(15)
-run('git','pull','-q','--rebase');run('git','push','-q','origin','HEAD:main');print(vid,v,'pushed');sys.stdout.flush()
+run('git','pull','-q','--rebase','--autostash');run('git','push','-q','origin','HEAD:main');print(vid,v,'pushed');sys.stdout.flush()
 run('bash','dev/video/anime/live.sh',vid,v)
