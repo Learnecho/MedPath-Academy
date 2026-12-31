@@ -1,0 +1,439 @@
+1
+00:00:00,450 --> 00:00:03,590
+Six days ago, Timo slept in a tent. He's seven.
+
+2
+00:00:03,590 --> 00:00:06,595
+A tick sat behind his ear, and nobody saw it.
+
+3
+00:00:06,595 --> 00:00:11,405
+Now he has a high fever, a terrible headache, and small red spots on his
+
+4
+00:00:11,405 --> 00:00:15,079
+wrists and ankles. The germ hides inside his own cells.
+
+5
+00:00:15,079 --> 00:00:18,753
+Penicillin can't reach it there. And every hour counts.
+
+6
+00:00:19,253 --> 00:00:23,188
+Meet Rita. She is a bacterial ribosome, a knitting machine.
+
+7
+00:00:23,188 --> 00:00:26,256
+All day long, she knits proteins for the germ:
+
+8
+00:00:26,256 --> 00:00:31,191
+its tools, its pumps, and its poisons. If Rita stops, the germ can't grow.
+
+9
+00:00:31,191 --> 00:00:35,326
+She has two parts. The small one, thirty S, reads the message.
+
+10
+00:00:35,326 --> 00:00:37,927
+The large one, fifty S, ties the chain.
+
+11
+00:00:39,077 --> 00:00:43,912
+Our cells have ribosomes, too. But ours are bigger, eighty S, and they have
+
+12
+00:00:43,912 --> 00:00:47,845
+another shape. So a drug can stop Rita, and leave ours alone.
+
+13
+00:00:47,845 --> 00:00:52,487
+With one problem. In our cells live the mitochondria, and long ago, they
+
+14
+00:00:52,487 --> 00:00:55,453
+were bacteria. Their ribosomes look like Rita.
+
+15
+00:00:55,453 --> 00:00:58,354
+Remember this. It explains many side effects.
+
+16
+00:00:59,504 --> 00:01:03,913
+Rita works in four steps. First, her two halves come together around the
+
+17
+00:01:03,913 --> 00:01:08,199
+message. Then, a carrier brings the next bead to her first seat, the A
+
+18
+00:01:08,199 --> 00:01:10,832
+site. Then, she ties the bead to the chain.
+
+19
+00:01:10,832 --> 00:01:15,363
+And then she moves one step on, and the chain slides out through a tunnel.
+
+20
+00:01:15,363 --> 00:01:17,690
+Four steps, and four ways to stop her.
+
+21
+00:01:18,840 --> 00:01:23,684
+First, the small part. Aminoglycosides, like gentamicin, tobramycin, and
+
+22
+00:01:23,684 --> 00:01:26,375
+amikacin, make Rita misread the message.
+
+23
+00:01:26,375 --> 00:01:31,219
+The wrong proteins tear the membrane. So these drugs don't only stop the
+
+24
+00:01:31,219 --> 00:01:34,717
+germ, they kill it. But to get in, they need oxygen.
+
+25
+00:01:34,717 --> 00:01:39,628
+So they can't hit anaerobes. And a cell-wall drug opens the way for them.
+
+26
+00:01:40,129 --> 00:01:42,762
+The higher the peak, the better they kill.
+
+27
+00:01:42,762 --> 00:01:46,648
+So often, we give one big dose a day, and then the body rests.
+
+28
+00:01:46,648 --> 00:01:51,225
+Because they collect in two places: the kidney tubule, and the hair cells
+
+29
+00:01:51,225 --> 00:01:53,795
+of the inner ear. The kidney often heals.
+
+30
+00:01:53,795 --> 00:01:56,867
+The ear often doesn't. Furosemide makes it worse.
+
+31
+00:01:56,867 --> 00:01:59,876
+And they weaken the signal from nerve to muscle.
+
+32
+00:01:59,876 --> 00:02:01,694
+So, not in myasthenia gravis.
+
+33
+00:02:02,844 --> 00:02:05,947
+Next, the tetracyclines, above all doxycycline.
+
+34
+00:02:05,947 --> 00:02:09,249
+They block the first seat, so no carrier can land.
+
+35
+00:02:09,249 --> 00:02:13,806
+They go deep into our own cells, and catch the germs that hide there:
+
+36
+00:02:13,806 --> 00:02:18,560
+the tick germs, and chlamydia. They also treat Lyme disease, Mycoplasma,
+
+37
+00:02:18,560 --> 00:02:22,919
+and acne. And tigecycline is the big brother, only for hard cases.
+
+38
+00:02:23,419 --> 00:02:27,901
+But they hold on to metals. So no milk, no iron, and no antacid together
+
+39
+00:02:27,901 --> 00:02:32,321
+with the tablet. They also hold the calcium in growing teeth, and color
+
+40
+00:02:32,321 --> 00:02:36,678
+them. So usually not in pregnancy, and not for long in small children.
+
+41
+00:02:36,678 --> 00:02:41,347
+The skin burns faster in the sun. And take it sitting up, with a full glass
+
+42
+00:02:41,347 --> 00:02:43,588
+of water, or it burns the food pipe.
+
+43
+00:02:44,738 --> 00:02:48,737
+Quick check. A woman takes doxycycline with a big glass of milk.
+
+44
+00:02:48,737 --> 00:02:51,110
+Her infection doesn't get better. Why?
+
+45
+00:02:56,110 --> 00:02:59,718
+Calcium holds the drug in the gut. It never reaches the blood.
+
+46
+00:03:01,868 --> 00:03:06,458
+Now, the large part. Macrolides, like azithromycin, clarithromycin, and
+
+47
+00:03:06,458 --> 00:03:10,208
+erythromycin, sit in the tunnel, and the chain gets stuck.
+
+48
+00:03:10,208 --> 00:03:13,440
+They treat atypical pneumonia, and whooping cough.
+
+49
+00:03:13,440 --> 00:03:18,159
+All of them can make the Q T long, so look at the E C G, and at the other
+
+50
+00:03:18,159 --> 00:03:21,003
+drugs. Erythromycin also pushes the stomach.
+
+51
+00:03:21,503 --> 00:03:26,784
+And look at the liver. Clarithromycin and erythromycin block the enzyme C Y
+
+52
+00:03:26,784 --> 00:03:31,430
+P three A four. So simvastatin climbs, and the muscles break down.
+
+53
+00:03:31,430 --> 00:03:34,528
+Many other drugs climb too, like tacrolimus.
+
+54
+00:03:34,528 --> 00:03:36,640
+Azithromycin hardly does that.
+
+55
+00:03:37,790 --> 00:03:42,246
+Clindamycin sits next door. It's good against staph in the skin, and
+
+56
+00:03:42,246 --> 00:03:45,129
+against anaerobes in the mouth and the lung.
+
+57
+00:03:45,129 --> 00:03:48,536
+In a dangerous strep infection, it stops the poison.
+
+58
+00:03:48,536 --> 00:03:51,418
+But it also kills the good germs in the gut.
+
+59
+00:03:51,418 --> 00:03:54,760
+Then C diff grows: fever, cramps, and watery stool.
+
+60
+00:03:54,760 --> 00:03:59,281
+So stop it, if you can, and give fidaxomicin, or vancomycin by mouth.
+
+61
+00:04:00,431 --> 00:04:03,734
+Linezolid stops step one: the two halves never meet.
+
+62
+00:04:03,734 --> 00:04:08,497
+It works against MRSA, even in the lung, and against resistant enterococci.
+
+63
+00:04:08,497 --> 00:04:13,007
+But remember the mitochondria! After two weeks, the platelets can fall.
+
+64
+00:04:13,007 --> 00:04:16,627
+Later, nerves and eyes can suffer, and lactate can climb.
+
+65
+00:04:16,627 --> 00:04:20,819
+And it blocks M A O a little. Together with an antidepressant like
+
+66
+00:04:20,819 --> 00:04:22,852
+sertraline, serotonin can storm.
+
+67
+00:04:24,002 --> 00:04:27,656
+And the old one: chloramphenicol. It stops the knot itself.
+
+68
+00:04:27,656 --> 00:04:31,062
+In rare people, it shuts down the bone marrow, forever.
+
+69
+00:04:31,062 --> 00:04:34,840
+And newborns can't clear it, because their liver isn't ready.
+
+70
+00:04:34,840 --> 00:04:37,998
+They turn gray, cold, and limp: gray baby syndrome.
+
+71
+00:04:37,998 --> 00:04:40,909
+So we use it only when nothing better is there.
+
+72
+00:04:42,059 --> 00:04:45,446
+How does the germ save Rita? It pumps tetracycline out.
+
+73
+00:04:45,446 --> 00:04:48,895
+It puts a cap on gentamicin, so it doesn't fit any more.
+
+74
+00:04:48,895 --> 00:04:53,391
+Or it puts a small flag on the tunnel. Then the macrolides slide off, and
+
+75
+00:04:53,391 --> 00:04:56,840
+clindamycin can too. The lab can see it with the D test:
+
+76
+00:04:56,840 --> 00:05:00,042
+one side of the circle gets flat, like the letter D.
+
+77
+00:05:01,192 --> 00:05:05,656
+Quick check. A man takes sertraline. Now he has pneumonia from MRSA.
+
+78
+00:05:05,656 --> 00:05:08,610
+Which antibiotic can bring a serotonin storm?
+
+79
+00:05:13,610 --> 00:05:16,031
+Linezolid. It blocks M A O a little.
+
+80
+00:05:18,181 --> 00:05:23,008
+Quick check. After nine days of gentamicin and furosemide, the room spins,
+
+81
+00:05:23,008 --> 00:05:26,336
+and a woman can't hear high tones. What is damaged?
+
+82
+00:05:31,336 --> 00:05:32,893
+The hair cells of her inner ear.
+
+83
+00:05:35,043 --> 00:05:38,659
+Back to Timo. The doctor doesn't wait for a blood test.
+
+84
+00:05:38,659 --> 00:05:41,487
+She starts doxycycline on the same evening.
+
+85
+00:05:41,487 --> 00:05:44,774
+Inside his cells, the drug finds the hiding germs.
+
+86
+00:05:44,774 --> 00:05:48,587
+It sits down on Rita's first seat. And the knitting stops.
+
+87
+00:05:48,587 --> 00:05:50,823
+Two days later, the fever is gone.
+
+88
+00:05:51,322 --> 00:05:54,000
+But his mother asks: what about his teeth?
+
+89
+00:05:54,000 --> 00:05:57,316
+The doctor smiles. A short course doesn't harm them.
+
+90
+00:05:57,316 --> 00:06:00,632
+And with this tick fever, it saves lives at any age.
+
+91
+00:06:00,632 --> 00:06:03,246
+Timo smiles too, and shows all his teeth.
+
+92
+00:06:03,246 --> 00:06:06,115
+One is missing! But that was the tooth fairy.
+
+93
+00:06:07,266 --> 00:06:12,057
+Now, three patients. Case one. A woman has myasthenia gravis, and now a
+
+94
+00:06:12,057 --> 00:06:16,106
+kidney infection. Which antibiotic could stop her breathing?
+
+95
+00:06:21,107 --> 00:06:24,428
+Gentamicin. It weakens the signal from nerve to muscle.
+
+96
+00:06:26,578 --> 00:06:31,548
+Case two. A man takes simvastatin. For his lungs, he gets clarithromycin.
+
+97
+00:06:31,548 --> 00:06:35,497
+Four days later, his muscles hurt, and his urine is brown.
+
+98
+00:06:35,497 --> 00:06:35,769
+Why?
+
+99
+00:06:40,769 --> 00:06:43,492
+Clarithromycin blocks C Y P three A four.
+
+100
+00:06:43,492 --> 00:06:46,283
+The statin climbed, and muscle broke down.
+
+101
+00:06:48,433 --> 00:06:51,780
+Case three. A boy has a skin abscess with staph.
+
+102
+00:06:51,780 --> 00:06:56,732
+Erythromycin fails. Clindamycin looks good, but the D test is positive.
+
+103
+00:06:56,732 --> 00:06:58,405
+Do you give clindamycin?
+
+104
+00:07:03,405 --> 00:07:06,769
+No. The germ can switch on resistance during the treatment.
+
+105
+00:07:08,920 --> 00:07:14,515
+So remember Rita. Thirty S: aminoglycosides kill, but watch kidney and ear.
+
+106
+00:07:14,515 --> 00:07:17,722
+Tetracyclines: no milk, and think of teeth.
+
+107
+00:07:17,722 --> 00:07:21,751
+Fifty S: macrolides, long Q T, and C Y P three A four.
+
+108
+00:07:21,751 --> 00:07:26,003
+Clindamycin: C diff. Linezolid: platelets, and serotonin.
+
+109
+00:07:26,003 --> 00:07:29,285
+Chloramphenicol: bone marrow, and gray baby.
+
+110
+00:07:29,786 --> 00:07:34,879
+This is MedPath Academy. Next: the drugs that hit the D N A of bacteria.
