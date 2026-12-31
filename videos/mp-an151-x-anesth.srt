@@ -1,0 +1,439 @@
+1
+00:00:00,450 --> 00:00:04,425
+Tomas is thirty four. His appendix must come out, tonight.
+
+2
+00:00:04,425 --> 00:00:09,360
+He's calm. But then he says one sentence, and the whole room gets quiet.
+
+3
+00:00:09,360 --> 00:00:13,335
+My uncle died in a small operation. He got very, very hot.
+
+4
+00:00:13,835 --> 00:00:18,274
+Meet Fola. She is propofol, a white drop, and tonight, she's the captain.
+
+5
+00:00:18,274 --> 00:00:22,835
+Because anesthesia is a flight. There's a takeoff, a long quiet cruise, and
+
+6
+00:00:22,835 --> 00:00:26,119
+a landing. And the patient needs four things on board:
+
+7
+00:00:26,119 --> 00:00:30,498
+to know nothing, to feel no pain, to remember nothing, and to lie still.
+
+8
+00:00:30,498 --> 00:00:32,869
+One drug alone can't do all of it well.
+
+9
+00:00:34,020 --> 00:00:37,192
+How do you switch off a brain? There are two ways.
+
+10
+00:00:37,192 --> 00:00:41,950
+Most drugs press the brake: they help GABA to open Cloe, the chloride gate,
+
+11
+00:00:41,950 --> 00:00:46,519
+and the nerve cells get quiet. That's propofol, etomidate, and the gases
+
+12
+00:00:46,519 --> 00:00:50,960
+like sevoflurane. The other way is to close the gas pedal, the N M D A
+
+13
+00:00:50,960 --> 00:00:53,751
+receptor. That's ketamine, and laughing gas.
+
+14
+00:00:54,901 --> 00:00:58,501
+The takeoff goes through a vein. Fola works in thirty seconds.
+
+15
+00:00:58,501 --> 00:01:02,740
+And after one dose, the patient wakes up within ten minutes, with a clear
+
+16
+00:01:02,740 --> 00:01:05,120
+head, and with less nausea. Why so short?
+
+17
+00:01:05,120 --> 00:01:08,836
+The drug goes first to the brain, because it gets so much blood.
+
+18
+00:01:08,836 --> 00:01:12,378
+Then it moves on, into muscle and fat. That's redistribution.
+
+19
+00:01:12,378 --> 00:01:15,514
+But Fola lowers the pressure, and stops the breathing.
+
+20
+00:01:15,514 --> 00:01:17,198
+So the team breathes for him.
+
+21
+00:01:17,697 --> 00:01:21,837
+What if the pressure is already low? Then we need another captain.
+
+22
+00:01:21,837 --> 00:01:26,228
+Etomidate is gentle to the heart. But it blocks the adrenal gland, and
+
+23
+00:01:26,228 --> 00:01:30,870
+cortisol falls. Ketamine raises the pressure, opens the airways, and takes
+
+24
+00:01:30,870 --> 00:01:33,692
+away pain, and most patients go on breathing.
+
+25
+00:01:33,692 --> 00:01:36,201
+But the dreams on waking up can be wild.
+
+26
+00:01:37,352 --> 00:01:40,672
+Quick check. A woman with asthma has lost a lot of blood.
+
+27
+00:01:40,672 --> 00:01:44,632
+Her upper pressure is seventy. Which drug fits best for the takeoff?
+
+28
+00:01:49,633 --> 00:01:52,978
+Ketamine. It holds the pressure, and it opens the airways.
+
+29
+00:01:55,128 --> 00:01:57,615
+For the cruise, many doctors use a gas:
+
+30
+00:01:57,615 --> 00:02:00,102
+sevoflurane, desflurane, or isoflurane.
+
+31
+00:02:00,102 --> 00:02:02,589
+Two numbers tell you nearly everything.
+
+32
+00:02:02,589 --> 00:02:07,308
+The first is MAC. It's the smallest amount in the lungs that keeps half of
+
+33
+00:02:07,308 --> 00:02:09,923
+the patients still, when the skin is cut.
+
+34
+00:02:09,923 --> 00:02:13,175
+Low MAC means strong. And the strong ones love fat.
+
+35
+00:02:13,676 --> 00:02:17,390
+The second number tells how well the gas dissolves in blood.
+
+36
+00:02:17,390 --> 00:02:21,910
+Think of blood as a sponge. A big sponge drinks up the gas, and the brain
+
+37
+00:02:21,910 --> 00:02:26,306
+must wait. A small sponge is full at once, and the gas runs on into the
+
+38
+00:02:26,306 --> 00:02:30,021
+brain. So a small number means: fast asleep, and fast awake.
+
+39
+00:02:30,021 --> 00:02:33,426
+Desflurane is the fastest, but it irritates the airway.
+
+40
+00:02:33,426 --> 00:02:36,460
+Sevoflurane is gentle, so it's good for children.
+
+41
+00:02:37,609 --> 00:02:41,475
+And laughing gas? It's weak, but fast, and good against pain.
+
+42
+00:02:41,475 --> 00:02:46,166
+The danger: it runs into every closed space with air, and makes it bigger.
+
+43
+00:02:46,166 --> 00:02:49,398
+So never with a collapsed lung, or a blocked bowel.
+
+44
+00:02:49,398 --> 00:02:53,391
+And if it's used again and again, it destroys vitamin B twelve.
+
+45
+00:02:54,541 --> 00:02:59,144
+And now, the uncle. In some families, one calcium gate in the muscle is
+
+46
+00:02:59,144 --> 00:03:03,682
+built wrong: the ryanodine receptor. On a normal day, nothing happens.
+
+47
+00:03:03,682 --> 00:03:08,155
+But a gas like sevoflurane, or succinylcholine, opens it, and calcium
+
+48
+00:03:08,155 --> 00:03:12,564
+floods the muscle. The jaw gets hard. The muscles burn like an oven.
+
+49
+00:03:12,564 --> 00:03:17,231
+The first sign is on the screen: carbon dioxide in the breath climbs and
+
+50
+00:03:17,231 --> 00:03:19,500
+climbs. The fever often comes late!
+
+51
+00:03:20,000 --> 00:03:23,922
+It's malignant hyperthermia. Stop the gas, and call for help!
+
+52
+00:03:23,922 --> 00:03:27,716
+Give pure oxygen, and dantrolene. It calms the broken gate.
+
+53
+00:03:27,716 --> 00:03:30,738
+Cool the patient, and treat the high potassium.
+
+54
+00:03:30,738 --> 00:03:34,467
+And the best medicine is a question, before the operation:
+
+55
+00:03:34,467 --> 00:03:38,068
+did anybody in your family have trouble with anesthesia?
+
+56
+00:03:39,218 --> 00:03:43,737
+Quick check. Twenty minutes after the start with sevoflurane, the carbon
+
+57
+00:03:43,737 --> 00:03:46,687
+dioxide climbs and climbs, and the jaw is hard.
+
+58
+00:03:46,687 --> 00:03:48,130
+Which drug do you need?
+
+59
+00:03:53,131 --> 00:03:55,398
+Dantrolene. And stop the sevoflurane.
+
+60
+00:03:57,548 --> 00:04:00,153
+But sometimes, we don't need the whole night.
+
+61
+00:04:00,153 --> 00:04:04,436
+We need only one dark street. Local anesthetics, like lidocaine, close the
+
+62
+00:04:04,436 --> 00:04:07,156
+sodium gates of one nerve. And there's a trick:
+
+63
+00:04:07,156 --> 00:04:09,529
+the drug closes the gate from the inside.
+
+64
+00:04:09,529 --> 00:04:12,076
+Without a charge, it walks through the wall.
+
+65
+00:04:12,076 --> 00:04:15,723
+With a charge, it sits in the gate. In pus, everything is acid.
+
+66
+00:04:15,723 --> 00:04:18,848
+The drug gets its charge too early, and stays outside.
+
+67
+00:04:18,848 --> 00:04:20,700
+So it works badly in an abscess.
+
+68
+00:04:21,200 --> 00:04:25,605
+Pain goes first, then temperature, then touch, and at last, the strength.
+
+69
+00:04:25,605 --> 00:04:29,708
+A little epinephrine squeezes the vessels, so the drug stays longer.
+
+70
+00:04:29,708 --> 00:04:34,113
+And there are two families. Two letters i in the name, like lidocaine and
+
+71
+00:04:34,113 --> 00:04:37,131
+bupivacaine: the amides, broken down in the liver.
+
+72
+00:04:37,131 --> 00:04:40,993
+Only one i, like procaine: the esters, broken down in the blood.
+
+73
+00:04:40,993 --> 00:04:42,803
+They cause allergy more often.
+
+74
+00:04:43,953 --> 00:04:46,922
+What if the drug gets into the blood by mistake?
+
+75
+00:04:46,922 --> 00:04:51,313
+First, the brain: a taste of metal, ringing ears, numb lips, and then a
+
+76
+00:04:51,313 --> 00:04:54,961
+seizure. Then the heart: slow, wide beats, and it can stop.
+
+77
+00:04:54,961 --> 00:04:58,177
+Bupivacaine is the worst, because it doesn't let go.
+
+78
+00:04:58,177 --> 00:05:02,321
+And the rescue is a surprise: fat! A lipid emulsion, into the vein.
+
+79
+00:05:02,321 --> 00:05:04,485
+It pulls the drug out of the heart.
+
+80
+00:05:05,635 --> 00:05:08,881
+Quick check. During a nerve block, a man tastes metal.
+
+81
+00:05:08,881 --> 00:05:12,128
+Then he has a seizure, and now his heart is very slow.
+
+82
+00:05:12,128 --> 00:05:14,172
+Which special rescue does he need?
+
+83
+00:05:19,171 --> 00:05:23,075
+Lipid emulsion, together with good breathing and good resuscitation.
+
+84
+00:05:25,225 --> 00:05:28,034
+Back to Tomas. His uncle's story saves him.
+
+85
+00:05:28,034 --> 00:05:31,169
+No gas like sevoflurane, and no succinylcholine.
+
+86
+00:05:31,169 --> 00:05:35,481
+The machine is cleaned with fresh oxygen, and dantrolene is ready.
+
+87
+00:05:35,481 --> 00:05:40,380
+Fola takes off, and she stays for the whole flight, as an infusion, with an
+
+88
+00:05:40,380 --> 00:05:43,515
+opioid for pain, and rocuronium for the muscles.
+
+89
+00:05:44,016 --> 00:05:48,890
+Then, the landing. The pump stops. Sugammadex takes the rocuronium away.
+
+90
+00:05:48,890 --> 00:05:52,207
+Tomas opens his eyes, and asks: when do we start?
+
+91
+00:05:52,207 --> 00:05:55,931
+It's already over! Later, his whole family gets tested.
+
+92
+00:05:55,931 --> 00:06:00,940
+Three of them carry the same gene, and now, they carry a warning card too.
+
+93
+00:06:02,090 --> 00:06:07,111
+Now, three patients. Case one. A very sick man got etomidate as an infusion
+
+94
+00:06:07,111 --> 00:06:11,329
+for a whole day. Now his pressure is low, and no pressor helps.
+
+95
+00:06:11,329 --> 00:06:13,002
+Which hormone is missing?
+
+96
+00:06:18,002 --> 00:06:21,173
+Cortisol. Etomidate blocks the enzyme that makes it.
+
+97
+00:06:23,323 --> 00:06:26,911
+Case two. After a car crash, a man has a collapsed lung.
+
+98
+00:06:26,911 --> 00:06:28,576
+Which gas must he not get?
+
+99
+00:06:33,576 --> 00:06:36,302
+Laughing gas. It would make the air pocket bigger.
+
+100
+00:06:38,452 --> 00:06:42,063
+Case three. A woman gets a benzocaine spray into her throat.
+
+101
+00:06:42,063 --> 00:06:46,336
+Minutes later, she turns blue. Oxygen doesn't help, and her blood looks
+
+102
+00:06:46,336 --> 00:06:48,322
+like chocolate. What do you give?
+
+103
+00:06:53,322 --> 00:06:57,860
+Methylene blue. The spray made methemoglobin, and it can't carry oxygen.
+
+104
+00:07:00,011 --> 00:07:05,248
+So remember Captain Fola. Propofol: fast and clear, but the pressure falls.
+
+105
+00:07:05,248 --> 00:07:08,670
+Etomidate: gentle to the heart, bad for cortisol.
+
+106
+00:07:08,670 --> 00:07:13,628
+Ketamine: for shock and asthma. Gases: low MAC is strong, a small blood
+
+107
+00:07:13,628 --> 00:07:16,560
+number is fast. Hot and stiff after a gas:
+
+108
+00:07:16,560 --> 00:07:21,379
+dantrolene. Local anesthetics: sodium gates, and lipid is the rescue.
+
+109
+00:07:21,879 --> 00:07:26,465
+This is MedPath Academy. Next: the drugs for Parkinson's disease and
+
+110
+00:07:26,465 --> 00:07:27,072
+dementia.
