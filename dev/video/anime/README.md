@@ -152,3 +152,6 @@ hdr.js = shared first lines (colours, pap() paper with a pattern that is drawn o
 The word "boy" sounded like "bye": the voice needs its own letter Y for this sound (bˈY). It is in say.py now. The sound in "thyroid" and "steroids" is fine.
 A paper pattern that moves makes the file bigger: keep it still.
 Split lessons: thyroid = thyroid-1 + thyroid-2; adrenal-medulla-diabetes-men = adrenal-medulla + diabetes. parathyroid-calcium = folder parathyroid, breast-basics-fibrocystic = folder breast-basics.
+contrast.py (run in a build folder): lists big titles that are hard to read on their background. Run it before the render. patch.py and ffmpeg read from the keyboard input: in a `while read` loop add `</dev/null`.
+A better picture for a film that is already published: patch.py, then add.py with the SAME number, then `git checkout -- content/rvx.js videos` (the row stays as it was). Browsers keep the old file for up to a day.
+Staphylococci are round (sta() in breast-basics), bug() is a rod.
