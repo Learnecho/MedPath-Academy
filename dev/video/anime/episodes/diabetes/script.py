@@ -26,7 +26,7 @@ S=[
 ("end","b","This is MedPath Academy. And our two patients? Lena wears a small sensor and a pump now, and she plays football again. Mister Bauer got seven liters of water, and an antibiotic. On day four, he told the nurse his name. And a joke. Next: the breast."),
 ]
 SAY=[("MedPath","Med Path"),("DKA","D K A"),("HHS","H H S"),("HLA","H L A"),("HDL","H D L"),("ECG","E C G"),("HbA one C","H B A one C"),("pH","P H"),("ACE","ace")]
-IPA={'isla': 'ˈaɪlə', "isla's": 'ˈaɪləz', 'islet': 'ˈaɪlət', 'islets': 'ˈaɪləts', 'langerhans': 'lˈæŋɚhˌænz', 'bauer': 'bˈaʊɚ', 'lena': 'lˈiːnə', 'triglycerides': 'tɹaɪɡlˈɪsɚɹˌaɪdz', 'metformin': 'mɛtfˈɔːɹmɪn', 'ketones': 'kˈiːtoʊnz', 'ketoacidosis': 'kˌiːtoʊˌæsɪdˈoʊsɪs', 'acetone': 'ˈæsɪtˌoʊn', 'hyperosmolar': 'hˌaɪpɚɹɑːzmˈoʊlɚ', 'albumin': 'ælbjˈuːmɪn', 'retina': 'ɹˈɛtɪnə', 'hashimoto': 'hˌɑːʃimˈoʊɾoʊ', 'ace': 'ˈeɪs', 'boy': 'bˈɔɪ', 'diabetes': 'dˌaɪəbˈiːɾiːz', 'inhibitor': 'ɪnhˈɪbɪɾɚ', 'insulin': 'ˈɪnsələn', 'pancreas': 'pˈænkɹiəs', 'pneumonia': 'nuːmˈoʊniə', 'potassium': 'pətˈæsiəm', 'show': 'ʃˈoʊ'}
+IPA={'isla': 'ˈaɪlə', "isla's": 'ˈaɪləz', 'islet': 'ˈaɪlət', 'islets': 'ˈaɪləts', 'langerhans': 'lˈæŋɚhˌænz', 'bauer': 'bˈaʊɚ', 'lena': 'lˈiːnə', 'triglycerides': 'tɹaɪɡlˈɪsɚɹˌaɪdz', 'metformin': 'mɛtfˈɔːɹmɪn', 'ketones': 'kˈiːtoʊnz', 'ketoacidosis': 'kˌiːtoʊˌæsɪdˈoʊsɪs', 'acetone': 'ˈæsɪtˌoʊn', 'hyperosmolar': 'hˌaɪpɚɹɑːzmˈoʊlɚ', 'albumin': 'ælbjˈuːmɪn', 'retina': 'ɹˈɛtɪnə', 'hashimoto': 'hˌɑːʃimˈoʊɾoʊ', 'ace': 'ˈeɪs', 'diabetes': 'dˌaɪəbˈiːɾiːz', 'inhibitor': 'ɪnhˈɪbɪɾɚ', 'insulin': 'ˈɪnsələn', 'pancreas': 'pˈænkɹiəs', 'pneumonia': 'nuːmˈoʊniə', 'potassium': 'pətˈæsiəm', 'show': 'ʃˈoʊ'}
 MED=1
 KEY=0
 BPM=98
