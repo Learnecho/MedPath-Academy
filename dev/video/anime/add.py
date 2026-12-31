@@ -17,15 +17,26 @@ if get('/have?f=x') is not None:
     # one-commit orphan branch: replaced every time, so the repository does not grow
     T='/tmp/inbox';shutil.rmtree(T,ignore_errors=True);os.makedirs(T);shutil.copy(mp4,f'{T}/{name}.mp4');json.dump([{'n':name+'.mp4','size':size}],open(T+'/manifest.json','w'))
     url=sp.check_output(['git','remote','get-url','origin'],text=True).strip();g=lambda *a:sp.check_call(['git','-C',T,'-c','user.name=Claude','-c','user.email=noreply@anthropic.com',*a])
-    g('init','-q','-b','video-inbox');g('add','-A');g('commit','-qm','Video on its way to R2');g('push','-qf',url,'video-inbox')
-    sha=lambda:sp.check_output(['git','-C',T,'rev-parse','HEAD'],text=True).strip()
-    for i in range(60):
+    g('init','-q','-b','video-inbox');g('add','-A');g('commit','-qm','Video on its way to R2');w8=0
+    while True: # do not push over a video of another run that is still waiting (at most 12 minutes)
+        o=sp.run(['gh','api','-H','Accept: application/vnd.github.raw','repos/Learnecho/MedPath-Academy/contents/manifest.json?ref=video-inbox'],capture_output=True,text=True).stdout
+        try:m=json.loads(o)[0];q=get('/have?f='+m['n']);busy=m['n']!=name+'.mp4' and not(q and q['size']==m['size'])
+        except Exception:busy=False
+        if not busy or w8>48:break
+        get('/pull');w8+=1;time.sleep(15)
+    g('push','-qf',url,'video-inbox')
+    def other(): # name of the video another run has in the inbox now (read from the branch itself: the worker sees it up to 5 minutes late)
+        o=sp.run(['gh','api','-H','Accept: application/vnd.github.raw','repos/Learnecho/MedPath-Academy/contents/manifest.json?ref=video-inbox'],capture_output=True,text=True).stdout
+        try:m=json.loads(o)[0];return None if m['n']==name+'.mp4' else m
+        except Exception:return None
+    for i in range(100):
         r=get('/pull');h=get(f'/have?f={name}.mp4')
         if h and h['size']==size:break
-        # another run may have replaced our inbox before the worker saw it: wait until its video is stored, then push ours again
-        if r and r[0][0]!=name+'.mp4' and r[0][1]=='have' and sha() not in sp.run(['git','ls-remote',url,'video-inbox'],capture_output=True,text=True).stdout:g('push','-qf',url,'video-inbox');print('inbox was replaced by',r[0][0],'- pushed again',flush=True)
+        # another run may have replaced our inbox before the worker saw it: wait until ITS video is stored, only then push ours again
+        o=other();q=o and get('/have?f='+o['n'])
+        if q and q['size']==o['size']:g('push','-qf',url,'video-inbox');print('inbox was replaced by',o['n'],'- pushed again',flush=True)
         time.sleep(15)
-    else:sys.exit('NOT in R2 after 15 minutes. Nothing was added to the app.')
+    else:sys.exit('NOT in R2 after 25 minutes. Nothing was added to the app.')
     file=f'{BASE}/v/{name}.mp4'
 else:
     tot=sum(os.path.getsize(f) for f in sp.check_output(['git','ls-files','-z'],text=True).split('\0') if f and os.path.exists(f))
