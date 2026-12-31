@@ -1,0 +1,363 @@
+1
+00:00:00,450 --> 00:00:03,825
+A young man has a fever, a sore throat, and a rash.
+
+2
+00:00:03,825 --> 00:00:06,935
+Three weeks ago, he had sex without protection.
+
+3
+00:00:06,935 --> 00:00:11,634
+His HIV antibody test is negative. He's happy, and he wants to go home.
+
+4
+00:00:11,634 --> 00:00:16,266
+Stop! The virus may already be in his blood, millions of copies of it.
+
+5
+00:00:16,266 --> 00:00:18,119
+Which test can see it today?
+
+6
+00:00:18,619 --> 00:00:21,788
+This is Tacky. He's an enzyme from a hot spring:
+
+7
+00:00:21,788 --> 00:00:25,221
+Taq polymerase. Ninety-five degrees? He only smiles.
+
+8
+00:00:25,221 --> 00:00:30,106
+His job is to copy DNA, again and again, until even the smallest trace can
+
+9
+00:00:30,106 --> 00:00:33,473
+be seen. And he has many friends in the laboratory.
+
+10
+00:00:33,473 --> 00:00:37,897
+Each of them answers one question. Today, you'll learn whom to ask.
+
+11
+00:00:39,046 --> 00:00:43,407
+Tacky's trick is PCR. You need the sample, two primers, a lot of DNA
+
+12
+00:00:43,407 --> 00:00:46,677
+letters, and Tacky. Heat: the two strands separate.
+
+13
+00:00:46,677 --> 00:00:51,230
+Cool down: the primers find their places, left and right of the target.
+
+14
+00:00:51,230 --> 00:00:54,885
+Warm: Tacky writes the new strands. One piece became two.
+
+15
+00:00:54,885 --> 00:00:59,053
+Then four. Then eight. After thirty rounds, it's about a billion!
+
+16
+00:00:59,552 --> 00:01:04,505
+But HIV is made of RNA. So first, another enzyme writes the RNA into DNA:
+
+17
+00:01:04,505 --> 00:01:09,321
+reverse transcriptase. Now add a dye that shines, and count the rounds.
+
+18
+00:01:09,321 --> 00:01:14,138
+This is real time PCR. If the light comes early, there was a lot at the
+
+19
+00:01:14,138 --> 00:01:17,259
+start. In our man, the light comes very early.
+
+20
+00:01:17,259 --> 00:01:21,872
+He has a fresh HIV infection, and he can start treatment right away.
+
+21
+00:01:23,022 --> 00:01:26,377
+Quick check. Sample one shines after eighteen rounds.
+
+22
+00:01:26,377 --> 00:01:30,429
+Sample two shines after thirty rounds. Which one had more virus?
+
+23
+00:01:35,428 --> 00:01:39,031
+Sample one. The more you have at the start, the fewer rounds you need.
+
+24
+00:01:41,181 --> 00:01:46,242
+The next friend is a gel. DNA is negative, so in an electric field, it runs
+
+25
+00:01:46,242 --> 00:01:48,940
+to the plus side. Small pieces run fast.
+
+26
+00:01:48,940 --> 00:01:52,449
+Big pieces run slowly. So you can sort them by size.
+
+27
+00:01:52,449 --> 00:01:56,632
+Then you press the gel on a membrane, and search with a probe.
+
+28
+00:01:56,632 --> 00:02:00,343
+This is a blot. Southern finds DNA. Northern finds RNA.
+
+29
+00:02:00,343 --> 00:02:03,042
+Western finds protein, with an antibody.
+
+30
+00:02:03,042 --> 00:02:04,391
+Remember: snow drop!
+
+31
+00:02:05,541 --> 00:02:08,897
+ELISA works in a small cup. On the bottom sits a catcher.
+
+32
+00:02:08,897 --> 00:02:13,254
+It holds the target from the blood. Then comes an antibody with an enzyme,
+
+33
+00:02:13,254 --> 00:02:16,727
+and the enzyme makes a color. More color means more target.
+
+34
+00:02:16,727 --> 00:02:19,906
+It's quick and cheap, so it's good for a first search.
+
+35
+00:02:19,906 --> 00:02:24,086
+Modern HIV tests look for antibodies and for a piece of the virus, p24.
+
+36
+00:02:24,086 --> 00:02:27,560
+But in the first two or three weeks, even they can miss it.
+
+37
+00:02:27,560 --> 00:02:29,797
+This is the window. Our man was in it.
+
+38
+00:02:30,947 --> 00:02:34,345
+Some questions are about a whole cell: who are you?
+
+39
+00:02:34,345 --> 00:02:38,209
+In flow cytometry, cells swim through a laser, one by one.
+
+40
+00:02:38,209 --> 00:02:43,007
+They carry antibodies with colors. So the machine counts them, and reads
+
+41
+00:02:43,007 --> 00:02:47,737
+their flags. This is how we count CD4 cells in HIV, and how we find out
+
+42
+00:02:47,737 --> 00:02:49,669
+which kind of leukemia it is.
+
+43
+00:02:50,819 --> 00:02:53,936
+Quick check. You want to see one protein, and its size.
+
+44
+00:02:53,936 --> 00:02:57,676
+You use a gel, and then an antibody. What's the name of this test?
+
+45
+00:03:02,676 --> 00:03:05,193
+Western blot. Western is for protein.
+
+46
+00:03:07,342 --> 00:03:10,463
+Now, the genes. Ask first: how big is the mistake?
+
+47
+00:03:10,463 --> 00:03:13,334
+A whole chromosome too many? Make a karyotype:
+
+48
+00:03:13,334 --> 00:03:17,204
+a photo of all chromosomes. You need living cells that divide.
+
+49
+00:03:17,204 --> 00:03:21,573
+A small piece is missing? Use FISH. A shining probe sits on one place.
+
+50
+00:03:21,573 --> 00:03:24,007
+Two lights are normal. One light means:
+
+51
+00:03:24,007 --> 00:03:28,252
+a piece is missing. Or search everywhere at once, with a microarray.
+
+52
+00:03:28,252 --> 00:03:32,184
+But a microarray can't see two pieces that only changed places.
+
+53
+00:03:33,334 --> 00:03:36,892
+And only one letter is wrong? Then you must read the text.
+
+54
+00:03:36,892 --> 00:03:39,346
+Sanger sequencing reads one short piece.
+
+55
+00:03:39,346 --> 00:03:43,211
+Special letters stop the copy, and each stop has its own color.
+
+56
+00:03:43,211 --> 00:03:47,444
+Next generation sequencing reads millions of pieces at the same time.
+
+57
+00:03:47,444 --> 00:03:50,695
+So today, you can read a whole genome in about a day.
+
+58
+00:03:50,695 --> 00:03:53,333
+But careful: not every change is a disease.
+
+59
+00:03:53,333 --> 00:03:55,726
+And a very long repeat is hard to read.
+
+60
+00:03:55,726 --> 00:03:58,609
+For that, the old Southern blot can still help.
+
+61
+00:03:59,759 --> 00:04:02,485
+Now we can not only read, but also write.
+
+62
+00:04:02,485 --> 00:04:07,138
+CRISPR has two parts. A guide RNA shows the place, and the enzyme Cas9
+
+63
+00:04:07,138 --> 00:04:11,925
+cuts. In sickle cell disease, doctors take the patient's own stem cells.
+
+64
+00:04:11,925 --> 00:04:15,382
+They cut the switch that turns off fetal hemoglobin.
+
+65
+00:04:15,382 --> 00:04:19,902
+The cells go back into the blood, fetal hemoglobin returns, and most
+
+66
+00:04:19,902 --> 00:04:22,163
+patients have no more pain crises.
+
+67
+00:04:23,313 --> 00:04:26,833
+Quick check. Which part of CRISPR finds the right place in the genome?
+
+68
+00:04:31,833 --> 00:04:36,845
+The guide RNA. It pairs with the DNA. Cas9 is only the pair of scissors.
+
+69
+00:04:38,995 --> 00:04:43,639
+Now, three patients. Case one. A newborn has a heart defect, low calcium,
+
+70
+00:04:43,639 --> 00:04:47,965
+and a cleft palate. You think of a small missing piece on chromosome
+
+71
+00:04:47,965 --> 00:04:50,255
+twenty-two. Which test do you order?
+
+72
+00:04:55,255 --> 00:05:00,146
+A microarray, or FISH. The piece is too small for a normal karyotype.
+
+73
+00:05:00,146 --> 00:05:04,611
+This is the twenty-two q eleven deletion, or DiGeorge syndrome.
+
+74
+00:05:06,761 --> 00:05:11,381
+Case two. A man with chronic myeloid leukemia has taken imatinib for a
+
+75
+00:05:11,381 --> 00:05:16,002
+year. His blood count is normal. How do you find the last few leukemia
+
+76
+00:05:16,002 --> 00:05:16,398
+cells?
+
+77
+00:05:21,397 --> 00:05:26,668
+With real time PCR for BCR-ABL. It finds one bad cell among a hundred
+
+78
+00:05:26,668 --> 00:05:27,356
+thousand.
+
+79
+00:05:29,506 --> 00:05:33,167
+Case three. A pregnant woman of thirty-nine is in week eleven.
+
+80
+00:05:33,167 --> 00:05:37,419
+She wants to know the risk of Down syndrome, but without a needle in her
+
+81
+00:05:37,419 --> 00:05:38,954
+belly. What can you offer?
+
+82
+00:05:43,954 --> 00:05:48,707
+A blood test from her arm. Small pieces of DNA from the placenta swim in
+
+83
+00:05:48,707 --> 00:05:53,395
+her blood. But it's a search test. A positive result must be confirmed.
+
+84
+00:05:55,544 --> 00:05:58,823
+So remember Tacky. PCR: a billion copies.
+
+85
+00:05:58,823 --> 00:06:02,021
+Real time PCR: early light, many copies.
+
+86
+00:06:02,021 --> 00:06:06,418
+Snow drop: Southern DNA, Northern RNA, Western protein.
+
+87
+00:06:06,418 --> 00:06:09,616
+ELISA: color for the first search. Flow:
+
+88
+00:06:09,616 --> 00:06:13,134
+flags on cells. Karyotype, FISH, sequencing:
+
+89
+00:06:13,134 --> 00:06:17,692
+big, small, one letter. And CRISPR: a guide and scissors.
+
+90
+00:06:18,191 --> 00:06:20,987
+This is MedPath Academy. Next: digestion.
+
+91
+00:06:20,987 --> 00:06:24,873
+Why can a little sugar and salt save the life of a child?
