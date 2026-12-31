@@ -1,0 +1,443 @@
+1
+00:00:00,450 --> 00:00:04,611
+Nora had an operation on her stomach. For six weeks, she vomits almost
+
+2
+00:00:04,611 --> 00:00:08,773
+everything. In the hospital, she gets sugar into her vein, to make her
+
+3
+00:00:08,773 --> 00:00:12,696
+stronger. But the next morning she's confused, her eyes don't move
+
+4
+00:00:12,696 --> 00:00:15,609
+together, and there's too much acid in her blood.
+
+5
+00:00:15,609 --> 00:00:17,393
+The sugar made her worse! Why?
+
+6
+00:00:17,893 --> 00:00:21,076
+The answer stands at a crossroads, in every cell.
+
+7
+00:00:21,076 --> 00:00:25,819
+This is Ruvi. She's pyruvate: three carbons, the last stop of glycolysis.
+
+8
+00:00:25,819 --> 00:00:30,561
+Four roads start here. And on the most important one, there's a gate that
+
+9
+00:00:30,561 --> 00:00:31,601
+Nora can't open.
+
+10
+00:00:32,751 --> 00:00:37,398
+Road one goes into the mitochondria. There, Ruvi becomes acetyl-CoA, and
+
+11
+00:00:37,398 --> 00:00:41,141
+burns. Road two: she takes electrons, and becomes lactate.
+
+12
+00:00:41,141 --> 00:00:44,498
+Road three: she takes nitrogen, and becomes alanine.
+
+13
+00:00:44,498 --> 00:00:49,210
+Road four: she takes one more carbon, and becomes oxaloacetate, the start
+
+14
+00:00:49,210 --> 00:00:52,179
+of new glucose. The cell asks three questions.
+
+15
+00:00:52,179 --> 00:00:54,761
+Is there oxygen? Is there enough energy?
+
+16
+00:00:54,761 --> 00:00:56,697
+And does the blood need sugar?
+
+17
+00:00:57,847 --> 00:01:03,141
+Let's take road one. The gate is called pyruvate dehydrogenase, or PDH.
+
+18
+00:01:03,141 --> 00:01:06,645
+It sits inside the mitochondria, and it's huge:
+
+19
+00:01:06,645 --> 00:01:12,162
+three enzymes work as one team. The first worker, E1, cuts off one carbon.
+
+20
+00:01:12,162 --> 00:01:16,039
+It leaves as carbon dioxide, and you breathe it out.
+
+21
+00:01:16,039 --> 00:01:21,333
+The second, E2, holds the other two carbons on a long swinging arm, and
+
+22
+00:01:21,333 --> 00:01:24,986
+hangs them on coenzyme A. Now we have acetyl-CoA!
+
+23
+00:01:24,986 --> 00:01:30,355
+The third, E3, gets the arm ready again, and gives the electrons to NAD.
+
+24
+00:01:30,355 --> 00:01:35,648
+So one pyruvate gives one carbon dioxide, one NADH, and one acetyl-CoA.
+
+25
+00:01:36,798 --> 00:01:42,031
+This team needs five helpers, and most of them come from your food.
+
+26
+00:01:42,031 --> 00:01:47,030
+Thiamine, vitamin B1, helps E1. Lipoic acid is the swinging arm.
+
+27
+00:01:47,030 --> 00:01:51,872
+Coenzyme A is made from vitamin B5. FAD comes from vitamin B2.
+
+28
+00:01:51,872 --> 00:01:56,636
+And NAD comes from niacin, vitamin B3. Remember one sentence:
+
+29
+00:01:56,636 --> 00:01:59,839
+Tender Loving Care For Nora. T, thiamine.
+
+30
+00:01:59,839 --> 00:02:03,431
+L, lipoic acid. C, coenzyme A. F, FAD. N, NAD.
+
+31
+00:02:04,581 --> 00:02:08,015
+Quick check. Which vitamin does the first worker, E1, need?
+
+32
+00:02:13,015 --> 00:02:16,681
+Vitamin B1, thiamine. Without it, the gate stays closed.
+
+33
+00:02:18,831 --> 00:02:23,627
+Now back to Nora. The body stores thiamine for only two or three weeks.
+
+34
+00:02:23,627 --> 00:02:26,329
+She vomited for six. So E1 stands still.
+
+35
+00:02:26,329 --> 00:02:31,396
+Then comes a lot of sugar. Glycolysis runs, and pyruvate arrives in masses.
+
+36
+00:02:31,396 --> 00:02:36,057
+But the gate is closed! So pyruvate piles up, and turns into lactate.
+
+37
+00:02:36,057 --> 00:02:39,975
+The brain lives on glucose, so it needs this gate all day.
+
+38
+00:02:39,975 --> 00:02:44,096
+Without it, nerve cells die. This is Wernicke encephalopathy:
+
+39
+00:02:44,096 --> 00:02:47,203
+confusion, eye problems, and an unsteady walk.
+
+40
+00:02:47,203 --> 00:02:51,999
+She needs thiamine into the vein at once, before the sugar, or together
+
+41
+00:02:51,999 --> 00:02:52,540
+with it.
+
+42
+00:02:53,690 --> 00:02:57,839
+This gate has one more rule: it opens in only one direction.
+
+43
+00:02:57,839 --> 00:03:00,812
+Acetyl-CoA can never become pyruvate again.
+
+44
+00:03:00,812 --> 00:03:04,616
+That's why your body can't turn fatty acids into sugar.
+
+45
+00:03:04,616 --> 00:03:09,802
+They're cut into acetyl-CoA, and from there, no road leads back to glucose.
+
+46
+00:03:09,802 --> 00:03:14,366
+Remember this. It explains starvation, and diabetes, and many exam
+
+47
+00:03:14,366 --> 00:03:15,058
+questions.
+
+48
+00:03:16,208 --> 00:03:18,865
+Who closes the gate? A small phosphate.
+
+49
+00:03:18,865 --> 00:03:23,227
+PDH kinase hangs it on E1: closed. PDH phosphatase takes it off:
+
+50
+00:03:23,227 --> 00:03:27,997
+open. When the cell has plenty of ATP, NADH and acetyl-CoA, the kinase
+
+51
+00:03:27,997 --> 00:03:32,903
+works. The gate closes. When a muscle moves, calcium rises, and the gate
+
+52
+00:03:32,903 --> 00:03:35,834
+opens. After a meal, insulin opens it, too.
+
+53
+00:03:35,834 --> 00:03:39,241
+And when you fast, fat brings a lot of acetyl-CoA.
+
+54
+00:03:39,241 --> 00:03:42,989
+The gate closes, and pyruvate is saved for new glucose.
+
+55
+00:03:44,139 --> 00:03:47,303
+Quick check. You're fasting, and your liver burns fat.
+
+56
+00:03:47,303 --> 00:03:48,943
+Is the gate open, or closed?
+
+57
+00:03:53,943 --> 00:03:57,390
+Closed. Acetyl-CoA from fat turns on the kinase.
+
+58
+00:03:57,390 --> 00:04:00,406
+So pyruvate is saved, to make new glucose.
+
+59
+00:04:02,557 --> 00:04:05,176
+There's a poison for this gate: arsenic.
+
+60
+00:04:05,176 --> 00:04:09,565
+It grabs the two sulfur atoms on the swinging arm, the lipoic acid.
+
+61
+00:04:09,565 --> 00:04:14,346
+Now the arm is stuck. The signs are vomiting, diarrhea like rice water, a
+
+62
+00:04:14,346 --> 00:04:17,358
+smell of garlic, and a dangerous heart rhythm.
+
+63
+00:04:17,358 --> 00:04:21,157
+The antidotes, like dimercaprol, have sulfur of their own.
+
+64
+00:04:21,157 --> 00:04:22,926
+They pull the arsenic away.
+
+65
+00:04:24,076 --> 00:04:26,622
+Some children are born with a weak gate.
+
+66
+00:04:26,622 --> 00:04:29,869
+Most often, the broken gene is on the X chromosome.
+
+67
+00:04:29,869 --> 00:04:33,116
+The baby is floppy, drinks badly, and has seizures.
+
+68
+00:04:33,116 --> 00:04:35,982
+Lactate and alanine are high. What can we do?
+
+69
+00:04:35,982 --> 00:04:40,757
+Take a road around the gate! Fat and ketones become acetyl-CoA without PDH.
+
+70
+00:04:40,757 --> 00:04:45,341
+So the child gets a ketogenic diet: a lot of fat, and very little sugar.
+
+71
+00:04:45,341 --> 00:04:48,142
+Some children get better with thiamine, too.
+
+72
+00:04:49,292 --> 00:04:54,171
+Now road two: lactate. Lactate dehydrogenase gives the electrons of NADH to
+
+73
+00:04:54,171 --> 00:04:58,725
+pyruvate, and NAD is free again. So glycolysis can go on, even without
+
+74
+00:04:58,725 --> 00:05:03,409
+oxygen. Red blood cells do this all day, and a sprinting muscle does it,
+
+75
+00:05:03,409 --> 00:05:07,117
+too. But in shock, the whole body gets too little oxygen.
+
+76
+00:05:07,117 --> 00:05:10,630
+Then lactate rises everywhere. That's lactic acidosis.
+
+77
+00:05:10,630 --> 00:05:15,314
+So a high lactate asks you a question: which cells can't use oxygen, and
+
+78
+00:05:15,314 --> 00:05:15,574
+why?
+
+79
+00:05:16,724 --> 00:05:19,128
+Where does the lactate go? To the liver!
+
+80
+00:05:19,128 --> 00:05:23,033
+The liver turns it into glucose, and sends it back to the muscle.
+
+81
+00:05:23,033 --> 00:05:25,497
+That's the Cori cycle. But it isn't free.
+
+82
+00:05:25,497 --> 00:05:28,381
+The muscle wins two ATP, and the liver pays six.
+
+83
+00:05:28,381 --> 00:05:32,768
+Road three works in a similar way. The muscle hangs nitrogen on pyruvate,
+
+84
+00:05:32,768 --> 00:05:37,274
+and sends alanine. The liver puts the nitrogen into urea, and makes glucose
+
+85
+00:05:37,274 --> 00:05:39,678
+from the rest. That's the alanine cycle.
+
+86
+00:05:40,828 --> 00:05:44,381
+Quick check. In the Cori cycle, who pays the six ATP?
+
+87
+00:05:49,381 --> 00:05:52,118
+The liver. It gets the energy from burning fat.
+
+88
+00:05:52,118 --> 00:05:54,389
+So the muscle can work in an emergency.
+
+89
+00:05:56,539 --> 00:06:01,743
+Now, three patients. Case one. A newborn boy is floppy, and has seizures.
+
+90
+00:06:01,743 --> 00:06:05,307
+His lactate is high, and his alanine is high, too.
+
+91
+00:06:05,307 --> 00:06:09,584
+His blood sugar is normal. The PDH test shows a weak enzyme.
+
+92
+00:06:09,584 --> 00:06:11,081
+Which food helps him?
+
+93
+00:06:16,081 --> 00:06:20,491
+A lot of fat, and very little sugar. Ketones go around the broken gate.
+
+94
+00:06:22,641 --> 00:06:26,997
+Case two. A man drinks water from an old well, near a mine.
+
+95
+00:06:26,997 --> 00:06:32,460
+He vomits, and has watery diarrhea. His breath smells of garlic, and his E
+
+96
+00:06:32,460 --> 00:06:36,374
+C G shows a long Q T. Which helper of PDH is blocked?
+
+97
+00:06:41,373 --> 00:06:44,526
+Lipoic acid, the swinging arm. This is arsenic.
+
+98
+00:06:44,526 --> 00:06:46,002
+It holds on to sulfur.
+
+99
+00:06:48,152 --> 00:06:52,665
+Case three. After an operation, a woman gets all her food through a vein,
+
+100
+00:06:52,665 --> 00:06:56,003
+for four weeks. There's sugar, fat, and protein in it.
+
+101
+00:06:56,003 --> 00:06:59,650
+But someone forgot the vitamins. Now her lactate is eleven.
+
+102
+00:06:59,650 --> 00:07:02,432
+Her blood pressure and her oxygen are normal.
+
+103
+00:07:02,432 --> 00:07:04,101
+What do you give her first?
+
+104
+00:07:09,100 --> 00:07:14,075
+Thiamine, into the vein. Her cells have oxygen, but PDH has no helper.
+
+105
+00:07:16,225 --> 00:07:19,888
+So remember Ruvi. PDH: three workers, five helpers.
+
+106
+00:07:19,888 --> 00:07:22,761
+One way: no road from fat back to sugar.
+
+107
+00:07:22,761 --> 00:07:25,706
+A phosphate closes the gate. No thiamine:
+
+108
+00:07:25,706 --> 00:07:30,016
+lactate rises, and the brain starves. Arsenic locks the arm.
+
+109
+00:07:30,016 --> 00:07:34,325
+And the Cori cycle: the muscle wins two, the liver pays six.
+
+110
+00:07:34,825 --> 00:07:40,281
+This is MedPath Academy. Next: acetyl-CoA gets on a wheel that never stops.
+
+111
+00:07:40,281 --> 00:07:42,754
+Until a few grains of poison come.
