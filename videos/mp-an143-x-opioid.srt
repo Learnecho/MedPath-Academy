@@ -1,0 +1,463 @@
+1
+00:00:00,450 --> 00:00:04,966
+The surgery went well. But now, Ruth wakes up, and her new knee burns like
+
+2
+00:00:04,966 --> 00:00:08,689
+fire. The nurse gives a small dose of morphine into the vein.
+
+3
+00:00:08,689 --> 00:00:11,069
+Some minutes later, her face gets soft.
+
+4
+00:00:11,069 --> 00:00:14,975
+The pain is still there, she says, but it doesn't bite any more.
+
+5
+00:00:15,475 --> 00:00:19,957
+Meet Muna. She has the shape of the Greek letter mu, and that's her name:
+
+6
+00:00:19,957 --> 00:00:22,781
+the mu receptor. She wasn't made for morphine.
+
+7
+00:00:22,781 --> 00:00:25,359
+The body has its own keys, the endorphins.
+
+8
+00:00:25,359 --> 00:00:29,964
+When somebody runs out of a burning house on a broken leg, they sit down on
+
+9
+00:00:29,964 --> 00:00:33,647
+Muna, and the pain gets quiet. Opioids just borrow her seat.
+
+10
+00:00:34,797 --> 00:00:39,380
+How does pain travel? A nerve from the knee comes to the spinal cord, and
+
+11
+00:00:39,380 --> 00:00:43,398
+throws its message, glutamate and substance P, to the next cell.
+
+12
+00:00:43,398 --> 00:00:47,981
+Muna sits on both sides. On the first cell, she closes a calcium gate, so
+
+13
+00:00:47,981 --> 00:00:52,564
+nearly nothing is thrown. On the second cell, she opens a potassium gate,
+
+14
+00:00:52,564 --> 00:00:55,892
+so this cell gets quiet. The message dies on the way.
+
+15
+00:00:56,392 --> 00:00:59,251
+But Muna doesn't live only in the spinal cord.
+
+16
+00:00:59,251 --> 00:01:02,669
+She sits in the brain stem, where the breathing starts.
+
+17
+00:01:02,669 --> 00:01:06,522
+She sits in the gut, near the pupil, and in the reward center.
+
+18
+00:01:06,522 --> 00:01:09,505
+So every strong opioid does the same six things:
+
+19
+00:01:09,505 --> 00:01:13,855
+less pain, a warm feeling, slow breathing, small pupils, no stool, and
+
+20
+00:01:13,855 --> 00:01:16,093
+nausea. It's one key for every door.
+
+21
+00:01:17,242 --> 00:01:21,769
+And what kills? The breathing. Normally, when carbon dioxide rises, the
+
+22
+00:01:21,769 --> 00:01:26,231
+brain stem says: breathe! Under an opioid, it doesn't listen any more.
+
+23
+00:01:26,231 --> 00:01:29,227
+Twelve breaths a minute, then eight, then four.
+
+24
+00:01:29,227 --> 00:01:33,435
+Alcohol and benzodiazepines press a second brake at the same time.
+
+25
+00:01:33,435 --> 00:01:36,877
+That's why the label has a boxed warning for this mix.
+
+26
+00:01:38,027 --> 00:01:42,195
+Quick check. A man doesn't wake up. He takes four breaths a minute, and his
+
+27
+00:01:42,195 --> 00:01:45,141
+pupils are as small as pins. Which drug does he need?
+
+28
+00:01:50,141 --> 00:01:53,487
+Naloxone. Slow breathing and tiny pupils mean:
+
+29
+00:01:53,487 --> 00:01:53,996
+opioid.
+
+30
+00:01:56,146 --> 00:02:00,486
+So here's the rescue. Somebody found this man on the floor of a train
+
+31
+00:02:00,486 --> 00:02:03,379
+station. First, help him breathe, with a mask.
+
+32
+00:02:03,379 --> 00:02:07,091
+Then give naloxone: into the nose, the muscle, or the vein.
+
+33
+00:02:07,091 --> 00:02:10,739
+Naloxone holds on to Muna more tightly than morphine does.
+
+34
+00:02:10,739 --> 00:02:14,450
+It throws the opioid off the seat, and does nothing itself.
+
+35
+00:02:14,450 --> 00:02:17,092
+Two minutes later, he takes a deep breath.
+
+36
+00:02:17,593 --> 00:02:21,130
+But here's the trap. Naloxone works for about one hour.
+
+37
+00:02:21,130 --> 00:02:24,539
+Methadone, and long acting tablets, stay much longer.
+
+38
+00:02:24,539 --> 00:02:27,884
+When naloxone goes home, the opioid sits down again.
+
+39
+00:02:27,884 --> 00:02:30,971
+The man falls asleep, and stops breathing again!
+
+40
+00:02:30,971 --> 00:02:35,602
+So watch him for hours. And the goal is good breathing, not a wide awake
+
+41
+00:02:35,602 --> 00:02:36,116
+patient.
+
+42
+00:02:37,266 --> 00:02:41,836
+Now, time. If Muna is pushed every day, the cell hides her, and builds up a
+
+43
+00:02:41,836 --> 00:02:45,309
+force in the other direction. So the same dose does less.
+
+44
+00:02:45,309 --> 00:02:49,574
+That's tolerance. It comes for pain, for the warm feeling, and for the
+
+45
+00:02:49,574 --> 00:02:52,194
+breathing. But nearly never for two things:
+
+46
+00:02:52,194 --> 00:02:56,643
+the pupil, and the gut. So everybody with a long opioid treatment needs a
+
+47
+00:02:56,643 --> 00:02:58,044
+laxative, from day one.
+
+48
+00:02:58,544 --> 00:03:01,863
+And when the drug stops? Then the other force is alone.
+
+49
+00:03:01,863 --> 00:03:05,967
+Wide pupils, a running nose, yawning, goose bumps, cramps, diarrhea.
+
+50
+00:03:05,967 --> 00:03:08,924
+It's terrible, but in adults, it's rarely deadly.
+
+51
+00:03:08,924 --> 00:03:13,149
+Clonidine or lofexidine help. But some weeks without the drug, and the
+
+52
+00:03:13,149 --> 00:03:16,709
+tolerance is gone. Now the old dose can stop the breathing.
+
+53
+00:03:16,709 --> 00:03:21,055
+So the first weeks after a hospital, or a prison, are the most dangerous
+
+54
+00:03:21,055 --> 00:03:21,356
+ones.
+
+55
+00:03:22,507 --> 00:03:27,226
+Now, meet the family. Morphine: its active breakdown product leaves through
+
+56
+00:03:27,226 --> 00:03:29,931
+the kidney, so take care with sick kidneys.
+
+57
+00:03:29,931 --> 00:03:32,448
+Fentanyl is far stronger, and very fast.
+
+58
+00:03:32,448 --> 00:03:35,846
+The patch is only for people who already take opioids.
+
+59
+00:03:35,846 --> 00:03:38,363
+Codeine and tramadol are sleeping drugs:
+
+60
+00:03:38,363 --> 00:03:41,194
+the liver enzyme two D six must wake them up.
+
+61
+00:03:41,194 --> 00:03:43,711
+In some people, this goes much too fast.
+
+62
+00:03:43,711 --> 00:03:45,851
+So never in children under twelve.
+
+63
+00:03:46,351 --> 00:03:51,268
+Tramadol and meperidine also raise serotonin, and they can bring seizures.
+
+64
+00:03:51,268 --> 00:03:55,920
+Never together with an M A O blocker! Methadone stays for days, and it
+
+65
+00:03:55,920 --> 00:04:00,571
+makes the Q T longer. Loperamide stays in the gut, and stops diarrhea.
+
+66
+00:04:00,571 --> 00:04:03,828
+And methylnaltrexone blocks Muna only in the gut.
+
+67
+00:04:03,828 --> 00:04:07,084
+The bowel moves again, and the pain relief stays.
+
+68
+00:04:08,234 --> 00:04:12,369
+Quick check. A woman with cancer has taken morphine for three months, and
+
+69
+00:04:12,369 --> 00:04:15,995
+her pain is well controlled. What does she still need every day?
+
+70
+00:04:20,995 --> 00:04:24,192
+A laxative. The gut never gets used to opioids.
+
+71
+00:04:26,342 --> 00:04:30,589
+One drug is different. Buprenorphine holds Muna very tightly, but pushes
+
+72
+00:04:30,589 --> 00:04:34,777
+only halfway. So there's a ceiling: more drug, but the breathing hardly
+
+73
+00:04:34,777 --> 00:04:38,965
+gets slower. Buprenorphine and methadone treat opioid use disorder, and
+
+74
+00:04:38,965 --> 00:04:41,560
+they cut the number of deaths by about half.
+
+75
+00:04:41,560 --> 00:04:45,807
+But if the body is still full of heroin, buprenorphine kicks it out, and
+
+76
+00:04:45,807 --> 00:04:48,875
+pushes only halfway. That means withdrawal, at once.
+
+77
+00:04:48,875 --> 00:04:50,939
+So wait until withdrawal has begun.
+
+78
+00:04:52,089 --> 00:04:55,573
+Do we always need Muna? No! Pain starts in the tissue.
+
+79
+00:04:55,573 --> 00:04:59,702
+So begin there: acetaminophen, ibuprofen, ice, or a nerve block.
+
+80
+00:04:59,702 --> 00:05:02,928
+And since twenty twenty five, there's suzetrigine.
+
+81
+00:05:02,928 --> 00:05:07,445
+It closes a sodium gate called Na V one point eight, that sits in pain
+
+82
+00:05:07,445 --> 00:05:11,638
+nerves outside the brain. No slow breathing, and no warm feeling.
+
+83
+00:05:11,638 --> 00:05:14,090
+It's for strong, acute pain in adults.
+
+84
+00:05:15,240 --> 00:05:17,866
+Quick check. After naloxone, a man is awake.
+
+85
+00:05:17,866 --> 00:05:21,805
+He had taken methadone. After thirty minutes, he wants to go home.
+
+86
+00:05:21,805 --> 00:05:22,759
+What do you say?
+
+87
+00:05:27,759 --> 00:05:31,178
+Please stay. Naloxone ends long before methadone does.
+
+88
+00:05:33,329 --> 00:05:37,558
+Back to Ruth. She gets acetaminophen, ibuprofen, and a nerve block.
+
+89
+00:05:37,558 --> 00:05:42,039
+Morphine only for the worst moments, and a laxative from the first day.
+
+90
+00:05:42,039 --> 00:05:46,774
+On day two, she walks with a stick. On day six, she brings the last tablets
+
+91
+00:05:46,774 --> 00:05:50,687
+back to the pharmacy. So nobody can find them in her bathroom.
+
+92
+00:05:51,188 --> 00:05:54,676
+And Muna? Six weeks later, Ruth dances in the kitchen.
+
+93
+00:05:54,676 --> 00:05:59,263
+Slowly, but with music. And now, her own endorphins sit down on the old
+
+94
+00:05:59,263 --> 00:06:01,524
+seat. They were there all the time.
+
+95
+00:06:02,674 --> 00:06:07,542
+Now, three patients. Case one. An old man with kidney failure got morphine
+
+96
+00:06:07,542 --> 00:06:12,213
+for two days. Now he sleeps deeply, and he breathes six times a minute.
+
+97
+00:06:12,213 --> 00:06:12,476
+Why?
+
+98
+00:06:17,476 --> 00:06:20,673
+The active breakdown product of morphine has piled up.
+
+99
+00:06:20,673 --> 00:06:22,330
+His kidneys can't remove it.
+
+100
+00:06:24,481 --> 00:06:27,693
+Case two. A woman takes phenelzine for depression.
+
+101
+00:06:27,693 --> 00:06:32,511
+After surgery, she gets meperidine. Now she's hot, she shakes, and her feet
+
+102
+00:06:32,511 --> 00:06:34,181
+jump. Which illness is it?
+
+103
+00:06:39,181 --> 00:06:43,471
+Serotonin syndrome. Never give meperidine with an M A O blocker.
+
+104
+00:06:45,621 --> 00:06:48,246
+Case three. A man uses heroin every day.
+
+105
+00:06:48,246 --> 00:06:51,724
+Two hours after the last dose, he gets buprenorphine.
+
+106
+00:06:51,724 --> 00:06:54,612
+Now he sweats, he vomits, and he has cramps.
+
+107
+00:06:54,612 --> 00:06:55,530
+What happened?
+
+108
+00:07:00,530 --> 00:07:03,389
+Buprenorphine pushed the heroin off the receptor.
+
+109
+00:07:03,389 --> 00:07:04,440
+It came too early.
+
+110
+00:07:06,590 --> 00:07:11,311
+So remember Muna. One receptor: less pain, but also slow breathing, small
+
+111
+00:07:11,311 --> 00:07:15,838
+pupils, and a lazy gut. Overdose: help him breathe, give naloxone, and
+
+112
+00:07:15,838 --> 00:07:20,107
+watch for hours. Tolerance hardly comes for the pupil and the gut.
+
+113
+00:07:20,107 --> 00:07:23,923
+Withdrawal is the mirror: wide pupils, and everything runs.
+
+114
+00:07:23,923 --> 00:07:28,773
+Buprenorphine pushes only halfway. And start without an opioid, if you can.
+
+115
+00:07:29,273 --> 00:07:33,912
+This is MedPath Academy. Next: the drugs that carry you through surgery,
+
+116
+00:07:33,912 --> 00:07:34,943
+the anesthetics.
