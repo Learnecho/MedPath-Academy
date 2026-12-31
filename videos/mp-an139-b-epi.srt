@@ -1,0 +1,399 @@
+1
+00:00:00,450 --> 00:00:04,631
+Two children. Both miss the same small piece of chromosome fifteen.
+
+2
+00:00:04,631 --> 00:00:09,249
+The boy was very floppy as a baby. Now he's always hungry, and never full.
+
+3
+00:00:09,249 --> 00:00:13,306
+The girl laughs a lot, but she can't speak, and she has seizures.
+
+4
+00:00:13,306 --> 00:00:17,300
+The same piece is missing, but they have two different diseases!
+
+5
+00:00:17,300 --> 00:00:18,611
+How is that possible?
+
+6
+00:00:19,111 --> 00:00:23,598
+This is Metha. She's a methyl group: one carbon with three hydrogens.
+
+7
+00:00:23,598 --> 00:00:26,394
+And she's the librarian of your genes. Shh!
+
+8
+00:00:26,394 --> 00:00:29,060
+When she sits on a gene, nobody reads it.
+
+9
+00:00:29,060 --> 00:00:32,702
+She doesn't change a single letter. This is epigenetics:
+
+10
+00:00:32,702 --> 00:00:37,124
+the same text, but with other marks. Come with her into the library!
+
+11
+00:00:38,274 --> 00:00:42,301
+First: how is a gene read at all? In front of it is the promoter.
+
+12
+00:00:42,301 --> 00:00:45,832
+Here the reading machine sits down. But alone, it's slow.
+
+13
+00:00:45,832 --> 00:00:48,744
+Far away, there's a second place: the enhancer.
+
+14
+00:00:48,744 --> 00:00:51,594
+Helpers sit down on it: transcription factors.
+
+15
+00:00:51,594 --> 00:00:56,178
+Then the DNA makes a loop, the helpers touch the machine, and now it runs!
+
+16
+00:00:56,679 --> 00:00:59,196
+Every kind of cell has its own helpers.
+
+17
+00:00:59,196 --> 00:01:03,326
+So the same gene can be loud in one cell, and silent in another.
+
+18
+00:01:03,326 --> 00:01:07,521
+And if a strong enhancer comes to the wrong gene, it's dangerous.
+
+19
+00:01:07,521 --> 00:01:11,845
+In Burkitt lymphoma, the gene MYC moves next to the enhancer of the
+
+20
+00:01:11,845 --> 00:01:14,620
+antibody genes. Now it's never quiet again.
+
+21
+00:01:15,770 --> 00:01:19,809
+Quick check. An enhancer lies fifty thousand letters away from its gene.
+
+22
+00:01:19,809 --> 00:01:21,493
+How can it reach the promoter?
+
+23
+00:01:26,493 --> 00:01:29,604
+The DNA makes a loop. Like two ends of a long rope:
+
+24
+00:01:29,604 --> 00:01:32,777
+far apart on the rope, but side by side in the room.
+
+25
+00:01:34,927 --> 00:01:38,171
+The next switch is the packing. DNA is negative.
+
+26
+00:01:38,171 --> 00:01:42,766
+It's wound on positive spools, the histones, and they hold it tight.
+
+27
+00:01:42,766 --> 00:01:45,874
+Now an enzyme puts acetyl groups on the spool.
+
+28
+00:01:45,874 --> 00:01:49,794
+The plus is gone, the spool lets go, and the gene is open.
+
+29
+00:01:49,794 --> 00:01:52,767
+Another enzyme, HDAC, takes the acetyl away.
+
+30
+00:01:52,767 --> 00:01:56,282
+The gene is closed again. So remember: acetyl opens.
+
+31
+00:01:57,432 --> 00:02:01,950
+Metha works on the DNA itself. She sits on the letter C, when a G comes
+
+32
+00:02:01,950 --> 00:02:06,150
+next. In front of many genes there's a whole island of such pairs.
+
+33
+00:02:06,150 --> 00:02:10,923
+An empty island means: you may read. An island full of methyl groups means:
+
+34
+00:02:10,923 --> 00:02:15,569
+silence! And when the cell divides, an enzyme copies the marks to the new
+
+35
+00:02:15,569 --> 00:02:18,306
+strand. So a liver cell stays a liver cell.
+
+36
+00:02:19,456 --> 00:02:21,518
+Quick check. Which mark opens a gene?
+
+37
+00:02:26,519 --> 00:02:30,076
+Acetyl on the histone. Methyl groups on the promoter close it.
+
+38
+00:02:32,225 --> 00:02:35,787
+Now, the two children. For most genes, you use two copies:
+
+39
+00:02:35,787 --> 00:02:38,674
+one from your mother, and one from your father.
+
+40
+00:02:38,674 --> 00:02:42,850
+If one is lost, the other one helps. But about one hundred genes are
+
+41
+00:02:42,850 --> 00:02:47,211
+different. One copy was marked in the egg or in the sperm, and it stays
+
+42
+00:02:47,211 --> 00:02:50,343
+silent. This is imprinting. So only one copy works.
+
+43
+00:02:50,343 --> 00:02:53,598
+And if you lose exactly this one, there's no reserve!
+
+44
+00:02:54,098 --> 00:02:57,505
+On chromosome fifteen, two such places are neighbors.
+
+45
+00:02:57,505 --> 00:03:00,270
+The first one is read only from the father.
+
+46
+00:03:00,270 --> 00:03:03,677
+The second one, in nerve cells, only from the mother.
+
+47
+00:03:03,677 --> 00:03:06,184
+The boy lost the piece from his father:
+
+48
+00:03:06,184 --> 00:03:10,234
+Prader-Willi syndrome. The girl lost the piece from her mother:
+
+49
+00:03:10,234 --> 00:03:14,927
+Angelman syndrome. Think: P for paternal, and M in Angelman for maternal.
+
+50
+00:03:16,077 --> 00:03:18,667
+And sometimes, nothing is missing at all.
+
+51
+00:03:18,667 --> 00:03:23,215
+A child gets both chromosomes fifteen from the mother, and none from the
+
+52
+00:03:23,215 --> 00:03:27,636
+father. This is Prader-Willi, too! A normal picture of the chromosomes
+
+53
+00:03:27,636 --> 00:03:31,805
+doesn't exclude it. So the best first test looks at Metha's marks:
+
+54
+00:03:31,805 --> 00:03:33,005
+a methylation test.
+
+55
+00:03:34,155 --> 00:03:38,311
+Quick check. A child has two chromosomes fifteen from the father, and none
+
+56
+00:03:38,311 --> 00:03:40,389
+from the mother. Which disease is it?
+
+57
+00:03:45,389 --> 00:03:49,911
+Angelman syndrome. The copy from the mother is missing, and only this copy
+
+58
+00:03:49,911 --> 00:03:51,194
+works in nerve cells.
+
+59
+00:03:53,345 --> 00:03:56,323
+Metha even helps to close a whole chromosome.
+
+60
+00:03:56,323 --> 00:04:01,021
+A woman has two X chromosomes. In each cell, one of them goes to sleep,
+
+61
+00:04:01,021 --> 00:04:04,727
+very early in life. A long RNA covers it like a blanket.
+
+62
+00:04:04,727 --> 00:04:08,235
+Which one? That's chance. So every woman is a mosaic.
+
+63
+00:04:08,235 --> 00:04:12,602
+You can see the same thing on a cat with orange and black patches.
+
+64
+00:04:13,752 --> 00:04:17,184
+There's one more brake, after the message is written:
+
+65
+00:04:17,184 --> 00:04:20,293
+micro RNA. It has only about twenty-two letters.
+
+66
+00:04:20,293 --> 00:04:25,020
+It pairs with the end of the message, and then the message is blocked, or
+
+67
+00:04:25,020 --> 00:04:28,063
+destroyed. We use the same trick as a medicine.
+
+68
+00:04:28,063 --> 00:04:31,624
+Inclisiran is a small RNA against the message of PCSK9.
+
+69
+00:04:31,624 --> 00:04:35,056
+Two injections a year, and the bad cholesterol falls.
+
+70
+00:04:36,206 --> 00:04:40,651
+Cancer cells misuse Metha. They put her on the genes of the guards.
+
+71
+00:04:40,651 --> 00:04:45,560
+If the repair gene MLH1 is silent, copying errors stay, and a colon cancer
+
+72
+00:04:45,560 --> 00:04:48,413
+can grow. But a mark isn't a broken letter.
+
+73
+00:04:48,413 --> 00:04:53,123
+It can be removed! Azacitidine blocks the enzyme that copies the marks.
+
+74
+00:04:53,123 --> 00:04:55,975
+After some divisions, silent genes wake up.
+
+75
+00:04:55,975 --> 00:04:57,833
+We use it in myelodysplasia.
+
+76
+00:04:58,983 --> 00:05:02,593
+Now, three patients. Case one. A newborn is very large.
+
+77
+00:05:02,593 --> 00:05:07,188
+His tongue is so big that it doesn't fit into his mouth, and his blood
+
+78
+00:05:07,188 --> 00:05:11,323
+sugar is low. A growth gene on chromosome eleven is too strong.
+
+79
+00:05:11,323 --> 00:05:12,373
+What went wrong?
+
+80
+00:05:17,374 --> 00:05:20,928
+The silent copy is read, too. A double dose for growth.
+
+81
+00:05:20,928 --> 00:05:25,580
+This is Beckwith-Wiedemann syndrome. Look for tumors of kidney and liver
+
+82
+00:05:25,580 --> 00:05:26,614
+with ultrasound.
+
+83
+00:05:28,764 --> 00:05:33,545
+Case two. A boy of six learns slowly. He has a long face and large ears.
+
+84
+00:05:33,545 --> 00:05:38,392
+In front of one gene on his X chromosome, three letters are repeated more
+
+85
+00:05:38,392 --> 00:05:41,713
+than two hundred times. The gene itself is normal.
+
+86
+00:05:41,713 --> 00:05:43,306
+Why is there no protein?
+
+87
+00:05:48,306 --> 00:05:52,702
+The long repeat was covered with methyl groups, and the gene is silent.
+
+88
+00:05:52,702 --> 00:05:54,374
+This is fragile X syndrome.
+
+89
+00:05:56,524 --> 00:06:00,909
+Case three. A man with a lymphoma of the skin takes vorinostat.
+
+90
+00:06:00,909 --> 00:06:03,832
+It blocks HDAC. What happens to his genes?
+
+91
+00:06:08,832 --> 00:06:12,496
+Acetyl stays on the histones, so silent genes open again.
+
+92
+00:06:12,496 --> 00:06:14,617
+Some of them stop the tumor cell.
+
+93
+00:06:16,768 --> 00:06:21,744
+So remember Metha. The enhancer: far away, but the DNA makes a loop.
+
+94
+00:06:21,744 --> 00:06:25,330
+Acetyl on histones: open. Methyl on the promoter:
+
+95
+00:06:25,330 --> 00:06:28,476
+silent. Imprinting: only one parent speaks.
+
+96
+00:06:28,476 --> 00:06:31,623
+Prader-Willi: the father's copy is missing.
+
+97
+00:06:31,623 --> 00:06:34,770
+Angelman: the mother's copy. And micro RNA:
+
+98
+00:06:34,770 --> 00:06:36,307
+it stops the message.
+
+99
+00:06:36,807 --> 00:06:39,864
+This is MedPath Academy. Next: the cell cycle.
+
+100
+00:06:39,864 --> 00:06:44,384
+A child's eye shines white in a photo, because one guard is missing.

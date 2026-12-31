@@ -4,8 +4,8 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 
 ## Courses
 - **Physiology** (Year 1): 10 units, 77 lessons, mastery exams.
-- **Biochemistry** (Year 1): 3 units, 30 lessons and 4 block exams.
-- **Histology** (Year 1): 3 units, 19 lessons with virtual microscope slides and 4 block exams.
+- **Biochemistry** (Year 1): 3 units, 31 lessons and 4 block exams.
+- **Histology** (Year 1): 3 units, 20 lessons with virtual microscope slides and 4 block exams.
 - **Genetics** (Year 1): 2 units, 12 lessons (principles of inheritance; clinical genetics: chromosomal, dominant, recessive, X-linked, repeat/imprinting disorders, cancer genetics, prenatal and newborn screening, genetic testing and pharmacogenomics) and 3 block exams.
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
 - **Anatomy** (Year 1, complete): 27 lessons in 4 units — back and limbs; thorax, abdomen and pelvis; head and neck; neuroanatomy and embryology. Every lesson has a labelled anatomy lab (e.g. vertebra and disc herniation, brachial plexus, intercostal space, heart and great vessels, inguinal canal, celiac/SMA/IMA, perineum, skull base, brainstem and cranial nerves, larynx, orbit, ear, spinal cord tracts, circle of Willis, basal ganglia, ventricles, fetal circulation), rounds, a 10-question quiz and 3 clinical vignettes, plus block exams 1–4 and the anatomy final. Its companion **Anatomy atlas & full course** (`anatomy/`) adds 92 region-by-region lessons, a seven-region interactive atlas and lab (Gray's plates, dissection photographs, X-rays, guided dissections, movement demos, nerve and dermatome maps), 20 imaging cases and 432 USMLE-style vignettes. Every anatomy lesson links to the matching atlas lessons under "Go deeper in the Anatomy atlas".
