@@ -1,0 +1,491 @@
+1
+00:00:00,450 --> 00:00:04,088
+Monday morning. A student wakes up with a headache and a fever.
+
+2
+00:00:04,088 --> 00:00:07,206
+The flu, she thinks. At noon, she can't bend her neck.
+
+3
+00:00:07,206 --> 00:00:09,746
+At four, there are purple spots on her legs.
+
+4
+00:00:09,746 --> 00:00:13,268
+And when her friend presses a glass on them, they don't fade!
+
+5
+00:00:13,268 --> 00:00:17,426
+At six, her blood pressure falls. From a headache to danger of death, in
+
+6
+00:00:17,426 --> 00:00:20,486
+ten hours. What is this? And what can still save her?
+
+7
+00:00:20,986 --> 00:00:25,141
+Meet Arna. She's a spider, and she lives in the thinnest house in your
+
+8
+00:00:25,141 --> 00:00:27,990
+body: the web between your skull and your brain.
+
+9
+00:00:27,990 --> 00:00:30,602
+Normally, clear water flows through her web.
+
+10
+00:00:30,602 --> 00:00:33,273
+But today, the water is full of pus. Come on!
+
+11
+00:00:33,273 --> 00:00:35,885
+Let's find out who did it, with three clues:
+
+12
+00:00:35,885 --> 00:00:37,844
+the age, the water, and the skin.
+
+13
+00:00:38,994 --> 00:00:42,421
+First, the house. Under the skull, there's a tough coat:
+
+14
+00:00:42,421 --> 00:00:45,298
+the dura. Then comes Arna's web: the arachnoid.
+
+15
+00:00:45,298 --> 00:00:47,746
+And right on the brain lies a thin skin:
+
+16
+00:00:47,746 --> 00:00:52,337
+the pia. Between the web and the pia, there's a space full of cerebrospinal
+
+17
+00:00:52,337 --> 00:00:56,010
+fluid. When germs get in there, that's bacterial meningitis.
+
+18
+00:00:56,010 --> 00:00:59,621
+Fever. Headache. A stiff neck. And a sleepy, confused mind.
+
+19
+00:00:59,621 --> 00:01:04,212
+But careful! Many patients don't have all these signs, above all babies and
+
+20
+00:01:04,212 --> 00:01:08,496
+old people. Why is the neck stiff? The nerve roots swim in this water.
+
+21
+00:01:08,496 --> 00:01:11,128
+When they're inflamed, every stretch hurts.
+
+22
+00:01:11,128 --> 00:01:13,638
+So bend the hip, and straighten the knee:
+
+23
+00:01:13,638 --> 00:01:18,045
+pain! That's Kernig. Bend the neck, and the knees come up by themselves!
+
+24
+00:01:18,045 --> 00:01:19,147
+That's Brudzinski.
+
+25
+00:01:20,297 --> 00:01:25,125
+Who did it? Ask for the age! A newborn gets the germs from the birth canal:
+
+26
+00:01:25,125 --> 00:01:29,503
+group B strep, E. coli with a slippery coat called K1, and Listeria.
+
+27
+00:01:29,503 --> 00:01:34,267
+And a baby can't say, my head hurts. She drinks badly, she stops breathing
+
+28
+00:01:34,267 --> 00:01:37,551
+for a moment, and the soft spot on her head bulges.
+
+29
+00:01:37,551 --> 00:01:41,671
+Older children and young adults: pneumococcus and meningococcus.
+
+30
+00:01:41,671 --> 00:01:45,598
+Haemophilus type b was once the king, until the vaccine came.
+
+31
+00:01:45,598 --> 00:01:50,427
+Adults: pneumococcus is number one. It comes from the lung, the ear, or the
+
+32
+00:01:50,427 --> 00:01:53,646
+sinuses. And Listeria comes back for three groups:
+
+33
+00:01:53,646 --> 00:01:56,994
+the old, the pregnant, and people with weak T cells.
+
+34
+00:01:56,994 --> 00:01:59,955
+Remember: cephalosporins do not kill Listeria.
+
+35
+00:01:59,955 --> 00:02:01,500
+You must add ampicillin!
+
+36
+00:02:02,650 --> 00:02:06,824
+Quick check. A woman of seventy-four has bacterial meningitis.
+
+37
+00:02:06,824 --> 00:02:11,403
+She gets ceftriaxone and vancomycin. Which germ could still survive?
+
+38
+00:02:16,402 --> 00:02:18,574
+Listeria! She needs ampicillin, too.
+
+39
+00:02:20,725 --> 00:02:25,270
+Now, the water. We take it from the lower back, below the end of the cord.
+
+40
+00:02:25,270 --> 00:02:29,262
+Think! In bacterial meningitis, the water is full of bacteria and
+
+41
+00:02:29,262 --> 00:02:32,518
+neutrophils. They burn sugar, and less sugar gets in.
+
+42
+00:02:32,518 --> 00:02:36,449
+So the glucose is low. The vessels leak, so the protein is high.
+
+43
+00:02:36,449 --> 00:02:40,564
+The pressure is up, and the water is cloudy, often with more than a
+
+44
+00:02:40,564 --> 00:02:44,986
+thousand neutrophils. And always compare its sugar with the sugar in the
+
+45
+00:02:44,986 --> 00:02:48,364
+blood! A virus is different. A virus doesn't eat sugar.
+
+46
+00:02:48,364 --> 00:02:52,786
+So the glucose is normal, the protein is only a little up, and the cells
+
+47
+00:02:52,786 --> 00:02:56,902
+are lymphocytes. Only in the first hours, neutrophils can fool you.
+
+48
+00:02:56,902 --> 00:03:00,403
+And tuberculosis, or a fungus? Lymphocytes, like a virus.
+
+49
+00:03:00,403 --> 00:03:04,702
+But low sugar, like bacteria. And in tuberculosis, the protein is very
+
+50
+00:03:04,702 --> 00:03:05,009
+high.
+
+51
+00:03:06,159 --> 00:03:08,697
+Quick check. Clear fluid, with lymphocytes.
+
+52
+00:03:08,697 --> 00:03:12,121
+The glucose is normal, and the patient is awake and clear.
+
+53
+00:03:12,121 --> 00:03:12,770
+What is it?
+
+54
+00:03:17,770 --> 00:03:22,501
+A viral meningitis. Most often an enterovirus, and it heals in days.
+
+55
+00:03:24,651 --> 00:03:28,589
+Now, the purple spots. Meningococcus doesn't stay in the web.
+
+56
+00:03:28,589 --> 00:03:33,367
+It floods the blood! Its toxin tears at the vessel walls, and starts clots
+
+57
+00:03:33,367 --> 00:03:38,145
+everywhere. That's DIC. The clotting factors run out, and blood leaks into
+
+58
+00:03:38,145 --> 00:03:42,342
+the skin: purpura. A purple spot that doesn't fade under a glass.
+
+59
+00:03:42,342 --> 00:03:46,991
+The blood pressure crashes. And both adrenal glands fill with blood, and
+
+60
+00:03:46,991 --> 00:03:49,896
+die. That's Waterhouse-Friderichsen syndrome:
+
+61
+00:03:49,896 --> 00:03:52,543
+no cortisol, just when she needs it most.
+
+62
+00:03:52,543 --> 00:03:57,063
+Who gets this germ again and again? People without the last complement
+
+63
+00:03:57,063 --> 00:04:00,356
+proteins, C5 to C9. They can't drill holes into it.
+
+64
+00:04:00,356 --> 00:04:04,488
+And her friends? Everyone who was close to her gets a preventive
+
+65
+00:04:04,488 --> 00:04:07,846
+antibiotic: rifampin, ciprofloxacin, or ceftriaxone.
+
+66
+00:04:08,996 --> 00:04:13,504
+Pneumococcus does less to the skin, but more to the ear and the brain.
+
+67
+00:04:13,504 --> 00:04:18,141
+Many survivors lose their hearing. So give dexamethasone, with the first
+
+68
+00:04:18,141 --> 00:04:20,975
+antibiotic, or just before it. Why so early?
+
+69
+00:04:20,975 --> 00:04:24,904
+Because dying bacteria burst, and their pieces feed the fire.
+
+70
+00:04:24,904 --> 00:04:29,541
+The steroid must already be there. What opens the door for pneumococcus?
+
+71
+00:04:29,541 --> 00:04:33,276
+A broken skull base, that drips clear water from the nose.
+
+72
+00:04:33,276 --> 00:04:37,785
+A missing spleen. Too much alcohol. And after brain surgery, or with a
+
+73
+00:04:37,785 --> 00:04:40,683
+shunt, think of staph and gram-negative rods.
+
+74
+00:04:41,833 --> 00:04:44,596
+And now, the most important minute of this film.
+
+75
+00:04:44,596 --> 00:04:47,013
+What do you do first? One: blood cultures.
+
+76
+00:04:47,013 --> 00:04:50,639
+Two: antibiotics, at once! Three: the CT scan, if you need one.
+
+77
+00:04:50,639 --> 00:04:54,381
+Four: the needle in the back. When do you scan before the needle?
+
+78
+00:04:54,381 --> 00:04:58,525
+When the brain may be under pressure: a weak arm or leg, a swollen optic
+
+79
+00:04:58,525 --> 00:05:02,496
+nerve, a new seizure, a very sleepy patient, or a weak immune system.
+
+80
+00:05:02,496 --> 00:05:04,914
+Then the needle could pull the brain down.
+
+81
+00:05:04,914 --> 00:05:07,446
+But the antibiotics never wait for the scan!
+
+82
+00:05:08,596 --> 00:05:12,240
+Quick check. He has a fever, a stiff neck, and a weak left arm.
+
+83
+00:05:12,240 --> 00:05:15,248
+The scanner is free in one hour. What do you do now?
+
+84
+00:05:20,247 --> 00:05:22,935
+Blood cultures, then antibiotics at once.
+
+85
+00:05:22,935 --> 00:05:24,312
+The scan comes after.
+
+86
+00:05:26,462 --> 00:05:31,491
+But some fires burn slowly. Weeks of headache, weight loss, double vision.
+
+87
+00:05:31,491 --> 00:05:36,179
+That's tuberculous meningitis. A thick jelly grows at the base of the
+
+88
+00:05:36,179 --> 00:05:40,188
+brain. It squeezes the cranial nerves. It blocks the water:
+
+89
+00:05:40,188 --> 00:05:45,216
+hydrocephalus. And it chokes small arteries, so parts of the basal ganglia
+
+90
+00:05:45,216 --> 00:05:48,885
+die. And in a patient with HIV and very few CD4 cells:
+
+91
+00:05:48,885 --> 00:05:52,011
+Cryptococcus, a round yeast with a thick coat.
+
+92
+00:05:52,011 --> 00:05:56,224
+The pressure is so high that we must drain it again and again.
+
+93
+00:05:56,224 --> 00:06:00,708
+India ink shows a white halo, and the antigen test is even better.
+
+94
+00:06:01,858 --> 00:06:04,686
+So what can stay after the fire? Deaf ears.
+
+95
+00:06:04,686 --> 00:06:07,251
+Seizures. Blocked water. Small strokes.
+
+96
+00:06:07,251 --> 00:06:11,131
+Trouble with learning. And in babies, fluid under the dura.
+
+97
+00:06:11,131 --> 00:06:15,603
+So every child gets a hearing test, before going home or soon after.
+
+98
+00:06:15,603 --> 00:06:20,404
+But the best fire is no fire: vaccines against Haemophilus, pneumococcus,
+
+99
+00:06:20,404 --> 00:06:21,588
+and meningococcus.
+
+100
+00:06:22,738 --> 00:06:25,882
+Three patients. Case one. A baby, ten days old.
+
+101
+00:06:25,882 --> 00:06:29,895
+She has a fever, she drinks badly, and the soft spot bulges.
+
+102
+00:06:29,895 --> 00:06:34,109
+Her water is cloudy, with low sugar. Which drugs does she need?
+
+103
+00:06:39,109 --> 00:06:42,515
+Ampicillin plus cefotaxime: for group B strep, E.
+
+104
+00:06:42,515 --> 00:06:43,836
+coli, and Listeria.
+
+105
+00:06:45,986 --> 00:06:50,603
+Case two. He's nineteen, and it's his third meningococcal meningitis.
+
+106
+00:06:50,603 --> 00:06:53,413
+His T cells and his antibodies are normal.
+
+107
+00:06:53,413 --> 00:06:54,483
+What is missing?
+
+108
+00:06:59,483 --> 00:07:02,857
+The last complement proteins. And he needs the vaccines.
+
+109
+00:07:05,007 --> 00:07:08,173
+Case three. He has HIV, and very few CD4 cells.
+
+110
+00:07:08,173 --> 00:07:11,474
+For three weeks, his head has hurt more and more.
+
+111
+00:07:11,474 --> 00:07:16,325
+The pressure is very high, and India ink shows round yeasts with a halo.
+
+112
+00:07:16,325 --> 00:07:17,066
+What is it?
+
+113
+00:07:22,067 --> 00:07:25,160
+Cryptococcus. Treat the fungus, and drain the pressure.
+
+114
+00:07:27,309 --> 00:07:30,565
+So, Arna's list. A newborn: group B strep, E.
+
+115
+00:07:30,565 --> 00:07:33,675
+coli, Listeria. Adults: pneumococcus first.
+
+116
+00:07:33,675 --> 00:07:38,666
+Cloudy water with low sugar: bacteria. Lymphocytes with normal sugar:
+
+117
+00:07:38,666 --> 00:07:42,066
+a virus. Purple spots and shock: meningococcus.
+
+118
+00:07:42,066 --> 00:07:46,262
+And always: cultures, antibiotics, and only then the scan.
+
+119
+00:07:46,761 --> 00:07:49,413
+This is MedPath Academy. And our student?
+
+120
+00:07:49,413 --> 00:07:52,000
+Her friend called the ambulance at four.
+
+121
+00:07:52,000 --> 00:07:55,234
+At half past four, the antibiotic was in her vein.
+
+122
+00:07:55,234 --> 00:07:59,568
+Today, she's back in class, and she tells everyone about the glass.
+
+123
+00:07:59,568 --> 00:08:02,349
+Next: the fire moves into the brain itself.
