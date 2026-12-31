@@ -4,7 +4,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 
 ## Courses
 - **Physiology** (Year 1): 10 units, 77 lessons, mastery exams.
-- **Biochemistry** (Year 1): 3 units, 31 lessons and 4 block exams.
+- **Biochemistry** (Year 1): 3 units, 33 lessons and 4 block exams.
 - **Histology** (Year 1): 3 units, 20 lessons with virtual microscope slides and 4 block exams.
 - **Genetics** (Year 1): 2 units, 12 lessons (principles of inheritance; clinical genetics: chromosomal, dominant, recessive, X-linked, repeat/imprinting disorders, cancer genetics, prenatal and newborn screening, genetic testing and pharmacogenomics) and 3 block exams.
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
