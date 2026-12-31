@@ -1,0 +1,415 @@
+1
+00:00:00,450 --> 00:00:05,154
+Snap! Frida carries her tomatoes up the stairs, and something breaks behind
+
+2
+00:00:05,154 --> 00:00:07,913
+her heel. Nobody touched her. She's seventy.
+
+3
+00:00:07,913 --> 00:00:12,554
+She takes a steroid for her lungs. And five days ago, she got a tablet for
+
+4
+00:00:12,554 --> 00:00:15,377
+a simple bladder infection. The germ is dead.
+
+5
+00:00:15,377 --> 00:00:17,384
+But her Achilles tendon is torn.
+
+6
+00:00:17,884 --> 00:00:22,164
+Meet Gyra. She is D N A gyrase, the hairdresser of the bacterium.
+
+7
+00:00:22,164 --> 00:00:26,904
+D N A is a very long hair, and when the cell copies it, it curls up into
+
+8
+00:00:26,904 --> 00:00:31,315
+knots. Gyra cuts the hair, lets the knot pass through, and glues it
+
+9
+00:00:31,315 --> 00:00:35,990
+together again. Cut, pass, glue. And most drugs of today hit just this:
+
+10
+00:00:35,990 --> 00:00:36,648
+the D N A.
+
+11
+00:00:37,798 --> 00:00:41,804
+It starts with the letters. To build D N A, a cell needs folate.
+
+12
+00:00:41,804 --> 00:00:45,810
+We eat it, in salad and in beans. But most bacteria must cook it
+
+13
+00:00:45,810 --> 00:00:49,941
+themselves. Cook one makes folate from a small piece, called PABA.
+
+14
+00:00:49,941 --> 00:00:53,383
+Sulfamethoxazole looks like this piece, and blocks him.
+
+15
+00:00:53,383 --> 00:00:57,013
+Cook two makes the folate active. Trimethoprim blocks him.
+
+16
+00:00:57,013 --> 00:01:00,018
+Two blocks in one kitchen are stronger than one.
+
+17
+00:01:00,518 --> 00:01:05,270
+We use this pair for bladder infections, for MRSA in the skin, and against
+
+18
+00:01:05,270 --> 00:01:07,903
+Pneumocystis in the lung. Now, the price.
+
+19
+00:01:07,903 --> 00:01:11,113
+Trimethoprim closes the sodium door in the kidney.
+
+20
+00:01:11,113 --> 00:01:15,672
+So potassium stays, and it climbs, above all with an A C E inhibitor or
+
+21
+00:01:15,672 --> 00:01:20,360
+spironolactone. The sulfa part can bring a rash, sometimes with dangerous
+
+22
+00:01:20,360 --> 00:01:24,020
+blisters. It can break red cells in G six P D deficiency.
+
+23
+00:01:24,020 --> 00:01:26,010
+And it makes warfarin stronger.
+
+24
+00:01:26,510 --> 00:01:30,589
+And in pregnancy? Not at the start, because the baby needs folate.
+
+25
+00:01:30,589 --> 00:01:35,224
+And not at the end, because sulfa pushes bilirubin off its taxi, and it can
+
+26
+00:01:35,224 --> 00:01:37,140
+reach the brain of the newborn.
+
+27
+00:01:38,290 --> 00:01:41,750
+Quick check. A woman takes lisinopril and spironolactone.
+
+28
+00:01:41,750 --> 00:01:45,999
+Now she gets trimethoprim-sulfa. Which salt do you check in the blood?
+
+29
+00:01:50,999 --> 00:01:53,824
+Potassium. Trimethoprim keeps it in the body.
+
+30
+00:01:55,974 --> 00:02:00,563
+Now, back to Gyra's salon. Fluoroquinolones, like ciprofloxacin and
+
+31
+00:02:00,563 --> 00:02:05,014
+levofloxacin, wait until she has cut. Then, they freeze her hand.
+
+32
+00:02:05,014 --> 00:02:08,850
+The ends stay open, the D N A breaks, and the germ dies.
+
+33
+00:02:08,850 --> 00:02:13,507
+Ciprofloxacin is good against gram-negative germs, even Pseudomonas.
+
+34
+00:02:13,507 --> 00:02:17,068
+Levofloxacin and moxifloxacin also work in the lung.
+
+35
+00:02:17,068 --> 00:02:20,218
+But no milk, iron, or antacid with the tablet.
+
+36
+00:02:20,218 --> 00:02:21,588
+Metals hold it back.
+
+37
+00:02:22,088 --> 00:02:26,738
+But they carry a boxed warning. Tendons can tear, above all after sixty,
+
+38
+00:02:26,738 --> 00:02:30,226
+with a steroid, or with a transplant. Nerves can burn.
+
+39
+00:02:30,226 --> 00:02:34,102
+The mind can get confused. And myasthenia gravis gets worse.
+
+40
+00:02:34,102 --> 00:02:38,946
+There's more: a long Q T, sugar that jumps up or down, and a tear in a weak
+
+41
+00:02:38,946 --> 00:02:43,597
+aorta. So for a simple bladder infection, take another drug, if you can.
+
+42
+00:02:44,747 --> 00:02:47,467
+Quick check. A man has a wide, weak aorta.
+
+43
+00:02:47,467 --> 00:02:50,447
+He needs an antibiotic for a simple infection.
+
+44
+00:02:50,447 --> 00:02:52,066
+Which class do you avoid?
+
+45
+00:02:57,066 --> 00:02:59,955
+The fluoroquinolones. They can make the aorta tear.
+
+46
+00:03:02,105 --> 00:03:05,137
+Next, a bomb that only works without oxygen.
+
+47
+00:03:05,137 --> 00:03:10,236
+Metronidazole is harmless, until a cell without oxygen gives it electrons.
+
+48
+00:03:10,236 --> 00:03:13,267
+Then it turns wild, and it breaks the D N A.
+
+49
+00:03:13,267 --> 00:03:17,057
+So it kills anaerobes in the belly, and some parasites:
+
+50
+00:03:17,057 --> 00:03:21,880
+Giardia, Trichomonas, and amoebas. It also treats bacterial vaginosis.
+
+51
+00:03:22,379 --> 00:03:25,214
+The mouth tastes like metal. The label says:
+
+52
+00:03:25,214 --> 00:03:27,855
+no alcohol, and not for three days after.
+
+53
+00:03:27,855 --> 00:03:32,686
+A long course can hurt the nerves. And it slows down the enzyme that clears
+
+54
+00:03:32,686 --> 00:03:35,070
+warfarin. So the blood gets too thin.
+
+55
+00:03:36,220 --> 00:03:38,772
+And for the bladder itself? Nitrofurantoin.
+
+56
+00:03:38,772 --> 00:03:41,383
+The kidney pushes it quickly into the urine.
+
+57
+00:03:41,383 --> 00:03:45,477
+There, it's strong. In the blood and in the kidney tissue, it's weak.
+
+58
+00:03:45,477 --> 00:03:49,453
+So it's good for a simple bladder infection, but never for a kidney
+
+59
+00:03:49,453 --> 00:03:53,785
+infection. It needs a working kidney. After months, it can scar the lung,
+
+60
+00:03:53,785 --> 00:03:58,057
+and hurt the liver and the nerves. And not at the very end of pregnancy.
+
+61
+00:03:59,207 --> 00:04:03,113
+Quick check. A woman has a high fever, and pain over one kidney.
+
+62
+00:04:03,113 --> 00:04:05,189
+Why don't you give nitrofurantoin?
+
+63
+00:04:10,188 --> 00:04:13,146
+It's strong only in the urine, not in the kidney tissue.
+
+64
+00:04:15,296 --> 00:04:18,262
+And the last weapon: colistin, and polymyxin B.
+
+65
+00:04:18,262 --> 00:04:22,868
+They work like soap. They grab the outer coat of gram-negative germs, and
+
+66
+00:04:22,868 --> 00:04:26,907
+tear the membrane open. They help when almost nothing else does.
+
+67
+00:04:26,907 --> 00:04:30,125
+But the soap also hurts our kidneys and our nerves.
+
+68
+00:04:30,125 --> 00:04:32,018
+So check the kidney every day.
+
+69
+00:04:33,168 --> 00:04:36,758
+And there are two new ones: gepotidacin, and zoliflodacin.
+
+70
+00:04:36,758 --> 00:04:40,225
+They also stop Gyra, but they hold her in another place.
+
+71
+00:04:40,225 --> 00:04:43,073
+So they can work when the old quinolones fail.
+
+72
+00:04:43,073 --> 00:04:47,653
+Since December twenty twenty five, both can treat gonorrhea by mouth, when
+
+73
+00:04:47,653 --> 00:04:51,553
+there's no better choice. The first choice is still one shot of
+
+74
+00:04:51,553 --> 00:04:52,296
+ceftriaxone.
+
+75
+00:04:53,446 --> 00:04:56,810
+Back to Frida. Her heel is in a boot for many weeks.
+
+76
+00:04:56,810 --> 00:04:59,397
+And on her card, there's now a red line:
+
+77
+00:04:59,397 --> 00:05:03,020
+no fluoroquinolones. In spring, her bladder burns again.
+
+78
+00:05:03,020 --> 00:05:07,354
+A new doctor reaches for the same box. But Frida holds up her card.
+
+79
+00:05:07,853 --> 00:05:10,756
+So he gives her nitrofurantoin, for five days.
+
+80
+00:05:10,756 --> 00:05:13,532
+She has no fever, and her kidneys work well.
+
+81
+00:05:13,532 --> 00:05:17,823
+It hits the germ just where it lives. In the summer, she carries her
+
+82
+00:05:17,823 --> 00:05:22,555
+tomatoes again, slowly, step by step. And the biggest one is for the doctor
+
+83
+00:05:22,555 --> 00:05:23,375
+who listened.
+
+84
+00:05:24,526 --> 00:05:28,505
+Now, three patients. Case one. A man gets trimethoprim-sulfa.
+
+85
+00:05:28,505 --> 00:05:32,485
+Three days later, his eyes are yellow, and his urine is dark.
+
+86
+00:05:32,485 --> 00:05:36,334
+Under the microscope, bites are missing from his red cells.
+
+87
+00:05:36,334 --> 00:05:37,508
+What does he lack?
+
+88
+00:05:42,508 --> 00:05:46,405
+G six P D. Without it, sulfa can break the red cells.
+
+89
+00:05:48,556 --> 00:05:53,020
+Case two. A woman takes warfarin. For a dental infection, she gets
+
+90
+00:05:53,020 --> 00:05:56,131
+metronidazole. One week later, her gums bleed.
+
+91
+00:05:56,131 --> 00:05:56,402
+Why?
+
+92
+00:06:01,402 --> 00:06:04,875
+Metronidazole slows down the enzyme that clears warfarin.
+
+93
+00:06:07,025 --> 00:06:11,712
+Case three. A man in intensive care has a germ that even meropenem can't
+
+94
+00:06:11,712 --> 00:06:15,097
+kill. He gets colistin. What do you check every day?
+
+95
+00:06:20,097 --> 00:06:22,510
+His kidneys: creatinine, and the urine.
+
+96
+00:06:22,510 --> 00:06:23,934
+Colistin can hurt them.
+
+97
+00:06:26,084 --> 00:06:28,971
+So remember Gyra. Sulfa and trimethoprim:
+
+98
+00:06:28,971 --> 00:06:32,844
+two blocks in the folate kitchen, and potassium climbs.
+
+99
+00:06:32,844 --> 00:06:36,858
+Fluoroquinolones: they freeze Gyra, and tendons can tear.
+
+100
+00:06:36,858 --> 00:06:39,746
+Metronidazole: anaerobes, and no alcohol.
+
+101
+00:06:39,746 --> 00:06:42,774
+Nitrofurantoin: only the bladder. Colistin:
+
+102
+00:06:42,774 --> 00:06:45,450
+the last weapon, and check the kidney.
+
+103
+00:06:45,950 --> 00:06:50,139
+This is MedPath Academy. Next: four drugs at the same time.
+
+104
+00:06:50,139 --> 00:06:52,340
+The fight against tuberculosis.
