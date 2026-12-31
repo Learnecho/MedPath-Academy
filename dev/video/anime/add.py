@@ -24,7 +24,8 @@ if get('/have?f=x') is not None:
         except Exception:busy=False
         if not busy or w8>48:break
         get('/pull');w8+=1;time.sleep(15)
-    g('push','-qf',url,'video-inbox')
+    psh=lambda:sp.call(['git','-C',T,'push','-qf',url,'video-inbox']) # may fail when another run pushes in the same second: the loop below tries again
+    psh()
     def other(): # name of the video another run has in the inbox now (read from the branch itself: the worker sees it up to 5 minutes late)
         o=sp.run(['gh','api','-H','Accept: application/vnd.github.raw','repos/Learnecho/MedPath-Academy/contents/manifest.json?ref=video-inbox'],capture_output=True,text=True).stdout
         try:m=json.loads(o)[0];return None if m['n']==name+'.mp4' else m
@@ -34,7 +35,7 @@ if get('/have?f=x') is not None:
         if h and h['size']==size:break
         # another run may have replaced our inbox before the worker saw it: wait until ITS video is stored, only then push ours again
         o=other();q=o and get('/have?f='+o['n'])
-        if q and q['size']==o['size']:g('push','-qf',url,'video-inbox');print('inbox was replaced by',o['n'],'- pushed again',flush=True)
+        if q and q['size']==o['size']:psh();print('inbox was replaced by',o['n'],'- pushed again',flush=True)
         time.sleep(15)
     else:sys.exit('NOT in R2 after 25 minutes. Nothing was added to the app.')
     file=f'{BASE}/v/{name}.mp4'
