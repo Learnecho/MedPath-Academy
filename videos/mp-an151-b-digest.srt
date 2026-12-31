@@ -1,0 +1,383 @@
+1
+00:00:00,450 --> 00:00:03,592
+A boy of three has had diarrhea since this morning.
+
+2
+00:00:03,592 --> 00:00:06,425
+It looks like rice water, and it doesn't stop.
+
+3
+00:00:06,425 --> 00:00:09,690
+His eyes are sunken, and his skin stays up in a fold.
+
+4
+00:00:09,690 --> 00:00:12,586
+He's losing liters of water. What can save him?
+
+5
+00:00:12,586 --> 00:00:15,728
+Clean water, with a little sugar and a little salt.
+
+6
+00:00:15,728 --> 00:00:18,192
+That sounds too simple! How can it work?
+
+7
+00:00:18,692 --> 00:00:22,015
+This is Selma. She's a door in the wall of the gut:
+
+8
+00:00:22,015 --> 00:00:26,772
+SGLT1. And she has one rule: sugar may come in only together with sodium.
+
+9
+00:00:26,772 --> 00:00:31,398
+And water follows them. Keep her in mind, because she'll save this boy.
+
+10
+00:00:31,398 --> 00:00:35,047
+But first: how does food become small enough for a door?
+
+11
+00:00:36,197 --> 00:00:40,614
+Your food is made of giants. But the doors of the gut let only small ones
+
+12
+00:00:40,614 --> 00:00:44,607
+in. So the body needs scissors. Starch is a long chain of glucose.
+
+13
+00:00:44,607 --> 00:00:48,721
+Amylase, from the mouth and the pancreas, cuts it into short pieces.
+
+14
+00:00:48,721 --> 00:00:52,533
+The last cut is made directly at the wall, on the brush border:
+
+15
+00:00:52,533 --> 00:00:56,163
+by maltase, sucrase, and lactase. Now they're single sugars:
+
+16
+00:00:56,163 --> 00:00:58,160
+glucose, galactose, and fructose.
+
+17
+00:00:59,309 --> 00:01:03,386
+Glucose and galactose take Selma's door, together with two sodium.
+
+18
+00:01:03,386 --> 00:01:07,957
+But who pays? At the back of the cell, a pump throws sodium out again, and
+
+19
+00:01:07,957 --> 00:01:12,590
+it burns ATP. So inside, there's always little sodium, and new sodium wants
+
+20
+00:01:12,590 --> 00:01:14,999
+to come in. It pulls the sugar with it!
+
+21
+00:01:14,999 --> 00:01:18,334
+Fructose has its own door, GLUT5, and needs no sodium.
+
+22
+00:01:18,334 --> 00:01:22,350
+On the other side, all three leave through GLUT2, into the blood.
+
+23
+00:01:23,499 --> 00:01:26,413
+Now the blood carries glucose to every organ.
+
+24
+00:01:26,413 --> 00:01:30,750
+And each one has its own door. GLUT1: red blood cells and the brain
+
+25
+00:01:30,750 --> 00:01:34,181
+barrier. It's always open. GLUT2: liver and pancreas.
+
+26
+00:01:34,181 --> 00:01:36,900
+It opens wide when there's a lot of sugar.
+
+27
+00:01:36,900 --> 00:01:40,914
+GLUT3: nerve cells. It catches sugar even when there's little.
+
+28
+00:01:40,914 --> 00:01:45,640
+And GLUT4: muscle and fat. It waits inside, until insulin calls it to the
+
+29
+00:01:45,640 --> 00:01:47,517
+surface. Sport calls it, too.
+
+30
+00:01:48,667 --> 00:01:51,784
+Quick check. Which door needs insulin to come to the surface?
+
+31
+00:01:56,784 --> 00:02:00,628
+GLUT4, in muscle and fat. The brain doesn't wait for insulin.
+
+32
+00:02:02,778 --> 00:02:05,802
+What happens when one pair of scissors is missing?
+
+33
+00:02:05,802 --> 00:02:10,217
+Take milk. Without lactase, milk sugar can't be cut, and it's too big for
+
+34
+00:02:10,217 --> 00:02:13,604
+Selma's door. So it stays in the gut and pulls water in.
+
+35
+00:02:13,604 --> 00:02:16,205
+In the colon, bacteria eat it and make gas.
+
+36
+00:02:16,205 --> 00:02:18,926
+So: pain, gas, and diarrhea, soon after milk.
+
+37
+00:02:18,926 --> 00:02:22,676
+More than half of all adults in the world have little lactase.
+
+38
+00:02:22,676 --> 00:02:25,337
+It isn't an allergy. A breath test shows it:
+
+39
+00:02:25,337 --> 00:02:26,365
+hydrogen goes up.
+
+40
+00:02:27,515 --> 00:02:31,968
+Protein is next. In the stomach, acid opens it up, and pepsin makes the
+
+41
+00:02:31,968 --> 00:02:35,104
+first cuts. Then the pancreas sends more scissors.
+
+42
+00:02:35,104 --> 00:02:39,807
+But they come with a safety cap! At the gut wall, enteropeptidase takes the
+
+43
+00:02:39,807 --> 00:02:43,884
+cap off the first one: trypsin. And trypsin wakes all the others.
+
+44
+00:02:43,884 --> 00:02:48,399
+Then short peptides go in with a proton, and most amino acids go in with
+
+45
+00:02:48,399 --> 00:02:50,531
+sodium. The same trick as Selma's!
+
+46
+00:02:51,681 --> 00:02:54,210
+Fat has another problem: it hates water.
+
+47
+00:02:54,210 --> 00:02:58,128
+So the liver sends bile salts. They break fat into tiny drops.
+
+48
+00:02:58,128 --> 00:03:02,743
+Now lipase can cut it. The pieces travel in small balls, the micelles, to
+
+49
+00:03:02,743 --> 00:03:07,357
+the wall. Inside the cell, fat is built again, packed into a chylomicron,
+
+50
+00:03:07,357 --> 00:03:10,138
+and sent into the lymph, not into the blood.
+
+51
+00:03:10,138 --> 00:03:14,689
+No bile, or no lipase? Then fat stays in the stool, and vitamins A, D, E
+
+52
+00:03:14,689 --> 00:03:15,637
+and K are lost.
+
+53
+00:03:16,787 --> 00:03:19,771
+Quick check. A stone blocks the bile duct for weeks.
+
+54
+00:03:19,771 --> 00:03:21,952
+Which vitamin is missing first of all?
+
+55
+00:03:26,952 --> 00:03:30,242
+Vitamin K. It needs bile, and the stores are small.
+
+56
+00:03:30,242 --> 00:03:31,855
+So the blood clots badly.
+
+57
+00:03:34,005 --> 00:03:36,757
+The same kind of doors works in the kidney.
+
+58
+00:03:36,757 --> 00:03:41,044
+SGLT2 brings about ninety percent of the sugar back from the urine.
+
+59
+00:03:41,044 --> 00:03:45,587
+Dapagliflozin blocks this door. So sugar leaves with the urine, and the
+
+60
+00:03:45,587 --> 00:03:50,130
+heart and the kidneys are protected. If the door for cystine is broken,
+
+61
+00:03:50,130 --> 00:03:53,394
+cystine makes stones, with crystals like a hexagon.
+
+62
+00:03:53,394 --> 00:03:57,233
+And if the door for tryptophan is broken, niacin is missing.
+
+63
+00:03:57,233 --> 00:03:58,769
+This is Hartnup disease.
+
+64
+00:03:59,919 --> 00:04:04,294
+Now, back to our boy. He has cholera. The toxin keeps cyclic AMP high.
+
+65
+00:04:04,294 --> 00:04:08,482
+Chloride flows out of the cells, and sodium and water run after it.
+
+66
+00:04:08,482 --> 00:04:12,982
+But Selma still works! Give her sugar and sodium together, and she takes
+
+67
+00:04:12,982 --> 00:04:17,357
+them in. And water follows. This drink has saved millions of children.
+
+68
+00:04:17,357 --> 00:04:21,483
+But if a child is too weak to drink, he needs an infusion at once.
+
+69
+00:04:22,633 --> 00:04:26,259
+Quick check. Why must there be sugar in the drink against dehydration?
+
+70
+00:04:31,260 --> 00:04:34,143
+Because sugar opens Selma's door for sodium.
+
+71
+00:04:34,143 --> 00:04:35,782
+And water follows sodium.
+
+72
+00:04:37,931 --> 00:04:42,703
+Now, three patients. Case one. A girl gets a red, scaly rash in the sun,
+
+73
+00:04:42,703 --> 00:04:45,686
+and sometimes she walks as if she were drunk.
+
+74
+00:04:45,686 --> 00:04:48,933
+In her urine, there are many neutral amino acids.
+
+75
+00:04:48,933 --> 00:04:50,524
+Which vitamin helps her?
+
+76
+00:04:55,524 --> 00:05:00,565
+Niacin, vitamin B three. The body makes it from tryptophan, and she loses
+
+77
+00:05:00,565 --> 00:05:03,051
+tryptophan. This is Hartnup disease.
+
+78
+00:05:05,201 --> 00:05:08,769
+Case two. A man of twenty-two has his fourth kidney stone.
+
+79
+00:05:08,769 --> 00:05:13,383
+His brother has stones, too. In the urine, you see crystals with six sides.
+
+80
+00:05:13,383 --> 00:05:14,675
+What is in the stone?
+
+81
+00:05:19,675 --> 00:05:22,301
+Cystine. The door in the kidney is broken.
+
+82
+00:05:22,301 --> 00:05:26,365
+He must drink a lot, also at night, and make his urine less acid.
+
+83
+00:05:28,515 --> 00:05:31,997
+Case three. A woman with diabetes takes empagliflozin.
+
+84
+00:05:31,997 --> 00:05:34,899
+She has the flu, and she eats almost nothing.
+
+85
+00:05:34,899 --> 00:05:39,542
+Now she vomits, and breathes deeply. Her blood sugar is only one hundred
+
+86
+00:05:39,542 --> 00:05:41,605
+and ninety. What must you check?
+
+87
+00:05:46,605 --> 00:05:51,731
+Ketones and blood gas. With these drugs, ketoacidosis can come with almost
+
+88
+00:05:51,731 --> 00:05:52,632
+normal sugar.
+
+89
+00:05:54,782 --> 00:05:59,598
+So remember Selma. The scissors: only single sugars can enter.
+
+90
+00:05:59,598 --> 00:06:03,015
+SGLT1: sugar with sodium, and water follows.
+
+91
+00:06:03,015 --> 00:06:07,521
+GLUT4: waits for insulin. Lactase: missing in many adults.
+
+92
+00:06:07,521 --> 00:06:13,269
+Trypsin: wakes all the others. Bile: for fat, and for vitamins A, D, E and
+
+93
+00:06:13,269 --> 00:06:15,832
+K. SGLT2: the door in the kidney.
+
+94
+00:06:16,333 --> 00:06:19,173
+This is MedPath Academy. Next: pyruvate.
+
+95
+00:06:19,173 --> 00:06:24,001
+It stands at a crossroads. One missing vitamin, and the brain has no
+
+96
+00:06:24,001 --> 00:06:24,498
+energy.
