@@ -1,0 +1,515 @@
+1
+00:00:00,450 --> 00:00:04,698
+Amir is twenty two, a quiet student. For three months now, he hears two
+
+2
+00:00:04,698 --> 00:00:08,946
+voices that nobody else can hear. They talk about him, all day, and all
+
+3
+00:00:08,946 --> 00:00:12,716
+night. He thinks that his neighbors send them through the wall.
+
+4
+00:00:12,716 --> 00:00:15,408
+The voices aren't real. But his fear is real.
+
+5
+00:00:15,908 --> 00:00:19,699
+Meet Dita. She is a radio, and she sits on nerve cells.
+
+6
+00:00:19,699 --> 00:00:22,869
+Her real name is D two, the dopamine receptor.
+
+7
+00:00:22,869 --> 00:00:26,246
+Dopamine plays the music, and Dita makes it loud.
+
+8
+00:00:26,246 --> 00:00:29,692
+In one room of Amir's brain, she is much too loud.
+
+9
+00:00:29,692 --> 00:00:31,484
+So, who can turn her down?
+
+10
+00:00:32,634 --> 00:00:37,320
+But here's the problem. The brain is a house, and the same radio stands in
+
+11
+00:00:37,320 --> 00:00:40,107
+four rooms. Room one gives things a meaning:
+
+12
+00:00:40,107 --> 00:00:44,793
+listen, this is important! Room two, at the front, is for plans and drive.
+
+13
+00:00:44,793 --> 00:00:49,479
+Room three is for smooth movement. And in room four, dopamine holds back a
+
+14
+00:00:49,479 --> 00:00:52,075
+hormone: prolactin, the hormone for milk.
+
+15
+00:00:52,575 --> 00:00:55,166
+In schizophrenia, room one is too loud.
+
+16
+00:00:55,166 --> 00:00:59,152
+That makes voices, and false beliefs: the positive symptoms.
+
+17
+00:00:59,152 --> 00:01:03,138
+Room two is too quiet. That makes silence, no drive, no joy:
+
+18
+00:01:03,138 --> 00:01:07,190
+the negative symptoms. Now a drug comes in, and blocks D two.
+
+19
+00:01:07,190 --> 00:01:09,781
+It turns down every radio in the house.
+
+20
+00:01:09,781 --> 00:01:13,169
+One room gets better, and the others pay the price.
+
+21
+00:01:14,319 --> 00:01:18,607
+The first generation does just this: it blocks D two, and it blocks it
+
+22
+00:01:18,607 --> 00:01:22,834
+hard. When about two thirds of the radios are quiet, the voices fade.
+
+23
+00:01:22,834 --> 00:01:25,407
+Above eighty percent, the body gets stiff.
+
+24
+00:01:25,407 --> 00:01:28,653
+Haloperidol and fluphenazine hold D two very tightly.
+
+25
+00:01:28,653 --> 00:01:31,410
+So they bring the most trouble with movement.
+
+26
+00:01:31,910 --> 00:01:36,878
+Chlorpromazine holds D two only loosely, so it needs a higher dose, and
+
+27
+00:01:36,878 --> 00:01:40,166
+then it touches other receptors too. Histamine:
+
+28
+00:01:40,166 --> 00:01:43,734
+sleepy and hungry. Alpha one: dizzy. Acetylcholine:
+
+29
+00:01:43,734 --> 00:01:47,303
+dry mouth, and no stool. So remember. High potency:
+
+30
+00:01:47,303 --> 00:01:49,192
+stiff. Low potency: sleepy.
+
+31
+00:01:50,342 --> 00:01:52,865
+Now, room three, the room for movement.
+
+32
+00:01:52,865 --> 00:01:57,393
+The trouble comes in four steps. After hours or days, a muscle cramps.
+
+33
+00:01:57,393 --> 00:02:01,274
+The neck turns, and the eyes roll up. That's acute dystonia.
+
+34
+00:02:01,274 --> 00:02:05,479
+Give benztropine or diphenhydramine, and it opens within minutes.
+
+35
+00:02:05,479 --> 00:02:08,066
+After days or weeks, he can't sit still.
+
+36
+00:02:08,066 --> 00:02:11,559
+That's akathisia. Lower the dose, or give propranolol.
+
+37
+00:02:12,059 --> 00:02:16,259
+After weeks, he is slow and stiff, with a tremor, like in Parkinson's
+
+38
+00:02:16,259 --> 00:02:18,938
+disease. Lower the dose, or change the drug.
+
+39
+00:02:18,938 --> 00:02:23,443
+And after months or years, the lips smack, and the tongue moves by itself.
+
+40
+00:02:23,443 --> 00:02:27,948
+That's tardive dyskinesia. The radios were quiet for so long that the cell
+
+41
+00:02:27,948 --> 00:02:31,174
+built more of them. Here, benztropine makes it worse!
+
+42
+00:02:31,174 --> 00:02:34,705
+Valbenazine helps: it puts less dopamine into the packets.
+
+43
+00:02:35,855 --> 00:02:40,311
+Quick check. One day after haloperidol, a young man's neck twists to the
+
+44
+00:02:40,311 --> 00:02:43,096
+side, and his eyes roll up. What do you give?
+
+45
+00:02:48,096 --> 00:02:50,362
+Benztropine. It's an acute dystonia.
+
+46
+00:02:52,512 --> 00:02:55,423
+And, very rarely, the whole house catches fire.
+
+47
+00:02:55,423 --> 00:02:59,882
+Over one to three days, the patient gets hot, confused, and stiff like a
+
+48
+00:02:59,882 --> 00:03:02,793
+lead pipe. Pulse and pressure jump up and down.
+
+49
+00:03:02,793 --> 00:03:07,129
+The muscles break, and C K rises. It's neuroleptic malignant syndrome.
+
+50
+00:03:07,129 --> 00:03:11,650
+Stop the drug at once! Cool, give fluids, and in the intensive care unit,
+
+51
+00:03:11,650 --> 00:03:15,800
+dantrolene or bromocriptine. Serotonin syndrome is fast, and jumpy.
+
+52
+00:03:15,800 --> 00:03:17,535
+This one is slow, and stiff.
+
+53
+00:03:18,684 --> 00:03:23,286
+Then came the second generation: risperidone, olanzapine, quetiapine.
+
+54
+00:03:23,286 --> 00:03:28,287
+They block D two too, and they also block a serotonin receptor, called five
+
+55
+00:03:28,287 --> 00:03:32,955
+H T two A. In room three, this receptor is a hand on the dopamine tap.
+
+56
+00:03:32,955 --> 00:03:36,289
+Take the hand away, and a bit more dopamine flows.
+
+57
+00:03:36,289 --> 00:03:38,023
+So there's less stiffness.
+
+58
+00:03:38,523 --> 00:03:41,445
+But now, the price is paid in another place.
+
+59
+00:03:41,445 --> 00:03:46,426
+Olanzapine and clozapine make people very hungry, and sugar and fat rise in
+
+60
+00:03:46,426 --> 00:03:51,208
+the blood. So measure weight, glucose, and lipids, before you start, and
+
+61
+00:03:51,208 --> 00:03:54,397
+then regularly. Risperidone lets prolactin rise:
+
+62
+00:03:54,397 --> 00:03:57,983
+milk, no periods, weak bones. Quetiapine makes sleepy.
+
+63
+00:03:57,983 --> 00:04:00,441
+And ziprasidone makes the Q T longer.
+
+64
+00:04:01,591 --> 00:04:05,736
+And some drugs are clever. Aripiprazole, brexpiprazole, cariprazine.
+
+65
+00:04:05,736 --> 00:04:09,272
+They're partial agonists. They don't switch the radio off.
+
+66
+00:04:09,272 --> 00:04:12,625
+They set it to the middle. Too loud? They turn it down.
+
+67
+00:04:12,625 --> 00:04:16,648
+Too quiet? They turn it up a bit. So there's less weight, and less
+
+68
+00:04:16,648 --> 00:04:20,123
+prolactin. But the restless legs of akathisia are common.
+
+69
+00:04:21,273 --> 00:04:23,511
+Quick check. A woman takes risperidone.
+
+70
+00:04:23,511 --> 00:04:26,841
+Her periods have stopped, and milk comes from her breasts.
+
+71
+00:04:26,841 --> 00:04:28,103
+Which hormone is high?
+
+72
+00:04:33,103 --> 00:04:35,766
+Prolactin. Room four has lost its brake.
+
+73
+00:04:37,916 --> 00:04:41,501
+What if two good drugs didn't help? Then it's time for clozapine.
+
+74
+00:04:41,501 --> 00:04:45,527
+It's the best one when others fail, it lowers the risk of suicide, and it
+
+75
+00:04:45,527 --> 00:04:48,175
+hardly makes people stiff. But it needs respect.
+
+76
+00:04:48,175 --> 00:04:51,539
+It can take away the neutrophils, the cells that fight germs.
+
+77
+00:04:51,539 --> 00:04:55,510
+So count them every week for six months, then every two weeks, and after
+
+78
+00:04:55,510 --> 00:04:59,592
+one year, every month. In twenty twenty five, the special pharmacy program
+
+79
+00:04:59,592 --> 00:05:02,294
+ended in the United States. The blood test stays!
+
+80
+00:05:02,794 --> 00:05:05,926
+Fever on clozapine? Count the neutrophils today.
+
+81
+00:05:05,926 --> 00:05:09,123
+Chest pain, or a racing heart in the first weeks?
+
+82
+00:05:09,123 --> 00:05:12,515
+Think of myocarditis. Seizures come with high doses.
+
+83
+00:05:12,515 --> 00:05:15,842
+And don't forget the bowel: it can stop completely.
+
+84
+00:05:15,842 --> 00:05:20,735
+One more trap: cigarette smoke makes the liver break down clozapine faster.
+
+85
+00:05:20,735 --> 00:05:23,932
+If the patient stops smoking, the level jumps up!
+
+86
+00:05:25,082 --> 00:05:28,812
+And now, the newest idea. Xanomeline, together with trospium.
+
+87
+00:05:28,812 --> 00:05:33,397
+It doesn't touch Dita at all. Xanomeline pushes two muscarinic receptors in
+
+88
+00:05:33,397 --> 00:05:37,433
+the brain, M one and M four, and the cells send out less dopamine.
+
+89
+00:05:37,433 --> 00:05:41,958
+Trospium blocks these receptors in the body, but it can't enter the brain.
+
+90
+00:05:41,958 --> 00:05:46,360
+So no stiffness, and no milk. But nausea, a faster pulse, and a check of
+
+91
+00:05:46,360 --> 00:05:49,601
+the liver. And not for patients who can't pass urine.
+
+92
+00:05:50,751 --> 00:05:53,372
+Three rules before the first tablet. One:
+
+93
+00:05:53,372 --> 00:05:58,102
+older people with dementia. All these drugs carry a boxed warning, because
+
+94
+00:05:58,102 --> 00:06:02,704
+more of these patients die. Two: look at the E C G, because many of them
+
+95
+00:06:02,704 --> 00:06:06,923
+make the Q T longer. And three: the drug works only if it's taken.
+
+96
+00:06:06,923 --> 00:06:11,653
+For people who forget tablets, there's an injection that lasts a month, or
+
+97
+00:06:11,653 --> 00:06:12,420
+even longer.
+
+98
+00:06:13,570 --> 00:06:17,624
+Quick check. A man takes clozapine. Today, he has a fever and a sore
+
+99
+00:06:17,624 --> 00:06:20,128
+throat. Which test does he need right now?
+
+100
+00:06:25,128 --> 00:06:26,292
+The neutrophil count.
+
+101
+00:06:28,441 --> 00:06:31,340
+Back to Amir. He and his doctor choose together:
+
+102
+00:06:31,340 --> 00:06:35,204
+aripiprazole. In the first week, his legs want to run all night.
+
+103
+00:06:35,204 --> 00:06:39,370
+Akathisia! With a lower dose, and some propranolol, he can sit again.
+
+104
+00:06:39,370 --> 00:06:42,268
+After four weeks, the voices are only a whisper.
+
+105
+00:06:42,268 --> 00:06:46,071
+After eight weeks, he hears his sister laugh, and nothing else.
+
+106
+00:06:46,571 --> 00:06:51,035
+He also talks with a therapist, and his family learns about the illness.
+
+107
+00:06:51,035 --> 00:06:55,436
+Early help makes a big difference. Last week, he passed his first exam.
+
+108
+00:06:55,436 --> 00:06:58,163
+And please, don't say: he's a schizophrenic.
+
+109
+00:06:58,163 --> 00:07:01,635
+Say: he's Amir, and he has an illness that we can treat.
+
+110
+00:07:02,785 --> 00:07:07,341
+Now, three patients. Case one. A man got haloperidol for three days.
+
+111
+00:07:07,341 --> 00:07:10,423
+Now he's hot, confused, and stiff like a pipe.
+
+112
+00:07:10,423 --> 00:07:13,773
+His C K is twenty thousand. What's the first step?
+
+113
+00:07:18,773 --> 00:07:23,075
+Stop haloperidol, and cool him. It's neuroleptic malignant syndrome.
+
+114
+00:07:25,225 --> 00:07:28,572
+Case two. A woman has taken haloperidol for ten years.
+
+115
+00:07:28,572 --> 00:07:31,174
+Her lips and her tongue move all the time.
+
+116
+00:07:31,174 --> 00:07:32,662
+Which drug can help her?
+
+117
+00:07:37,661 --> 00:07:40,325
+Valbenazine. Benztropine would make it worse.
+
+118
+00:07:42,475 --> 00:07:45,187
+Case three. A man was well on clozapine.
+
+119
+00:07:45,187 --> 00:07:50,067
+Two weeks ago, he stopped smoking. Now he's very sleepy, and saliva runs
+
+120
+00:07:50,067 --> 00:07:51,422
+from his mouth. Why?
+
+121
+00:07:56,422 --> 00:08:00,386
+His clozapine level went up. The smoke no longer speeds up the liver.
+
+122
+00:08:02,536 --> 00:08:06,141
+So remember Dita, and her four rooms. Block room one:
+
+123
+00:08:06,141 --> 00:08:11,038
+the voices fade. Room three: cramps in hours, restless in days, stiff in
+
+124
+00:08:11,038 --> 00:08:13,690
+weeks, tardive after months. Room four:
+
+125
+00:08:13,690 --> 00:08:16,410
+prolactin. Hot and stiff: stop the drug.
+
+126
+00:08:16,410 --> 00:08:19,607
+Second generation: watch the weight. Clozapine:
+
+127
+00:08:19,607 --> 00:08:21,103
+count the neutrophils.
+
+128
+00:08:21,603 --> 00:08:26,344
+This is MedPath Academy. Next: the drugs that hold the mood in balance,
+
+129
+00:08:26,344 --> 00:08:28,013
+from lithium to nicotine.
