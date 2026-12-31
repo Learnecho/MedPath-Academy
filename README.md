@@ -4,7 +4,7 @@ A virtual medical school: each subject is taught from zero to mastery, the way t
 
 ## Courses
 - **Physiology** (Year 1): 10 units, 77 lessons, mastery exams.
-- **Biochemistry** (Year 1): 3 units, 29 lessons and 4 block exams.
+- **Biochemistry** (Year 1): 3 units, 30 lessons and 4 block exams.
 - **Histology** (Year 1): 3 units, 19 lessons with virtual microscope slides and 4 block exams.
 - **Genetics** (Year 1): 2 units, 12 lessons (principles of inheritance; clinical genetics: chromosomal, dominant, recessive, X-linked, repeat/imprinting disorders, cancer genetics, prenatal and newborn screening, genetic testing and pharmacogenomics) and 3 block exams.
 - **Pathology** (Year 2): 16 units, 127 lessons. General pathology, Systemic pathology I (vessels, heart, lung, kidney, blood) and Systemic pathology II (GI, liver, endocrine, breast and reproductive, nervous system and eye, bone, muscle and skin) plus special topics (head and neck, pediatric, transplant), with four timed block exams and a disease atlas of 900+ conditions.
@@ -32,7 +32,7 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `content/u*.js, x*.js, s*.js`: physiology lessons, extras and animations.
 - `content/p0.js`: pathology syllabus and drawing helpers; `content/p1.js` … `p16.js` (and `p*b.js` expansions): pathology lessons by unit.
 - `content/d6.js` … `d16.js`: disease atlas cards by system.
-- `content/b0.js` … `b7.js`: biochemistry syllabus and lessons.
+- `content/b0.js` … `b8.js`: biochemistry syllabus and lessons.
 - `content/h0.js` … `h3.js`: histology syllabus, slide helpers and lessons.
 - `content/g1.js`, `g2.js`: genetics syllabus and lessons (unit 1 and unit 2).
 - `content/a0.js`: anatomy syllabus (4 units) and the course logic chain; `a1.js`: unit 1 (back and limbs); `a2.js`/`a2b.js`: unit 2 (thorax, abdomen, pelvis); `a3.js`/`a3b.js`: unit 3 (head and neck); `a4.js`/`a4b.js`: unit 4 (neuroanatomy and embryology) — each lesson with its first-principles chain.

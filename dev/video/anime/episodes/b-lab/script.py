@@ -1,0 +1,33 @@
+S=[
+("hook","a","A young man has a fever, a sore throat, and a rash. Three weeks ago, he had sex without protection. His HIV antibody test is negative. He's happy, and he wants to go home. Stop! The virus may already be in his blood, millions of copies of it. Which test can see it today?"),
+("hook","b","This is Tacky. He's an enzyme from a hot spring: Taq polymerase. Ninety-five degrees? He only smiles. His job is to copy DNA, again and again, until even the smallest trace can be seen. And he has many friends in the laboratory. Each of them answers one question. Today, you'll learn whom to ask."),
+("pcr","a","Tacky's trick is PCR. You need the sample, two primers, a lot of DNA letters, and Tacky. Heat: the two strands separate. Cool down: the primers find their places, left and right of the target. Warm: Tacky writes the new strands. One piece became two. Then four. Then eight. After thirty rounds, it's about a billion!"),
+("pcr","b","But HIV is made of RNA. So first, another enzyme writes the RNA into DNA: reverse transcriptase. Now add a dye that shines, and count the rounds. This is real time PCR. If the light comes early, there was a lot at the start. In our man, the light comes very early. He has a fresh HIV infection, and he can start treatment right away."),
+("ck1","a","Quick check. Sample one shines after eighteen rounds. Sample two shines after thirty rounds. Which one had more virus?"),
+("ck1","b","Sample one. The more you have at the start, the fewer rounds you need."),
+("gel","a","The next friend is a gel. DNA is negative, so in an electric field, it runs to the plus side. Small pieces run fast. Big pieces run slowly. So you can sort them by size. Then you press the gel on a membrane, and search with a probe. This is a blot. Southern finds DNA. Northern finds RNA. Western finds protein, with an antibody. Remember: snow drop!"),
+("elisa","a","ELISA works in a small cup. On the bottom sits a catcher. It holds the target from the blood. Then comes an antibody with an enzyme, and the enzyme makes a color. More color means more target. It's quick and cheap, so it's good for a first search. Modern HIV tests look for antibodies and for a piece of the virus, p24. But in the first two or three weeks, even they can miss it. This is the window. Our man was in it."),
+("flow","a","Some questions are about a whole cell: who are you? In flow cytometry, cells swim through a laser, one by one. They carry antibodies with colors. So the machine counts them, and reads their flags. This is how we count CD4 cells in HIV, and how we find out which kind of leukemia it is."),
+("ck2","a","Quick check. You want to see one protein, and its size. You use a gel, and then an antibody. What's the name of this test?"),
+("ck2","b","Western blot. Western is for protein."),
+("size","a","Now, the genes. Ask first: how big is the mistake? A whole chromosome too many? Make a karyotype: a photo of all chromosomes. You need living cells that divide. A small piece is missing? Use FISH. A shining probe sits on one place. Two lights are normal. One light means: a piece is missing. Or search everywhere at once, with a microarray. But a microarray can't see two pieces that only changed places."),
+("seq","a","And only one letter is wrong? Then you must read the text. Sanger sequencing reads one short piece. Special letters stop the copy, and each stop has its own color. Next generation sequencing reads millions of pieces at the same time. So today, you can read a whole genome in about a day. But careful: not every change is a disease. And a very long repeat is hard to read. For that, the old Southern blot can still help."),
+("edit","a","Now we can not only read, but also write. CRISPR has two parts. A guide RNA shows the place, and the enzyme Cas9 cuts. In sickle cell disease, doctors take the patient's own stem cells. They cut the switch that turns off fetal hemoglobin. The cells go back into the blood, fetal hemoglobin returns, and most patients have no more pain crises."),
+("ck3","a","Quick check. Which part of CRISPR finds the right place in the genome?"),
+("ck3","b","The guide RNA. It pairs with the DNA. Cas9 is only the pair of scissors."),
+("case1","a","Now, three patients. Case one. A newborn has a heart defect, low calcium, and a cleft palate. You think of a small missing piece on chromosome twenty-two. Which test do you order?"),
+("case1","b","A microarray, or FISH. The piece is too small for a normal karyotype. This is the twenty-two q eleven deletion, or DiGeorge syndrome."),
+("case2","a","Case two. A man with chronic myeloid leukemia has taken imatinib for a year. His blood count is normal. How do you find the last few leukemia cells?"),
+("case2","b","With real time PCR for BCR-ABL. It finds one bad cell among a hundred thousand."),
+("case3","a","Case three. A pregnant woman of thirty-nine is in week eleven. She wants to know the risk of Down syndrome, but without a needle in her belly. What can you offer?"),
+("case3","b","A blood test from her arm. Small pieces of DNA from the placenta swim in her blood. But it's a search test. A positive result must be confirmed."),
+("end","a","So remember Tacky. PCR: a billion copies. Real time PCR: early light, many copies. Snow drop: Southern DNA, Northern RNA, Western protein. ELISA: color for the first search. Flow: flags on cells. Karyotype, FISH, sequencing: big, small, one letter. And CRISPR: a guide and scissors."),
+("end","b","This is MedPath Academy. Next: digestion. Why can a little sugar and salt save the life of a child?"),
+]
+SAY=[("DNA","deenay"),("RNA","arrenay"),("HIV","aitch-eye-vee"),("BCR-ABL","bee-see-ar able"),("PCR","pee-see-ar"),("p24","pee twenty-four"),("Taq polymerase","tack polymerase"),("CD4","see-dee four"),("ELISA","elisa"),("FISH","fish"),("CRISPR","crisper"),("Cas9","kass nine"),("twenty-two q eleven","twenty-two cue eleven")]
+IPA={"deenay":"dˌiːˌɛnˈeɪ","arrenay":"ˌɑːɹˌɛnˈeɪ","aitch-eye-vee":"ˌeɪtʃˌaɪvˈiː","pee-see-ar":"pˌiːsˌiːˈɑːɹ","bee-see-ar":"bˌiːsˌiːˈɑːɹ","see-dee":"sˌiːdˈiː","elisa":"ɪlˈaɪzə","kass":"kˈæs","polymerase":"pˈɑːlɪmɚˌeɪs","tacky":"tˈæki","tack":"tˈæk","primers":"pɹˈaɪmɚz","transcriptase":"tɹænskɹˈɪpteɪs","cytometry":"saɪtˈɑːmətɹi","karyotype":"kˈæɹioʊtˌaɪp","microarray":"mˌaɪkɹoʊɚɹˈeɪ","sanger":"sˈæŋɚ","genome":"dʒˈiːnoʊm","imatinib":"ɪmˈæɾɪnɪb","digeorge":"dɪdʒˈɔːɹdʒ","placenta":"pləsˈɛntə","myeloid":"mˈaɪəlˌɔɪd","fetal":"fˈiːɾəl"}
+MED=1
+KEY=-1
+BPM=112
+POPS=[("pcr","a",.75),("pcr","a",.8),("pcr","a",.85),("gel","a",.68),("gel","a",.76),("gel","a",.84),("flow","a",.5)]
+HITS=[("hook","a",.6),("pcr","a",.97),("elisa","a",.93),("edit","a",.3)]

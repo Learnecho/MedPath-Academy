@@ -1,0 +1,36 @@
+# (scene, beat, caption text). Scenes named ck* / case* get a 5 s countdown after beat a.
+S=[
+("hook","a","A baby boy of eight months can't open his hands. His joints are stiff, his gums are thick, and he hardly grows. Under the microscope, his cells are full of trash. But the enzymes that should clean it do exist! They swim in his blood. Why? They got no address!"),
+("hook","b","This is Lysa. She's an enzyme, a cleaner. Her workplace is the lysosome, the recycling center of the cell. But first, she must be built, folded, and sent there. Let's travel with her. And then we'll find the place where this baby's road is broken."),
+("start","a","Step one: the start. The small part of the ribosome picks up the first transfer RNA, with methionine. A helper brings it: eIF2, with GTP. Together they land on the cap of the message, and walk along it. They look for one word: A U G. Stop! Now the big part closes on top, and the building begins."),
+("start","b","This start is also the main brake. A cell in danger, for example with a virus inside, puts a phosphate on eIF2. Then almost no protein can start. Bacteria have no cap. Their ribosome looks for a landing place just in front of the start word: the Shine-Dalgarno sequence."),
+("ck1","a","Quick check. A cell finds a virus inside. It wants to stop making proteins, and save energy. Which step does it block?"),
+("ck1","b","The start. It puts a phosphate on eIF2. It's cheaper to stop a car before it leaves the garage."),
+("proof","a","Is Lysa built correctly? There are two controls. First: the loading enzyme. It puts the right amino acid on each transfer RNA, and throws a wrong one away. Second: the ribosome. If the three letters don't fit, the transfer RNA falls off again. Only the third letter may be a little loose. That's wobble. So one transfer RNA can read several words."),
+("label","a","Now the first piece of Lysa comes out of the ribosome. And look, it's an address label! A signal peptide: about twenty amino acids, and most of them hate water. A reader grabs it: the signal recognition particle. The building pauses. The ribosome is pulled to the wall of the endoplasmic reticulum, the ER. Then Lysa is pushed through a channel, into the room behind the wall. And the label is cut off."),
+("er","a","In the ER, she gets her shape. Helpers fold her. Sulfur bridges hold her together. And a tree of sugar is planted on her, on the amino acid asparagine. Then come the inspectors. A badly folded protein may not leave! It goes back, and it's destroyed."),
+("golgi","a","Lysa is perfect. A bubble with a coat takes her to the Golgi, the post office. Coat COP two goes forward. Coat COP one brings things back. In the Golgi, the parcels are sorted. No stamp? Then you go outside. But Lysa gets a special stamp: mannose six phosphate. A receptor sees it, and a bubble with a clathrin coat takes her to the lysosome. Home!"),
+("icell","a","Now, back to our baby. In his Golgi, the enzyme that gives the stamp is missing. No stamp, no address. So all the cleaners are sent outside, into the blood. The lysosomes have no workers, and the trash piles up. This is I-cell disease. The I stands for inclusions: the trash in the cells. There's no cure yet, only good care."),
+("ck2","a","Quick check. In I-cell disease, where do you find a lot of lysosomal enzymes?"),
+("ck2","b","In the blood. Without the stamp, the Golgi sends them outside."),
+("other","a","Not every protein goes through the ER. If there's no label for the reader, the ribosome stays free in the cell. And then, other labels count. Some positive amino acids open the nucleus. A special helix at the front opens the mitochondrion. And three amino acids at the very end open the peroxisome."),
+("trash","a","And what happens to old or broken proteins? The cell marks them with a chain of ubiquitin. Then they go into the proteasome: a barrel with knives inside. It needs ATP. Small pieces come out. Some of them are shown on the surface, so that T cells can check: is there a virus inside?"),
+("drug","a","Doctors use all this. In bacteria, we stop the building. Doxycycline closes the arrival seat. Gentamicin makes the ribosome read wrongly. Azithromycin blocks the way out of the ribosome. And in myeloma, plasma cells make so much protein that they have mountains of trash. Bortezomib blocks the barrel. The trash piles up, and the cancer cell dies."),
+("ck3","a","Quick check. A protein carries a long chain of ubiquitin. Where does it go?"),
+("ck3","b","Into the proteasome. Ubiquitin is the label for the trash."),
+("case1","a","Now, three patients. Case one. A girl has thick mucus, many lung infections, and salty sweat. Her chloride channel has lost one amino acid. It could still work a little. Why isn't it on the surface of the cell?"),
+("case1","b","The inspectors of the ER don't let it out, and the proteasome destroys it. This is cystic fibrosis. New drugs help the channel to fold."),
+("case2","a","Case two. A man has myeloma. With his new injection, the bone pain is better, but now his feet burn. The drug is bortezomib. What does it block?"),
+("case2","b","The proteasome. And nerve damage is a typical side effect, so ask about the feet."),
+("case3","a","Case three. A newborn is very floppy, and has seizures. The soft spot on the head is very large. In the blood, very long fatty acids are high. Which address is broken?"),
+("case3","b","The way into the peroxisome. This is Zellweger syndrome. The peroxisomes are empty, so very long fatty acids can't be shortened."),
+("end","a","So remember Lysa. The start: cap, then A U G. The label: a signal peptide leads to the ER. The ER: fold, bridge, sugar, inspect. The Golgi: mannose six phosphate leads to the lysosome. No stamp: I-cell disease. And ubiquitin: off to the proteasome."),
+("end","b","This is MedPath Academy. Next: epigenetics. Two children miss the same piece of a chromosome, and have two different diseases. How?"),
+]
+SAY=[("transfer RNA","transfer arrenay"),("eIF2","ee-eye-eff two"),("A U G","ayx you jee"),("the ER","the ee-ar"),("the ER.","the ee-ar."),("COP two","cop two"),("COP one","cop one"),("I-cell","eye-cell"),("The I stands","The letter eye stands"),("GTP","jee-tee-pee"),("ATP","ay-tee-pee")]
+IPA={"arrenay":"ˌɑːɹˌɛnˈeɪ","ee-eye-eff":"ˌiːˌaɪˈɛf","ee-ar":"ˌiːˈɑːɹ","ayx":"ˈeɪ","jee-tee-pee":"dʒˌiːtˌiːpˈiː","ay-tee-pee":"ˌeɪtˌiːpˈiː","lysa":"lˈaɪsə","lysosome":"lˈaɪsəsˌoʊm","lysosomes":"lˈaɪsəsˌoʊmz","lysosomal":"lˌaɪsəsˈoʊməl","ribosome":"ɹˈaɪbəsˌoʊm","methionine":"məθˈaɪənˌiːn","shine-dalgarno":"ʃˈaɪn dælɡˈɑːɹnoʊ","peptide":"pˈɛptaɪd","reticulum":"ɹɪtˈɪkjələm","endoplasmic":"ˌɛndoʊplˈæzmɪk","asparagine":"əspˈæɹədʒˌiːn","golgi":"ɡˈoʊldʒi","mannose":"mˈænoʊs","clathrin":"klˈæθɹɪn","mitochondrion":"mˌaɪɾəkˈɑːndɹiən","peroxisome":"pəɹˈɑːksɪsˌoʊm","peroxisomes":"pəɹˈɑːksɪsˌoʊmz","ubiquitin":"juːbˈɪkwɪtɪn","proteasome":"pɹˈoʊɾiəsˌoʊm","doxycycline":"dˌɑːksisˈaɪkliːn","gentamicin":"dʒˌɛntəmˈaɪsɪn","azithromycin":"əzˌɪθɹoʊmˈaɪsɪn","myeloma":"mˌaɪəlˈoʊmə","bortezomib":"bɔːɹtˈɛzəmˌɪb","zellweger":"zˈɛlwɛɡɚ","wobble":"wˈɑːbəl","cop":"kˈɑːp"}
+MED=1
+KEY=2
+BPM=104
+POPS=[("label","a",.12),("er","a",.33),("golgi","a",.62),("other","a",.5),("other","a",.68),("other","a",.85)]
+HITS=[("hook","a",.95),("start","a",.82),("label","a",.95),("icell","a",.3)]

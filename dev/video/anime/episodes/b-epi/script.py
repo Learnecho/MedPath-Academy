@@ -1,0 +1,35 @@
+S=[
+("hook","a","Two children. Both miss the same small piece of chromosome fifteen. The boy was very floppy as a baby. Now he's always hungry, and never full. The girl laughs a lot, but she can't speak, and she has seizures. The same piece is missing, but they have two different diseases! How is that possible?"),
+("hook","b","This is Metha. She's a methyl group: one carbon with three hydrogens. And she's the librarian of your genes. Shh! When she sits on a gene, nobody reads it. She doesn't change a single letter. This is epigenetics: the same text, but with other marks. Come with her into the library!"),
+("switch","a","First: how is a gene read at all? In front of it is the promoter. Here the reading machine sits down. But alone, it's slow. Far away, there's a second place: the enhancer. Helpers sit down on it: transcription factors. Then the DNA makes a loop, the helpers touch the machine, and now it runs!"),
+("switch","b","Every kind of cell has its own helpers. So the same gene can be loud in one cell, and silent in another. And if a strong enhancer comes to the wrong gene, it's dangerous. In Burkitt lymphoma, the gene MYC moves next to the enhancer of the antibody genes. Now it's never quiet again."),
+("ck1","a","Quick check. An enhancer lies fifty thousand letters away from its gene. How can it reach the promoter?"),
+("ck1","b","The DNA makes a loop. Like two ends of a long rope: far apart on the rope, but side by side in the room."),
+("open","a","The next switch is the packing. DNA is negative. It's wound on positive spools, the histones, and they hold it tight. Now an enzyme puts acetyl groups on the spool. The plus is gone, the spool lets go, and the gene is open. Another enzyme, HDAC, takes the acetyl away. The gene is closed again. So remember: acetyl opens."),
+("methyl","a","Metha works on the DNA itself. She sits on the letter C, when a G comes next. In front of many genes there's a whole island of such pairs. An empty island means: you may read. An island full of methyl groups means: silence! And when the cell divides, an enzyme copies the marks to the new strand. So a liver cell stays a liver cell."),
+("ck2","a","Quick check. Which mark opens a gene?"),
+("ck2","b","Acetyl on the histone. Methyl groups on the promoter close it."),
+("imprint","a","Now, the two children. For most genes, you use two copies: one from your mother, and one from your father. If one is lost, the other one helps. But about one hundred genes are different. One copy was marked in the egg or in the sperm, and it stays silent. This is imprinting. So only one copy works. And if you lose exactly this one, there's no reserve!"),
+("imprint","b","On chromosome fifteen, two such places are neighbors. The first one is read only from the father. The second one, in nerve cells, only from the mother. The boy lost the piece from his father: Prader-Willi syndrome. The girl lost the piece from her mother: Angelman syndrome. Think: P for paternal, and M in Angelman for maternal."),
+("upd","a","And sometimes, nothing is missing at all. A child gets both chromosomes fifteen from the mother, and none from the father. This is Prader-Willi, too! A normal picture of the chromosomes doesn't exclude it. So the best first test looks at Metha's marks: a methylation test."),
+("ck3","a","Quick check. A child has two chromosomes fifteen from the father, and none from the mother. Which disease is it?"),
+("ck3","b","Angelman syndrome. The copy from the mother is missing, and only this copy works in nerve cells."),
+("xchr","a","Metha even helps to close a whole chromosome. A woman has two X chromosomes. In each cell, one of them goes to sleep, very early in life. A long RNA covers it like a blanket. Which one? That's chance. So every woman is a mosaic. You can see the same thing on a cat with orange and black patches."),
+("micro","a","There's one more brake, after the message is written: micro RNA. It has only about twenty-two letters. It pairs with the end of the message, and then the message is blocked, or destroyed. We use the same trick as a medicine. Inclisiran is a small RNA against the message of PCSK9. Two injections a year, and the bad cholesterol falls."),
+("cancer","a","Cancer cells misuse Metha. They put her on the genes of the guards. If the repair gene MLH1 is silent, copying errors stay, and a colon cancer can grow. But a mark isn't a broken letter. It can be removed! Azacitidine blocks the enzyme that copies the marks. After some divisions, silent genes wake up. We use it in myelodysplasia."),
+("case1","a","Now, three patients. Case one. A newborn is very large. His tongue is so big that it doesn't fit into his mouth, and his blood sugar is low. A growth gene on chromosome eleven is too strong. What went wrong?"),
+("case1","b","The silent copy is read, too. A double dose for growth. This is Beckwith-Wiedemann syndrome. Look for tumors of kidney and liver with ultrasound."),
+("case2","a","Case two. A boy of six learns slowly. He has a long face and large ears. In front of one gene on his X chromosome, three letters are repeated more than two hundred times. The gene itself is normal. Why is there no protein?"),
+("case2","b","The long repeat was covered with methyl groups, and the gene is silent. This is fragile X syndrome."),
+("case3","a","Case three. A man with a lymphoma of the skin takes vorinostat. It blocks HDAC. What happens to his genes?"),
+("case3","b","Acetyl stays on the histones, so silent genes open again. Some of them stop the tumor cell."),
+("end","a","So remember Metha. The enhancer: far away, but the DNA makes a loop. Acetyl on histones: open. Methyl on the promoter: silent. Imprinting: only one parent speaks. Prader-Willi: the father's copy is missing. Angelman: the mother's copy. And micro RNA: it stops the message."),
+("end","b","This is MedPath Academy. Next: the cell cycle. A child's eye shines white in a photo, because one guard is missing."),
+]
+SAY=[("DNA","deenay"),("micro RNA","micro arrenay"),("RNA","arrenay"),("MLH1","emmel-aitch one"),("HDAC","aitch-dack"),("PCSK9","pee-see-ess-kay nine"),("MYC","mick"),("the letter C, when a G comes","the letter see, when a jee comes"),("P for paternal, and M in Angelman","pee for paternal, and em in Angelman")]
+IPA={"deenay":"dˌiːˌɛnˈeɪ","arrenay":"ˌɑːɹˌɛnˈeɪ","emmel-aitch":"ˌɛmˌɛlˈeɪtʃ","aitch-dack":"ˈeɪtʃdæk","mick":"mˈɪk","pee-see-ess-kay":"pˌiːsˌiːˌɛskˈeɪ","metha":"mˈɛθə","methyl":"mˈɛθəl","methylation":"mˌɛθəlˈeɪʃən","epigenetics":"ˌɛpɪdʒənˈɛɾɪks","acetyl":"əsˈiːɾəl","histone":"hˈɪstoʊn","histones":"hˈɪstoʊnz","enhancer":"ɛnhˈænsɚ","promoter":"pɹəmˈoʊɾɚ","burkitt":"bˈɜːkɪt","lymphoma":"lɪmfˈoʊmə","prader-willi":"pɹˈɑːdɚ vˈɪli","angelman":"ˈeɪndʒəlmən","mosaic":"moʊzˈeɪɪk","inclisiran":"ˌɪnklɪsˈɪɹæn","azacitidine":"ˌeɪzəsˈaɪɾɪdˌiːn","myelodysplasia":"mˌaɪəloʊdɪsplˈeɪʒə","beckwith-wiedemann":"bˈɛkwɪθ vˈiːdəmən","vorinostat":"voʊɹˈɪnəstˌæt","seizures":"sˈiːʒɚz"}
+MED=1
+KEY=-3
+BPM=88
+POPS=[("switch","a",.45),("switch","a",.55),("methyl","a",.62),("micro","a",.35)]
+HITS=[("hook","a",.72),("hook","b",.42),("switch","a",.9),("imprint","a",.95),("open","a",.55)]
