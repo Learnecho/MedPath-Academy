@@ -1,0 +1,467 @@
+1
+00:00:00,450 --> 00:00:03,353
+On Monday, Jonas cut his leg on an old ladder.
+
+2
+00:00:03,353 --> 00:00:07,960
+On Wednesday, the leg is red and hot. His heart races, and he shakes with
+
+3
+00:00:07,960 --> 00:00:12,693
+cold. Round bacteria swim in his blood, and each one can become two in half
+
+4
+00:00:12,693 --> 00:00:16,227
+an hour. He needs a weapon that kills them, but not him.
+
+5
+00:00:16,727 --> 00:00:20,511
+Meet Bella. She is a beta-lactam ring, the heart of penicillin.
+
+6
+00:00:20,511 --> 00:00:24,596
+She is a small square, bent like a spring, and always ready to snap.
+
+7
+00:00:24,596 --> 00:00:28,800
+And she has one trick. She looks exactly like a piece of the bacterial
+
+8
+00:00:28,800 --> 00:00:33,245
+wall. When a builder of the wall takes her hand, he never gets free again.
+
+9
+00:00:34,395 --> 00:00:38,973
+Why the wall? A bacterium is packed with salt and proteins, so water wants
+
+10
+00:00:38,973 --> 00:00:42,313
+to rush in. Without a strong net around it, it bursts.
+
+11
+00:00:42,313 --> 00:00:45,900
+This net is called peptidoglycan. Our cells don't have it.
+
+12
+00:00:45,900 --> 00:00:48,869
+So a drug against the net hits them, and not us.
+
+13
+00:00:48,869 --> 00:00:51,034
+That's why penicillin is so gentle.
+
+14
+00:00:51,533 --> 00:00:55,638
+How do they build it? Step one: inside, the cell makes a brick.
+
+15
+00:00:55,638 --> 00:00:58,440
+Its tail ends in two letters: D ala, D ala.
+
+16
+00:00:58,440 --> 00:01:02,480
+Step two: a small boat carries the brick through the membrane.
+
+17
+00:01:02,480 --> 00:01:05,086
+Step three: the bricks form long chains.
+
+18
+00:01:05,086 --> 00:01:09,843
+And step four: a builder, called P B P, cuts off the last D ala, and ties
+
+19
+00:01:09,843 --> 00:01:12,775
+the chains together. Every step has its drug.
+
+20
+00:01:13,926 --> 00:01:18,452
+Now, Bella looks like D ala, D ala. The builder grabs her, her ring snaps
+
+21
+00:01:18,452 --> 00:01:21,491
+open, and she's glued to his hand. No more knots!
+
+22
+00:01:21,491 --> 00:01:25,584
+But the cell has its own scissors, and they keep cutting the wall.
+
+23
+00:01:25,584 --> 00:01:29,118
+The net gets holes, water rushes in, and the cell bursts.
+
+24
+00:01:29,118 --> 00:01:32,591
+So Bella kills bacteria that grow, not those that sleep.
+
+25
+00:01:33,092 --> 00:01:35,495
+And for her, time counts, not the peak.
+
+26
+00:01:35,495 --> 00:01:38,392
+The level must stay high enough for many hours.
+
+27
+00:01:38,392 --> 00:01:41,228
+That's why she comes often, or as a slow drip.
+
+28
+00:01:41,228 --> 00:01:43,940
+Most of the family leave through the kidney.
+
+29
+00:01:43,940 --> 00:01:48,254
+So with a weak kidney, give less. Ceftriaxone, nafcillin and oxacillin
+
+30
+00:01:48,254 --> 00:01:50,165
+leave mostly through the liver.
+
+31
+00:01:51,315 --> 00:01:55,314
+Here's the family. Penicillin G: streptococci, and syphilis.
+
+32
+00:01:55,314 --> 00:02:00,180
+Nafcillin and oxacillin wear a thick coat, against the scissors of staph.
+
+33
+00:02:00,180 --> 00:02:04,979
+Amoxicillin and ampicillin reach more gram-negative germs, and Listeria.
+
+34
+00:02:04,979 --> 00:02:08,911
+These germs hide behind a second membrane with small doors.
+
+35
+00:02:08,911 --> 00:02:11,711
+And piperacillin even reaches Pseudomonas.
+
+36
+00:02:12,861 --> 00:02:16,683
+Next, the cephalosporins. The first ones, like cefazolin:
+
+37
+00:02:16,683 --> 00:02:20,372
+skin germs, and before surgery. The third, ceftriaxone:
+
+38
+00:02:20,372 --> 00:02:24,798
+meningitis, pneumonia, and gonorrhea. Ceftazidime and cefepime add
+
+39
+00:02:24,798 --> 00:02:29,023
+Pseudomonas. Cefepime can confuse a patient with a weak kidney.
+
+40
+00:02:29,023 --> 00:02:33,985
+But most of them miss four: Listeria, enterococci, the atypical germs, and
+
+41
+00:02:33,985 --> 00:02:37,406
+MRSA. Only ceftaroline and ceftobiprole catch MRSA.
+
+42
+00:02:38,556 --> 00:02:41,871
+The widest ones are the carbapenems, like meropenem.
+
+43
+00:02:41,871 --> 00:02:46,589
+We save them for hard cases. Imipenem needs a partner, cilastatin, because
+
+44
+00:02:46,589 --> 00:02:51,051
+the kidney breaks it. They can cause seizures, and they pull valproate
+
+45
+00:02:51,051 --> 00:02:54,175
+down. In twenty twenty six came the first tablet:
+
+46
+00:02:54,175 --> 00:02:57,682
+tebipenem. And aztreonam hits only gram-negative germs.
+
+47
+00:02:57,682 --> 00:03:00,870
+Most people with a penicillin allergy can take it.
+
+48
+00:03:02,020 --> 00:03:04,957
+Quick check. Mycoplasma is a germ without a wall.
+
+49
+00:03:04,957 --> 00:03:06,396
+Does penicillin kill it?
+
+50
+00:03:11,397 --> 00:03:13,781
+No. Without a wall, there's nothing to break.
+
+51
+00:03:15,930 --> 00:03:20,463
+But germs learn. Trick one: they make scissors, beta-lactamase, and cut
+
+52
+00:03:20,463 --> 00:03:24,613
+Bella's ring. We answer with a decoy: clavulanate, tazobactam, or
+
+53
+00:03:24,613 --> 00:03:28,316
+avibactam. Trick two: they change the hand of the builder.
+
+54
+00:03:28,316 --> 00:03:31,189
+That's MRSA, with a new builder, P B P two A.
+
+55
+00:03:31,189 --> 00:03:33,743
+Here, a decoy doesn't help. Trick three:
+
+56
+00:03:33,743 --> 00:03:37,574
+gram-negative germs close their doors, or they pump her out.
+
+57
+00:03:38,724 --> 00:03:41,667
+So, against MRSA, we need a giant: vancomycin.
+
+58
+00:03:41,667 --> 00:03:46,466
+He doesn't touch the builder. He sits on the tail of the brick, on D ala, D
+
+59
+00:03:46,466 --> 00:03:50,945
+ala, and covers it. He's too big for the doors of gram-negative germs.
+
+60
+00:03:50,945 --> 00:03:54,784
+By mouth, he stays in the gut, so there he can treat C diff.
+
+61
+00:03:54,784 --> 00:03:57,983
+Some enterococci change the last ala into lactate.
+
+62
+00:03:57,983 --> 00:03:59,199
+Then he slides off.
+
+63
+00:03:59,699 --> 00:04:03,880
+If he runs in too fast, the face and the neck turn red, and itch.
+
+64
+00:04:03,880 --> 00:04:07,998
+That's not a real allergy. Mast cells open without any antibody.
+
+65
+00:04:07,998 --> 00:04:10,828
+So slow the drip down! And watch the kidney.
+
+66
+00:04:10,828 --> 00:04:14,559
+Another way is daptomycin. It makes holes in the membrane.
+
+67
+00:04:14,559 --> 00:04:17,711
+It can hurt the muscles, so check the enzyme C K.
+
+68
+00:04:17,711 --> 00:04:22,407
+And never use it for pneumonia. The soap of the lung, surfactant, catches
+
+69
+00:04:22,407 --> 00:04:22,600
+it.
+
+70
+00:04:23,750 --> 00:04:27,565
+Two small helpers. Fosfomycin stops the very first brick.
+
+71
+00:04:27,565 --> 00:04:31,113
+One single dose can treat a simple bladder infection.
+
+72
+00:04:31,113 --> 00:04:35,999
+And bacitracin stops the boat. It's only for the skin, because inside the
+
+73
+00:04:35,999 --> 00:04:37,739
+body, it hurts the kidney.
+
+74
+00:04:38,889 --> 00:04:43,337
+And the allergy? Nine of ten people with the label penicillin allergy are
+
+75
+00:04:43,337 --> 00:04:45,775
+not allergic, when we test them. So ask:
+
+76
+00:04:45,775 --> 00:04:50,041
+what happened, and when? Hives and a tight throat, within an hour, are
+
+77
+00:04:50,041 --> 00:04:53,941
+real. A rash from amoxicillin during mono is not a true allergy.
+
+78
+00:04:53,941 --> 00:04:57,536
+A cousin with a different side arm is safe for most people.
+
+79
+00:04:57,536 --> 00:05:00,095
+But after a severe reaction with blisters:
+
+80
+00:05:00,095 --> 00:05:00,827
+never again.
+
+81
+00:05:01,977 --> 00:05:04,605
+Quick check. A man has pneumonia from MRSA.
+
+82
+00:05:04,605 --> 00:05:06,438
+Why don't you give daptomycin?
+
+83
+00:05:11,439 --> 00:05:15,624
+Surfactant in the lung catches it. Take vancomycin, or linezolid.
+
+84
+00:05:17,773 --> 00:05:20,579
+Quick check. It's the first drip of vancomycin.
+
+85
+00:05:20,579 --> 00:05:24,818
+The face gets red and itchy. The pressure is fine, and the breathing is
+
+86
+00:05:24,818 --> 00:05:26,072
+fine. What do you do?
+
+87
+00:05:31,072 --> 00:05:33,477
+Slow the drip, and give an antihistamine.
+
+88
+00:05:33,477 --> 00:05:34,651
+It's not an allergy.
+
+89
+00:05:36,800 --> 00:05:40,578
+Back to Jonas. In the first night, nobody knows the germ.
+
+90
+00:05:40,578 --> 00:05:43,958
+So he gets vancomycin. The next day, the lab calls:
+
+91
+00:05:43,958 --> 00:05:47,935
+it's staph, but not MRSA. And now, the doctor surprises him.
+
+92
+00:05:47,935 --> 00:05:51,647
+She stops the giant, and gives him old, small cefazolin.
+
+93
+00:05:51,647 --> 00:05:54,894
+Against normal staph, the small one kills better.
+
+94
+00:05:55,394 --> 00:05:59,556
+Some weeks later, the leg is pale, and Jonas climbs a ladder again.
+
+95
+00:05:59,556 --> 00:06:04,029
+A new one. And under the microscope? The last bacterium builds its wall.
+
+96
+00:06:04,029 --> 00:06:06,825
+It takes a hand that looks just like a brick.
+
+97
+00:06:06,825 --> 00:06:07,135
+Snap.
+
+98
+00:06:08,285 --> 00:06:12,651
+Now, three patients. Case one. A student of nineteen has a fever, a
+
+99
+00:06:12,651 --> 00:06:16,691
+headache, and a stiff neck. You think of bacterial meningitis.
+
+100
+00:06:16,691 --> 00:06:18,712
+Which antibiotics do you start?
+
+101
+00:06:23,712 --> 00:06:28,189
+Ceftriaxone and vancomycin, at once, together with dexamethasone.
+
+102
+00:06:30,339 --> 00:06:33,209
+Case two. A man gets penicillin for syphilis.
+
+103
+00:06:33,209 --> 00:06:36,015
+Four hours later, he has a fever and shakes.
+
+104
+00:06:36,015 --> 00:06:38,822
+He has no hives, and his pressure is normal.
+
+105
+00:06:38,822 --> 00:06:39,523
+What is it?
+
+106
+00:06:44,523 --> 00:06:48,747
+The Jarisch-Herxheimer reaction. The germs die and fall apart.
+
+107
+00:06:48,747 --> 00:06:49,428
+It passes.
+
+108
+00:06:51,578 --> 00:06:56,401
+Case three. A woman takes valproate, and she has had no seizure for years.
+
+109
+00:06:56,401 --> 00:06:59,008
+For a bad infection, she gets meropenem.
+
+110
+00:06:59,008 --> 00:07:01,549
+Two days later, she has a seizure. Why?
+
+111
+00:07:06,549 --> 00:07:09,174
+Meropenem pulled her valproate level down.
+
+112
+00:07:11,324 --> 00:07:16,509
+So remember Bella. Beta-lactams: they look like D ala, D ala, and catch the
+
+113
+00:07:16,509 --> 00:07:21,486
+builder. MRSA has a new builder: vancomycin, daptomycin, or ceftaroline.
+
+114
+00:07:21,486 --> 00:07:25,081
+Scissors: add a decoy. Vancomycin sits on the brick.
+
+115
+00:07:25,081 --> 00:07:28,953
+Red face: slow the drip. Daptomycin: never for the lung.
+
+116
+00:07:29,453 --> 00:07:34,549
+This is MedPath Academy. Next: the drugs that stop the protein factory of
+
+117
+00:07:34,549 --> 00:07:35,178
+bacteria.
