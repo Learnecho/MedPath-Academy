@@ -1,0 +1,371 @@
+1
+00:00:00,450 --> 00:00:03,133
+A mother takes a photo of her little girl.
+
+2
+00:00:03,133 --> 00:00:06,134
+One eye shines red. The other eye shines white.
+
+3
+00:00:06,134 --> 00:00:09,072
+Look closely! In this eye, a tumor is growing.
+
+4
+00:00:09,072 --> 00:00:13,607
+One single guard is missing. And without him, the cells drive round and
+
+5
+00:00:13,607 --> 00:00:15,779
+round, and nobody holds the brake.
+
+6
+00:00:16,279 --> 00:00:21,065
+This is Ruben, the RB protein. He stands at the most important gate of the
+
+7
+00:00:21,065 --> 00:00:24,105
+cell. And this is Keyla. She's a cyclin, a key.
+
+8
+00:00:24,105 --> 00:00:27,791
+She comes, she starts an engine, and then she disappears.
+
+9
+00:00:27,791 --> 00:00:30,379
+The two of them decide: divide, or wait?
+
+10
+00:00:30,379 --> 00:00:32,125
+Let's go to the race track!
+
+11
+00:00:33,275 --> 00:00:36,308
+The cell cycle is a track with four parts.
+
+12
+00:00:36,308 --> 00:00:39,486
+G one: the cell grows. S: it copies its DNA.
+
+13
+00:00:39,486 --> 00:00:43,386
+G two: it checks the copy. And M: it divides into two.
+
+14
+00:00:43,386 --> 00:00:46,203
+But most cells of your body are parked.
+
+15
+00:00:46,203 --> 00:00:49,381
+This is G zero. A nerve cell parks for life.
+
+16
+00:00:49,381 --> 00:00:52,776
+A liver cell can start again, when it's needed.
+
+17
+00:00:53,926 --> 00:00:57,958
+The engines are always there. They're kinases, called CDKs.
+
+18
+00:00:57,958 --> 00:01:00,693
+But an engine doesn't run without a key.
+
+19
+00:01:00,693 --> 00:01:05,204
+The keys are the cyclins. Cyclin D starts the drive through G one.
+
+20
+00:01:05,204 --> 00:01:09,100
+Cyclin E opens the way into S. Cyclin A drives through S.
+
+21
+00:01:09,100 --> 00:01:13,611
+And cyclin B starts M. After its job, each key is destroyed in the
+
+22
+00:01:13,611 --> 00:01:16,551
+proteasome. So the track goes only forward.
+
+23
+00:01:17,701 --> 00:01:20,995
+Now, watch the gate. Ruben holds E2F tightly.
+
+24
+00:01:20,995 --> 00:01:24,070
+E2F would switch on the genes for copying.
+
+25
+00:01:24,070 --> 00:01:27,072
+A growth signal arrives, and Keyla comes:
+
+26
+00:01:27,072 --> 00:01:32,490
+cyclin D, with CDK four. Together, they put phosphates on Ruben, one after
+
+27
+00:01:32,490 --> 00:01:35,785
+the other. His hands open, and E2F runs away.
+
+28
+00:01:35,785 --> 00:01:40,544
+The gate is open! From here, the cell no longer needs the signal.
+
+29
+00:01:40,544 --> 00:01:41,569
+It will go on.
+
+30
+00:01:42,719 --> 00:01:45,542
+Quick check. When does the RB protein hold the brake?
+
+31
+00:01:50,542 --> 00:01:53,354
+Without phosphates. Phosphates open his hands.
+
+32
+00:01:55,504 --> 00:02:00,573
+Now, back to our girl. She was born with one broken RB gene in every cell.
+
+33
+00:02:00,573 --> 00:02:05,506
+One good copy is enough. But in one cell of the eye, the second copy was
+
+34
+00:02:05,506 --> 00:02:08,383
+lost, too. Two hits! Now nobody holds E2F.
+
+35
+00:02:08,383 --> 00:02:12,424
+This is retinoblastoma. A white pupil in a child is urgent.
+
+36
+00:02:12,424 --> 00:02:15,096
+An eye doctor must see her within days.
+
+37
+00:02:15,096 --> 00:02:18,110
+And later in life, we watch for bone tumors.
+
+38
+00:02:19,260 --> 00:02:24,181
+There's a second guard: p53. When DNA is broken, an alarm wakes him.
+
+39
+00:02:24,181 --> 00:02:27,148
+He calls p21, and p21 blocks the engines.
+
+40
+00:02:27,148 --> 00:02:30,332
+The track stops. Can the damage be repaired?
+
+41
+00:02:30,332 --> 00:02:35,253
+Then the race goes on. Is it too bad? Then p53 gives the last order:
+
+42
+00:02:35,253 --> 00:02:39,522
+this cell must go. About half of all cancers have lost him.
+
+43
+00:02:40,672 --> 00:02:44,290
+This quiet way to go is apoptosis. There are two ways in.
+
+44
+00:02:44,290 --> 00:02:46,955
+The inner way starts at the mitochondrion.
+
+45
+00:02:46,955 --> 00:02:49,748
+BAX makes holes, and cytochrome c comes out.
+
+46
+00:02:49,748 --> 00:02:54,063
+BCL-2 keeps these doors closed. The outer way starts at the surface:
+
+47
+00:02:54,063 --> 00:02:58,315
+a T cell presses a button, called Fas. Both ways wake the caspases.
+
+48
+00:02:58,315 --> 00:03:03,011
+These are scissors. They cut the cell into small packages, and macrophages
+
+49
+00:03:03,011 --> 00:03:05,169
+clean up. No pus, no inflammation.
+
+50
+00:03:06,319 --> 00:03:10,472
+Quick check. Which protein keeps the doors of the mitochondrion closed, so
+
+51
+00:03:10,472 --> 00:03:11,762
+that the cell survives?
+
+52
+00:03:16,762 --> 00:03:21,326
+BCL-2. BAX makes the holes, and BCL-2 holds BAX back.
+
+53
+00:03:23,476 --> 00:03:25,874
+A cancer cell also changes its kitchen.
+
+54
+00:03:25,874 --> 00:03:30,238
+It turns huge amounts of glucose into lactate, even when there's enough
+
+55
+00:03:30,238 --> 00:03:33,373
+oxygen. This is the Warburg effect. Is that stupid?
+
+56
+00:03:33,373 --> 00:03:36,385
+No! It doesn't need only energy. It needs bricks:
+
+57
+00:03:36,385 --> 00:03:39,643
+for fat, for DNA, and for protein. And we can use it.
+
+58
+00:03:39,643 --> 00:03:43,270
+In a PET scan, the patient gets a sugar with a weak signal.
+
+59
+00:03:43,270 --> 00:03:46,098
+The tumor eats it, and lights up. But careful:
+
+60
+00:03:46,098 --> 00:03:48,618
+the brain and inflammation light up, too.
+
+61
+00:03:49,768 --> 00:03:54,704
+Now you can hit the right place. Palbociclib blocks CDK four and six.
+
+62
+00:03:54,704 --> 00:03:58,210
+Venetoclax blocks BCL-2, so the doors open again.
+
+63
+00:03:58,210 --> 00:04:01,429
+Imatinib turns off one crazy switch, BCR-ABL.
+
+64
+00:04:01,429 --> 00:04:04,577
+And trastuzumab catches HER2 on the surface.
+
+65
+00:04:04,577 --> 00:04:08,726
+The older drugs hit the whole track. Methotrexate stops S.
+
+66
+00:04:08,726 --> 00:04:13,806
+Vincristine and paclitaxel stop M. So hair and blood cells suffer, too.
+
+67
+00:04:14,956 --> 00:04:18,241
+Quick check. Paclitaxel makes the ropes of the spindle stiff.
+
+68
+00:04:18,241 --> 00:04:20,719
+In which part of the track does the cell stop?
+
+69
+00:04:25,719 --> 00:04:28,345
+In M. The chromosomes can't be pulled apart.
+
+70
+00:04:30,496 --> 00:04:35,219
+Now, three patients. Case one. A woman has breast cancer with estrogen
+
+71
+00:04:35,219 --> 00:04:38,728
+receptors. She takes a hormone drug and palbociclib.
+
+72
+00:04:38,728 --> 00:04:43,721
+Now her white blood cells are low. Which protein can hold the brake again,
+
+73
+00:04:43,721 --> 00:04:45,206
+thanks to palbociclib?
+
+74
+00:04:50,206 --> 00:04:55,142
+The RB protein. CDK four and six are blocked, so there are no phosphates on
+
+75
+00:04:55,142 --> 00:04:57,840
+it. But the bone marrow gets slower, too.
+
+76
+00:04:57,840 --> 00:04:59,485
+So check the blood count.
+
+77
+00:05:01,635 --> 00:05:06,103
+Case two. A man of sixty has had swollen lymph nodes for two years.
+
+78
+00:05:06,103 --> 00:05:10,770
+They come and go, and they don't hurt. In the cells, the gene BCL-2 is
+
+79
+00:05:10,770 --> 00:05:12,971
+always on. Why do the nodes grow?
+
+80
+00:05:17,971 --> 00:05:21,251
+The cells forget to die. This is follicular lymphoma:
+
+81
+00:05:21,251 --> 00:05:23,542
+slow growth, but too few cells leave.
+
+82
+00:05:25,692 --> 00:05:28,902
+Case three. A woman of twenty-nine has breast cancer.
+
+83
+00:05:28,902 --> 00:05:33,384
+Her brother had a bone tumor as a child, and her mother had a brain tumor.
+
+84
+00:05:33,384 --> 00:05:35,625
+Which guard is broken in this family?
+
+85
+00:05:40,625 --> 00:05:46,078
+p53. This is Li-Fraumeni syndrome. Many different tumors, at a young age.
+
+86
+00:05:46,078 --> 00:05:48,244
+Avoid radiation when you can.
+
+87
+00:05:50,394 --> 00:05:53,548
+So remember the race track. The engine:
+
+88
+00:05:53,548 --> 00:05:58,320
+CDK. The key: cyclin. RB: holds E2F, until phosphates come.
+
+89
+00:05:58,320 --> 00:06:01,960
+p53: stops, repairs, or gives the last order.
+
+90
+00:06:01,960 --> 00:06:05,195
+BCL-2: keeps the doors closed. Caspases:
+
+91
+00:06:05,195 --> 00:06:09,320
+the scissors. And Warburg: much sugar, many bricks.
+
+92
+00:06:09,820 --> 00:06:12,968
+This is MedPath Academy. Next: the laboratory.
+
+93
+00:06:12,968 --> 00:06:16,731
+How do you make a billion copies from one piece of DNA?
