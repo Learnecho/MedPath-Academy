@@ -1,0 +1,523 @@
+1
+00:00:00,450 --> 00:00:04,157
+A family photo. Grandmother: ovarian cancer, at forty-five.
+
+2
+00:00:04,157 --> 00:00:06,985
+Her daughter: breast cancer, at thirty-eight.
+
+3
+00:00:06,985 --> 00:00:11,698
+And now the granddaughter. She's thirty-two, and she has just found a lump.
+
+4
+00:00:11,698 --> 00:00:16,348
+Bad luck? Three times in a row? No. Something is passed on in this family.
+
+5
+00:00:16,348 --> 00:00:19,050
+Not a cancer. A mistake in one single gene!
+
+6
+00:00:19,050 --> 00:00:23,574
+And the wild thing is: the same mistake that made this tumor is also its
+
+7
+00:00:23,574 --> 00:00:24,454
+weakest point.
+
+8
+00:00:24,954 --> 00:00:28,476
+Meet Bree. She's BRCA1, a protein that repairs DNA.
+
+9
+00:00:28,476 --> 00:00:32,965
+Every day, DNA breaks. The worst damage is a double strand break:
+
+10
+00:00:32,965 --> 00:00:37,868
+both strands are cut. Bree sews it perfectly, with the sister copy as a
+
+11
+00:00:37,868 --> 00:00:41,183
+pattern. That's called homologous recombination.
+
+12
+00:00:41,183 --> 00:00:43,877
+Without Bree, the cell uses quick glue.
+
+13
+00:00:43,877 --> 00:00:45,949
+And quick glue makes mistakes.
+
+14
+00:00:47,098 --> 00:00:51,740
+Most breast cancers are not inherited. They come with age, hormones, and
+
+15
+00:00:51,740 --> 00:00:55,865
+bad luck. Only about one in ten comes from a gene in the family.
+
+16
+00:00:55,865 --> 00:00:58,702
+So who should be tested? Look for red flags!
+
+17
+00:00:58,702 --> 00:01:01,667
+Cancer at a young age. Cancer in both breasts.
+
+18
+00:01:01,667 --> 00:01:04,245
+Breast and ovarian cancer in one family.
+
+19
+00:01:04,245 --> 00:01:08,307
+A man with breast cancer. Many sick relatives on the same side.
+
+20
+00:01:08,307 --> 00:01:13,077
+Why does it matter? The blood test can also be done for sisters, brothers,
+
+21
+00:01:13,077 --> 00:01:16,300
+and children. You can start to protect them early.
+
+22
+00:01:16,300 --> 00:01:19,072
+And some drugs hit exactly this weak point.
+
+23
+00:01:20,222 --> 00:01:23,902
+You get two copies of every gene, one from each parent.
+
+24
+00:01:23,902 --> 00:01:26,847
+In a carrier, one copy is broken from birth.
+
+25
+00:01:26,847 --> 00:01:29,591
+If the second one breaks, nobody can sew.
+
+26
+00:01:29,591 --> 00:01:33,271
+BRCA1 tumors are wild: high grade, and triple negative.
+
+27
+00:01:33,271 --> 00:01:38,023
+That means no estrogen receptor, no progesterone receptor, and no HER2.
+
+28
+00:01:38,023 --> 00:01:41,637
+And there's a high risk for the ovaries and the tubes.
+
+29
+00:01:41,637 --> 00:01:46,656
+BRCA2 is her brother, Brock. His tumors usually have the estrogen receptor.
+
+30
+00:01:46,656 --> 00:01:51,608
+And his family looks different: breast cancer in men, prostate cancer, and
+
+31
+00:01:51,608 --> 00:01:55,289
+pancreatic cancer. So remember: one is triple negative.
+
+32
+00:01:55,289 --> 00:01:56,761
+Two brings in the men.
+
+33
+00:01:57,911 --> 00:02:01,219
+Now, the weak point! The cell has two ways to survive.
+
+34
+00:02:01,219 --> 00:02:05,752
+Bree sews the big breaks. And a helper, called PARP, fixes the small ones.
+
+35
+00:02:05,752 --> 00:02:09,612
+In the tumor, Bree is already gone. Now block PARP with a drug.
+
+36
+00:02:09,612 --> 00:02:13,349
+The small breaks turn into big ones, and nobody can sew them.
+
+37
+00:02:13,349 --> 00:02:17,699
+The tumor cell dies. But the healthy cells still have one good copy, so
+
+38
+00:02:17,699 --> 00:02:20,823
+they live. One loss is fine. Two losses are deadly.
+
+39
+00:02:20,823 --> 00:02:22,477
+That's synthetic lethality.
+
+40
+00:02:23,627 --> 00:02:28,305
+Quick check. A man has breast cancer. His brother has prostate cancer, and
+
+41
+00:02:28,305 --> 00:02:31,528
+his father had pancreatic cancer. Which gene is it?
+
+42
+00:02:36,528 --> 00:02:38,546
+BRCA2. Two brings in the men.
+
+43
+00:02:40,697 --> 00:02:46,315
+There are more family genes. PALB2 is the partner of the BRCA team, with a
+
+44
+00:02:46,315 --> 00:02:49,503
+high risk. CHEK2 and ATM: a moderate risk.
+
+45
+00:02:49,503 --> 00:02:52,843
+And then, four syndromes. TP53: Li-Fraumeni.
+
+46
+00:02:52,843 --> 00:02:58,537
+Breast cancer very young, sarcomas, brain tumors, and tumors of the adrenal
+
+47
+00:02:58,537 --> 00:03:04,231
+cortex. PTEN: Cowden. Breast, thyroid, uterus, and small bumps on the skin.
+
+48
+00:03:04,231 --> 00:03:07,268
+CDH1: the gene for the glue, E-cadherin.
+
+49
+00:03:07,268 --> 00:03:12,354
+Lobular breast cancer, and a stomach cancer with signet ring cells.
+
+50
+00:03:12,354 --> 00:03:17,821
+And STK11: Peutz-Jeghers. Polyps in the gut, and dark spots on the lips.
+
+51
+00:03:18,971 --> 00:03:21,635
+What can a carrier do? One: look closely.
+
+52
+00:03:21,635 --> 00:03:24,885
+An MRI and a mammogram every year, starting young.
+
+53
+00:03:24,885 --> 00:03:28,720
+But looking only finds cancer early. It doesn't prevent it.
+
+54
+00:03:28,720 --> 00:03:31,970
+Two: take the breasts off before the cancer comes.
+
+55
+00:03:31,970 --> 00:03:36,519
+That lowers the risk a lot. Three: take out the ovaries and the tubes,
+
+56
+00:03:36,519 --> 00:03:41,134
+after she has had her children. With BRCA1, it's done earlier than with
+
+57
+00:03:41,134 --> 00:03:45,228
+BRCA2. Because for the ovaries, there's no good screening test!
+
+58
+00:03:45,228 --> 00:03:49,973
+And four: a pill, like tamoxifen. It lowers the risk of cancers that live
+
+59
+00:03:49,973 --> 00:03:54,653
+on estrogen. But it has a price: blood clots, and changes in the uterus.
+
+60
+00:03:55,803 --> 00:04:00,366
+Now, the tumor itself. Every breast cancer is tested for three locks.
+
+61
+00:04:00,366 --> 00:04:04,070
+Lock one: the estrogen receptor. It sits in the nucleus.
+
+62
+00:04:04,070 --> 00:04:07,576
+Estrogen comes in, and turns on the genes for growth.
+
+63
+00:04:07,576 --> 00:04:10,817
+So take the estrogen away, and the tumor starves.
+
+64
+00:04:10,817 --> 00:04:14,521
+Lock two: the progesterone receptor. Estrogen builds it.
+
+65
+00:04:14,521 --> 00:04:17,431
+So if it's there, the whole line is working.
+
+66
+00:04:17,431 --> 00:04:21,003
+Lock three: HER2. It sits on the surface, and it says:
+
+67
+00:04:21,003 --> 00:04:25,831
+grow! In some tumors, the gene is copied again and again, and the cell is
+
+68
+00:04:25,831 --> 00:04:26,889
+covered with it.
+
+69
+00:04:28,039 --> 00:04:31,121
+How do you test HER2? With a stain. Three plus:
+
+70
+00:04:31,121 --> 00:04:34,596
+a thick, dark ring around the cells. That's positive.
+
+71
+00:04:34,596 --> 00:04:37,284
+Zero or one plus: negative. But two plus?
+
+72
+00:04:37,284 --> 00:04:41,939
+That's not an answer! Then count the genes, with in situ hybridization.
+
+73
+00:04:41,939 --> 00:04:44,758
+Are there extra copies? Then it's positive.
+
+74
+00:04:44,758 --> 00:04:49,479
+Now you have a weapon: trastuzumab. It blocks the receptor from outside.
+
+75
+00:04:49,479 --> 00:04:52,692
+Other antibodies carry chemo right into the cell.
+
+76
+00:04:52,692 --> 00:04:56,888
+The strongest one can even help when there's only a little HER2.
+
+77
+00:04:56,888 --> 00:05:00,101
+But be careful: trastuzumab can weaken the heart.
+
+78
+00:05:00,101 --> 00:05:03,510
+So check the heart before, and during the treatment.
+
+79
+00:05:04,660 --> 00:05:06,911
+Quick check. The HER2 stain is two plus.
+
+80
+00:05:06,911 --> 00:05:07,980
+What do you do now?
+
+81
+00:05:12,980 --> 00:05:15,762
+Count the genes: in situ hybridization.
+
+82
+00:05:17,911 --> 00:05:21,344
+Now put it all together, and you get four tumors.
+
+83
+00:05:21,344 --> 00:05:24,706
+Luminal A: full of estrogen receptors, and slow.
+
+84
+00:05:24,706 --> 00:05:28,208
+Its Ki-67, the counter for dividing cells, is low.
+
+85
+00:05:28,208 --> 00:05:33,181
+It has the best outlook. Luminal B: it also has estrogen receptors, but
+
+86
+00:05:33,181 --> 00:05:36,404
+it's faster. Its Ki-67 is high. HER2-enriched:
+
+87
+00:05:36,404 --> 00:05:40,957
+fast and dangerous. But today, there are strong drugs against it.
+
+88
+00:05:40,957 --> 00:05:43,758
+And basal-like: usually triple negative.
+
+89
+00:05:43,758 --> 00:05:49,012
+It's the wildest one. It comes back early, in the first years, and often in
+
+90
+00:05:49,012 --> 00:05:54,125
+the lungs or the brain. But if chemo wipes it out completely, the outlook
+
+91
+00:05:54,125 --> 00:05:54,966
+can be good.
+
+92
+00:05:56,116 --> 00:05:59,013
+Who will do well? The strongest clue is the stage:
+
+93
+00:05:59,013 --> 00:06:01,562
+the lymph nodes in the armpit, and the size.
+
+94
+00:06:01,562 --> 00:06:05,849
+After that: the grade, cancer cells inside small vessels, dirty edges, the
+
+95
+00:06:05,849 --> 00:06:09,673
+type, and a very young age. And in early cancers with the estrogen
+
+96
+00:06:09,673 --> 00:06:13,265
+receptor, but without HER2, we can ask the genes of the tumor.
+
+97
+00:06:13,265 --> 00:06:16,626
+Oncotype reads twenty-one genes. MammaPrint reads seventy.
+
+98
+00:06:16,626 --> 00:06:19,175
+The question is: does she really need chemo?
+
+99
+00:06:19,175 --> 00:06:21,666
+If the score is low, she can often skip it.
+
+100
+00:06:22,816 --> 00:06:26,064
+So each tumor gets its own key. Estrogen receptor:
+
+101
+00:06:26,064 --> 00:06:30,286
+tamoxifen before menopause. After menopause, usually an aromatase
+
+102
+00:06:30,286 --> 00:06:33,728
+inhibitor. If the risk is high, add a CDK4/6 blocker:
+
+103
+00:06:33,728 --> 00:06:37,235
+it stops the cell cycle. HER2: antibodies, plus chemo.
+
+104
+00:06:37,235 --> 00:06:40,613
+Triple negative: chemo, and sometimes immunotherapy.
+
+105
+00:06:40,613 --> 00:06:45,354
+And for BRCA carriers: a PARP blocker. And on the way, protect the heart,
+
+106
+00:06:45,354 --> 00:06:47,758
+the bones, and the wish for children.
+
+107
+00:06:48,908 --> 00:06:53,520
+Quick check. A postmenopausal woman. A small tumor, with the estrogen
+
+108
+00:06:53,520 --> 00:06:57,063
+receptor. No HER2, clean nodes, and a low gene score.
+
+109
+00:06:57,063 --> 00:06:59,269
+What does she need after surgery?
+
+110
+00:07:04,270 --> 00:07:06,588
+Hormone treatment. She can skip the chemo.
+
+111
+00:07:08,737 --> 00:07:11,963
+Three patients. Case one. Thirty-two years old.
+
+112
+00:07:11,963 --> 00:07:16,560
+A high grade tumor, triple negative. Her mother had ovarian cancer.
+
+113
+00:07:16,560 --> 00:07:18,001
+Which gene is broken?
+
+114
+00:07:23,001 --> 00:07:25,411
+BRCA1. And a PARP blocker can use it.
+
+115
+00:07:27,561 --> 00:07:30,059
+Case two. She has lobular breast cancer.
+
+116
+00:07:30,059 --> 00:07:33,368
+Her aunt had a stomach cancer with signet ring cells.
+
+117
+00:07:33,368 --> 00:07:34,805
+Which gene do you test?
+
+118
+00:07:39,805 --> 00:07:42,011
+CDH1, the gene for the glue.
+
+119
+00:07:44,161 --> 00:07:48,153
+Case three. She's getting trastuzumab. After four months, she's out of
+
+120
+00:07:48,153 --> 00:07:51,517
+breath, and her legs are swollen. Which organ do you check?
+
+121
+00:07:56,516 --> 00:07:58,652
+The heart. Trastuzumab can weaken it.
+
+122
+00:08:00,802 --> 00:08:04,701
+So, Bree's list. BRCA1: triple negative, and ovaries.
+
+123
+00:08:04,701 --> 00:08:08,600
+BRCA2: estrogen receptor, and men. Estrogen receptor:
+
+124
+00:08:08,600 --> 00:08:12,278
+block the hormone. HER2 two plus: count the genes.
+
+125
+00:08:12,278 --> 00:08:16,176
+Triple negative: chemo first. And the strongest clue:
+
+126
+00:08:16,176 --> 00:08:17,353
+the lymph nodes.
+
+127
+00:08:17,853 --> 00:08:20,796
+This is MedPath Academy. And the granddaughter?
+
+128
+00:08:20,796 --> 00:08:24,428
+She beat her cancer, with a drug made for her broken gene.
+
+129
+00:08:24,428 --> 00:08:27,809
+Then her little sister was tested. Her test was clean.
+
+130
+00:08:27,809 --> 00:08:32,255
+They cried anyway. Next: we leave the breast, and watch the brain being
+
+131
+00:08:32,255 --> 00:08:32,631
+built.
