@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:03,611
+Two people come to the emergency room on the same night.
+
+2
+00:00:03,611 --> 00:00:07,448
+Lena is eleven. She has lost eight kilos, and she drinks and drinks.
+
+3
+00:00:07,448 --> 00:00:11,512
+Now, she breathes deep and fast, and her breath smells of fruit and nail
+
+4
+00:00:11,512 --> 00:00:14,560
+polish. Mister Bauer is seventy-eight. He had a cough.
+
+5
+00:00:14,560 --> 00:00:18,115
+Now, he's as dry as a desert, and he doesn't know his own name.
+
+6
+00:00:18,115 --> 00:00:20,486
+Both have far too much sugar in the blood.
+
+7
+00:00:20,486 --> 00:00:22,856
+And both have the same word in their file:
+
+8
+00:00:22,856 --> 00:00:26,186
+diabetes. But inside, these are two very different stories.
+
+9
+00:00:26,686 --> 00:00:31,037
+Both stories begin on an island. This is Isla, an islet of Langerhans.
+
+10
+00:00:31,037 --> 00:00:34,953
+There are about a million like her, in the sea of the pancreas.
+
+11
+00:00:34,953 --> 00:00:37,688
+Her beta cells taste the sugar in the blood.
+
+12
+00:00:37,688 --> 00:00:40,112
+And when it rises, they send out a key:
+
+13
+00:00:40,112 --> 00:00:40,609
+insulin.
+
+14
+00:00:41,759 --> 00:00:46,409
+What does the key do? After a meal, sugar knocks at the doors of muscle and
+
+15
+00:00:46,409 --> 00:00:49,322
+fat. Insulin opens them, and the sugar goes in.
+
+16
+00:00:49,322 --> 00:00:52,980
+To the liver, insulin says: store it, and stop making more!
+
+17
+00:00:52,980 --> 00:00:55,708
+And to the fat, it says: stay where you are.
+
+18
+00:00:55,708 --> 00:01:00,233
+Now, take the key away. The sugar stays outside, and the cells starve, in
+
+19
+00:01:00,233 --> 00:01:03,829
+the middle of plenty. The kidney can't hold so much sugar.
+
+20
+00:01:03,829 --> 00:01:06,990
+So it runs into the urine, and pulls water with it.
+
+21
+00:01:06,990 --> 00:01:11,516
+That means: lots of urine, a great thirst, a great hunger, and still, the
+
+22
+00:01:11,516 --> 00:01:12,322
+weight falls.
+
+23
+00:01:13,472 --> 00:01:16,795
+Story one: type one. Here, the island is attacked.
+
+24
+00:01:16,795 --> 00:01:20,849
+T cells kill the beta cells, for months or years, in silence.
+
+25
+00:01:20,849 --> 00:01:24,038
+Genes play a part, above all, certain HLA types.
+
+26
+00:01:24,038 --> 00:01:27,959
+And antibodies in the blood show you that the attack is on.
+
+27
+00:01:27,959 --> 00:01:31,947
+The thirst begins only when most of the beta cells are gone.
+
+28
+00:01:31,947 --> 00:01:35,668
+It's usually a child, or a young person, and often thin.
+
+29
+00:01:35,668 --> 00:01:40,520
+Now, there's no key at all. So they need insulin from outside, every day,
+
+30
+00:01:40,520 --> 00:01:44,574
+for life. And look for other immune diseases, like Hashimoto.
+
+31
+00:01:45,724 --> 00:01:50,115
+Story two: type two. Here, the key is there, but the lock is rusty:
+
+32
+00:01:50,115 --> 00:01:54,899
+insulin resistance. The reasons are genes, too little movement, and above
+
+33
+00:01:54,899 --> 00:01:59,486
+all, fat deep in the belly. It sends out fatty acids, and signals that
+
+34
+00:01:59,486 --> 00:02:03,549
+disturb the lock. So Isla makes more keys, and more, and more!
+
+35
+00:02:03,549 --> 00:02:08,202
+For years, the sugar looks fine. Then the beta cells get tired, and the
+
+36
+00:02:08,202 --> 00:02:12,331
+sugar climbs. It's slow, and silent. And it comes with friends:
+
+37
+00:02:12,331 --> 00:02:16,263
+a big belly, high pressure, high triglycerides, and low HDL.
+
+38
+00:02:16,263 --> 00:02:20,719
+The treatment? Move, lose weight, metformin, newer drugs, and later,
+
+39
+00:02:20,719 --> 00:02:21,899
+sometimes insulin.
+
+40
+00:02:23,049 --> 00:02:27,231
+Quick check. A thin boy of nine. For three weeks, he's been thirsty, and
+
+41
+00:02:27,231 --> 00:02:29,728
+he's losing weight. His sugar is very high.
+
+42
+00:02:29,728 --> 00:02:31,761
+What else do you find in his blood?
+
+43
+00:02:36,761 --> 00:02:39,498
+Antibodies against the islets. It's type one.
+
+44
+00:02:41,648 --> 00:02:44,616
+Now, back to Lena. She has no insulin at all.
+
+45
+00:02:44,616 --> 00:02:47,319
+So the fat lets go, and floods the liver.
+
+46
+00:02:47,319 --> 00:02:50,946
+The liver turns it into ketones. And ketones are acids!
+
+47
+00:02:50,946 --> 00:02:55,760
+The blood gets sour. So she breathes deep and fast, to blow the acid out.
+
+48
+00:02:55,760 --> 00:02:59,849
+Her belly hurts, she vomits, and her breath smells of acetone.
+
+49
+00:02:59,849 --> 00:03:02,289
+That's diabetic ketoacidosis, or DKA.
+
+50
+00:03:03,439 --> 00:03:06,161
+And Mister Bauer? He still has a little insulin.
+
+51
+00:03:06,161 --> 00:03:10,300
+It's enough to hold the fat back. So there are hardly any ketones, and no
+
+52
+00:03:10,300 --> 00:03:12,568
+acid. But it's not enough for the sugar.
+
+53
+00:03:12,568 --> 00:03:14,780
+That climbs for days, up to a thousand.
+
+54
+00:03:14,780 --> 00:03:17,558
+And the water runs out of him, liter after liter.
+
+55
+00:03:17,558 --> 00:03:20,847
+The blood gets thick, like syrup, and the brain dries out:
+
+56
+00:03:20,847 --> 00:03:24,477
+confusion, and then coma. That's the hyperosmolar state, or HHS.
+
+57
+00:03:24,477 --> 00:03:27,992
+He's older, and drier, and he's in even more danger than Lena.
+
+58
+00:03:29,142 --> 00:03:32,323
+The treatment for both? Fluids, potassium, and insulin.
+
+59
+00:03:32,323 --> 00:03:35,676
+And find the trigger: an infection, or a missed injection.
+
+60
+00:03:35,676 --> 00:03:39,840
+But watch out for the potassium trap! In the lab, it can look normal, or
+
+61
+00:03:39,840 --> 00:03:43,829
+even high. But the body is empty, because potassium went out with the
+
+62
+00:03:43,829 --> 00:03:46,721
+urine. And insulin pushes the rest into the cells.
+
+63
+00:03:46,721 --> 00:03:50,595
+So if potassium is low, give potassium first, and insulin after it.
+
+64
+00:03:50,595 --> 00:03:54,816
+Or else, the heart can stop! And bring everything back slowly, to protect
+
+65
+00:03:54,816 --> 00:03:55,394
+the brain.
+
+66
+00:03:56,544 --> 00:04:00,154
+Quick check. A woman of seventy with type two diabetes.
+
+67
+00:04:00,154 --> 00:04:02,911
+She's confused. Her sugar is nine hundred.
+
+68
+00:04:02,911 --> 00:04:06,259
+The pH is normal, and there are hardly any ketones.
+
+69
+00:04:06,259 --> 00:04:06,981
+What is it?
+
+70
+00:04:11,981 --> 00:04:16,592
+The hyperosmolar state, HHS. A little insulin holds the fat back.
+
+71
+00:04:18,742 --> 00:04:22,949
+And the quiet years? Sugar is sticky. It glues itself to proteins.
+
+72
+00:04:22,949 --> 00:04:27,475
+That's how the HbA one C test works: it shows you the sugar of the last
+
+73
+00:04:27,475 --> 00:04:31,682
+three months. The walls of the small vessels get thick, but leaky.
+
+74
+00:04:31,682 --> 00:04:34,232
+In the eye: little bulges, and bleeding.
+
+75
+00:04:34,232 --> 00:04:36,910
+Later, new vessels grow, but they're weak.
+
+76
+00:04:36,910 --> 00:04:39,396
+They tear, or they pull the retina off.
+
+77
+00:04:39,396 --> 00:04:43,922
+In the kidney: the filter gets thick, and albumin leaks into the urine.
+
+78
+00:04:43,922 --> 00:04:47,811
+That's the early warning. Later, the filter turns into scars.
+
+79
+00:04:47,811 --> 00:04:49,659
+An ACE inhibitor protects it.
+
+80
+00:04:50,809 --> 00:04:54,066
+The nerves suffer, too, and the longest ones go first.
+
+81
+00:04:54,066 --> 00:04:57,866
+So it starts in the toes, like a sock, and later, like a glove.
+
+82
+00:04:57,866 --> 00:05:00,581
+He feels burning, or he feels nothing at all.
+
+83
+00:05:00,581 --> 00:05:03,054
+So he doesn't feel the stone in his shoe.
+
+84
+00:05:03,054 --> 00:05:06,492
+A wound, bad blood flow, and germs: he may lose the foot.
+
+85
+00:05:06,492 --> 00:05:10,593
+The stomach gets slow. And a heart attack can come without any pain!
+
+86
+00:05:10,593 --> 00:05:15,057
+Because the big vessels suffer, too. The heart is the most common cause of
+
+87
+00:05:15,057 --> 00:05:19,340
+death. So every year: look into the eyes, test the urine, and check the
+
+88
+00:05:19,340 --> 00:05:19,641
+feet.
+
+89
+00:05:20,791 --> 00:05:23,328
+Quick check. Sugar has started to hurt the kidney.
+
+90
+00:05:23,328 --> 00:05:25,612
+What's the first thing you find in the urine?
+
+91
+00:05:30,612 --> 00:05:33,333
+A little albumin. The filter has started to leak.
+
+92
+00:05:35,483 --> 00:05:38,221
+Three patients. Case one. A girl of eleven.
+
+93
+00:05:38,221 --> 00:05:40,960
+She vomits, and she breathes deep and fast.
+
+94
+00:05:40,960 --> 00:05:44,781
+Her sugar is four hundred and eighty, and the blood is sour.
+
+95
+00:05:44,781 --> 00:05:47,392
+Fluids are running. Her potassium is low.
+
+96
+00:05:47,392 --> 00:05:48,411
+What comes next?
+
+97
+00:05:53,411 --> 00:05:56,042
+Potassium. Insulin would push it even lower.
+
+98
+00:05:58,192 --> 00:06:02,659
+Case two. A man of seventy-eight. He has pneumonia, and he's confused.
+
+99
+00:06:02,659 --> 00:06:07,125
+His sugar is nine hundred and fifty, but there are hardly any ketones.
+
+100
+00:06:07,125 --> 00:06:07,635
+Why not?
+
+101
+00:06:12,635 --> 00:06:15,530
+He still has a little insulin. It holds the fat back.
+
+102
+00:06:17,680 --> 00:06:21,703
+Case three. A woman of sixty, with diabetes for twenty years.
+
+103
+00:06:21,703 --> 00:06:25,989
+She's sweating, and she feels sick. There's no pain in her chest.
+
+104
+00:06:25,989 --> 00:06:29,617
+But the ECG shows a heart attack. Why is there no pain?
+
+105
+00:06:34,617 --> 00:06:37,436
+Her nerves are damaged. It's a silent heart attack.
+
+106
+00:06:39,586 --> 00:06:43,295
+So, Isla's list. No key: type one. A rusty lock:
+
+107
+00:06:43,295 --> 00:06:46,386
+type two. No insulin, ketones, and acid:
+
+108
+00:06:46,386 --> 00:06:49,477
+DKA. A little insulin, but terribly dry:
+
+109
+00:06:49,477 --> 00:06:53,341
+HHS. Low potassium: potassium first, then insulin.
+
+110
+00:06:53,341 --> 00:06:56,277
+And every year: eyes, urine, and feet.
+
+111
+00:06:56,777 --> 00:06:59,815
+This is MedPath Academy. And our two patients?
+
+112
+00:06:59,815 --> 00:07:04,504
+Lena wears a small sensor and a pump now, and she plays football again.
+
+113
+00:07:04,504 --> 00:07:08,335
+Mister Bauer got seven liters of water, and an antibiotic.
+
+114
+00:07:08,335 --> 00:07:10,977
+On day four, he told the nurse his name.
+
+115
+00:07:10,977 --> 00:07:12,893
+And a joke. Next: the breast.
