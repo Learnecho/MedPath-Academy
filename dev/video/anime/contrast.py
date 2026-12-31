@@ -4,12 +4,12 @@ from playwright.sync_api import sync_playwright as P
 tl=json.load(open('timeline.json'));s=subprocess.Popen([sys.executable,'-m','http.server','8157'],stdout=-3,stderr=-3);__import__('atexit').register(s.kill);time.sleep(.8);seen={}
 with P() as p:
     w=p.chromium.launch(channel='chrome');g=w.new_page();g.goto('http://localhost:8157/film.html');g.evaluate('init()')
-    g.evaluate("""()=>{window.TI=[];const o=gFit;gFit=function(s,x,y,sz,c,mw,q){if(y<170&&x>900&&x<1020&&(!q||(q.a??1)>=1)&&mw>=1700&&g===cv.getContext('2d')){const d=g.getImageData(14*KS,y*KS,1,1).data;TI.push([s,c,[...d].slice(0,3)])}return o.apply(this,arguments)}}""")
+    g.evaluate("""()=>{window._TI=[];const o=gFit;gFit=function(s,x,y,sz,c,mw,q){if(y<170&&x>900&&x<1020&&(!q||(q.a??1)>=1)&&mw>=1700&&g===cv.getContext('2d')){const d=g.getImageData(14*KS,y*KS,1,1).data;_TI.push([s,c,[...d].slice(0,3)])}return o.apply(this,arguments)}}""")
     t=.6
     while t<tl[-1]['end']:
         sc=[x for x in tl if x['start']<=t][-1]
         if t-sc['start']>.5 and not sc['id'].startswith(('ck','case')):
-            for a,c,b in g.evaluate(f"(()=>{{window.TI=[];draw({t});return TI}})()"):seen.setdefault((sc['id'],a,c),(b,round(t,1)))
+            for a,c,b in g.evaluate(f"(()=>{{window._TI=[];draw({t});return _TI}})()"):seen.setdefault((sc['id'],a,c),(b,round(t,1)))
         t+=.7
     w.close()
 def L(r):
