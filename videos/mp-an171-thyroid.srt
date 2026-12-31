@@ -1,0 +1,447 @@
+1
+00:00:00,450 --> 00:00:03,926
+About half of all people over sixty have a lump in the thyroid.
+
+2
+00:00:03,926 --> 00:00:07,622
+Most of them never know it. And more than nine out of ten lumps are
+
+3
+00:00:07,622 --> 00:00:11,043
+harmless. But this one here? Three weeks ago, it wasn't there.
+
+4
+00:00:11,043 --> 00:00:14,960
+The man is seventy-six. His voice is gone, and he can't get enough air.
+
+5
+00:00:14,960 --> 00:00:19,042
+And in the next bed lies a young woman, with a cancer from the same gland.
+
+6
+00:00:19,042 --> 00:00:21,194
+She'll almost certainly live to be old.
+
+7
+00:00:21,194 --> 00:00:23,511
+The same organ, and the same word: cancer.
+
+8
+00:00:23,511 --> 00:00:25,001
+How can it be so different?
+
+9
+00:00:25,501 --> 00:00:29,397
+Ask Rosa. She's a follicle, one of millions in the thyroid:
+
+10
+00:00:29,397 --> 00:00:32,303
+a ring of cells around a pool of pink jelly.
+
+11
+00:00:32,303 --> 00:00:34,878
+And at her edge lives a quiet neighbor:
+
+12
+00:00:34,878 --> 00:00:38,180
+the C cell. From these two, four cancers can grow.
+
+13
+00:00:38,180 --> 00:00:40,557
+And each one travels in its own way.
+
+14
+00:00:41,707 --> 00:00:46,265
+First, the lump. Which ones worry you? Hard, stuck, growing fast, a hoarse
+
+15
+00:00:46,265 --> 00:00:48,914
+voice, or radiation to the neck as a child.
+
+16
+00:00:48,914 --> 00:00:53,473
+Start with TSH. Is it low? Then the lump may make hormone, so do an iodine
+
+17
+00:00:53,473 --> 00:00:56,060
+scan. A hot nodule is almost never cancer.
+
+18
+00:00:56,060 --> 00:00:58,894
+Is TSH normal, or high? Then do an ultrasound.
+
+19
+00:00:58,894 --> 00:01:01,728
+And if the lump looks bad, take a thin needle.
+
+20
+00:01:01,728 --> 00:01:05,917
+It pulls out some cells, and now, it depends on what they look like.
+
+21
+00:01:07,067 --> 00:01:09,408
+Traveler number one: papillary carcinoma.
+
+22
+00:01:09,408 --> 00:01:12,605
+It's by far the most common one, about eight out of ten.
+
+23
+00:01:12,605 --> 00:01:16,831
+And you know it by its nuclei. They're big, and they're clear inside, like
+
+24
+00:01:16,831 --> 00:01:19,685
+empty eyes. The books call them Orphan Annie eyes.
+
+25
+00:01:19,685 --> 00:01:23,682
+They lie on top of each other. They have a groove, like a coffee bean.
+
+26
+00:01:23,682 --> 00:01:26,537
+And some have a bubble inside: a pseudo-inclusion.
+
+27
+00:01:26,537 --> 00:01:30,077
+Often, there are little stones, too, with rings like an onion:
+
+28
+00:01:30,077 --> 00:01:30,991
+psammoma bodies.
+
+29
+00:01:31,491 --> 00:01:35,963
+And how does it travel? By river: through the lymph, into the nodes of the
+
+30
+00:01:35,963 --> 00:01:40,435
+neck. That sounds bad. But most patients do very well, above all the young
+
+31
+00:01:40,435 --> 00:01:44,787
+ones. The gene is often BRAF. After radiation, it's often RET, joined to
+
+32
+00:01:44,787 --> 00:01:48,957
+another gene. Most of these cells still eat iodine, so after surgery,
+
+33
+00:01:48,957 --> 00:01:51,496
+radioactive iodine can hunt down the rest.
+
+34
+00:01:51,496 --> 00:01:55,424
+And thyroglobulin in the blood shows you if something comes back.
+
+35
+00:01:56,575 --> 00:02:00,713
+Quick check. A young woman. The needle shows big, clear nuclei with
+
+36
+00:02:00,713 --> 00:02:05,283
+grooves, and small stones with rings. Where does this cancer travel first?
+
+37
+00:02:10,284 --> 00:02:13,323
+To the nodes of the neck. It's papillary carcinoma.
+
+38
+00:02:15,473 --> 00:02:18,092
+Traveler number two: follicular carcinoma.
+
+39
+00:02:18,092 --> 00:02:22,394
+And it's a perfect liar. Its cells look just like a healthy follicle.
+
+40
+00:02:22,394 --> 00:02:24,888
+And they look just like a harmless lump:
+
+41
+00:02:24,888 --> 00:02:27,943
+the adenoma. So the needle can't tell them apart!
+
+42
+00:02:27,943 --> 00:02:30,687
+It only sees cells, and the cells look fine.
+
+43
+00:02:30,687 --> 00:02:33,305
+What you need is the wall around the lump.
+
+44
+00:02:33,305 --> 00:02:35,799
+Is the wall whole? Then it's an adenoma.
+
+45
+00:02:35,799 --> 00:02:39,665
+Does the tumor break through the wall, or into a blood vessel?
+
+46
+00:02:39,665 --> 00:02:44,092
+Then it's a carcinoma. So the lump has to come out, and the pathologist
+
+47
+00:02:44,092 --> 00:02:46,336
+checks the edge, all the way around.
+
+48
+00:02:46,836 --> 00:02:50,771
+And once it's inside a blood vessel, it rides with the blood:
+
+49
+00:02:50,771 --> 00:02:54,576
+to the lungs, and to the bones. The gene here is often RAS.
+
+50
+00:02:54,576 --> 00:02:59,219
+It still eats iodine, so radioactive iodine can find it, even in a bone.
+
+51
+00:02:59,219 --> 00:03:02,315
+And there's a pink cousin, full of mitochondria:
+
+52
+00:03:02,315 --> 00:03:06,636
+the Hurthle cell carcinoma. Today, it's called oncocytic carcinoma.
+
+53
+00:03:06,636 --> 00:03:09,410
+And the same rule counts: look at the wall.
+
+54
+00:03:10,559 --> 00:03:14,575
+Quick check. The needle report says: a follicular tumor, and we can't say
+
+55
+00:03:14,575 --> 00:03:16,776
+more. What would prove that it's cancer?
+
+56
+00:03:21,775 --> 00:03:24,360
+The tumor breaks through its wall, or into a vessel.
+
+57
+00:03:26,510 --> 00:03:30,036
+Traveler number three doesn't come from Rosa at all.
+
+58
+00:03:30,036 --> 00:03:32,681
+It comes from the neighbor, the C cell.
+
+59
+00:03:32,681 --> 00:03:36,614
+C cells make calcitonin, so this cancer makes a lot of it.
+
+60
+00:03:36,614 --> 00:03:39,733
+That's medullary carcinoma. It makes CEA, too.
+
+61
+00:03:39,733 --> 00:03:44,277
+Both are markers in the blood. Some patients have diarrhea, and hot
+
+62
+00:03:44,277 --> 00:03:49,024
+flushes. Under the microscope, you see nests of cells, in a pink mass.
+
+63
+00:03:49,024 --> 00:03:52,075
+That's amyloid, built from calcitonin itself!
+
+64
+00:03:52,075 --> 00:03:56,076
+With Congo red, and polarized light, it shines apple green.
+
+65
+00:03:56,076 --> 00:04:00,891
+And C cells don't eat iodine. So here, radioactive iodine doesn't work.
+
+66
+00:04:01,390 --> 00:04:04,951
+In about one of four patients, it runs in the family.
+
+67
+00:04:04,951 --> 00:04:07,639
+The RET gene is switched on, from birth.
+
+68
+00:04:07,639 --> 00:04:12,543
+That's MEN two. Type A: this cancer, a pheochromocytoma, and parathyroids
+
+69
+00:04:12,543 --> 00:04:17,583
+that work too much. Type B: this cancer, a pheochromocytoma, small lumps on
+
+70
+00:04:17,583 --> 00:04:20,741
+the lips and the tongue, and a tall, thin body.
+
+71
+00:04:20,741 --> 00:04:25,444
+So test the family! A child with this gene may need surgery before the
+
+72
+00:04:25,444 --> 00:04:28,400
+cancer starts. And one rule can save a life.
+
+73
+00:04:28,400 --> 00:04:32,096
+Before you operate, always look for a pheochromocytoma.
+
+74
+00:04:33,246 --> 00:04:36,512
+And traveler number four? It doesn't wait to travel.
+
+75
+00:04:36,512 --> 00:04:40,719
+It breaks down everything, right here. That's anaplastic carcinoma.
+
+76
+00:04:40,719 --> 00:04:45,304
+That's our man of seventy-six. Often, there was a goiter for years, or an
+
+77
+00:04:45,304 --> 00:04:49,951
+older, quiet cancer. Then p fifty-three is lost, and the cells forget what
+
+78
+00:04:49,951 --> 00:04:54,473
+they were. They're giants and spindles, wild, with a lot of dead tissue.
+
+79
+00:04:54,473 --> 00:04:59,058
+It grows in weeks: into the windpipe, the food pipe, the voice nerve, and
+
+80
+00:04:59,058 --> 00:05:01,696
+the skin. So the first question is always:
+
+81
+00:05:01,696 --> 00:05:04,710
+can he breathe? Most patients die within a year.
+
+82
+00:05:04,710 --> 00:05:08,792
+But test for BRAF quickly, because then, targeted drugs may help.
+
+83
+00:05:09,942 --> 00:05:14,267
+Quick check. A lump in the thyroid. Calcitonin is high, and the needle
+
+84
+00:05:14,267 --> 00:05:17,788
+shows amyloid. What must you look for before the surgery?
+
+85
+00:05:22,788 --> 00:05:26,236
+A pheochromocytoma. It could kill during the surgery.
+
+86
+00:05:28,386 --> 00:05:33,303
+Now, put them side by side. Papillary: clear nuclei, and lymph nodes.
+
+87
+00:05:33,303 --> 00:05:36,224
+Follicular: a broken wall, and the blood.
+
+88
+00:05:36,224 --> 00:05:39,573
+Medullary: calcitonin, and amyloid. Anaplastic:
+
+89
+00:05:39,573 --> 00:05:43,349
+old, and terribly fast. And don't forget number five:
+
+90
+00:05:43,349 --> 00:05:46,057
+a lymphoma, in an old Hashimoto gland.
+
+91
+00:05:47,207 --> 00:05:50,292
+Three patients. Case one. A man of twenty-seven.
+
+92
+00:05:50,292 --> 00:05:54,085
+He has a lump that doesn't hurt, and big nodes in the neck.
+
+93
+00:05:54,085 --> 00:05:56,464
+The gene test shows BRAF. What is it?
+
+94
+00:06:01,464 --> 00:06:04,306
+Papillary carcinoma. It travels through the lymph.
+
+95
+00:06:06,455 --> 00:06:11,023
+Case two. A woman of fifty-five. She lifted a bag, and her arm broke.
+
+96
+00:06:11,023 --> 00:06:14,531
+In the bone, the pathologist finds thyroid follicles.
+
+97
+00:06:14,531 --> 00:06:15,259
+What is it?
+
+98
+00:06:20,258 --> 00:06:22,929
+Follicular carcinoma. It came with the blood.
+
+99
+00:06:25,079 --> 00:06:28,388
+Case three. A woman of seventy-eight, with an old goiter.
+
+100
+00:06:28,388 --> 00:06:32,510
+In four weeks, it has doubled. She's hoarse, and she makes a loud noise
+
+101
+00:06:32,510 --> 00:06:34,774
+when she breathes in. What comes first?
+
+102
+00:06:39,774 --> 00:06:42,721
+The airway. It's probably anaplastic carcinoma.
+
+103
+00:06:44,871 --> 00:06:48,035
+So, Rosa's list. Clear nuclei, and stones:
+
+104
+00:06:48,035 --> 00:06:51,198
+papillary. It breaks the wall: follicular.
+
+105
+00:06:51,198 --> 00:06:54,889
+Calcitonin: medullary. Fast, and old: anaplastic.
+
+106
+00:06:54,889 --> 00:06:58,806
+Hot nodule: almost never cancer. And before surgery:
+
+107
+00:06:58,806 --> 00:07:01,066
+look for the pheochromocytoma.
+
+108
+00:07:01,566 --> 00:07:04,408
+This is MedPath Academy. And our two patients?
+
+109
+00:07:04,408 --> 00:07:08,548
+The young woman has a small scar on her neck, for thirty years now.
+
+110
+00:07:08,548 --> 00:07:12,626
+The man got help to breathe, and some good months with his family.
+
+111
+00:07:12,626 --> 00:07:15,097
+The same word, but not the same disease.
+
+112
+00:07:15,097 --> 00:07:17,321
+Next: the parathyroids, and calcium.

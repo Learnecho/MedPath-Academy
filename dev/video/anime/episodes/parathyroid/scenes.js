@@ -1,7 +1,7 @@
 // Parathyroid: Penny = a mustard lentil with a green banker's visor and a red bow tie; o.sl asleep, o.dead, o.arms. Calcium = gold coins, the bone = the vault, PTH = a key. Look: mint ledger paper with coin rings, dark bank-green for trouble. lab(x,y,ca,po,pth) = lab board with arrows.
 const RE='#d8323f',BL='#2f6fd0',GN='#1f8a5a',OR='#e8702a',PU='#7a3fb8',CR='#fff4e6',PK='#d8407a',SL='#54506e',BR='#8a5a2a',GO='#b8860a',YE='#ffcf3f',TE='#0f8f9a';
 const _P={},pat=(k,w,h,f)=>{if(!_P[k]){const c=document.createElement('canvas');c.width=w;c.height=h;const o=g;g=c.getContext('2d');f(w,h);g=o;_P[k]=o.createPattern(c,'repeat')}return _P[k]};
-const pap=(t,a,b,k,w,h,f,al=.3,vx=0,vy=0)=>{sky(a,b);g.save();g.globalAlpha*=al;g.translate((t*vx)%w,(t*vy)%h);g.fillStyle=pat(k,w,h,f);g.fillRect(-w,-h,W+2*w,H+2*h);g.restore()};
+const pap=(t,a,b,k,w,h,f,al=.3,vx=0,vy=0)=>{sky(a,b);g.save();g.globalAlpha*=al;g.fillStyle=pat(k,w,h,f);g.fillRect(-w,-h,W+2*w,H+2*h);g.restore()};
 const H1=(s,t,a,c,z)=>gH(s,(t-a)/.4,c,95,z);
 // HT(beat,t,[[phrase|0,title,colour,size]]) = title that changes with the voice; ix = how many of these phrases were already spoken
 const HT=(b,t,L)=>{let c=L[0],a=cur.b[b].s;for(const l of L){const q=l[0]?at(b,l[0]):cur.b[b].s;if(t>=q){c=l;a=q}}gH(c[1],(t-a)/.4,c[2],95,c[3]||135)};
