@@ -1,0 +1,463 @@
+1
+00:00:00,450 --> 00:00:04,154
+It's the evening of the big concert. Nela lifts her violin.
+
+2
+00:00:04,154 --> 00:00:07,481
+And then, a bright zigzag line crawls over her notes.
+
+3
+00:00:07,481 --> 00:00:11,310
+Twenty minutes later, a hammer beats in one side of her head.
+
+4
+00:00:11,310 --> 00:00:15,705
+Every sound hurts. Next to her, Igor can't see his cello with one eye.
+
+5
+00:00:15,705 --> 00:00:18,906
+And behind them, Pavel's legs are as stiff as wood.
+
+6
+00:00:18,906 --> 00:00:21,794
+One orchestra, and three troubles of one wire.
+
+7
+00:00:22,294 --> 00:00:27,249
+Meet Mylo. He is myelin, the soft white jacket around a nerve, and he knows
+
+8
+00:00:27,249 --> 00:00:30,354
+every wire in the body. A wire can be too loud:
+
+9
+00:00:30,354 --> 00:00:32,931
+that's migraine. A wire can never rest:
+
+10
+00:00:32,931 --> 00:00:36,235
+that's spasticity. And a wire can lose its jacket:
+
+11
+00:00:36,235 --> 00:00:40,727
+that's multiple sclerosis. Three troubles, and three kinds of drugs.
+
+12
+00:00:41,877 --> 00:00:46,656
+Trouble one: the loud wire. The trigeminal nerve feels the skin of the
+
+13
+00:00:46,656 --> 00:00:51,229
+brain, the meninges. In a migraine, it fires, and it lets out a red
+
+14
+00:00:51,229 --> 00:00:56,212
+messenger: C G R P. The vessels open wide, the nerve gets more sensitive,
+
+15
+00:00:56,212 --> 00:00:59,830
+and every heartbeat is a hammer. So we have two ways.
+
+16
+00:00:59,830 --> 00:01:02,015
+Calm the nerve, or stop C G R P.
+
+17
+00:01:03,165 --> 00:01:08,351
+For a mild attack: ibuprofen or naproxen, early, and something against the
+
+18
+00:01:08,351 --> 00:01:12,346
+nausea. For a strong attack: a triptan, like sumatriptan.
+
+19
+00:01:12,346 --> 00:01:15,921
+It pushes two serotonin receptors, one B and one D.
+
+20
+00:01:15,921 --> 00:01:19,285
+One D sits on the nerve: less C G R P comes out.
+
+21
+00:01:19,285 --> 00:01:22,579
+One B sits on the vessel: it gets narrow again.
+
+22
+00:01:23,079 --> 00:01:27,784
+And now you know the danger, too. One B also sits on the arteries of the
+
+23
+00:01:27,784 --> 00:01:32,424
+heart. So, no triptan after a heart attack or a stroke, with angina, or
+
+24
+00:01:32,424 --> 00:01:36,214
+with very high pressure. Not within one day of ergotamine.
+
+25
+00:01:36,214 --> 00:01:40,462
+And sumatriptan and rizatriptan don't go with an M A O A blocker.
+
+26
+00:01:40,462 --> 00:01:44,056
+A tight chest is common. But always think of the heart.
+
+27
+00:01:45,206 --> 00:01:48,513
+Quick check. A man with angina has a strong migraine.
+
+28
+00:01:48,513 --> 00:01:50,011
+Can he take sumatriptan?
+
+29
+00:01:55,011 --> 00:01:57,444
+No. It can squeeze the arteries of his heart.
+
+30
+00:01:59,593 --> 00:02:03,739
+So what can he take? Gepants, like ubrogepant and rimegepant.
+
+31
+00:02:03,739 --> 00:02:08,225
+They sit on the C G R P receptor, and they don't squeeze a vessel.
+
+32
+00:02:08,225 --> 00:02:12,031
+Strong blockers of C Y P three A four raise their level.
+
+33
+00:02:12,031 --> 00:02:15,429
+Or lasmiditan. It pushes only one F, on the nerve.
+
+34
+00:02:15,429 --> 00:02:19,643
+But it makes sleepy and dizzy. So, no driving for eight hours.
+
+35
+00:02:20,793 --> 00:02:25,239
+And one trap for everybody. Too many pills make a headache every day.
+
+36
+00:02:25,239 --> 00:02:29,942
+Triptans on ten or more days a month, or simple painkillers on fifteen or
+
+37
+00:02:29,942 --> 00:02:32,648
+more. This is medication overuse headache.
+
+38
+00:02:32,648 --> 00:02:36,321
+The way out is to stop the drug, and to start prevention.
+
+39
+00:02:37,471 --> 00:02:40,691
+So, if the attacks come often, we prevent them.
+
+40
+00:02:40,691 --> 00:02:43,705
+The old way: propranolol, but not in asthma.
+
+41
+00:02:43,705 --> 00:02:48,569
+Topiramate: less weight, tingling hands, slow words, and kidney stones.
+
+42
+00:02:48,569 --> 00:02:53,638
+Valproate works too. But topiramate and valproate can harm an unborn baby.
+
+43
+00:02:54,138 --> 00:02:58,494
+The new way: antibodies against C G R P, or against its receptor.
+
+44
+00:02:58,494 --> 00:03:03,186
+For example erenumab, once a month. It can make constipation, and high
+
+45
+00:03:03,186 --> 00:03:06,068
+pressure. Or a gepant every day: atogepant.
+
+46
+00:03:06,068 --> 00:03:10,827
+In twenty twenty six, a new American guideline put them next to the old
+
+47
+00:03:10,827 --> 00:03:15,452
+ones. And for chronic migraine, there's botulinum toxin, every twelve
+
+48
+00:03:15,452 --> 00:03:15,854
+weeks.
+
+49
+00:03:17,004 --> 00:03:19,567
+Trouble two: the wire that never rests.
+
+50
+00:03:19,567 --> 00:03:22,327
+Normally, the brain tells the spinal cord:
+
+51
+00:03:22,327 --> 00:03:26,861
+calm down. When this road is cut, by a stroke, an injury, or multiple
+
+52
+00:03:26,861 --> 00:03:31,526
+sclerosis, the reflex has no boss. Every small stretch makes the muscle
+
+53
+00:03:31,526 --> 00:03:33,103
+pull. That's spasticity.
+
+54
+00:03:33,603 --> 00:03:38,472
+Three drugs, in three places. Baclofen pushes the GABA B receptor in the
+
+55
+00:03:38,472 --> 00:03:43,342
+cord, and the signal gets weak. Never stop it suddenly, above all from a
+
+56
+00:03:43,342 --> 00:03:46,453
+pump: high fever, seizures, and stiff muscles.
+
+57
+00:03:46,453 --> 00:03:51,187
+Tizanidine pushes alpha two. It makes sleepy, with a dry mouth and low
+
+58
+00:03:51,187 --> 00:03:54,569
+pressure. Never with ciprofloxacin or fluvoxamine:
+
+59
+00:03:54,569 --> 00:03:58,965
+they block its enzyme. And dantrolene works in the muscle itself.
+
+60
+00:03:58,965 --> 00:04:03,834
+It closes the calcium door. It can hurt the liver, but it saves lives in
+
+61
+00:04:03,834 --> 00:04:05,389
+malignant hyperthermia.
+
+62
+00:04:06,540 --> 00:04:10,407
+Quick check. A man has a baclofen pump, and the pump is empty.
+
+63
+00:04:10,407 --> 00:04:13,775
+He has a high fever, stiff muscles, and he's confused.
+
+64
+00:04:13,775 --> 00:04:14,461
+What is it?
+
+65
+00:04:19,461 --> 00:04:23,223
+Baclofen withdrawal. An emergency: give baclofen back.
+
+66
+00:04:25,374 --> 00:04:29,947
+Trouble three: the bare wire. In multiple sclerosis, T cells and B cells
+
+67
+00:04:29,947 --> 00:04:33,059
+cross into the brain, and tear off Mylo's jacket.
+
+68
+00:04:33,059 --> 00:04:37,504
+The signal gets slow, or it stops. One eye gets blurry, or a leg feels
+
+69
+00:04:37,504 --> 00:04:41,569
+numb. For a fresh attack, give high dose steroids for some days.
+
+70
+00:04:41,569 --> 00:04:45,507
+The attack gets shorter. But they don't change the road ahead.
+
+71
+00:04:46,007 --> 00:04:49,418
+So we must stop these cells earlier. Interferon beta:
+
+72
+00:04:49,418 --> 00:04:52,443
+it feels like a flu, and it can hurt the liver.
+
+73
+00:04:52,443 --> 00:04:57,141
+Glatiramer: sore skin, and rarely, a dangerous allergy, even after years.
+
+74
+00:04:57,141 --> 00:05:00,552
+And fingolimod locks the cells inside the lymph node.
+
+75
+00:05:00,552 --> 00:05:04,349
+The first dose slows the heart, so watch him for six hours.
+
+76
+00:05:04,349 --> 00:05:06,537
+Also check the eyes and the liver.
+
+77
+00:05:07,037 --> 00:05:11,216
+Now the strong ones. Natalizumab closes the door to the brain.
+
+78
+00:05:11,216 --> 00:05:16,271
+But a sleeping virus, called J C, can wake up and destroy the white matter.
+
+79
+00:05:16,271 --> 00:05:20,180
+That's P M L. So test for J C antibodies, again and again.
+
+80
+00:05:20,180 --> 00:05:23,415
+Ocrelizumab removes B cells, through C D twenty.
+
+81
+00:05:23,415 --> 00:05:26,516
+It also helps in the primary progressive form.
+
+82
+00:05:26,516 --> 00:05:31,368
+But first, look for hepatitis B. And teriflunomide harms an unborn baby.
+
+83
+00:05:32,518 --> 00:05:36,449
+And when the motor nerve cells themselves die, that's A L S.
+
+84
+00:05:36,449 --> 00:05:40,772
+Riluzole turns glutamate down, and gives some more months of life.
+
+85
+00:05:40,772 --> 00:05:43,982
+Check the liver. Edaravone catches free radicals.
+
+86
+00:05:43,982 --> 00:05:48,371
+And tofersen is only for people with a broken gene, called SOD one.
+
+87
+00:05:49,521 --> 00:05:53,478
+Quick check. Before the first dose of ocrelizumab, which infection must you
+
+88
+00:05:53,478 --> 00:05:54,639
+look for in the blood?
+
+89
+00:05:59,638 --> 00:06:02,816
+Hepatitis B. Without B cells, it can wake up.
+
+90
+00:06:04,967 --> 00:06:09,727
+Back to the orchestra. Nela gets an antibody once a month, and she keeps a
+
+91
+00:06:09,727 --> 00:06:13,973
+triptan in her violin case. She writes every attack in a calendar.
+
+92
+00:06:13,973 --> 00:06:17,318
+Pavel has a baclofen pump, and a card in his pocket:
+
+93
+00:06:17,318 --> 00:06:21,436
+never let it run empty. And Igor gets ocrelizumab, twice a year.
+
+94
+00:06:21,436 --> 00:06:23,301
+No new spots for three years.
+
+95
+00:06:23,802 --> 00:06:27,509
+Tonight, the lights go down. No zigzag, and no hammer.
+
+96
+00:06:27,509 --> 00:06:31,011
+Pavel's legs are soft, and Igor can see every note.
+
+97
+00:06:31,011 --> 00:06:34,650
+And Mylo? He sits on the last string, and he listens.
+
+98
+00:06:34,650 --> 00:06:37,945
+All the wires are quiet. Only the music is loud.
+
+99
+00:06:39,095 --> 00:06:43,616
+Now, three patients. Case one. A woman takes valproate against migraine.
+
+100
+00:06:43,616 --> 00:06:46,064
+She wants to become pregnant this year.
+
+101
+00:06:46,064 --> 00:06:47,006
+What do you do?
+
+102
+00:06:52,006 --> 00:06:55,659
+Change it before the pregnancy. Valproate can harm the baby.
+
+103
+00:06:57,809 --> 00:07:01,119
+Case two. A man has had natalizumab for three years.
+
+104
+00:07:01,119 --> 00:07:04,874
+Over some weeks, one arm gets weak, and his speech changes.
+
+105
+00:07:04,874 --> 00:07:06,274
+What do you fear most?
+
+106
+00:07:11,274 --> 00:07:14,645
+P M L. Stop natalizumab, and do an M R I.
+
+107
+00:07:16,795 --> 00:07:21,505
+Case three. A woman takes tizanidine. For an infection, she also gets
+
+108
+00:07:21,505 --> 00:07:25,807
+ciprofloxacin. Soon, she's very sleepy, and her pressure falls.
+
+109
+00:07:25,807 --> 00:07:26,080
+Why?
+
+110
+00:07:31,080 --> 00:07:36,383
+Ciprofloxacin blocks C Y P one A two. So the tizanidine level climbs.
+
+111
+00:07:38,533 --> 00:07:41,811
+So remember Mylo and his wires. Triptans:
+
+112
+00:07:41,811 --> 00:07:44,930
+one B and one D, not with a sick heart.
+
+113
+00:07:44,930 --> 00:07:48,687
+Gepants and antibodies: stop C G R P. Baclofen:
+
+114
+00:07:48,687 --> 00:07:53,485
+never stop it suddenly. Fingolimod: a slow heart on day one.
+
+115
+00:07:53,485 --> 00:07:57,562
+Natalizumab: P M L. Ocrelizumab: check hepatitis B.
+
+116
+00:07:58,062 --> 00:08:02,951
+This is MedPath Academy. Next: the drugs that break the wall of bacteria.
