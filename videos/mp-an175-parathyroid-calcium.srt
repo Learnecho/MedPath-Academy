@@ -1,0 +1,523 @@
+1
+00:00:00,450 --> 00:00:02,794
+She had four kidney stones in two years.
+
+2
+00:00:02,794 --> 00:00:05,196
+Her wrist broke when she opened a window.
+
+3
+00:00:05,196 --> 00:00:09,064
+She's always thirsty, always tired, and sad, and nobody knows why.
+
+4
+00:00:09,064 --> 00:00:12,638
+Doctor one looks at the kidney. Doctor two looks at the bone.
+
+5
+00:00:12,638 --> 00:00:15,158
+Doctor three gives her a pill for the mood.
+
+6
+00:00:15,158 --> 00:00:17,912
+But the truth is: somebody is robbing the bank!
+
+7
+00:00:17,912 --> 00:00:22,189
+Every night, calcium leaves her bones. The thief sits in the neck, and is
+
+8
+00:00:22,189 --> 00:00:23,596
+no bigger than a lentil.
+
+9
+00:00:24,096 --> 00:00:28,424
+Meet Penny. She's one of four parathyroid glands, behind the thyroid.
+
+10
+00:00:28,424 --> 00:00:31,309
+And usually, she's no thief. She's the banker!
+
+11
+00:00:31,309 --> 00:00:34,633
+Almost all the calcium of the body lies in the vault:
+
+12
+00:00:34,633 --> 00:00:37,456
+the bones. Only a few coins are in the blood.
+
+13
+00:00:37,456 --> 00:00:41,721
+But the nerves, the muscles, and the heart need exactly these coins.
+
+14
+00:00:41,721 --> 00:00:43,979
+So Penny counts them, day and night.
+
+15
+00:00:45,128 --> 00:00:48,629
+How does she count? With a sensor on her surface.
+
+16
+00:00:48,629 --> 00:00:52,202
+Enough calcium? The sensor says: stop. Too little?
+
+17
+00:00:52,202 --> 00:00:55,774
+Then she sends out PTH. And PTH does three things.
+
+18
+00:00:55,774 --> 00:01:01,132
+One: the bone. PTH talks to the osteoblasts, and they call the osteoclasts,
+
+19
+00:01:01,132 --> 00:01:04,633
+with RANK ligand. The osteoclasts open the vault.
+
+20
+00:01:04,633 --> 00:01:09,706
+Two: the kidney. It keeps the calcium, but it throws the phosphate out.
+
+21
+00:01:09,706 --> 00:01:12,564
+Three: the kidney switches on vitamin D.
+
+22
+00:01:12,564 --> 00:01:16,350
+That's calcitriol. Now the gut takes in more calcium.
+
+23
+00:01:16,350 --> 00:01:20,280
+So remember: PTH brings calcium up, and phosphate down.
+
+24
+00:01:21,430 --> 00:01:25,462
+And here's the best trick of today. The calcium is too high?
+
+25
+00:01:25,462 --> 00:01:29,427
+Then look at PTH, right away! Penny should do the opposite.
+
+26
+00:01:29,427 --> 00:01:32,183
+If calcium is high, PTH must be very low.
+
+27
+00:01:32,183 --> 00:01:36,686
+And if it isn't? Then Penny is the problem, even if the lab writes:
+
+28
+00:01:36,686 --> 00:01:39,576
+normal. Because here, normal is not normal!
+
+29
+00:01:40,726 --> 00:01:45,391
+Back to our patient. Calcium is high, phosphate is low, and PTH is high.
+
+30
+00:01:45,391 --> 00:01:49,798
+One gland has stopped listening. That's primary hyperparathyroidism.
+
+31
+00:01:49,798 --> 00:01:53,103
+In about eighty-five percent, it's one benign lump:
+
+32
+00:01:53,103 --> 00:01:56,342
+an adenoma. Sometimes, all four glands have grown:
+
+33
+00:01:56,342 --> 00:02:00,166
+that's hyperplasia, often in families. Cancer is very rare.
+
+34
+00:02:00,166 --> 00:02:04,961
+Think of it when calcium is extremely high, and you can feel a lump in the
+
+35
+00:02:04,961 --> 00:02:05,285
+neck.
+
+36
+00:02:05,785 --> 00:02:08,833
+The signs? Stones, bones, groans, and moans.
+
+37
+00:02:08,833 --> 00:02:13,335
+Stones: in the kidney. And she has to drink a lot, and pee a lot.
+
+38
+00:02:13,335 --> 00:02:18,391
+Bones: pain, and fractures. On the X-ray, the fingers look nibbled at the
+
+39
+00:02:18,391 --> 00:02:23,032
+edge. In bad cases, there are holes with old blood and giant cells:
+
+40
+00:02:23,032 --> 00:02:26,218
+brown tumors. They aren't real tumors. Groans:
+
+41
+00:02:26,218 --> 00:02:30,374
+constipation, nausea, ulcers, and sometimes a sore pancreas.
+
+42
+00:02:30,374 --> 00:02:35,569
+And moans: tired, sad, and confused. But today, most people feel nothing at
+
+43
+00:02:35,569 --> 00:02:37,993
+all. A routine blood test finds it.
+
+44
+00:02:39,143 --> 00:02:42,968
+The cure? Take out the bad gland. But first, ask two questions.
+
+45
+00:02:42,968 --> 00:02:46,671
+Does she take lithium, or a thiazide? Both can raise calcium.
+
+46
+00:02:46,671 --> 00:02:49,707
+And how much calcium is in her urine? Almost none?
+
+47
+00:02:49,707 --> 00:02:53,107
+Then think of a family gene: the sensor is set too high.
+
+48
+00:02:53,107 --> 00:02:55,778
+That's familial hypocalciuric hypercalcemia.
+
+49
+00:02:55,778 --> 00:03:00,271
+It's harmless, so don't operate! And after a surgery, watch out for hungry
+
+50
+00:03:00,271 --> 00:03:04,278
+bones. They pull in so much calcium that the blood has too little.
+
+51
+00:03:05,428 --> 00:03:09,345
+Quick check. Calcium is high. And PTH is in the normal range.
+
+52
+00:03:09,345 --> 00:03:10,887
+What does that tell you?
+
+53
+00:03:15,887 --> 00:03:19,757
+The parathyroid isn't listening. PTH should be almost zero.
+
+54
+00:03:21,907 --> 00:03:24,437
+But what if PTH is high for a good reason?
+
+55
+00:03:24,437 --> 00:03:28,894
+The kidneys fail. They can't throw out phosphate, and they can't switch on
+
+56
+00:03:28,894 --> 00:03:33,411
+vitamin D. So calcium wants to fall, and all four glands work day and night
+
+57
+00:03:33,411 --> 00:03:36,363
+to hold it. That's secondary hyperparathyroidism.
+
+58
+00:03:36,363 --> 00:03:40,398
+Calcium is low, or just normal, phosphate is high, and PTH is high.
+
+59
+00:03:40,398 --> 00:03:43,410
+A lack of vitamin D does it, too, with soft bones.
+
+60
+00:03:43,410 --> 00:03:46,542
+But there, phosphate is low. And who pays the price?
+
+61
+00:03:46,542 --> 00:03:47,144
+The bones.
+
+62
+00:03:48,294 --> 00:03:52,109
+And after years of overtime, the glands forget how to stop.
+
+63
+00:03:52,109 --> 00:03:56,571
+Now, she gets a new kidney. Phosphate is fine, and vitamin D is fine.
+
+64
+00:03:56,571 --> 00:03:59,804
+But Penny still runs, and calcium climbs too high.
+
+65
+00:03:59,804 --> 00:04:02,390
+That's tertiary hyperparathyroidism. So:
+
+66
+00:04:02,390 --> 00:04:05,365
+secondary is help. Tertiary is out of control.
+
+67
+00:04:05,365 --> 00:04:10,020
+The treatment? Lower the phosphate, give vitamin D, or a drug that makes
+
+68
+00:04:10,020 --> 00:04:13,253
+the sensor more sensitive. And sometimes, surgery.
+
+69
+00:04:14,403 --> 00:04:19,664
+Quick check. A man on dialysis. Calcium is a little low, phosphate is high,
+
+70
+00:04:19,664 --> 00:04:21,979
+and PTH is very high. What is it?
+
+71
+00:04:26,979 --> 00:04:29,432
+Secondary. The glands are only trying to help.
+
+72
+00:04:31,582 --> 00:04:35,175
+And if Penny is gone? A thyroid surgery, yesterday.
+
+73
+00:04:35,175 --> 00:04:38,134
+Today, his lips and his fingertips tingle.
+
+74
+00:04:38,134 --> 00:04:41,164
+Then his hand cramps, and he can't open it.
+
+75
+00:04:41,164 --> 00:04:44,546
+Without calcium, the nerves fire far too easily.
+
+76
+00:04:44,546 --> 00:04:47,364
+Tap on the cheek, and the face twitches:
+
+77
+00:04:47,364 --> 00:04:52,014
+Chvostek sign. Pump up a blood pressure cuff, and the hand cramps:
+
+78
+00:04:52,014 --> 00:04:54,832
+Trousseau sign. The ECG shows a long QT.
+
+79
+00:04:54,832 --> 00:04:58,355
+Calcium is low, phosphate is high, and PTH is low.
+
+80
+00:04:58,355 --> 00:05:01,174
+That's hypoparathyroidism. Other causes:
+
+81
+00:05:01,174 --> 00:05:05,471
+an immune attack, DiGeorge syndrome, or too little magnesium.
+
+82
+00:05:05,471 --> 00:05:07,726
+So give calcium, and calcitriol.
+
+83
+00:05:08,876 --> 00:05:13,623
+But sometimes, the lab looks strange. Calcium is low, phosphate is high,
+
+84
+00:05:13,623 --> 00:05:17,842
+and PTH is high, too! Penny is shouting, but the kidney is deaf.
+
+85
+00:05:17,842 --> 00:05:22,654
+That's pseudohypoparathyroidism. The broken part is a G protein, from the
+
+86
+00:05:22,654 --> 00:05:27,467
+gene GNAS. Many of these people are short, with a round face, and a short
+
+87
+00:05:27,467 --> 00:05:31,884
+bone behind the ring finger. And it matters who gave them the gene.
+
+88
+00:05:31,884 --> 00:05:34,916
+From the mother: the looks, and a deaf kidney.
+
+89
+00:05:34,916 --> 00:05:38,278
+From the father: only the looks. The lab is normal.
+
+90
+00:05:38,278 --> 00:05:41,970
+And that one is called: pseudo-pseudohypoparathyroidism.
+
+91
+00:05:41,970 --> 00:05:42,761
+Yes, really!
+
+92
+00:05:43,911 --> 00:05:48,195
+Now, the other side. Calcium is high, but PTH is almost zero.
+
+93
+00:05:48,195 --> 00:05:51,916
+So Penny is innocent! She's asleep, as she should be.
+
+94
+00:05:51,916 --> 00:05:54,795
+Then who's robbing the bank? Suspect one:
+
+95
+00:05:54,795 --> 00:05:58,447
+a cancer, for example a squamous cancer of the lung.
+
+96
+00:05:58,447 --> 00:06:02,450
+It makes a copy of the key: PTHrP. It fits the same lock.
+
+97
+00:06:02,450 --> 00:06:06,171
+So the bone loses calcium, even without a metastasis.
+
+98
+00:06:06,171 --> 00:06:11,367
+Suspect two: myeloma. Its cells call the osteoclasts, right in the marrow,
+
+99
+00:06:11,367 --> 00:06:14,457
+and holes appear in the bone. Suspect three:
+
+100
+00:06:14,457 --> 00:06:19,724
+vitamin D. In sarcoidosis, macrophages switch it on, and nobody stops them.
+
+101
+00:06:19,724 --> 00:06:22,673
+And too many vitamin pills can do it, too.
+
+102
+00:06:23,823 --> 00:06:26,520
+Quick check. A smoker with lung cancer.
+
+103
+00:06:26,520 --> 00:06:31,637
+Calcium is very high, PTH is almost zero, and there's no metastasis in the
+
+104
+00:06:31,637 --> 00:06:33,227
+bone. What is doing it?
+
+105
+00:06:38,227 --> 00:06:41,411
+PTHrP. The tumor made a copy of the key.
+
+106
+00:06:43,561 --> 00:06:47,966
+And if the patient is young, or if several glands are sick?
+
+107
+00:06:47,966 --> 00:06:53,566
+Then think of a family gene. MEN one: parathyroid, pituitary, and pancreas.
+
+108
+00:06:53,566 --> 00:06:59,017
+MEN two A: parathyroid, medullary thyroid cancer, and a pheochromocytoma.
+
+109
+00:07:00,167 --> 00:07:03,635
+Three patients. Case one. A woman of fifty-eight.
+
+110
+00:07:03,635 --> 00:07:06,749
+Kidney stones, constipation, and a low mood.
+
+111
+00:07:06,749 --> 00:07:10,358
+Calcium is high, phosphate is low, and PTH is high.
+
+112
+00:07:10,358 --> 00:07:12,410
+What's the most likely cause?
+
+113
+00:07:17,411 --> 00:07:19,987
+One adenoma. Take it out, and she's cured.
+
+114
+00:07:22,137 --> 00:07:26,829
+Case two. A man of forty-four. One day after a thyroid surgery, his lips
+
+115
+00:07:26,829 --> 00:07:30,218
+tingle. You tap on his cheek, and his face twitches.
+
+116
+00:07:30,218 --> 00:07:31,261
+What is missing?
+
+117
+00:07:36,261 --> 00:07:39,604
+PTH. The parathyroids were hurt in the surgery.
+
+118
+00:07:41,754 --> 00:07:46,504
+Case three. A woman of sixty-two. She was on dialysis for eight years.
+
+119
+00:07:46,504 --> 00:07:51,322
+Now, she has a new kidney. Calcium is high, and PTH is still very high.
+
+120
+00:07:51,322 --> 00:07:52,069
+What is it?
+
+121
+00:07:57,068 --> 00:08:01,222
+Tertiary hyperparathyroidism. The glands forgot how to stop.
+
+122
+00:08:03,373 --> 00:08:06,615
+So, Penny's list. Calcium high, and PTH high:
+
+123
+00:08:06,615 --> 00:08:09,929
+primary. Bad kidneys, and PTH high: secondary.
+
+124
+00:08:09,929 --> 00:08:14,468
+Years later, out of control: tertiary. Both low, after surgery:
+
+125
+00:08:14,468 --> 00:08:18,143
+she's gone. She's shouting, but the kidney is deaf:
+
+126
+00:08:18,143 --> 00:08:21,241
+pseudo. And calcium high, but Penny asleep:
+
+127
+00:08:21,241 --> 00:08:22,394
+look for cancer.
+
+128
+00:08:22,894 --> 00:08:25,592
+This is MedPath Academy. And our patient?
+
+129
+00:08:25,592 --> 00:08:28,685
+One small cut in the neck, and one lentil less.
+
+130
+00:08:28,685 --> 00:08:31,383
+The next morning, her calcium was normal.
+
+131
+00:08:31,383 --> 00:08:35,133
+And the stones never came back. Next: the adrenal cortex.
