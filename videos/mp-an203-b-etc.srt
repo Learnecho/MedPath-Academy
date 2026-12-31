@@ -1,0 +1,395 @@
+1
+00:00:00,450 --> 00:00:03,764
+A firefighter carries a man out of a burning house.
+
+2
+00:00:03,764 --> 00:00:07,078
+The finger sensor says: ninety-nine percent oxygen.
+
+3
+00:00:07,078 --> 00:00:10,978
+His skin is pink. Even the blood in his veins is bright red.
+
+4
+00:00:10,978 --> 00:00:15,851
+And still, he's dying. His blood is full of oxygen, but his cells can't use
+
+5
+00:00:15,851 --> 00:00:17,151
+it. How can that be?
+
+6
+00:00:17,651 --> 00:00:20,509
+To understand this, we visit a power plant.
+
+7
+00:00:20,509 --> 00:00:23,700
+It's in the inner membrane of your mitochondria.
+
+8
+00:00:23,700 --> 00:00:27,754
+And this is Tura, the turbine. Her real name is ATP synthase.
+
+9
+00:00:27,754 --> 00:00:32,540
+She spins about a hundred times every second, and she makes most of your
+
+10
+00:00:32,540 --> 00:00:35,464
+ATP. But a turbine needs water behind a dam.
+
+11
+00:00:35,464 --> 00:00:36,860
+Her water is protons.
+
+12
+00:00:38,010 --> 00:00:42,579
+Who fills the dam? Electrons do. NADH brings them to complex one.
+
+13
+00:00:42,579 --> 00:00:47,781
+FADH2 brings them to complex two. From there, a small boat in the membrane
+
+14
+00:00:47,781 --> 00:00:52,701
+takes them on: coenzyme Q. Then complex three, then cytochrome c, then
+
+15
+00:00:52,701 --> 00:00:56,989
+complex four. Every jump goes downhill, and sets energy free.
+
+16
+00:00:56,989 --> 00:01:01,206
+Complexes one, three, and four use it, and pump protons out.
+
+17
+00:01:01,206 --> 00:01:06,407
+Complex two pumps nothing. And who catches the tired electrons at the end?
+
+18
+00:01:06,407 --> 00:01:09,922
+Oxygen! It becomes water. This is why you breathe.
+
+19
+00:01:11,072 --> 00:01:15,693
+Now there are many protons outside the inner membrane, and few inside.
+
+20
+00:01:15,693 --> 00:01:18,995
+They want to come back. But the membrane is tight.
+
+21
+00:01:18,995 --> 00:01:23,682
+There's only one way: through Tura. The protons push her wheel, and she
+
+22
+00:01:23,682 --> 00:01:26,720
+turns. ADP and phosphate are pressed together.
+
+23
+00:01:26,720 --> 00:01:30,219
+ATP! So food becomes electrons. Electrons fill a dam.
+
+24
+00:01:30,219 --> 00:01:31,672
+And the dam makes ATP.
+
+25
+00:01:32,822 --> 00:01:35,470
+Quick check. Which complex pumps no protons?
+
+26
+00:01:40,471 --> 00:01:45,325
+Complex two. That's why FADH2 makes less ATP than NADH.
+
+27
+00:01:47,474 --> 00:01:52,060
+How much do we win? NADH starts at the top, and passes three pumps:
+
+28
+00:01:52,060 --> 00:01:57,124
+about two and a half ATP. FADH2 comes in later, and misses the first pump:
+
+29
+00:01:57,124 --> 00:02:00,135
+about one and a half. But there's a problem.
+
+30
+00:02:00,135 --> 00:02:04,104
+The NADH from glycolysis is outside, and it can't come in.
+
+31
+00:02:04,104 --> 00:02:08,895
+So shuttles carry only its electrons. The malate-aspartate shuttle, in
+
+32
+00:02:08,895 --> 00:02:13,891
+heart and liver, keeps the full price. The glycerol phosphate shuttle, in
+
+33
+00:02:13,891 --> 00:02:17,791
+some muscles, gives them to FAD. That's a little cheaper.
+
+34
+00:02:17,791 --> 00:02:20,939
+So one glucose gives thirty to thirty-two ATP.
+
+35
+00:02:22,089 --> 00:02:25,226
+Now, the poisons. Group one blocks the road.
+
+36
+00:02:25,226 --> 00:02:29,717
+Rotenone, a poison against insects and fish, stops complex one.
+
+37
+00:02:29,717 --> 00:02:34,779
+Antimycin stops complex three. Cyanide and carbon monoxide stop complex
+
+38
+00:02:34,779 --> 00:02:38,201
+four. It's like an accident on a one-way street.
+
+39
+00:02:38,201 --> 00:02:43,120
+Behind it, everything stands still. Oxygen isn't used, no protons are
+
+40
+00:02:43,120 --> 00:02:45,971
+pumped, the dam runs dry, and ATP falls.
+
+41
+00:02:45,971 --> 00:02:51,033
+Oligomycin blocks Tura herself. Then the dam is too full, and the pumps
+
+42
+00:02:51,033 --> 00:02:54,455
+can't push any more. So the electrons stop, too.
+
+43
+00:02:55,605 --> 00:03:00,564
+Back to the burning house. When plastic and wool burn, they make cyanide.
+
+44
+00:03:00,564 --> 00:03:05,591
+It sits on the iron of complex four. There's oxygen everywhere, but nobody
+
+45
+00:03:05,591 --> 00:03:10,550
+takes it. So the blood comes back from the body still full of oxygen, and
+
+46
+00:03:10,550 --> 00:03:15,237
+bright red. The cells must live on glycolysis, and lactate shoots up.
+
+47
+00:03:15,237 --> 00:03:19,925
+The antidote is hydroxocobalamin. It catches the cyanide, and becomes
+
+48
+00:03:19,925 --> 00:03:23,865
+normal vitamin B12. And smoke brings carbon monoxide, too.
+
+49
+00:03:23,865 --> 00:03:25,767
+So he also gets pure oxygen.
+
+50
+00:03:26,917 --> 00:03:31,634
+Quick check. In cyanide poisoning, is the oxygen in the veins low, or high?
+
+51
+00:03:36,634 --> 00:03:39,855
+High. The cells can't take it, so it comes back unused.
+
+52
+00:03:42,005 --> 00:03:44,938
+Group two makes holes in the dam: the uncouplers.
+
+53
+00:03:44,938 --> 00:03:47,512
+Now protons run back, but not through Tura.
+
+54
+00:03:47,512 --> 00:03:52,002
+So the pumps work like crazy. More oxygen is used, more food is burned, but
+
+55
+00:03:52,002 --> 00:03:54,815
+ATP falls. Where does the energy go? Into heat!
+
+56
+00:03:54,815 --> 00:03:58,227
+One of them is DNP. Long ago, it was sold as a diet pill.
+
+57
+00:03:58,227 --> 00:04:01,579
+Today it's sold illegally on the internet, and it kills.
+
+58
+00:04:01,579 --> 00:04:06,009
+People overheat from the inside. A big overdose of aspirin does this, too,
+
+59
+00:04:06,009 --> 00:04:07,805
+with fever and fast breathing.
+
+60
+00:04:08,955 --> 00:04:13,304
+But nature uses the same trick. A newborn baby can't shiver well.
+
+61
+00:04:13,304 --> 00:04:18,189
+So it has brown fat, between the shoulder blades, and around the kidneys.
+
+62
+00:04:18,189 --> 00:04:22,070
+It's brown because of its many mitochondria, full of iron.
+
+63
+00:04:22,070 --> 00:04:25,281
+In the cold, noradrenaline opens a special hole:
+
+64
+00:04:25,281 --> 00:04:30,099
+UCP1, also called thermogenin. The protons run through, and make no ATP,
+
+65
+00:04:30,099 --> 00:04:32,173
+only heat. The baby stays warm.
+
+66
+00:04:33,323 --> 00:04:38,806
+Let's compare. A blocker: oxygen use goes down, ATP goes down, and there's
+
+67
+00:04:38,806 --> 00:04:44,140
+no extra heat. An uncoupler: oxygen use goes up, ATP goes down, and heat
+
+68
+00:04:44,140 --> 00:04:47,325
+goes up. In both cases, the cell is hungry.
+
+69
+00:04:47,325 --> 00:04:51,844
+So always ask one question first: what happens to the oxygen?
+
+70
+00:04:52,994 --> 00:04:57,670
+Quick check. A poison lowers ATP, but the cells use more oxygen than
+
+71
+00:04:57,670 --> 00:05:00,489
+before. Is it a blocker, or an uncoupler?
+
+72
+00:05:05,488 --> 00:05:08,843
+An uncoupler. The dam is leaking, so the pumps never rest.
+
+73
+00:05:10,994 --> 00:05:15,524
+Now, three patients. Case one. A young man wants to lose weight, and buys
+
+74
+00:05:15,524 --> 00:05:19,807
+yellow pills on the internet. Now he sweats, his heart races, and his
+
+75
+00:05:19,807 --> 00:05:24,151
+temperature is forty-one point five. What do the pills do to the inner
+
+76
+00:05:24,151 --> 00:05:24,710
+membrane?
+
+77
+00:05:29,710 --> 00:05:33,261
+They let protons through. This is DNP. Cool him at once.
+
+78
+00:05:33,261 --> 00:05:34,529
+There's no antidote.
+
+79
+00:05:36,679 --> 00:05:40,442
+Case two. A worker in a metal factory falls down suddenly.
+
+80
+00:05:40,442 --> 00:05:43,102
+He breathes fast, and then hardly at all.
+
+81
+00:05:43,102 --> 00:05:47,384
+His lactate is sixteen, and the blood from his vein is bright red.
+
+82
+00:05:47,384 --> 00:05:49,006
+Which complex is blocked?
+
+83
+00:05:54,006 --> 00:05:59,000
+Complex four. This is cyanide. Give hydroxocobalamin and oxygen, and don't
+
+84
+00:05:59,000 --> 00:06:00,147
+wait for the lab.
+
+85
+00:06:02,298 --> 00:06:06,618
+Case three. In winter, a whole family wakes up with headache and nausea.
+
+86
+00:06:06,618 --> 00:06:10,278
+There's an old heater in the room. Outside, they feel better.
+
+87
+00:06:10,278 --> 00:06:12,858
+The finger sensor says ninety-nine percent.
+
+88
+00:06:12,858 --> 00:06:14,238
+Which test do you need?
+
+89
+00:06:19,238 --> 00:06:21,780
+Carboxyhemoglobin, from a blood sample.
+
+90
+00:06:21,780 --> 00:06:24,648
+The finger sensor can't see carbon monoxide.
+
+91
+00:06:26,798 --> 00:06:32,286
+So remember Tura. Electrons run from one to four, and oxygen catches them.
+
+92
+00:06:32,286 --> 00:06:35,179
+One, three, and four pump, two doesn't.
+
+93
+00:06:35,179 --> 00:06:38,813
+Blockers: less oxygen used, less ATP. Uncouplers:
+
+94
+00:06:38,813 --> 00:06:42,299
+more oxygen used, less ATP, more heat. Cyanide:
+
+95
+00:06:42,299 --> 00:06:45,933
+complex four, red veins, high lactate. Brown fat:
+
+96
+00:06:45,933 --> 00:06:46,971
+a useful leak.
+
+97
+00:06:47,471 --> 00:06:51,572
+This is MedPath Academy. Next: a student drinks all night, and eats
+
+98
+00:06:51,572 --> 00:06:54,326
+nothing. In the morning, she doesn't wake up.
+
+99
+00:06:54,326 --> 00:06:57,325
+Where does sugar come from, when there's no food?
