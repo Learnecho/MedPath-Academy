@@ -1,0 +1,427 @@
+1
+00:00:00,450 --> 00:00:04,865
+Leon is one year old. He has round cheeks like a doll, and a big belly.
+
+2
+00:00:04,865 --> 00:00:08,658
+If he sleeps for more than four hours, he can have a seizure.
+
+3
+00:00:08,658 --> 00:00:13,322
+So every night, his mother gets up at twelve, at three, and at six, to feed
+
+4
+00:00:13,322 --> 00:00:17,240
+him. His liver is full of sugar, but his blood has almost none.
+
+5
+00:00:17,240 --> 00:00:18,235
+How can that be?
+
+6
+00:00:18,735 --> 00:00:21,638
+Meet Arbo. He's glycogen: a tree made of sugar.
+
+7
+00:00:21,638 --> 00:00:24,355
+He grows in your liver, and in your muscles.
+
+8
+00:00:24,355 --> 00:00:28,555
+When you eat, he gets new leaves. When you fast, he gives them away.
+
+9
+00:00:28,555 --> 00:00:33,002
+Every leaf is one glucose. In Leon's garden, there are plenty of leaves.
+
+10
+00:00:33,002 --> 00:00:34,423
+But the gate is locked.
+
+11
+00:00:35,572 --> 00:00:39,754
+Why does the body build a tree? Thousands of single glucose molecules would
+
+12
+00:00:39,754 --> 00:00:42,263
+pull water into the cell, and it would swell.
+
+13
+00:00:42,263 --> 00:00:45,442
+One big tree pulls almost none. And why so many branches?
+
+14
+00:00:45,442 --> 00:00:47,784
+Because the enzymes work only at the tips.
+
+15
+00:00:47,784 --> 00:00:50,293
+More branches mean more tips, and more speed.
+
+16
+00:00:50,293 --> 00:00:54,140
+The liver has about one hundred grams. That's for the whole body, and
+
+17
+00:00:54,140 --> 00:00:58,099
+mostly for the brain. All the muscles together have about four hundred.
+
+18
+00:00:58,099 --> 00:00:59,828
+But that's only for themselves.
+
+19
+00:01:00,978 --> 00:01:05,288
+How does he grow? After a meal, glucose gets a phosphate on carbon six.
+
+20
+00:01:05,288 --> 00:01:07,656
+Then the phosphate moves to carbon one.
+
+21
+00:01:07,656 --> 00:01:12,027
+Then the sugar gets a carrier. Now it's UDP-glucose, and ready to plant.
+
+22
+00:01:12,027 --> 00:01:15,305
+Glycogen synthase hangs on leaf after leaf, in a line.
+
+23
+00:01:15,305 --> 00:01:19,858
+This is the main switch. Then the branching enzyme takes a small piece, and
+
+24
+00:01:19,858 --> 00:01:23,986
+plants it on the side. A new branch! And the seed of every tree is a
+
+25
+00:01:23,986 --> 00:01:25,201
+protein: glycogenin.
+
+26
+00:01:26,351 --> 00:01:30,764
+And when you fast? Glycogen phosphorylase picks the leaves, one by one,
+
+27
+00:01:30,764 --> 00:01:35,054
+from the tips. It needs vitamin B6. But four leaves before a fork, it
+
+28
+00:01:35,054 --> 00:01:38,535
+stops. Now comes the debranching enzyme, with two hands.
+
+29
+00:01:38,535 --> 00:01:41,395
+One hand moves three leaves to another branch.
+
+30
+00:01:41,395 --> 00:01:44,752
+The other hand picks the last leaf, right at the fork.
+
+31
+00:01:44,752 --> 00:01:49,042
+This one comes off as free glucose. All the others carry a phosphate.
+
+32
+00:01:50,192 --> 00:01:53,719
+Quick check. Phosphorylase stops four leaves before a fork.
+
+33
+00:01:53,719 --> 00:01:54,974
+Which enzyme goes on?
+
+34
+00:01:59,974 --> 00:02:02,453
+The debranching enzyme. It has two hands:
+
+35
+00:02:02,453 --> 00:02:05,054
+one moves three leaves, one picks the last.
+
+36
+00:02:07,204 --> 00:02:11,297
+Who gives the orders? When you fast, glucagon calls the liver.
+
+37
+00:02:11,297 --> 00:02:15,588
+When you're in danger, adrenaline calls the liver and the muscle.
+
+38
+00:02:15,588 --> 00:02:20,209
+Inside, cyclic AMP rises, and protein kinase A hangs phosphates on the
+
+39
+00:02:20,209 --> 00:02:24,764
+enzymes. With a phosphate, phosphorylase wakes up, and synthase falls
+
+40
+00:02:24,764 --> 00:02:27,933
+asleep. After a meal, insulin does the opposite:
+
+41
+00:02:27,933 --> 00:02:31,497
+the phosphates come off. And muscle has its own alarm:
+
+42
+00:02:31,497 --> 00:02:35,194
+calcium, when it contracts, and AMP, when energy is low.
+
+43
+00:02:35,194 --> 00:02:37,703
+It doesn't need to wait for a hormone.
+
+44
+00:02:38,853 --> 00:02:41,928
+Now comes the difference that explains the diseases.
+
+45
+00:02:41,928 --> 00:02:46,305
+In the liver, glucose-6-phosphatase takes the phosphate off, and the sugar
+
+46
+00:02:46,305 --> 00:02:49,439
+goes into the blood. Muscle doesn't have this enzyme.
+
+47
+00:02:49,439 --> 00:02:52,219
+So its sugar is burned right there. That means:
+
+48
+00:02:52,219 --> 00:02:55,235
+if the liver's tree is sick, the blood sugar falls.
+
+49
+00:02:55,235 --> 00:02:59,671
+If the muscle's tree is sick, the muscle hurts and gets weak, but the blood
+
+50
+00:02:59,671 --> 00:03:00,499
+sugar is fine.
+
+51
+00:03:01,649 --> 00:03:04,956
+Quick check. A glycogen disease hits only the muscles.
+
+52
+00:03:04,956 --> 00:03:08,018
+How is the blood sugar after a night without food?
+
+53
+00:03:13,018 --> 00:03:15,355
+Normal. The liver takes care of the blood.
+
+54
+00:03:15,355 --> 00:03:17,414
+Muscle sugar never leaves the muscle.
+
+55
+00:03:19,564 --> 00:03:22,712
+So what does Leon have? His last gate is broken:
+
+56
+00:03:22,712 --> 00:03:26,647
+glucose-6-phosphatase. This is von Gierke disease, type one.
+
+57
+00:03:26,647 --> 00:03:31,238
+The sugar from the tree can't get out. New sugar can't get out either.
+
+58
+00:03:31,238 --> 00:03:34,058
+So his blood sugar falls after a few hours.
+
+59
+00:03:34,058 --> 00:03:36,682
+The trapped sugar runs down other roads:
+
+60
+00:03:36,682 --> 00:03:40,092
+lactate goes up, fat goes up, and uric acid goes up.
+
+61
+00:03:40,092 --> 00:03:44,421
+And the liver gets bigger and bigger. The treatment sounds simple.
+
+62
+00:03:44,421 --> 00:03:47,503
+Small meals, day and night, and raw cornstarch.
+
+63
+00:03:47,503 --> 00:03:50,454
+The gut digests it slowly, like a sugar drip.
+
+64
+00:03:50,454 --> 00:03:53,143
+And his mother can sleep a little longer.
+
+65
+00:03:54,293 --> 00:03:57,272
+Three more types. Type two is Pompe disease.
+
+66
+00:03:57,272 --> 00:04:00,725
+An enzyme in the lysosome is missing: acid maltase.
+
+67
+00:04:00,725 --> 00:04:05,802
+The heart gets huge, and the baby is floppy, but the blood sugar is normal.
+
+68
+00:04:05,802 --> 00:04:09,187
+Doctors can give the missing enzyme into the vein.
+
+69
+00:04:09,187 --> 00:04:13,385
+Type three is Cori disease. The debranching enzyme is missing.
+
+70
+00:04:13,385 --> 00:04:18,056
+It looks like Leon's disease, but it's milder, and lactate is normal.
+
+71
+00:04:18,056 --> 00:04:21,847
+Type four is Andersen disease. The branches are missing.
+
+72
+00:04:21,847 --> 00:04:26,180
+The long, bare chains damage the liver, and it gets scars early.
+
+73
+00:04:27,330 --> 00:04:31,785
+And type five: McArdle disease. Phosphorylase is missing, but only in the
+
+74
+00:04:31,785 --> 00:04:36,363
+muscle. A young man runs for the bus, and after one minute, his legs cramp.
+
+75
+00:04:36,363 --> 00:04:39,963
+Later, his urine is brown, because muscle cells broke down.
+
+76
+00:04:39,963 --> 00:04:44,480
+But if he rests for a moment, and goes on slowly, it suddenly gets easier.
+
+77
+00:04:44,480 --> 00:04:48,203
+That's the second wind: now the blood brings glucose and fat.
+
+78
+00:04:48,203 --> 00:04:51,316
+And in the exercise test, his lactate doesn't rise.
+
+79
+00:04:52,466 --> 00:04:54,979
+Quick check. In type one, lactate is high.
+
+80
+00:04:54,979 --> 00:04:56,895
+In type three, it's normal. Why?
+
+81
+00:05:01,895 --> 00:05:06,271
+In type three, the last gate works. So the liver can still turn lactate
+
+82
+00:05:06,271 --> 00:05:07,073
+into glucose.
+
+83
+00:05:09,223 --> 00:05:14,134
+Now, three patients. Case one. A baby boy of four months is very floppy.
+
+84
+00:05:14,134 --> 00:05:16,862
+His tongue is big, and he breathes fast.
+
+85
+00:05:16,862 --> 00:05:20,682
+The X-ray shows a huge heart. His blood sugar is normal.
+
+86
+00:05:20,682 --> 00:05:22,319
+Which enzyme is missing?
+
+87
+00:05:27,319 --> 00:05:30,977
+Acid maltase, in the lysosome. This is Pompe disease.
+
+88
+00:05:30,977 --> 00:05:33,255
+Start the enzyme infusions early.
+
+89
+00:05:35,406 --> 00:05:38,038
+Case two. A girl of three has a big liver.
+
+90
+00:05:38,038 --> 00:05:41,799
+Her sugar falls during the night, but her lactate is normal.
+
+91
+00:05:41,799 --> 00:05:46,374
+Her muscles are a little weak. In the biopsy, the glycogen has very short
+
+92
+00:05:46,374 --> 00:05:48,881
+outer branches. Which enzyme is missing?
+
+93
+00:05:53,881 --> 00:05:56,498
+The debranching enzyme. This is Cori disease.
+
+94
+00:05:56,498 --> 00:05:59,580
+Phosphorylase picked the tips, and then it was stuck.
+
+95
+00:06:01,730 --> 00:06:06,729
+Case three. A student of nineteen gets cramps in the first minutes of every
+
+96
+00:06:06,729 --> 00:06:09,463
+run. After hard sport, his urine is dark.
+
+97
+00:06:09,463 --> 00:06:13,462
+In the exercise test, ammonia rises, but lactate stays flat.
+
+98
+00:06:13,462 --> 00:06:15,462
+What's missing in his muscles?
+
+99
+00:06:20,462 --> 00:06:22,939
+Phosphorylase. This is McArdle disease.
+
+100
+00:06:22,939 --> 00:06:26,623
+A little sugar before sport, and a slow warm-up, can help.
+
+101
+00:06:28,774 --> 00:06:33,383
+So remember Arbo. Synthase hangs leaves on, phosphorylase picks them.
+
+102
+00:06:33,383 --> 00:06:38,260
+A phosphate wakes the picker. The liver feeds the blood, and muscle feeds
+
+103
+00:06:38,260 --> 00:06:42,068
+itself. Type one: the last gate, low sugar, high lactate.
+
+104
+00:06:42,068 --> 00:06:46,010
+Type two: the heart. Type three: like type one, but milder.
+
+105
+00:06:46,010 --> 00:06:48,749
+Type five: muscle cramps, and no lactate.
+
+106
+00:06:49,249 --> 00:06:53,048
+This is MedPath Academy. Next: a side road of glucose.
+
+107
+00:06:53,048 --> 00:06:56,988
+And a man who eats beans, and loses his red blood cells.
