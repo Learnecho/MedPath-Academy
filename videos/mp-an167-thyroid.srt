@@ -1,0 +1,547 @@
+1
+00:00:00,450 --> 00:00:04,755
+A house in winter. The heating runs at full power, and nobody can turn it
+
+2
+00:00:04,755 --> 00:00:09,001
+off. Inside sits a woman of thirty. She's sweating, her hands shake, and
+
+3
+00:00:09,001 --> 00:00:12,952
+her heart is racing. She eats for two, and still, she loses weight.
+
+4
+00:00:12,952 --> 00:00:15,664
+And her eyes look as if they want to jump out.
+
+5
+00:00:15,664 --> 00:00:19,320
+Next door, it's the opposite. An old lady is found in her bed.
+
+6
+00:00:19,320 --> 00:00:22,033
+She's as cold as ice, and she hardly breathes.
+
+7
+00:00:22,033 --> 00:00:23,920
+Two houses. And one small gland.
+
+8
+00:00:24,420 --> 00:00:28,738
+Meet Thea, the thyroid. She sits in the neck like a butterfly, and she's
+
+9
+00:00:28,738 --> 00:00:32,276
+the heating of your body. She sets the speed of every cell.
+
+10
+00:00:32,276 --> 00:00:35,754
+Too much of her hormone, and everything runs hot and fast.
+
+11
+00:00:35,754 --> 00:00:38,513
+Too little, and everything gets cold and slow.
+
+12
+00:00:39,663 --> 00:00:43,564
+How does she know how much to make? The brain gives the orders.
+
+13
+00:00:43,564 --> 00:00:47,094
+The hypothalamus sends TRH. Then the pituitary sends TSH.
+
+14
+00:00:47,094 --> 00:00:51,182
+And TSH tells Thea: take iodine from the blood, and build hormone!
+
+15
+00:00:51,182 --> 00:00:54,712
+She keeps a big supply in her follicles, in a pink jelly:
+
+16
+00:00:54,712 --> 00:00:59,295
+the colloid. Remember this store. She lets out mostly T four, and a little
+
+17
+00:00:59,295 --> 00:01:03,692
+T three. The body turns T four into T three, and that's the strong one.
+
+18
+00:01:04,192 --> 00:01:09,331
+And there's a thermostat. When T four is high, the pituitary goes quiet,
+
+19
+00:01:09,331 --> 00:01:12,614
+and TSH falls. When T four is low, TSH climbs.
+
+20
+00:01:12,614 --> 00:01:17,182
+So, if Thea herself is too fast: TSH is low, and T four is high.
+
+21
+00:01:17,182 --> 00:01:20,750
+If she's too weak: TSH is high, and T four is low.
+
+22
+00:01:20,750 --> 00:01:24,533
+And if only TSH is wrong, but T four is still normal?
+
+23
+00:01:24,533 --> 00:01:27,031
+That's subclinical: an early stage.
+
+24
+00:01:28,181 --> 00:01:32,307
+Now, feel it. Too fast: hot, sweating, and thin, in spite of a good
+
+25
+00:01:32,307 --> 00:01:36,865
+appetite. Shaking hands, loose stools, fear, and a racing heart, sometimes
+
+26
+00:01:36,865 --> 00:01:40,376
+with atrial fibrillation. And over the years, thin bones.
+
+27
+00:01:40,376 --> 00:01:43,887
+Too slow: cold, tired, a little heavier, and constipated.
+
+28
+00:01:43,887 --> 00:01:47,213
+Dry skin, thin hair, a puffy face, and a hoarse voice.
+
+29
+00:01:47,213 --> 00:01:51,832
+The heart is slow, the cholesterol is high, and the ankle reflex comes back
+
+30
+00:01:51,832 --> 00:01:52,756
+in slow motion.
+
+31
+00:01:53,906 --> 00:01:57,886
+Back to house number one. Who holds the heating at full power?
+
+32
+00:01:57,886 --> 00:02:02,573
+An antibody! It's called TSI. It fits the receptor for TSH, so it presses
+
+33
+00:02:02,573 --> 00:02:06,682
+the button, and it never lets go. The whole gland grows, evenly.
+
+34
+00:02:06,682 --> 00:02:10,341
+And so much blood rushes through it that you can hear it:
+
+35
+00:02:10,341 --> 00:02:14,900
+a bruit. That's Graves disease. It's the most common cause of a thyroid
+
+36
+00:02:14,900 --> 00:02:16,120
+that runs too fast.
+
+37
+00:02:16,620 --> 00:02:20,089
+And the eyes? The same attack hits the tissue behind them.
+
+38
+00:02:20,089 --> 00:02:23,558
+The fibroblasts there make long sugars that pull in water.
+
+39
+00:02:23,558 --> 00:02:27,506
+The fat and the muscles swell, and the eye has only one way to go:
+
+40
+00:02:27,506 --> 00:02:30,796
+out! She sees double, and her eyelids don't close well.
+
+41
+00:02:30,796 --> 00:02:33,308
+On the shins, the skin can get thick, too.
+
+42
+00:02:33,308 --> 00:02:36,359
+How do you stop it? A beta blocker calms the heart.
+
+43
+00:02:36,359 --> 00:02:38,871
+Methimazole stops the building of hormone.
+
+44
+00:02:38,871 --> 00:02:41,563
+And for good: radioactive iodine, or surgery.
+
+45
+00:02:42,713 --> 00:02:46,299
+Quick check. Her TSH is very low, and her T four is high.
+
+46
+00:02:46,299 --> 00:02:50,137
+The gland is big and smooth, and you can hear the blood rush.
+
+47
+00:02:50,137 --> 00:02:51,898
+What is pressing the button?
+
+48
+00:02:56,899 --> 00:02:59,668
+TSI. It never lets go of the receptor.
+
+49
+00:03:01,818 --> 00:03:06,360
+Now, the opposite attack. Here, the immune system doesn't press the button.
+
+50
+00:03:06,360 --> 00:03:10,660
+It breaks the heating! T cells kill the follicle cells, one by one, for
+
+51
+00:03:10,660 --> 00:03:14,778
+years. That's Hashimoto thyroiditis. The antibodies in the blood are
+
+52
+00:03:14,778 --> 00:03:17,140
+against TPO, and against thyroglobulin.
+
+53
+00:03:17,140 --> 00:03:20,108
+Under the microscope, it looks like a lymph node:
+
+54
+00:03:20,108 --> 00:03:22,894
+lymphocytes everywhere, even germinal centers.
+
+55
+00:03:22,894 --> 00:03:27,012
+And the last follicle cells turn big and pink, full of mitochondria.
+
+56
+00:03:27,012 --> 00:03:28,708
+Those are the Hurthle cells.
+
+57
+00:03:29,208 --> 00:03:33,862
+The patient? Often a woman in middle age, with a rubbery gland that doesn't
+
+58
+00:03:33,862 --> 00:03:38,393
+hurt. In the beginning, broken follicles can leak hormone, so for a short
+
+59
+00:03:38,393 --> 00:03:41,806
+time, she's even too fast. Then she gets cold and slow.
+
+60
+00:03:41,806 --> 00:03:44,226
+The treatment is simple: levothyroxine.
+
+61
+00:03:44,226 --> 00:03:46,957
+That's T four, as a tablet. But one warning!
+
+62
+00:03:46,957 --> 00:03:51,425
+If an old Hashimoto gland grows quickly, think of a lymphoma, and take a
+
+63
+00:03:51,425 --> 00:03:51,860
+biopsy.
+
+64
+00:03:53,010 --> 00:03:56,013
+And if it hurts? A man had a cold two weeks ago.
+
+65
+00:03:56,013 --> 00:03:59,515
+Now, his neck is so sore that he can't button his shirt.
+
+66
+00:03:59,515 --> 00:04:02,268
+The pain goes up to the jaw, and to the ear.
+
+67
+00:04:02,268 --> 00:04:06,834
+That's de Quervain thyroiditis. The follicles break open, and giant cells
+
+68
+00:04:06,834 --> 00:04:10,774
+eat the jelly. And remember the store? It pours into the blood.
+
+69
+00:04:10,774 --> 00:04:14,027
+So he's hot and fast, but Thea isn't working at all.
+
+70
+00:04:14,027 --> 00:04:16,466
+Then the store is empty, and he's slow.
+
+71
+00:04:16,466 --> 00:04:19,781
+And after some months, most people are healthy again.
+
+72
+00:04:19,781 --> 00:04:22,221
+So don't block the building of hormone.
+
+73
+00:04:22,221 --> 00:04:23,159
+Treat the pain.
+
+74
+00:04:23,659 --> 00:04:27,461
+How do you prove it? Give a little radioactive iodine, and look.
+
+75
+00:04:27,461 --> 00:04:31,085
+In Graves, the whole butterfly glows: she's working too hard.
+
+76
+00:04:31,085 --> 00:04:34,055
+In de Quervain, it stays dark: she's only leaking.
+
+77
+00:04:34,055 --> 00:04:38,451
+One bright spot? That's a hot nodule. And once in a while, the gland is as
+
+78
+00:04:38,451 --> 00:04:42,074
+hard as wood, and it doesn't move. That's Riedel thyroiditis:
+
+79
+00:04:42,074 --> 00:04:46,411
+scar tissue grows out into the neck. It belongs to the IgG four diseases,
+
+80
+00:04:46,411 --> 00:04:48,074
+and it can look like cancer.
+
+81
+00:04:49,224 --> 00:04:53,284
+Quick check. She's too fast: TSH is low, and T four is high.
+
+82
+00:04:53,284 --> 00:04:56,464
+Her neck hurts, and the iodine scan stays dark.
+
+83
+00:04:56,464 --> 00:04:57,208
+What is it?
+
+84
+00:05:02,208 --> 00:05:05,286
+De Quervain thyroiditis. The gland is only leaking.
+
+85
+00:05:07,436 --> 00:05:12,204
+Next: the big neck, called a goiter. The most common cause in the world?
+
+86
+00:05:12,204 --> 00:05:15,251
+Not enough iodine. No iodine means no hormone.
+
+87
+00:05:15,251 --> 00:05:18,298
+So TSH climbs, and it pushes Thea: grow, grow!
+
+88
+00:05:18,298 --> 00:05:23,265
+In pregnancy, that's dangerous, because the baby's brain needs the hormone.
+
+89
+00:05:23,265 --> 00:05:26,378
+That's why many countries put iodine into salt.
+
+90
+00:05:26,378 --> 00:05:29,358
+After many years, the gland is full of lumps:
+
+91
+00:05:29,358 --> 00:05:33,332
+a multinodular goiter. And some lumps stop listening to TSH.
+
+92
+00:05:33,332 --> 00:05:38,233
+They make hormone on their own. That's toxic multinodular goiter, often in
+
+93
+00:05:38,233 --> 00:05:43,068
+older people. And a very big one presses on the windpipe, and on the food
+
+94
+00:05:43,068 --> 00:05:43,399
+pipe.
+
+95
+00:05:44,549 --> 00:05:47,234
+And now, the two emergencies. Number one:
+
+96
+00:05:47,234 --> 00:05:50,640
+she has Graves disease, and she stopped her tablets.
+
+97
+00:05:50,640 --> 00:05:53,390
+Then comes a pneumonia. Forty-one degrees!
+
+98
+00:05:53,390 --> 00:05:58,237
+Her heart is at a hundred and seventy. She's confused, she vomits, and her
+
+99
+00:05:58,237 --> 00:06:00,857
+skin turns yellow. That's thyroid storm.
+
+100
+00:06:00,857 --> 00:06:04,786
+Don't wait for the lab! First, a beta blocker for the heart.
+
+101
+00:06:04,786 --> 00:06:09,567
+Then PTU, to stop the building. Then iodine, but at least one hour later.
+
+102
+00:06:09,567 --> 00:06:14,217
+It locks the door. Why later? Because without the block, iodine is only
+
+103
+00:06:14,217 --> 00:06:18,933
+more fuel. And give steroids: they slow down the change from T four to T
+
+104
+00:06:18,933 --> 00:06:19,326
+three.
+
+105
+00:06:20,476 --> 00:06:25,164
+Number two: the cold house. The old lady had a slow thyroid for years, and
+
+106
+00:06:25,164 --> 00:06:28,965
+she stopped her tablets. Then came winter, and an infection.
+
+107
+00:06:28,965 --> 00:06:33,653
+She's at thirty-two degrees. Her heart is slow, her breathing is slow, her
+
+108
+00:06:33,653 --> 00:06:37,454
+sodium is low, and she can't be woken. That's myxedema coma.
+
+109
+00:06:37,454 --> 00:06:40,748
+Give T four into the vein. But first, give steroids!
+
+110
+00:06:40,748 --> 00:06:45,499
+Because her adrenals may be weak, too, and thyroid hormone would use up the
+
+111
+00:06:45,499 --> 00:06:49,743
+last cortisol. Then warm her slowly, help her breathe, and find the
+
+112
+00:06:49,743 --> 00:06:50,377
+infection.
+
+113
+00:06:51,527 --> 00:06:54,882
+Quick check. Thyroid storm! The beta blocker is running.
+
+114
+00:06:54,882 --> 00:06:57,338
+What do you give next, before the iodine?
+
+115
+00:07:02,338 --> 00:07:05,703
+PTU. First block the building, then give iodine.
+
+116
+00:07:07,854 --> 00:07:10,530
+Three patients. Case one. A woman of thirty.
+
+117
+00:07:10,530 --> 00:07:14,118
+She's losing weight, she's always hot, and her hands shake.
+
+118
+00:07:14,118 --> 00:07:16,916
+And both eyes stick out. What pushes them out?
+
+119
+00:07:21,917 --> 00:07:24,452
+Swollen fat and muscle behind the eyes.
+
+120
+00:07:24,452 --> 00:07:25,752
+It's Graves disease.
+
+121
+00:07:27,902 --> 00:07:32,729
+Case two. A woman of forty-eight. She's tired, cold, and constipated.
+
+122
+00:07:32,729 --> 00:07:36,437
+TSH is high. And her antibodies against TPO are high.
+
+123
+00:07:36,437 --> 00:07:39,025
+What do you see under the microscope?
+
+124
+00:07:44,025 --> 00:07:46,852
+Lymphocytes and Hurthle cells. It's Hashimoto.
+
+125
+00:07:49,002 --> 00:07:52,367
+Case three. A woman of eighty, found in a cold house.
+
+126
+00:07:52,367 --> 00:07:56,875
+She's at thirty-two degrees, her heart is slow, and she can't be woken.
+
+127
+00:07:56,875 --> 00:08:00,812
+TSH is very high. What do you give before the thyroid hormone?
+
+128
+00:08:05,812 --> 00:08:08,044
+Steroids. Her adrenals may be weak, too.
+
+129
+00:08:10,194 --> 00:08:13,039
+So, Thea's list. TSI presses the button:
+
+130
+00:08:13,039 --> 00:08:16,238
+Graves. T cells break the heating: Hashimoto.
+
+131
+00:08:16,238 --> 00:08:19,367
+It hurts: de Quervain. Hard as wood: Riedel.
+
+132
+00:08:19,367 --> 00:08:22,709
+Not enough iodine: goiter. And two emergencies:
+
+133
+00:08:22,709 --> 00:08:24,415
+the storm, and the coma.
+
+134
+00:08:24,915 --> 00:08:27,729
+This is MedPath Academy. And our two houses?
+
+135
+00:08:27,729 --> 00:08:30,414
+In the first one, the heart is calm again.
+
+136
+00:08:30,414 --> 00:08:35,018
+In the second one, the old lady woke up on day three, and asked for tea.
+
+137
+00:08:35,018 --> 00:08:37,512
+Next: lumps and cancers of the thyroid.
