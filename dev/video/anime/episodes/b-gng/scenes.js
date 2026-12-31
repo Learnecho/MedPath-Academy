@@ -25,7 +25,7 @@ const luna=(x,y,s,t,o={})=>{g.save();g.globalAlpha*=o.al??1;g.translate(x,y+s*.0
  g.beginPath();g.arc(0,-s*.42,s*.62,Math.PI,T);g.closePath();st('#ff6a5a',C.ink,s*.06);rr(-s*.72,-s*.48,s*1.44,s*.15,s*.07,'#e04a3f',C.ink,s*.05);circ(0,-s*.68,s*.15,'#ffe98a',C.ink,s*.05);g.restore()};
 HERO=(x,y,r,t,o={})=>luna(x,y,r*.92,t,{arms:o.mood>=1?'up':'hip',...o});
 const mia=(x,y,s,t,o={})=>gPer(x,y,s,t,{hair:'#2f2436',long:1,skin:'#e8b490',shirt:'#c86ae0',...o});
-const sleep=(x,y,s,t,o={})=>mia(x,y,s,t,{...o,over:q=>{for(const z of[-1,1]){g.beginPath();g.ellipse(z*q*.23,q*.16,q*.17,q*.22,0,0,T);g.fillStyle=o.skin||'#e8b490';g.fill();g.beginPath();g.arc(z*q*.23,q*.14,q*.12,.2,2.94);g.strokeStyle=C.ink;g.lineWidth=q*.045;g.lineCap='round';g.stroke()}}});
+const sleep=(x,y,s,t,o={})=>mia(x,y,s,t,{...o,over:q=>{for(const z of[-1,1]){g.beginPath();g.ellipse(z*q*.23,q*.16,q*.19,q*.245,0,0,T);g.fillStyle=o.skin||'#e8b490';g.fill();g.beginPath();g.arc(z*q*.23,q*.14,q*.12,.2,2.94);g.strokeStyle=C.ink;g.lineWidth=q*.045;g.lineCap='round';g.stroke()}}});
 const bott=(x,y,s)=>{g.save();g.translate(x,y);g.scale(s,s);rr(-34,-250,68,120,10,'#e8f4ff',C.ink,10);rr(-40,-280,80,46,10,'#e5383b',C.ink,9);rr(-82,-150,164,340,34,'#e8f4ff',C.ink,11);rr(-64,-20,128,130,10,'#fff',C.ink,7);txt('vodka',0,46,36,'#2f6fd0');g.restore()};
 const q3=(x,y,r,t,o={})=>gCar(x,y,r,3,t,{c:LM,f:3,mood:.5,...o}),lact=(x,y,r,t,o={})=>gCar(x,y,r,3,t,{c:LA,f:3,...o}),oaa=(x,y,r,t,o={})=>gCar(x,y,r,4,t,{c:OA,f:3,mood:.6,...o}),ac=(x,y,r,t,o={})=>gCar(x,y,r,2,t,{c:AC,tag:'CoA',f:1,mood:.8,...o});
 // mountain profile. o.rope [k1a,k1b,k2,k3], o.sl slide arrows, o.names
