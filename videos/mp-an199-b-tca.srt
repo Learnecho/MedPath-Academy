@@ -1,0 +1,407 @@
+1
+00:00:00,450 --> 00:00:04,722
+A farmer mixes a powder against rats. Then he eats his lunch, without
+
+2
+00:00:04,722 --> 00:00:09,241
+washing his hands. A few hours later, he vomits, he has seizures, and his
+
+3
+00:00:09,241 --> 00:00:11,903
+heart stumbles. There's sugar in his blood.
+
+4
+00:00:11,903 --> 00:00:15,865
+There's fat. There's oxygen. And still, his cells get no energy.
+
+5
+00:00:15,865 --> 00:00:16,917
+What has stopped?
+
+6
+00:00:17,417 --> 00:00:21,362
+A wheel has stopped! The most important wheel in your body.
+
+7
+00:00:21,362 --> 00:00:24,773
+It turns in almost every cell, with eight stations.
+
+8
+00:00:24,773 --> 00:00:27,514
+And this is Oxa, the master of the wheel.
+
+9
+00:00:27,514 --> 00:00:31,727
+She's oxaloacetate: four carbons. She welcomes every passenger.
+
+10
+00:00:31,727 --> 00:00:32,797
+Come on, get in!
+
+11
+00:00:33,947 --> 00:00:38,591
+First, the whole idea. Inside the mitochondria, a passenger arrives with
+
+12
+00:00:38,591 --> 00:00:42,461
+two carbons: acetyl-CoA. Oxa has four. Together, that's six.
+
+13
+00:00:42,461 --> 00:00:46,009
+On the way around, two carbons leave as carbon dioxide.
+
+14
+00:00:46,009 --> 00:00:49,621
+Four are left, and Oxa is back again. So what do we win?
+
+15
+00:00:49,621 --> 00:00:54,394
+Not carbon. Electrons! The wheel pulls them off, and loads them on NAD and
+
+16
+00:00:54,394 --> 00:00:57,877
+FAD. Later, they make ATP. This wheel has three names:
+
+17
+00:00:57,877 --> 00:01:00,844
+TCA cycle, citric acid cycle, and Krebs cycle.
+
+18
+00:01:01,994 --> 00:01:04,923
+Station one. Citrate synthase joins two and four.
+
+19
+00:01:04,923 --> 00:01:07,313
+Now there are six: citrate. Station two.
+
+20
+00:01:07,313 --> 00:01:10,242
+Aconitase moves one small group to another place.
+
+21
+00:01:10,242 --> 00:01:14,605
+Now it's called isocitrate. And exactly here, the farmer's wheel stopped.
+
+22
+00:01:14,605 --> 00:01:18,968
+His rat poison is fluoroacetate. The cell thinks it's normal acetate, and
+
+23
+00:01:18,968 --> 00:01:23,391
+puts it on the wheel. It becomes fluorocitrate, and this blocks aconitase.
+
+24
+00:01:23,391 --> 00:01:26,320
+The wheel stands still! There's no good antidote.
+
+25
+00:01:26,320 --> 00:01:28,950
+So doctors treat the seizures and the heart.
+
+26
+00:01:30,100 --> 00:01:34,157
+Station three is the main brake: isocitrate dehydrogenase.
+
+27
+00:01:34,157 --> 00:01:37,725
+One carbon leaves as carbon dioxide. Five are left:
+
+28
+00:01:37,725 --> 00:01:41,223
+alpha-ketoglutarate. And the first NADH is loaded.
+
+29
+00:01:41,223 --> 00:01:44,581
+Station four: alpha-ketoglutarate dehydrogenase.
+
+30
+00:01:44,581 --> 00:01:49,758
+It's the sister of PDH, and it needs the same five helpers, also thiamine.
+
+31
+00:01:49,758 --> 00:01:52,556
+The second carbon leaves. Four are left:
+
+32
+00:01:52,556 --> 00:01:55,424
+succinyl-CoA. And here's the second NADH.
+
+33
+00:01:56,574 --> 00:02:01,462
+From here on, no more carbon is lost. We only rebuild Oxa, and collect.
+
+34
+00:02:01,462 --> 00:02:05,661
+Station five: succinyl-CoA lets its CoA go, and pays one GTP.
+
+35
+00:02:05,661 --> 00:02:09,791
+Station six: succinate dehydrogenase loads electrons on FAD.
+
+36
+00:02:09,791 --> 00:02:14,541
+It sits in the membrane, and it's also complex two of the respiratory
+
+37
+00:02:14,541 --> 00:02:18,740
+chain. Station seven: fumarase adds water, and we get malate.
+
+38
+00:02:18,740 --> 00:02:22,320
+Station eight: malate dehydrogenase. The third NADH!
+
+39
+00:02:22,320 --> 00:02:23,765
+And here's Oxa again.
+
+40
+00:02:24,915 --> 00:02:27,724
+Quick check. Which enzyme is the main brake of the wheel?
+
+41
+00:02:32,724 --> 00:02:35,525
+Isocitrate dehydrogenase, station three.
+
+42
+00:02:35,525 --> 00:02:38,185
+It feels how much energy the cell has.
+
+43
+00:02:40,335 --> 00:02:45,908
+Now count the money. One turn gives three NADH, one FADH2, and one GTP.
+
+44
+00:02:45,908 --> 00:02:51,323
+In the respiratory chain, one NADH is worth about two and a half ATP.
+
+45
+00:02:51,323 --> 00:02:57,053
+One FADH2: about one and a half. Together, that's ten ATP for every turn.
+
+46
+00:02:57,053 --> 00:03:01,684
+One glucose gives two acetyl-CoA, so the wheel turns twice.
+
+47
+00:03:01,684 --> 00:03:02,547
+Twenty ATP!
+
+48
+00:03:03,697 --> 00:03:06,366
+Who holds the brake? The logic is simple.
+
+49
+00:03:06,366 --> 00:03:09,556
+When ATP and NADH are high, the wheel slows down.
+
+50
+00:03:09,556 --> 00:03:14,112
+When a muscle works, ADP and calcium rise, and the wheel turns faster.
+
+51
+00:03:14,112 --> 00:03:18,474
+And here's a trick question. The wheel itself never touches oxygen.
+
+52
+00:03:18,474 --> 00:03:22,575
+So why does it stop without oxygen? Because it needs empty NAD.
+
+53
+00:03:22,575 --> 00:03:27,197
+Only the respiratory chain can empty NADH again, and that needs oxygen.
+
+54
+00:03:27,197 --> 00:03:29,410
+No oxygen, no empty NAD, no wheel.
+
+55
+00:03:30,560 --> 00:03:33,681
+Quick check. One acetyl-CoA goes around once.
+
+56
+00:03:33,681 --> 00:03:35,414
+How many NADH do you get?
+
+57
+00:03:40,414 --> 00:03:42,823
+Three. From stations three, four, and eight.
+
+58
+00:03:44,973 --> 00:03:49,630
+The wheel is also a market. Citrate can leave the mitochondria, and become
+
+59
+00:03:49,630 --> 00:03:53,342
+fat and cholesterol. Alpha-ketoglutarate becomes glutamate.
+
+60
+00:03:53,342 --> 00:03:57,684
+Succinyl-CoA goes into heme. And Oxa herself can become aspartate, or
+
+61
+00:03:57,684 --> 00:04:01,775
+glucose. But whoever takes something out must put something back.
+
+62
+00:04:01,775 --> 00:04:06,495
+Or the wheel runs empty. The most important refill is pyruvate carboxylase.
+
+63
+00:04:06,495 --> 00:04:11,151
+It makes a new Oxa from pyruvate. It needs biotin, and acetyl-CoA turns it
+
+64
+00:04:11,151 --> 00:04:11,340
+on.
+
+65
+00:04:12,490 --> 00:04:17,012
+This explains a dangerous illness. When the liver fails, ammonia rises in
+
+66
+00:04:17,012 --> 00:04:21,101
+the blood. In the brain, ammonia is caught by alpha-ketoglutarate.
+
+67
+00:04:21,101 --> 00:04:23,764
+First it becomes glutamate, then glutamine.
+
+68
+00:04:23,764 --> 00:04:27,977
+So the wheel in the brain can lose a part, and may turn more slowly.
+
+69
+00:04:27,977 --> 00:04:31,818
+And glutamine pulls water into the brain cells, so they swell.
+
+70
+00:04:31,818 --> 00:04:35,968
+These are two reasons why such patients become sleepy and confused.
+
+71
+00:04:37,118 --> 00:04:40,259
+And sometimes, a broken station feeds a tumor.
+
+72
+00:04:40,259 --> 00:04:42,923
+If fumarase is lost, fumarate piles up.
+
+73
+00:04:42,923 --> 00:04:47,635
+The cell believes there's no oxygen, and calls for new blood vessels.
+
+74
+00:04:47,635 --> 00:04:52,621
+These patients get painful bumps in the skin, fibroids in the uterus, and
+
+75
+00:04:52,621 --> 00:04:57,743
+kidney cancer. In some brain tumors and leukemias, isocitrate dehydrogenase
+
+76
+00:04:57,743 --> 00:05:00,884
+has a mutation. It makes a new, wrong product:
+
+77
+00:05:00,884 --> 00:05:04,914
+2-hydroxyglutarate. This disturbs the reading of the genes.
+
+78
+00:05:04,914 --> 00:05:08,055
+Today, there are drugs that block this enzyme.
+
+79
+00:05:09,205 --> 00:05:12,346
+Quick check. Why does the wheel stop, when there's no oxygen?
+
+80
+00:05:17,346 --> 00:05:22,107
+Because NADH can't be emptied. Without free NAD, three stations stand
+
+81
+00:05:22,107 --> 00:05:22,520
+still.
+
+82
+00:05:24,670 --> 00:05:29,102
+Now, three patients. Case one. A man has had a sick liver for years.
+
+83
+00:05:29,102 --> 00:05:33,012
+Now he's sleepy and confused, and his hands flap like wings.
+
+84
+00:05:33,012 --> 00:05:37,900
+His ammonia is high. Which part of the wheel does the ammonia use up in his
+
+85
+00:05:37,900 --> 00:05:38,291
+brain?
+
+86
+00:05:43,291 --> 00:05:47,182
+Alpha-ketoglutarate. It becomes glutamate, and then glutamine.
+
+87
+00:05:49,331 --> 00:05:53,681
+Case two. A woman of thirty-four has painful, small bumps on her skin.
+
+88
+00:05:53,681 --> 00:05:57,783
+Her uterus was full of fibroids. Her mother died of kidney cancer.
+
+89
+00:05:57,783 --> 00:06:00,952
+Which enzyme of the wheel is broken in this family?
+
+90
+00:06:05,952 --> 00:06:08,835
+Fumarase. So her kidneys must be checked every year.
+
+91
+00:06:10,985 --> 00:06:14,975
+Case three. A man of sixty-eight is tired, and has bruises.
+
+92
+00:06:14,975 --> 00:06:19,641
+He has acute leukemia. The cancer cells have a mutation in isocitrate
+
+93
+00:06:19,641 --> 00:06:23,157
+dehydrogenase two. Which wrong product do they make?
+
+94
+00:06:28,157 --> 00:06:31,009
+2-hydroxyglutarate. It keeps the cells young.
+
+95
+00:06:31,009 --> 00:06:34,052
+A drug against the enzyme can help them grow up.
+
+96
+00:06:36,202 --> 00:06:42,165
+So remember the wheel. Two carbons in, two carbons out, and Oxa comes back.
+
+97
+00:06:42,165 --> 00:06:45,345
+Three NADH, one FADH2, one GTP: ten ATP.
+
+98
+00:06:45,345 --> 00:06:50,273
+The brake is isocitrate dehydrogenase. Empty NAD needs oxygen.
+
+99
+00:06:50,273 --> 00:06:53,374
+Take something out, put something back.
+
+100
+00:06:53,374 --> 00:06:56,076
+And fluoroacetate stops aconitase.
+
+101
+00:06:56,577 --> 00:07:00,603
+This is MedPath Academy. Next: a dam, and a golden turbine.
+
+102
+00:07:00,603 --> 00:07:03,948
+And a man who's full of oxygen, but can't use it.
