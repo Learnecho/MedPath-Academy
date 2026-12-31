@@ -50,6 +50,7 @@ spondylitis spˌɑːndəlˈaɪɾɪs
 tafamidis təfˈæmɪdɪs
 birefringence bˌaɪɹɪfɹˈɪndʒəns
 caz kˈæz
+groin ɡɹˈɔːɪn
 cytochrome sˈaɪɾoʊkɹˌoʊm""".splitlines())}
 try:
     import script;MED.update({k.lower():v for k,v in getattr(script,"IPA",{}).items()}) # per-episode words: IPA={"AA":"..."}

@@ -18,11 +18,14 @@ if get('/have?f=x') is not None:
     T='/tmp/inbox';shutil.rmtree(T,ignore_errors=True);os.makedirs(T);shutil.copy(mp4,f'{T}/{name}.mp4');json.dump([{'n':name+'.mp4','size':size}],open(T+'/manifest.json','w'))
     url=sp.check_output(['git','remote','get-url','origin'],text=True).strip();g=lambda *a:sp.check_call(['git','-C',T,'-c','user.name=Claude','-c','user.email=noreply@anthropic.com',*a])
     g('init','-q','-b','video-inbox');g('add','-A');g('commit','-qm','Video on its way to R2');g('push','-qf',url,'video-inbox')
-    for i in range(30):
-        get('/pull');h=get(f'/have?f={name}.mp4')
+    sha=lambda:sp.check_output(['git','-C',T,'rev-parse','HEAD'],text=True).strip()
+    for i in range(60):
+        r=get('/pull');h=get(f'/have?f={name}.mp4')
         if h and h['size']==size:break
+        # another run may have replaced our inbox before the worker saw it: wait until its video is stored, then push ours again
+        if r and r[0][0]!=name+'.mp4' and r[0][1]=='have' and sha() not in sp.run(['git','ls-remote',url,'video-inbox'],capture_output=True,text=True).stdout:g('push','-qf',url,'video-inbox');print('inbox was replaced by',r[0][0],'- pushed again',flush=True)
         time.sleep(15)
-    else:sys.exit('NOT in R2 after 8 minutes. Nothing was added to the app.')
+    else:sys.exit('NOT in R2 after 15 minutes. Nothing was added to the app.')
     file=f'{BASE}/v/{name}.mp4'
 else:
     tot=sum(os.path.getsize(f) for f in sp.check_output(['git','ls-files','-z'],text=True).split('\0') if f and os.path.exists(f))
