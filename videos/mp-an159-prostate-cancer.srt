@@ -1,0 +1,483 @@
+1
+00:00:00,450 --> 00:00:03,472
+Two neighbors. The same age, and the same disease:
+
+2
+00:00:03,472 --> 00:00:07,944
+prostate cancer. The first one lives with it for twenty years, and then he
+
+3
+00:00:07,944 --> 00:00:11,510
+dies of something else. The second one is dead after three.
+
+4
+00:00:11,510 --> 00:00:15,921
+The same organ, the same name. So before you treat it, you have to answer
+
+5
+00:00:15,921 --> 00:00:18,943
+one question. Is it a house cat, or is it a tiger?
+
+6
+00:00:19,443 --> 00:00:21,977
+Ask Archie! He's a gland in the prostate:
+
+7
+00:00:21,977 --> 00:00:25,623
+a ring of cells around a small hole. And he's an architect.
+
+8
+00:00:25,623 --> 00:00:29,022
+So he knows the secret: don't stare at one single cell.
+
+9
+00:00:29,022 --> 00:00:33,163
+Look at how they build! The more the building falls apart, the more
+
+10
+00:00:33,163 --> 00:00:34,460
+dangerous the cancer.
+
+11
+00:00:35,611 --> 00:00:38,908
+Skin cancer aside, it's the most common cancer in men.
+
+12
+00:00:38,908 --> 00:00:43,243
+Age is the strongest risk. Many old men have a tiny one, and they never
+
+13
+00:00:43,243 --> 00:00:47,700
+find out. The risk is also higher with African ancestry, or if the father
+
+14
+00:00:47,700 --> 00:00:51,180
+or a brother had it. And two genes can run in the family.
+
+15
+00:00:51,180 --> 00:00:54,722
+HOXB thirteen. And BRCA two: that one makes it aggressive.
+
+16
+00:00:54,722 --> 00:00:57,103
+So if he has BRCA two, tell his family.
+
+17
+00:00:57,103 --> 00:00:59,912
+His sisters and daughters may be at risk, too.
+
+18
+00:01:01,062 --> 00:01:03,858
+It's an adenocarcinoma: a cancer of the glands.
+
+19
+00:01:03,858 --> 00:01:07,308
+And most of them grow in the peripheral zone, at the back.
+
+20
+00:01:07,308 --> 00:01:11,710
+That's far away from the urine pipe. So early on, he feels nothing at all!
+
+21
+00:01:11,710 --> 00:01:15,517
+The benign growth sits around the pipe, and makes trouble early.
+
+22
+00:01:15,517 --> 00:01:19,561
+The cancer stays silent. Sometimes, a finger in the rectum feels it:
+
+23
+00:01:19,561 --> 00:01:22,714
+a hard lump. But many cancers, you can't feel at all.
+
+24
+00:01:23,864 --> 00:01:28,548
+Now, a needle takes out thin pieces. A healthy gland has two layers.
+
+25
+00:01:28,548 --> 00:01:31,442
+Inside, there are the cells that make PSA.
+
+26
+00:01:31,442 --> 00:01:34,404
+And outside, the basal cells, like a fence.
+
+27
+00:01:34,404 --> 00:01:39,502
+In cancer, the fence is gone. And in the nuclei, there are big, dark dots:
+
+28
+00:01:39,502 --> 00:01:40,397
+the nucleoli.
+
+29
+00:01:40,897 --> 00:01:43,735
+Then Archie gives the grade: the Gleason pattern.
+
+30
+00:01:43,735 --> 00:01:47,848
+Three: single, separate glands. Four: the glands melt together, or they
+
+31
+00:01:47,848 --> 00:01:52,076
+look like a sieve. Five: no glands anymore, only sheets and single cells.
+
+32
+00:01:52,076 --> 00:01:55,725
+Now, add the two most common patterns. Three plus three is six:
+
+33
+00:01:55,725 --> 00:01:58,100
+grade group one. It almost never spreads.
+
+34
+00:01:58,100 --> 00:02:01,633
+Three plus four is group two. Four plus three is group three.
+
+35
+00:02:01,633 --> 00:02:04,587
+That's worse, because now, four is the bigger part.
+
+36
+00:02:04,587 --> 00:02:07,426
+Eight is group four. Nine and ten are group five.
+
+37
+00:02:08,576 --> 00:02:11,829
+Quick check. The report says: Gleason four plus three.
+
+38
+00:02:11,829 --> 00:02:13,275
+Which grade group is it?
+
+39
+00:02:18,276 --> 00:02:20,474
+Group three. Most of it is pattern four.
+
+40
+00:02:22,624 --> 00:02:26,002
+Should every man get a PSA test? That's a hard question.
+
+41
+00:02:26,002 --> 00:02:28,837
+It finds cancer early, and it saves some lives.
+
+42
+00:02:28,837 --> 00:02:31,913
+But it also finds house cats that would never bite.
+
+43
+00:02:31,913 --> 00:02:36,136
+Then men get treated for nothing. And some of them lose control of the
+
+44
+00:02:36,136 --> 00:02:39,333
+urine, or the erection. So it's a talk, not an order.
+
+45
+00:02:39,333 --> 00:02:43,375
+Mostly in the fifties and sixties, and earlier if the risk is high.
+
+46
+00:02:43,375 --> 00:02:46,150
+But not if he has less than ten years to live.
+
+47
+00:02:46,650 --> 00:02:49,720
+If PSA is high, repeat it. Then comes the MRI:
+
+48
+00:02:49,720 --> 00:02:52,723
+it shows where to look. And then, the biopsy.
+
+49
+00:02:52,723 --> 00:02:57,262
+More and more, the needle goes through the skin, and not through the
+
+50
+00:02:57,262 --> 00:03:00,266
+rectum. That way, there are fewer infections.
+
+51
+00:03:01,415 --> 00:03:06,254
+And where does a tiger go? First, through the capsule, and into the seminal
+
+52
+00:03:06,254 --> 00:03:09,416
+vesicles. Then, to the lymph nodes in the pelvis.
+
+53
+00:03:09,416 --> 00:03:13,029
+And then, to the bones: the spine, the pelvis, the ribs.
+
+54
+00:03:13,029 --> 00:03:17,030
+Now comes something special. Myeloma eats holes into the bone.
+
+55
+00:03:17,030 --> 00:03:20,127
+Prostate cancer builds! It tells the bone cells:
+
+56
+00:03:20,127 --> 00:03:23,224
+make more! So on the X-ray, the spots are white:
+
+57
+00:03:23,224 --> 00:03:25,998
+osteoblastic. Alkaline phosphatase goes up.
+
+58
+00:03:25,998 --> 00:03:28,773
+But it's bad bone. It hurts, and it breaks.
+
+59
+00:03:28,773 --> 00:03:33,289
+And if his back hurts, and his legs get weak, the spinal cord is being
+
+60
+00:03:33,289 --> 00:03:35,160
+crushed. That's an emergency!
+
+61
+00:03:36,310 --> 00:03:39,672
+Quick check. A man of seventy-six has pain in his back.
+
+62
+00:03:39,672 --> 00:03:43,096
+On the X-ray, there are dense, white spots in the spine.
+
+63
+00:03:43,096 --> 00:03:45,235
+Which cancer do you think of first?
+
+64
+00:03:50,235 --> 00:03:52,338
+Prostate cancer. It builds bone.
+
+65
+00:03:54,488 --> 00:03:57,619
+So what do you do with a house cat? You watch it!
+
+66
+00:03:57,619 --> 00:04:01,134
+Grade group one, and small: that's active surveillance.
+
+67
+00:04:01,134 --> 00:04:03,945
+PSA, MRI, and after a while, another biopsy.
+
+68
+00:04:03,945 --> 00:04:07,715
+If it grows claws, you treat it, and you can still cure it.
+
+69
+00:04:07,715 --> 00:04:12,380
+Watchful waiting is something else. There, he's very old or very ill, and
+
+70
+00:04:12,380 --> 00:04:16,597
+you only treat the symptoms. And a tiger that's still in its cage?
+
+71
+00:04:16,597 --> 00:04:19,153
+Take out the prostate, or use radiation.
+
+72
+00:04:19,153 --> 00:04:21,901
+For many men, both work about equally well.
+
+73
+00:04:21,901 --> 00:04:24,584
+But the price is different. After surgery:
+
+74
+00:04:24,584 --> 00:04:27,843
+leaking urine, and weak erections. After radiation:
+
+75
+00:04:27,843 --> 00:04:30,655
+trouble with the bladder and the bowel, too.
+
+76
+00:04:31,805 --> 00:04:36,109
+And if the tiger has escaped? This cancer lives on male hormone.
+
+77
+00:04:36,109 --> 00:04:40,749
+So take its food away! With drugs that switch off the signal from the
+
+78
+00:04:40,749 --> 00:04:45,725
+brain, or by removing the testes. The tumors shrink, the pain gets better,
+
+79
+00:04:45,725 --> 00:04:50,432
+and PSA falls. Two more drugs help. Abiraterone stops the kitchen that
+
+80
+00:04:50,432 --> 00:04:53,929
+makes the hormone. Enzalutamide closes the receptor.
+
+81
+00:04:53,929 --> 00:04:58,502
+But he pays for it: hot flashes, no desire, thin bones, more weight,
+
+82
+00:04:58,502 --> 00:05:03,276
+diabetes, and heart disease. So protect his bones, and watch his heart.
+
+83
+00:05:04,426 --> 00:05:09,174
+After a while, many tumors learn. There's almost no testosterone, but PSA
+
+84
+00:05:09,174 --> 00:05:12,752
+goes up again: castration resistant. How do they do it?
+
+85
+00:05:12,752 --> 00:05:16,915
+The cell builds more receptors. Or receptors that are always on.
+
+86
+00:05:16,915 --> 00:05:20,427
+Or it cooks its own hormone. So you change the weapon:
+
+87
+00:05:20,427 --> 00:05:25,241
+chemo, PARP inhibitors if BRCA is broken, or a radioactive drug that finds
+
+88
+00:05:25,241 --> 00:05:26,476
+the prostate cells.
+
+89
+00:05:26,976 --> 00:05:30,409
+And then, the strangest trick: it changes its job.
+
+90
+00:05:30,409 --> 00:05:34,255
+It turns into a neuroendocrine cancer, with small cells.
+
+91
+00:05:34,255 --> 00:05:37,688
+It has lost two brakes: RB one, and P fifty-three.
+
+92
+00:05:37,688 --> 00:05:41,877
+It doesn't need the hormone anymore, and it hardly makes PSA.
+
+93
+00:05:41,877 --> 00:05:44,830
+So, big tumors in the liver, but a low PSA?
+
+94
+00:05:44,830 --> 00:05:47,851
+Take a biopsy! It needs chemo with platinum.
+
+95
+00:05:49,002 --> 00:05:51,866
+Quick check. Three years of hormone therapy.
+
+96
+00:05:51,866 --> 00:05:56,098
+Now the liver is full of tumors, but PSA is only one point eight.
+
+97
+00:05:56,098 --> 00:05:57,009
+What happened?
+
+98
+00:06:02,010 --> 00:06:05,374
+It turned neuroendocrine. More hormone therapy won't help.
+
+99
+00:06:07,524 --> 00:06:11,527
+Three patients. Case one. A healthy man of sixty-three.
+
+100
+00:06:11,527 --> 00:06:16,695
+PSA is five. The biopsy shows grade group one, in two of twelve pieces.
+
+101
+00:06:16,695 --> 00:06:18,077
+What's a good plan?
+
+102
+00:06:23,077 --> 00:06:26,082
+Active surveillance. Watch the cat, and keep the cure.
+
+103
+00:06:28,232 --> 00:06:32,491
+Case two. A man of seventy-four has prostate cancer in his bones.
+
+104
+00:06:32,491 --> 00:06:37,405
+Since this morning, terrible back pain, weak legs, and he can't pass urine.
+
+105
+00:06:37,405 --> 00:06:38,126
+What is it?
+
+106
+00:06:43,126 --> 00:06:46,501
+Spinal cord compression. MRI and treatment, now!
+
+107
+00:06:48,651 --> 00:06:51,384
+Case three. A healthy man of fifty-six.
+
+108
+00:06:51,384 --> 00:06:54,748
+His father died of prostate cancer at sixty-two.
+
+109
+00:06:54,748 --> 00:06:57,761
+He asks about the PSA test. What do you do?
+
+110
+00:07:02,761 --> 00:07:05,346
+Explain the good and the bad, and offer the test.
+
+111
+00:07:07,496 --> 00:07:10,473
+So, Archie's list. Silent, and at the back:
+
+112
+00:07:10,473 --> 00:07:13,796
+the peripheral zone. Three plus three: watch it.
+
+113
+00:07:13,796 --> 00:07:16,981
+Four plus three is worse than three plus four.
+
+114
+00:07:16,981 --> 00:07:20,235
+White spots in the bone: think of the prostate.
+
+115
+00:07:20,235 --> 00:07:24,042
+Weak legs: an emergency. And big tumors with a low PSA:
+
+116
+00:07:24,042 --> 00:07:25,081
+neuroendocrine.
+
+117
+00:07:25,581 --> 00:07:28,567
+This is MedPath Academy. And the two neighbors?
+
+118
+00:07:28,567 --> 00:07:32,698
+The first one had grade group one. The second one had group five.
+
+119
+00:07:32,698 --> 00:07:35,239
+The same name, but a different building.
+
+120
+00:07:35,239 --> 00:07:38,671
+So before you fear the word cancer, ask for the grade!
+
+121
+00:07:38,671 --> 00:07:40,323
+Next: the pituitary gland.
