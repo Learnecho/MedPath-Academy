@@ -1,0 +1,423 @@
+1
+00:00:00,450 --> 00:00:03,938
+Viktor keeps bees. But now, he sits in a hospital room.
+
+2
+00:00:03,938 --> 00:00:07,806
+He has leukemia, and the treatment took away his white cells.
+
+3
+00:00:07,806 --> 00:00:11,421
+For five days, he's had a fever, and no antibiotic helps.
+
+4
+00:00:11,421 --> 00:00:15,796
+In his lung, something grows. It has long threads, and it grows right
+
+5
+00:00:15,796 --> 00:00:19,030
+through the blood vessels. This is not a bacterium.
+
+6
+00:00:19,030 --> 00:00:19,981
+This is a mold.
+
+7
+00:00:20,481 --> 00:00:24,501
+Meet Ergo. He is ergosterol, a stiff little board in the skin of the
+
+8
+00:00:24,501 --> 00:00:28,817
+fungus. Our cells have a board like this too, and we call it cholesterol.
+
+9
+00:00:28,817 --> 00:00:32,541
+They look like brothers. And that's the whole problem of today.
+
+10
+00:00:32,541 --> 00:00:36,916
+A fungus is built almost like us. So we must hit the few small things that
+
+11
+00:00:36,916 --> 00:00:37,744
+are different.
+
+12
+00:00:38,894 --> 00:00:42,982
+What is different? One: the board. Fungi use ergosterol, we use
+
+13
+00:00:42,982 --> 00:00:47,719
+cholesterol. Two: the coat. Around its skin, the fungus wears a hard wall
+
+14
+00:00:47,719 --> 00:00:50,573
+with a sugar called glucan. We have no wall.
+
+15
+00:00:50,573 --> 00:00:55,245
+Three: some of its enzymes. But the ribosome, the nucleus, and the power
+
+16
+00:00:55,245 --> 00:00:59,852
+plant are like ours. That's why drugs against bacteria don't work here.
+
+17
+00:01:01,002 --> 00:01:05,666
+The oldest weapon is amphotericin B. It grabs Ergo, and pulls him out of
+
+18
+00:01:05,666 --> 00:01:10,459
+the membrane. And it makes holes. Potassium runs out, and the fungus dies.
+
+19
+00:01:10,459 --> 00:01:15,188
+It works against yeasts, against molds, and even against Mucor, the black
+
+20
+00:01:15,188 --> 00:01:15,447
+one.
+
+21
+00:01:15,947 --> 00:01:19,797
+But cholesterol looks like Ergo, so our cells get hurt as well.
+
+22
+00:01:19,797 --> 00:01:22,241
+During the drip, fever and shaking come.
+
+23
+00:01:22,241 --> 00:01:26,519
+Then the kidney suffers: its vessels get narrow, and its tubules leak.
+
+24
+00:01:26,519 --> 00:01:31,041
+Potassium and magnesium get lost. So we give salt water first, and we test
+
+25
+00:01:31,041 --> 00:01:34,280
+the blood. And we like the form that's packed in fat.
+
+26
+00:01:34,280 --> 00:01:36,175
+It's much kinder to the kidney.
+
+27
+00:01:37,325 --> 00:01:39,637
+Quick check. A woman gets amphotericin.
+
+28
+00:01:39,637 --> 00:01:42,601
+Now she's weak, and her heart beats out of rhythm.
+
+29
+00:01:42,601 --> 00:01:44,023
+Which two salts are low?
+
+30
+00:01:49,023 --> 00:01:52,351
+Potassium and magnesium. The sick tubules lose them.
+
+31
+00:01:54,501 --> 00:01:57,386
+The azoles are smarter. They don't touch Ergo.
+
+32
+00:01:57,386 --> 00:01:59,831
+They stop the workshop that builds him.
+
+33
+00:01:59,831 --> 00:02:03,531
+There, one enzyme is a fungal CYP, and the azole blocks it.
+
+34
+00:02:03,531 --> 00:02:06,980
+No new boards, so the skin gets soft, and growth stops.
+
+35
+00:02:07,480 --> 00:02:11,207
+Each azole has its own job. Fluconazole is for yeasts:
+
+36
+00:02:11,207 --> 00:02:14,727
+in the mouth, in the vagina, and even in the brain.
+
+37
+00:02:14,727 --> 00:02:19,628
+But it can't stop a mold. Itraconazole treats fungi from the soil, like
+
+38
+00:02:19,628 --> 00:02:24,391
+Histoplasma. But it weakens the heart. Voriconazole is strong against
+
+39
+00:02:24,391 --> 00:02:28,877
+Aspergillus. And posaconazole and isavuconazole reach even Mucor.
+
+40
+00:02:29,377 --> 00:02:33,604
+Now, think one step further. Our liver is full of CYP enzymes too.
+
+41
+00:02:33,604 --> 00:02:37,062
+So azoles block ours as well, and other drugs pile up.
+
+42
+00:02:37,062 --> 00:02:40,585
+Simvastatin hurts the muscle. Warfarin makes you bleed.
+
+43
+00:02:40,585 --> 00:02:45,132
+Tacrolimus hits the kidney. Azoles can also hurt the liver, and most of
+
+44
+00:02:45,132 --> 00:02:49,615
+them make the Q T longer. And ketoconazole stops our steroid hormones.
+
+45
+00:02:49,615 --> 00:02:51,280
+So a man can grow breasts.
+
+46
+00:02:52,430 --> 00:02:57,089
+Quick check. A man takes simvastatin. Now he also gets itraconazole.
+
+47
+00:02:57,089 --> 00:03:00,994
+One week later, his muscles hurt, and his urine is brown.
+
+48
+00:03:00,994 --> 00:03:01,268
+Why?
+
+49
+00:03:06,267 --> 00:03:09,056
+The azole blocked the enzyme that clears simvastatin.
+
+50
+00:03:11,206 --> 00:03:15,688
+The next group goes for the coat: the echinocandins, like caspofungin and
+
+51
+00:03:15,688 --> 00:03:18,819
+micafungin. They stop the enzyme that makes glucan.
+
+52
+00:03:18,819 --> 00:03:22,380
+The wall gets weak, water rushes in, and the yeast bursts.
+
+53
+00:03:22,380 --> 00:03:26,984
+We have no glucan, so they're gentle. When Candida swims in the blood, they
+
+54
+00:03:26,984 --> 00:03:31,466
+come first. But only in the vein. And they fail against Cryptococcus, and
+
+55
+00:03:31,466 --> 00:03:32,325
+against Mucor.
+
+56
+00:03:33,475 --> 00:03:38,072
+Flucytosine plays a trick. The fungus takes it in, and its own enzyme turns
+
+57
+00:03:38,072 --> 00:03:42,117
+it into fluorouracil, a cancer drug. So the fungus poisons itself.
+
+58
+00:03:42,117 --> 00:03:45,549
+We don't have this enzyme. But some germs in our gut do.
+
+59
+00:03:45,549 --> 00:03:49,533
+So a little poison reaches the bone marrow, and blood cells fall.
+
+60
+00:03:49,533 --> 00:03:52,904
+And never give it alone, because resistance comes fast.
+
+61
+00:03:52,904 --> 00:03:56,275
+With amphotericin, it treats Cryptococcus in the brain.
+
+62
+00:03:57,425 --> 00:04:01,614
+And on the skin? Terbinafine stops the workshop one step earlier.
+
+63
+00:04:01,614 --> 00:04:06,062
+It collects in the nail. So it's the tablet for nail fungus, for many
+
+64
+00:04:06,062 --> 00:04:09,801
+weeks. Watch the liver, and sometimes the taste goes away.
+
+65
+00:04:09,801 --> 00:04:13,539
+And for ringworm on a child's head, a cream is not enough.
+
+66
+00:04:13,539 --> 00:04:17,342
+It needs a medicine by mouth: terbinafine, or griseofulvin.
+
+67
+00:04:17,342 --> 00:04:20,372
+Griseofulvin stops cell division in the fungus.
+
+68
+00:04:20,372 --> 00:04:24,304
+It makes other drugs weaker, and it's forbidden in pregnancy.
+
+69
+00:04:24,304 --> 00:04:28,751
+And nystatin? It's a cousin of amphotericin, too toxic for the blood.
+
+70
+00:04:28,751 --> 00:04:31,007
+So we only rinse the mouth with it.
+
+71
+00:04:32,157 --> 00:04:36,050
+Quick check. A very sick patient in intensive care has Candida in the
+
+72
+00:04:36,050 --> 00:04:38,138
+blood. Which group do you start with?
+
+73
+00:04:43,138 --> 00:04:44,946
+An echinocandin, in the vein.
+
+74
+00:04:47,095 --> 00:04:50,371
+One fungus needs a surgeon at once. It's Mucor.
+
+75
+00:04:50,371 --> 00:04:55,458
+It loves sugar and acid, so it hits people with diabetes in ketoacidosis.
+
+76
+00:04:55,458 --> 00:04:58,803
+The face hurts, and the nose turns black inside.
+
+77
+00:04:58,803 --> 00:05:02,915
+Cut away the dead tissue. Give amphotericin, packed in fat.
+
+78
+00:05:02,915 --> 00:05:06,469
+And treat the acid. Voriconazole does nothing here.
+
+79
+00:05:07,619 --> 00:05:12,124
+Back to Viktor. His blood shows galactomannan, a sugar from the wall of
+
+80
+00:05:12,124 --> 00:05:16,693
+Aspergillus. So he gets voriconazole. On the first evening, he calls the
+
+81
+00:05:16,693 --> 00:05:20,564
+nurse. The white wall is violet, and every lamp wears a ring.
+
+82
+00:05:20,564 --> 00:05:25,323
+Is it my brain? No, she says. This drug can play with the eyes, for half an
+
+83
+00:05:25,323 --> 00:05:26,592
+hour. Then it stops.
+
+84
+00:05:27,092 --> 00:05:29,636
+His doctors measure the drug in his blood.
+
+85
+00:05:29,636 --> 00:05:33,694
+And he must stay out of the sun, because his skin burns easily now.
+
+86
+00:05:33,694 --> 00:05:37,994
+After some weeks, his white cells come back, and the shadow in the lung
+
+87
+00:05:37,994 --> 00:05:40,840
+gets small. In May, he opens the first beehive.
+
+88
+00:05:40,840 --> 00:05:43,505
+He stands in the shade, with a very big hat.
+
+89
+00:05:44,655 --> 00:05:49,333
+Now, three patients. Case one. A man with H I V has had a headache for two
+
+90
+00:05:49,333 --> 00:05:53,884
+weeks. In his spinal fluid, there are round yeasts with a thick capsule.
+
+91
+00:05:53,884 --> 00:05:54,959
+How do you start?
+
+92
+00:05:59,959 --> 00:06:04,327
+Amphotericin with flucytosine. Then fluconazole, for a long time.
+
+93
+00:06:06,477 --> 00:06:10,363
+Case two. A woman with heart failure has a fungus in her toenails.
+
+94
+00:06:10,363 --> 00:06:11,835
+Which azole do you avoid?
+
+95
+00:06:16,835 --> 00:06:19,189
+Itraconazole. It makes the heart weaker.
+
+96
+00:06:21,340 --> 00:06:24,809
+Case three. A man with a new kidney takes tacrolimus.
+
+97
+00:06:24,809 --> 00:06:29,390
+Now he starts voriconazole. Three days later, his hands shake, and his
+
+98
+00:06:29,390 --> 00:06:31,550
+creatinine climbs. What happened?
+
+99
+00:06:36,550 --> 00:06:39,911
+Tacrolimus piled up, because the azole blocked its enzyme.
+
+100
+00:06:42,061 --> 00:06:47,389
+So remember Ergo. Amphotericin: holes, but watch the kidney, potassium and
+
+101
+00:06:47,389 --> 00:06:50,773
+magnesium. Azoles: they block a CYP, also ours.
+
+102
+00:06:50,773 --> 00:06:54,374
+Echinocandins: the wall, and Candida in the blood.
+
+103
+00:06:54,374 --> 00:06:57,758
+Flucytosine: never alone, and watch the marrow.
+
+104
+00:06:57,758 --> 00:07:01,358
+Terbinafine: nails. Mucor: knife and amphotericin.
+
+105
+00:07:01,858 --> 00:07:06,191
+This is MedPath Academy. Next: a parasite that eats our blood.
+
+106
+00:07:06,191 --> 00:07:08,428
+Drugs against malaria and worms.
