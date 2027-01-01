@@ -1,0 +1,411 @@
+1
+00:00:00,450 --> 00:00:03,533
+Emil is seven days old. At birth, he was healthy.
+
+2
+00:00:03,533 --> 00:00:08,189
+Now his skin is yellow, he vomits after every feed, and he sleeps all day.
+
+3
+00:00:08,189 --> 00:00:10,768
+There are bacteria in his blood: E. coli.
+
+4
+00:00:10,768 --> 00:00:13,536
+And look at his eyes! The lenses are cloudy.
+
+5
+00:00:13,536 --> 00:00:16,745
+His mother gives him only the best food for a baby:
+
+6
+00:00:16,745 --> 00:00:19,891
+her own milk. What in this milk makes him so sick?
+
+7
+00:00:20,391 --> 00:00:23,494
+A small sugar. This is Galia. She's galactose.
+
+8
+00:00:23,494 --> 00:00:27,271
+Milk sugar is glucose plus galactose. And this is Fritz.
+
+9
+00:00:27,271 --> 00:00:30,238
+He's fructose, the sugar of fruit and honey.
+
+10
+00:00:30,238 --> 00:00:34,487
+Table sugar is glucose plus fructose. Both want the same thing:
+
+11
+00:00:34,487 --> 00:00:37,320
+to get into glycolysis, and become energy.
+
+12
+00:00:37,320 --> 00:00:39,816
+But each of them must pass two gates.
+
+13
+00:00:40,965 --> 00:00:44,953
+Here's the rule for this whole lesson. At gate one, an enzyme puts a
+
+14
+00:00:44,953 --> 00:00:48,003
+phosphate on the sugar. Now it can't leave the cell.
+
+15
+00:00:48,003 --> 00:00:51,581
+At gate two, the sugar is changed, and glycolysis can use it.
+
+16
+00:00:51,581 --> 00:00:54,161
+If gate one is broken, the sugar stays free.
+
+17
+00:00:54,161 --> 00:00:57,094
+It floats in the blood, and leaves with the urine.
+
+18
+00:00:57,094 --> 00:01:01,375
+That's quite harmless. But if gate two is broken, the sugar is trapped in
+
+19
+00:01:01,375 --> 00:01:04,894
+the cell, together with its phosphate. And that's dangerous.
+
+20
+00:01:06,044 --> 00:01:09,542
+Galia's road is in the liver. Gate one is galactokinase.
+
+21
+00:01:09,542 --> 00:01:13,976
+It puts a phosphate on carbon one. Gate two has a very long name, so we
+
+22
+00:01:13,976 --> 00:01:18,661
+call it GALT. Here she gets a ticket, called UDP, and glucose one phosphate
+
+23
+00:01:18,661 --> 00:01:23,345
+is set free. Then a third enzyme, the epimerase, turns one OH group around.
+
+24
+00:01:23,345 --> 00:01:27,467
+And Galia has become a glucose! The epimerase works backward, too.
+
+25
+00:01:27,467 --> 00:01:31,402
+So a mother can make milk sugar, even if she never drinks milk.
+
+26
+00:01:32,552 --> 00:01:36,110
+In Emil, GALT is missing. This is classic galactosemia.
+
+27
+00:01:36,110 --> 00:01:40,898
+Galactose one phosphate piles up in his liver, his kidneys, and his brain.
+
+28
+00:01:40,898 --> 00:01:45,298
+The liver fails. So he gets jaundice, bleeding, and low blood sugar.
+
+29
+00:01:45,298 --> 00:01:47,886
+E. coli gets into the blood very easily.
+
+30
+00:01:47,886 --> 00:01:52,027
+And some of the galactose becomes an alcohol, called galactitol.
+
+31
+00:01:52,027 --> 00:01:56,491
+It can't leave the lens. It pulls in water, and the lens gets cloudy.
+
+32
+00:01:56,491 --> 00:01:57,785
+That's his cataract.
+
+33
+00:01:58,935 --> 00:02:02,289
+How do you find it? One urine test finds many sugars.
+
+34
+00:02:02,289 --> 00:02:05,137
+It's positive. The glucose strip is negative.
+
+35
+00:02:05,137 --> 00:02:08,555
+So there's a sugar in the urine, but it isn't glucose!
+
+36
+00:02:08,555 --> 00:02:12,605
+Many countries test all newborns. But don't wait for the result.
+
+37
+00:02:12,605 --> 00:02:15,390
+Stop breast milk and normal formula at once.
+
+38
+00:02:15,390 --> 00:02:19,060
+Give soy formula without lactose, and treat the infection.
+
+39
+00:02:19,060 --> 00:02:21,592
+Then the liver and the eyes can recover.
+
+40
+00:02:21,592 --> 00:02:25,959
+But even with a good diet, many children have trouble with speech and
+
+41
+00:02:25,959 --> 00:02:29,250
+learning. And in most girls, the ovaries fail early.
+
+42
+00:02:30,400 --> 00:02:34,061
+Quick check. A baby has cataracts, but is healthy otherwise.
+
+43
+00:02:34,061 --> 00:02:37,295
+There's galactose in the urine. Which gate is broken?
+
+44
+00:02:42,295 --> 00:02:45,662
+Gate one, galactokinase. No phosphate is trapped.
+
+45
+00:02:45,662 --> 00:02:48,136
+But galactitol still harms the lens.
+
+46
+00:02:50,286 --> 00:02:53,598
+Now Fritz. In the liver, gate one is fructokinase.
+
+47
+00:02:53,598 --> 00:02:58,302
+Gate two is aldolase B. It cuts him into two pieces, with three carbons
+
+48
+00:02:58,302 --> 00:03:02,210
+each, and they slide into glycolysis. But notice one thing.
+
+49
+00:03:02,210 --> 00:03:05,986
+Fritz comes in below PFK-1, the main brake of glycolysis.
+
+50
+00:03:05,986 --> 00:03:10,887
+So nobody stops him! After a lot of sweet drinks, the liver turns him into
+
+51
+00:03:10,887 --> 00:03:14,994
+fat. And gate one burns a lot of ATP, so uric acid rises, too.
+
+52
+00:03:16,144 --> 00:03:19,898
+If gate one is broken, fructose just appears in the urine.
+
+53
+00:03:19,898 --> 00:03:22,810
+This is essential fructosuria. It's harmless.
+
+54
+00:03:22,810 --> 00:03:27,146
+But if aldolase B is missing, it's hereditary fructose intolerance.
+
+55
+00:03:27,146 --> 00:03:31,806
+Fructose one phosphate piles up, and it holds the phosphate of the cell.
+
+56
+00:03:31,806 --> 00:03:35,430
+Without free phosphate, the liver can't make enough ATP.
+
+57
+00:03:35,430 --> 00:03:39,313
+It can't break down glycogen, and it can't make new glucose.
+
+58
+00:03:39,313 --> 00:03:42,807
+So the blood sugar falls, right after something sweet!
+
+59
+00:03:42,807 --> 00:03:47,338
+The child vomits, sweats, and shakes. And with time, the liver and the
+
+60
+00:03:47,338 --> 00:03:48,632
+kidneys are damaged.
+
+61
+00:03:49,782 --> 00:03:54,128
+When does it start? Not with breast milk, because there's no fructose in
+
+62
+00:03:54,128 --> 00:03:58,535
+it. It starts with the first fruit, the first juice, or a sweet medicine.
+
+63
+00:03:58,535 --> 00:04:01,916
+Older patients hate sweets. And their teeth are perfect!
+
+64
+00:04:01,916 --> 00:04:06,142
+The treatment is simple: no fructose, no table sugar, and no sorbitol,
+
+65
+00:04:06,142 --> 00:04:08,919
+because the body turns sorbitol into fructose.
+
+66
+00:04:10,069 --> 00:04:14,250
+Quick check. Why does blood sugar fall in hereditary fructose intolerance?
+
+67
+00:04:19,250 --> 00:04:22,075
+Fructose one phosphate holds the phosphate.
+
+68
+00:04:22,075 --> 00:04:25,623
+So glycogen breakdown stops, and new sugar stops, too.
+
+69
+00:04:27,773 --> 00:04:32,178
+There's one more side road, and it matters for millions of people.
+
+70
+00:04:32,178 --> 00:04:36,916
+When there's too much glucose, aldose reductase turns it into sorbitol.
+
+71
+00:04:36,916 --> 00:04:39,919
+A second enzyme turns sorbitol into fructose.
+
+72
+00:04:39,919 --> 00:04:42,522
+Sperm cells even live on this fructose.
+
+73
+00:04:42,522 --> 00:04:47,394
+But the lens, the retina, the nerves, and the kidneys have very little of
+
+74
+00:04:47,394 --> 00:04:50,331
+the second enzyme. So sorbitol stays inside.
+
+75
+00:04:50,331 --> 00:04:54,869
+It pulls in water. And making it uses up NADPH, so the cell has less
+
+76
+00:04:54,869 --> 00:04:58,606
+protection. These cells take in glucose without insulin.
+
+77
+00:04:58,606 --> 00:05:02,010
+When the blood is full of sugar, they're full, too.
+
+78
+00:05:02,010 --> 00:05:06,415
+This is one reason why diabetes damages eyes, nerves, and kidneys.
+
+79
+00:05:07,565 --> 00:05:10,781
+Quick check. Which enzyme turns glucose into sorbitol?
+
+80
+00:05:15,781 --> 00:05:20,442
+Aldose reductase. The same enzyme turns galactose into galactitol.
+
+81
+00:05:22,592 --> 00:05:27,107
+Now, three patients. Case one. A girl of seven months drinks apple juice
+
+82
+00:05:27,107 --> 00:05:31,747
+for the first time. Half an hour later, she vomits, she's pale and sweaty,
+
+83
+00:05:31,747 --> 00:05:35,885
+and her sugar is thirty. With breast milk, she was always healthy.
+
+84
+00:05:35,885 --> 00:05:37,390
+Which enzyme is missing?
+
+85
+00:05:42,390 --> 00:05:46,020
+Aldolase B. This is hereditary fructose intolerance.
+
+86
+00:05:46,020 --> 00:05:48,952
+Give glucose, and avoid fructose for life.
+
+87
+00:05:51,102 --> 00:05:55,771
+Case two. A man feels great. But at a check-up, the test for all sugars in
+
+88
+00:05:55,771 --> 00:05:59,115
+his urine is positive. The glucose strip is negative.
+
+89
+00:05:59,115 --> 00:06:02,396
+Yesterday, he ate a lot of fruit. What does he need?
+
+90
+00:06:07,396 --> 00:06:09,810
+Nothing. This is essential fructosuria.
+
+91
+00:06:09,810 --> 00:06:12,534
+He has no fructokinase, and that's harmless.
+
+92
+00:06:14,683 --> 00:06:18,347
+Case three. A woman has had diabetes for many years.
+
+93
+00:06:18,347 --> 00:06:22,646
+Her feet burn at night, and she sees the world through a fog.
+
+94
+00:06:22,646 --> 00:06:27,156
+Her HbA1c is eleven. Which molecule has collected in her lenses?
+
+95
+00:06:32,156 --> 00:06:36,606
+Sorbitol. The best protection for eyes and nerves is a good blood sugar.
+
+96
+00:06:38,756 --> 00:06:41,683
+So remember the two gates. Gate one broken:
+
+97
+00:06:41,683 --> 00:06:44,407
+sugar in the urine, and mostly harmless.
+
+98
+00:06:44,407 --> 00:06:48,492
+Gate two broken: a trapped phosphate, and a very sick liver.
+
+99
+00:06:48,492 --> 00:06:52,509
+Milk makes them ill: GALT is missing. Fruit makes them ill:
+
+100
+00:06:52,509 --> 00:06:57,411
+aldolase B is missing. And diabetes: too much sorbitol, where the second
+
+101
+00:06:57,411 --> 00:06:58,432
+enzyme is weak.
+
+102
+00:06:58,933 --> 00:07:03,691
+This is MedPath Academy. Next: a taxi driver who eats no fat at all.
+
+103
+00:07:03,691 --> 00:07:05,790
+And his blood looks like milk.
