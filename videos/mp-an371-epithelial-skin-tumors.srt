@@ -1,0 +1,563 @@
+1
+00:00:00,450 --> 00:00:04,178
+For two years, a fisherman has had a little sore on his nose.
+
+2
+00:00:04,178 --> 00:00:08,394
+It bleeds, it gets a crust, it almost heals, and then it opens again.
+
+3
+00:00:08,394 --> 00:00:12,305
+It doesn't hurt. So he waits. His brother has a lump on his lip.
+
+4
+00:00:12,305 --> 00:00:15,422
+It's only six weeks old. Two brothers, two cancers!
+
+5
+00:00:15,422 --> 00:00:17,377
+But which one is in more danger?
+
+6
+00:00:17,877 --> 00:00:21,410
+Meet Solly. He's sunscreen, and he always comes too late!
+
+7
+00:00:21,410 --> 00:00:25,068
+He has seen every summer on this skin. And here's his rule.
+
+8
+00:00:25,068 --> 00:00:29,345
+A sore that doesn't heal, that bleeds, or that grows, needs a biopsy.
+
+9
+00:00:29,345 --> 00:00:31,825
+It doesn't matter how harmless it looks.
+
+10
+00:00:31,825 --> 00:00:32,321
+Hats on!
+
+11
+00:00:33,471 --> 00:00:37,902
+How does light make cancer? UVB light hits the DNA of a skin cell.
+
+12
+00:00:37,902 --> 00:00:41,192
+Two neighbors stick together: a pyrimidine dimer.
+
+13
+00:00:41,192 --> 00:00:46,228
+Normally, a repair team cuts it out. But if that goes wrong, a C turns into
+
+14
+00:00:46,228 --> 00:00:50,659
+a T. And when it happens in p53, the guardian of the cell is gone.
+
+15
+00:00:50,659 --> 00:00:55,493
+Now the damaged cell makes copies. Soon, the whole field is damaged, not
+
+16
+00:00:55,493 --> 00:00:58,783
+just one spot. That's called field cancerization.
+
+17
+00:00:58,783 --> 00:01:03,416
+Who is at risk? Fair skin, sunburns, work outdoors, and tanning beds.
+
+18
+00:01:03,416 --> 00:01:08,049
+And above all, people with a transplanted organ, because their immune
+
+19
+00:01:08,049 --> 00:01:11,339
+guards are asleep. Some roads go without the sun:
+
+20
+00:01:11,339 --> 00:01:13,957
+arsenic, radiation, old scars, and HPV.
+
+21
+00:01:15,107 --> 00:01:19,558
+Step one: actinic keratosis. A rough, scaly spot on the bald head, the
+
+22
+00:01:19,558 --> 00:01:23,374
+ears, or the back of the hand. Close your eyes and touch it.
+
+23
+00:01:23,374 --> 00:01:27,952
+It feels like sandpaper! Under the microscope, only the lower cells look
+
+24
+00:01:27,952 --> 00:01:31,132
+abnormal. Most of these spots never become cancer.
+
+25
+00:01:31,132 --> 00:01:33,739
+But each one says: this field is damaged.
+
+26
+00:01:33,739 --> 00:01:36,982
+Step two: Bowen disease. A sharp, red, scaly patch.
+
+27
+00:01:36,982 --> 00:01:41,624
+People treat it as eczema, for years! Now the cells are abnormal from the
+
+28
+00:01:41,624 --> 00:01:45,248
+bottom to the top, as if the wind had blown through them.
+
+29
+00:01:45,248 --> 00:01:48,619
+But the floor still holds. So it's carcinoma in situ.
+
+30
+00:01:48,619 --> 00:01:51,162
+What do you do? Freeze the single spots.
+
+31
+00:01:51,162 --> 00:01:54,405
+Use a cream for the whole field, like fluorouracil.
+
+32
+00:01:54,405 --> 00:01:57,076
+And eczema that never gets better? Biopsy!
+
+33
+00:01:58,226 --> 00:02:01,439
+Step three: the floor breaks. Squamous cell carcinoma.
+
+34
+00:02:01,439 --> 00:02:05,545
+A hard, scaly lump, or an ulcer, and it grows within weeks or months.
+
+35
+00:02:05,545 --> 00:02:09,830
+The classic places are the lower lip, the ear, the scalp, and the hands.
+
+36
+00:02:09,830 --> 00:02:13,936
+Under the microscope, islands of squamous cells grow into the dermis.
+
+37
+00:02:13,936 --> 00:02:18,280
+They make keratin pearls, and there are little bridges between the cells.
+
+38
+00:02:18,280 --> 00:02:21,137
+This tumor can travel, first to the lymph nodes.
+
+39
+00:02:21,137 --> 00:02:25,183
+The danger is higher on the lip and the ear, when it's deep, when it
+
+40
+00:02:25,183 --> 00:02:28,278
+follows a nerve, and when the immune system is weak.
+
+41
+00:02:28,278 --> 00:02:30,717
+In an old burn scar, it has its own name:
+
+42
+00:02:30,717 --> 00:02:33,395
+Marjolin ulcer. And then there's the volcano:
+
+43
+00:02:33,395 --> 00:02:37,501
+keratoacanthoma. In a few weeks, it grows into a dome, with a plug of
+
+44
+00:02:37,501 --> 00:02:39,941
+keratin. It can even disappear by itself.
+
+45
+00:02:39,941 --> 00:02:42,738
+But nobody can safely tell it from a carcinoma.
+
+46
+00:02:42,738 --> 00:02:44,285
+So cut it out, completely!
+
+47
+00:02:45,435 --> 00:02:49,513
+Quick check. A roofer has a rough, flat spot on the back of his hand.
+
+48
+00:02:49,513 --> 00:02:52,468
+It feels like sandpaper. Which cells are abnormal?
+
+49
+00:02:57,467 --> 00:03:00,431
+Only the lower ones. It's an actinic keratosis.
+
+50
+00:03:02,581 --> 00:03:06,039
+Now, the most common cancer of all: basal cell carcinoma.
+
+51
+00:03:06,039 --> 00:03:09,922
+A shiny bump, like a pearl, with fine vessels and a rolled edge.
+
+52
+00:03:09,922 --> 00:03:13,259
+In the middle, there's often an ulcer that never heals.
+
+53
+00:03:13,259 --> 00:03:16,172
+It sits on the face, and very often on the nose.
+
+54
+00:03:16,172 --> 00:03:19,084
+It grows slowly, for years, and it doesn't hurt.
+
+55
+00:03:19,084 --> 00:03:23,634
+Under the microscope: blue islands. At the edge, the nuclei stand in a row,
+
+56
+00:03:23,634 --> 00:03:27,881
+like a fence. That's palisading. And around the island, there's a gap.
+
+57
+00:03:27,881 --> 00:03:30,793
+What drives it? A growth signal called hedgehog!
+
+58
+00:03:30,793 --> 00:03:34,312
+PTCH1 is the brake. When the brake is lost, SMO runs free.
+
+59
+00:03:34,312 --> 00:03:38,620
+This tumor almost never travels. But it eats its way through everything
+
+60
+00:03:38,620 --> 00:03:41,047
+nearby: the nose, the eyelid, even bone.
+
+61
+00:03:41,047 --> 00:03:45,112
+And it has three looks. The pearl. The flat, red patch on the back.
+
+62
+00:03:45,112 --> 00:03:49,541
+And the one like a scar. That's the sneaky one, because its roots go far!
+
+63
+00:03:50,691 --> 00:03:53,929
+So how much do you cut? The eye sees only the tip.
+
+64
+00:03:53,929 --> 00:03:58,658
+In Mohs surgery, the surgeon takes one thin layer, and looks at the whole
+
+65
+00:03:58,658 --> 00:04:02,544
+edge under the microscope, right away. Is there still tumor?
+
+66
+00:04:02,544 --> 00:04:05,329
+Then one more layer, exactly in that place.
+
+67
+00:04:05,329 --> 00:04:08,309
+So he cures the cancer, and he saves the nose!
+
+68
+00:04:08,309 --> 00:04:11,677
+For thin tumors, there are creams and light therapy.
+
+69
+00:04:11,677 --> 00:04:15,758
+For advanced basal cell cancer: a hedgehog blocker, vismodegib.
+
+70
+00:04:15,758 --> 00:04:19,191
+And for advanced squamous cell cancer: PD-1 blockers.
+
+71
+00:04:19,191 --> 00:04:20,810
+They wake up the T cells.
+
+72
+00:04:21,960 --> 00:04:25,533
+But not everything brown is bad. Seborrheic keratosis:
+
+73
+00:04:25,533 --> 00:04:30,429
+a waxy, brown plaque that looks glued on, as if you could pick it off with
+
+74
+00:04:30,429 --> 00:04:35,192
+your nail. Under the microscope, you see little balls of keratin, called
+
+75
+00:04:35,192 --> 00:04:38,699
+horn cysts, and the cells look normal. It's harmless.
+
+76
+00:04:38,699 --> 00:04:42,404
+But what if many of them appear suddenly, and they itch?
+
+77
+00:04:42,404 --> 00:04:47,367
+That's the Leser-Trelat sign. It may point to a cancer inside, above all in
+
+78
+00:04:47,367 --> 00:04:51,138
+the stomach. Small tumors also grow from hair and glands.
+
+79
+00:04:51,138 --> 00:04:55,968
+Tiny bumps under the eyes: syringomas. A hard lump in a child, with ghost
+
+80
+00:04:55,968 --> 00:05:00,004
+cells: pilomatricoma. Many lumps on the scalp, like a turban:
+
+81
+00:05:00,004 --> 00:05:04,040
+cylindromas, and the gene CYLD. And tumors of the oil glands?
+
+82
+00:05:04,040 --> 00:05:08,208
+Think of Muir-Torre syndrome, and look for cancer in the colon!
+
+83
+00:05:08,208 --> 00:05:11,913
+Last, three lookalikes. Pinch it, and it makes a dimple:
+
+84
+00:05:11,913 --> 00:05:16,611
+dermatofibroma. A red bump that bleeds and bleeds after a small injury:
+
+85
+00:05:16,611 --> 00:05:20,448
+pyogenic granuloma. A scar that grows over its own border:
+
+86
+00:05:20,448 --> 00:05:20,911
+keloid.
+
+87
+00:05:22,061 --> 00:05:24,796
+Now, three great pretenders. Number one:
+
+88
+00:05:24,796 --> 00:05:28,829
+Merkel cell carcinoma. A firm, red lump on old, sunny skin.
+
+89
+00:05:28,829 --> 00:05:31,564
+It doesn't hurt, but it grows very fast.
+
+90
+00:05:31,564 --> 00:05:36,623
+Small, blue cells. And with the CK20 stain, each one has a dot next to the
+
+91
+00:05:36,623 --> 00:05:40,861
+nucleus. Most of them carry a virus: Merkel cell polyomavirus.
+
+92
+00:05:40,861 --> 00:05:43,938
+It travels early! So check the sentinel node.
+
+93
+00:05:43,938 --> 00:05:47,698
+The good news: PD-1 and PD-L1 blockers often work well.
+
+94
+00:05:47,698 --> 00:05:50,432
+Number two: Paget disease of the nipple.
+
+95
+00:05:50,432 --> 00:05:55,081
+It looks like eczema. But it's only on one side, and no cream helps.
+
+96
+00:05:55,081 --> 00:05:58,568
+Big, pale cells are climbing through the epidermis.
+
+97
+00:05:58,568 --> 00:06:02,396
+They nearly always come from a breast cancer underneath.
+
+98
+00:06:02,396 --> 00:06:05,746
+It can also sit on the vulva, or around the anus.
+
+99
+00:06:05,746 --> 00:06:09,506
+And number three: mycosis fungoides. It's not a fungus!
+
+100
+00:06:09,506 --> 00:06:14,428
+It's a lymphoma of T cells. For years, there are patches on the buttocks
+
+101
+00:06:14,428 --> 00:06:19,282
+and the belly, like eczema. T cells with wrinkled nuclei climb into the
+
+102
+00:06:19,282 --> 00:06:22,085
+epidermis, and sit there in little nests:
+
+103
+00:06:22,085 --> 00:06:23,726
+Pautrier microabscesses.
+
+104
+00:06:24,876 --> 00:06:28,371
+Quick check. A pearly bump on the nose, with fine vessels.
+
+105
+00:06:28,371 --> 00:06:31,866
+At the edge of the islands, the nuclei stand like a fence.
+
+106
+00:06:31,866 --> 00:06:33,252
+Which signal drives it?
+
+107
+00:06:38,252 --> 00:06:40,602
+Hedgehog. It's basal cell carcinoma.
+
+108
+00:06:42,753 --> 00:06:46,875
+Many skin cancers in a young person? Then think of a syndrome.
+
+109
+00:06:46,875 --> 00:06:50,599
+Gorlin syndrome: one copy of PTCH1 is broken from birth.
+
+110
+00:06:50,599 --> 00:06:55,585
+So there are dozens of basal cell cancers, cysts in the jaw, little pits in
+
+111
+00:06:55,585 --> 00:07:00,506
+the palms, and calcium in the falx, the wall between the two halves of the
+
+112
+00:07:00,506 --> 00:07:05,027
+brain. Be careful with radiation, because it makes even more tumors.
+
+113
+00:07:05,027 --> 00:07:09,016
+And xeroderma pigmentosum: here, the repair team is missing.
+
+114
+00:07:09,016 --> 00:07:12,008
+The sun damages the DNA, and nobody fixes it.
+
+115
+00:07:12,008 --> 00:07:15,266
+Freckles and skin cancers, before the age of ten!
+
+116
+00:07:15,266 --> 00:07:19,256
+These children need full protection from the sun, every day.
+
+117
+00:07:19,256 --> 00:07:21,982
+And in albinism, the sunshade is missing.
+
+118
+00:07:21,982 --> 00:07:24,176
+So cancers come early there, too.
+
+119
+00:07:25,326 --> 00:07:28,856
+Quick check. She's had eczema on one nipple for eight months.
+
+120
+00:07:28,856 --> 00:07:30,649
+No cream helps. What do you do?
+
+121
+00:07:35,649 --> 00:07:38,984
+A biopsy. Think of Paget disease, and check the breast.
+
+122
+00:07:41,134 --> 00:07:44,930
+Three patients. Case one. He's had a new kidney for ten years.
+
+123
+00:07:44,930 --> 00:07:48,420
+Now there are hard, scaly lumps on his hands and his ear.
+
+124
+00:07:48,420 --> 00:07:51,604
+They grow fast, and there's a hard node in his neck.
+
+125
+00:07:51,604 --> 00:07:52,277
+What is it?
+
+126
+00:07:57,277 --> 00:08:01,856
+Squamous cell carcinoma. With a sleepy immune system, it gets aggressive.
+
+127
+00:08:04,006 --> 00:08:07,621
+Case two. There's a dome on his forearm, with a plug in the middle.
+
+128
+00:08:07,621 --> 00:08:10,318
+Five weeks ago, there was nothing. What do you do?
+
+129
+00:08:15,318 --> 00:08:19,249
+Cut it out, all of it. Nobody can safely tell it from a carcinoma.
+
+130
+00:08:21,399 --> 00:08:25,930
+Case three. She's twenty-four. She has thirty basal cell cancers, cysts in
+
+131
+00:08:25,930 --> 00:08:29,604
+her jaw, and little pits in her palms. Which gene is broken?
+
+132
+00:08:34,604 --> 00:08:36,702
+PTCH1. This is Gorlin syndrome.
+
+133
+00:08:38,853 --> 00:08:43,013
+Solly's list. Rough like sandpaper: actinic keratosis.
+
+134
+00:08:43,013 --> 00:08:47,173
+Abnormal up to the top: Bowen disease. Keratin pearls:
+
+135
+00:08:47,173 --> 00:08:51,102
+squamous cell carcinoma. A shiny pearl and a fence:
+
+136
+00:08:51,102 --> 00:08:55,185
+basal cell carcinoma. Glued on: seborrheic keratosis.
+
+137
+00:08:55,185 --> 00:08:58,266
+A fast, red lump: Merkel cell carcinoma.
+
+138
+00:08:58,766 --> 00:09:01,607
+This is MedPath Academy. And the two brothers?
+
+139
+00:09:01,607 --> 00:09:06,115
+The new lump on the lip was the more dangerous one, and they caught it in
+
+140
+00:09:06,115 --> 00:09:08,586
+time. Now both of them wear a hat. Next:
+
+141
+00:09:08,586 --> 00:09:11,427
+the painter of your skin, and her darkest day.
