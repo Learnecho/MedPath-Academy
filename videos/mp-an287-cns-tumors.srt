@@ -1,0 +1,443 @@
+1
+00:00:00,450 --> 00:00:04,861
+He's thirty-eight, a carpenter. At breakfast, his left hand starts to
+
+2
+00:00:04,861 --> 00:00:08,120
+dance. He can't stop it! One minute, and it's over.
+
+3
+00:00:08,120 --> 00:00:11,636
+The MRI shows a shadow in the right front of his brain.
+
+4
+00:00:11,636 --> 00:00:15,216
+He asks one question: is it cancer? And his doctor says:
+
+5
+00:00:15,216 --> 00:00:18,028
+first, I need three answers. How old? Where?
+
+6
+00:00:18,028 --> 00:00:18,987
+And which gene?
+
+7
+00:00:19,487 --> 00:00:22,240
+Meet Astra. She's an astrocyte, a star cell.
+
+8
+00:00:22,240 --> 00:00:25,181
+She feeds the nerve cells, and she keeps order.
+
+9
+00:00:25,181 --> 00:00:28,809
+But sometimes, a cell like her stops listening, and grows.
+
+10
+00:00:28,809 --> 00:00:32,376
+Today, she's our detective. Her rule: in adults, look up.
+
+11
+00:00:32,376 --> 00:00:34,816
+In children, look down, under the tent.
+
+12
+00:00:34,816 --> 00:00:39,008
+And never forget: the most common tumor in an adult brain came from
+
+13
+00:00:39,008 --> 00:00:39,946
+somewhere else!
+
+14
+00:00:41,096 --> 00:00:45,114
+How does a tumor speak? The skull is closed, so there's pressure:
+
+15
+00:00:45,114 --> 00:00:48,391
+a headache, often worse in the morning, and vomiting.
+
+16
+00:00:48,391 --> 00:00:51,791
+It tickles the cortex: seizures. It sits on a function:
+
+17
+00:00:51,791 --> 00:00:54,325
+a weak hand, or lost words. In the front:
+
+18
+00:00:54,325 --> 00:00:56,922
+a new personality. And near the pituitary:
+
+19
+00:00:56,922 --> 00:00:58,591
+the eyes, and the hormones.
+
+20
+00:00:59,741 --> 00:01:04,010
+So, the guests first: metastases! From the lung, the breast, the skin, the
+
+21
+00:01:04,010 --> 00:01:08,222
+kidney, and the colon. They travel by blood, and they get stuck where the
+
+22
+00:01:08,222 --> 00:01:11,107
+vessels get thin: at the border of grey and white.
+
+23
+00:01:11,107 --> 00:01:14,799
+Often many round balls, with sharp edges, and a lot of swelling.
+
+24
+00:01:14,799 --> 00:01:18,896
+Melanoma loves to bleed. And prostate cancer almost never goes into the
+
+25
+00:01:18,896 --> 00:01:23,223
+brain. Sometimes, the cells even swim in the spinal fluid, and stick to the
+
+26
+00:01:23,223 --> 00:01:23,627
+nerves.
+
+27
+00:01:24,777 --> 00:01:29,788
+Now, the brain's own tumors: gliomas. The first question is a gene:
+
+28
+00:01:29,788 --> 00:01:33,005
+IDH. Is it mutated? That's the better news.
+
+29
+00:01:33,005 --> 00:01:36,670
+The patient is younger, and it grows more slowly.
+
+30
+00:01:36,670 --> 00:01:41,457
+Now, look at two chromosomes. Are the arms 1p and 19q both lost?
+
+31
+00:01:41,457 --> 00:01:47,067
+Then it's an oligodendroglioma. Cells like fried eggs, vessels like chicken
+
+32
+00:01:47,067 --> 00:01:50,508
+wire, and chalk. And often, years of seizures.
+
+33
+00:01:50,508 --> 00:01:56,118
+Are the arms still there? Then it's an astrocytoma, often without ATRX, and
+
+34
+00:01:56,118 --> 00:01:57,464
+with a broken p53.
+
+35
+00:01:58,614 --> 00:02:01,352
+And if IDH is normal, in an older adult?
+
+36
+00:02:01,352 --> 00:02:05,459
+Then it's mostly the worst of all: glioblastoma, grade four.
+
+37
+00:02:05,459 --> 00:02:08,745
+It grows so fast that it starves. In the middle:
+
+38
+00:02:08,745 --> 00:02:12,784
+dead tissue. Around it: tumor cells, lined up like a fence.
+
+39
+00:02:12,784 --> 00:02:16,822
+That's pseudopalisading necrosis. And it screams for blood:
+
+40
+00:02:16,822 --> 00:02:21,819
+new vessels, in thick knots. It crawls along the white wires to the other
+
+41
+00:02:21,819 --> 00:02:26,337
+side. On the scan: a butterfly! So no surgeon can take it all out.
+
+42
+00:02:26,337 --> 00:02:31,471
+Surgery, radiation, and temozolomide. The drug works better when the repair
+
+43
+00:02:31,471 --> 00:02:36,399
+gene MGMT is switched off. But most patients live only one to two years.
+
+44
+00:02:37,549 --> 00:02:42,092
+Quick check. Cells like fried eggs, chalk, and years of seizures.
+
+45
+00:02:42,092 --> 00:02:45,446
+IDH is mutated. Which loss proves the diagnosis?
+
+46
+00:02:50,446 --> 00:02:54,415
+1p and 19q, both together: oligodendroglioma.
+
+47
+00:02:56,564 --> 00:03:00,511
+Some tumors don't grow in the brain. They press from outside.
+
+48
+00:03:00,511 --> 00:03:03,811
+A meningioma grows from cap cells of the arachnoid.
+
+49
+00:03:03,811 --> 00:03:07,434
+It sticks to the dura, with a tail. More often in women.
+
+50
+00:03:07,434 --> 00:03:11,899
+Under the microscope: whirls, and round grains of chalk, the psammoma
+
+51
+00:03:11,899 --> 00:03:16,492
+bodies. Most are benign: take it out completely, and it's usually gone.
+
+52
+00:03:16,492 --> 00:03:20,310
+And a schwannoma sits on the nerve for hearing and balance.
+
+53
+00:03:20,310 --> 00:03:23,351
+One ear rings, then it goes deaf, and he sways.
+
+54
+00:03:23,351 --> 00:03:26,974
+Under the microscope: cells in rows, the Verocay bodies.
+
+55
+00:03:26,974 --> 00:03:30,597
+And on both sides? Then it's neurofibromatosis type two.
+
+56
+00:03:31,747 --> 00:03:35,600
+Now, children: look under the tent! The tumor blocks the water.
+
+57
+00:03:35,600 --> 00:03:39,574
+So: vomiting in the morning, and a child who walks like a sailor.
+
+58
+00:03:39,574 --> 00:03:43,855
+Medulloblastoma: in the middle of the cerebellum, small blue cells, in
+
+59
+00:03:43,855 --> 00:03:47,891
+rosettes. It's malignant, and it drops down with the spinal fluid.
+
+60
+00:03:47,891 --> 00:03:52,110
+So scan the whole spine! But with treatment, many children are cured.
+
+61
+00:03:52,110 --> 00:03:56,696
+Pilocytic astrocytoma: a cyst with a little knot in the wall, and Rosenthal
+
+62
+00:03:56,696 --> 00:04:00,365
+fibers. Grade one! Take it out, and most children are cured.
+
+63
+00:04:00,365 --> 00:04:04,829
+Ependymoma: from the fourth ventricle, with cells like a crown around the
+
+64
+00:04:04,829 --> 00:04:09,170
+vessels. And a cauliflower in the ventricle, that makes too much water:
+
+65
+00:04:09,170 --> 00:04:13,757
+choroid plexus papilloma. And in the pons, a diffuse midline glioma, with a
+
+66
+00:04:13,757 --> 00:04:17,059
+changed histone. That one is still very hard to treat.
+
+67
+00:04:18,209 --> 00:04:22,581
+Quick check. A girl of seven. She vomits in the morning, and she walks like
+
+68
+00:04:22,581 --> 00:04:26,837
+a sailor. There's a solid mass in the middle of the cerebellum, and small
+
+69
+00:04:26,837 --> 00:04:28,820
+knots along her spine. What is it?
+
+70
+00:04:33,820 --> 00:04:37,000
+Medulloblastoma. It swims with the spinal fluid.
+
+71
+00:04:39,150 --> 00:04:42,282
+In the middle of the head, look at three places.
+
+72
+00:04:42,282 --> 00:04:45,611
+Above the pituitary, in a child: craniopharyngioma.
+
+73
+00:04:45,611 --> 00:04:48,612
+Chalk, and a cyst with fluid like machine oil.
+
+74
+00:04:48,612 --> 00:04:52,006
+The child stops growing, and can't see to the sides.
+
+75
+00:04:52,006 --> 00:04:56,769
+In adults, the most common one here is the pituitary adenoma, mostly with
+
+76
+00:04:56,769 --> 00:04:59,445
+prolactin. At the back, in a teenage boy:
+
+77
+00:04:59,445 --> 00:05:02,708
+a germinoma of the pineal gland. He can't look up!
+
+78
+00:05:02,708 --> 00:05:06,231
+And in the cerebellum of an adult: a hemangioblastoma.
+
+79
+00:05:06,231 --> 00:05:09,690
+A cyst with a red knot, that can make erythropoietin:
+
+80
+00:05:09,690 --> 00:05:14,323
+too many red cells. Think of von Hippel-Lindau, and check the eyes, the
+
+81
+00:05:14,323 --> 00:05:16,020
+kidneys, and the adrenals.
+
+82
+00:05:17,170 --> 00:05:21,402
+And some families carry the key. Neurofibromatosis type one:
+
+83
+00:05:21,402 --> 00:05:24,505
+coffee spots, and tumors of the optic nerve.
+
+84
+00:05:24,505 --> 00:05:28,032
+Type two: both hearing nerves. Tuberous sclerosis:
+
+85
+00:05:28,032 --> 00:05:33,181
+seizures, small red bumps on the face, and a giant cell tumor that blocks
+
+86
+00:05:33,181 --> 00:05:36,919
+the water. And Li-Fraumeni: p53 is broken from birth.
+
+87
+00:05:38,069 --> 00:05:42,162
+Quick check. A man of forty has too many red blood cells, and in his
+
+88
+00:05:42,162 --> 00:05:45,714
+cerebellum, a cyst with a red knot. Which gene do you test?
+
+89
+00:05:50,713 --> 00:05:52,612
+VHL: von Hippel-Lindau.
+
+90
+00:05:54,762 --> 00:05:57,507
+Three patients. Case one. She's fifty-five.
+
+91
+00:05:57,507 --> 00:06:01,339
+A tumor sits on the dura, with a tail. Under the microscope:
+
+92
+00:06:01,339 --> 00:06:04,531
+whirls, and grains of chalk. What do you tell her?
+
+93
+00:06:09,532 --> 00:06:12,990
+Most meningiomas are benign, and surgery can cure them.
+
+94
+00:06:15,140 --> 00:06:19,682
+Case two. He's forty-six. His left ear rings, and he hears badly on that
+
+95
+00:06:19,682 --> 00:06:22,837
+side. When he walks, he sways. Where is the tumor?
+
+96
+00:06:27,837 --> 00:06:30,334
+On the eighth nerve: a vestibular schwannoma.
+
+97
+00:06:32,484 --> 00:06:35,072
+Case three. She's sixty-four, and she smokes.
+
+98
+00:06:35,072 --> 00:06:39,329
+Five round balls, at the border of grey and white, with a lot of swelling.
+
+99
+00:06:39,329 --> 00:06:40,480
+What do you do next?
+
+100
+00:06:45,480 --> 00:06:48,840
+Scan the chest: metastases, most often from the lung.
+
+101
+00:06:50,990 --> 00:06:54,793
+So, Astra's list. Many round balls: metastases.
+
+102
+00:06:54,793 --> 00:06:58,595
+Fried eggs, 1p and 19q lost: oligodendroglioma.
+
+103
+00:06:58,595 --> 00:07:01,913
+A fence around dead tissue: glioblastoma.
+
+104
+00:07:01,913 --> 00:07:05,230
+Whirls and chalk on the dura: meningioma.
+
+105
+00:07:05,230 --> 00:07:08,709
+A child, small blue cells: medulloblastoma.
+
+106
+00:07:08,709 --> 00:07:12,997
+A cyst with a knot, grade one: pilocytic astrocytoma.
+
+107
+00:07:13,497 --> 00:07:16,597
+This is MedPath Academy. And the carpenter?
+
+108
+00:07:16,597 --> 00:07:19,626
+IDH was mutated, and 1p and 19q were gone.
+
+109
+00:07:19,626 --> 00:07:24,457
+That was the better news. Six years later, he built a boat with his
+
+110
+00:07:24,457 --> 00:07:27,774
+daughter. Next: the builders that never sleep.
+
+111
+00:07:27,774 --> 00:07:28,207
+Bones.
