@@ -1,0 +1,16 @@
+// ---- shared by the films of Dec 31, evening (TB, fungi, parasites, viruses, HIV)
+const bgA=(t,a,b,c,al=.25)=>pap(t,a,b,'A'+c,100,100,()=>circ(50,50,17,null,c,7),al),bgB=(t,a,b,c,al=.25)=>pap(t,a,b,'B'+c,80,80,()=>line(0,80,80,0,c,7),al),bgC=(t,a,b,c,al=.3)=>pap(t,a,b,'C'+c,120,120,()=>{line(40,60,80,60,c,6);line(60,40,60,80,c,6)},al),bgD=(t,a,b,c,al=.25)=>pap(t,a,b,'D'+c,120,120,()=>rr(0,0,60,120,0,c),al),bgE=(t,a,b,c,al=.3)=>pap(t,a,b,'E'+c,120,70,()=>{g.beginPath();g.moveTo(0,50);g.quadraticCurveTo(30,15,60,50);g.quadraticCurveTo(90,15,120,50);st(0,c,7)},al),drk=(a='#1d1338',b='#5a2a5a')=>sky(a,b);
+const clk=(x,y,r,t,sp=1)=>{circ(x,y,r,'#fff',C.ink,r*.08);for(let i=0;i<12;i++){const a=i*T/12;line(x+Math.cos(a)*r*.78,y+Math.sin(a)*r*.78,x+Math.cos(a)*r*.88,y+Math.sin(a)*r*.88,C.ink,r*.05)}const a=t*sp;line(x,y,x+Math.cos(a)*r*.7,y+Math.sin(a)*r*.7,RE,r*.06);line(x,y,x+Math.cos(a/12-1.2)*r*.48,y+Math.sin(a/12-1.2)*r*.48,C.ink,r*.1);circ(x,y,r*.08,C.ink)};
+// QT strip: L 0 normal .. 1 long
+const qts=(x,y,w,h,t,L,n=3)=>{rr(x,y,w,h,24,'#fff6f4',C.ink,8);g.save();g.beginPath();g.roundRect(x+5,y+5,w-10,h-10,20);g.clip();for(let i=x+28;i<x+w;i+=28)line(i,y,i,y+h,'rgba(226,110,110,.28)',2);for(let j=y+20;j<y+h;j+=28)line(x,j,x+w,j,'rgba(226,110,110,.28)',2);g.beginPath();const f=u=>.13*gG(u,.1,.02)-.08*gG(u,.19,.008)+gG(u,.21,.011)-.2*gG(u,.235,.01)+.27*gG(u,.42+.27*L,.045+.02*L);for(let i=0;i<=420;i++)g.lineTo(x+w*i/420,y+h*.68-f((i/420*n+t*.5)%1)*h*.5);st(0,C.ink,7);g.restore()};
+const tag=(s,x,y,sz=58,c=C.ink)=>gFit(s,x,y,sz,c,620,{st:'#fff',sw:12});
+// yellow eyes (jaundice) for gPer: {...jau}
+const jau={skin:'#eec45e',over:s=>{for(const z of[-1,1]){g.beginPath();g.ellipse(z*s*.23,s*.16,s*.155,s*.207,0,0,T);st('rgba(255,214,20,.5)',0)}}};
+const pillow=(x,y,s,t,f)=>{rr(x-430*s,y-40*s,860*s,300*s,50*s,'#dbe7f5',C.ink,11*s);rr(x-400*s,y-190*s,330*s,210*s,60*s,'#fff',C.ink,10*s);f(x-235*s,y-90*s);rr(x-120*s,y-90*s,560*s,300*s,60*s,'#8fb6e0',C.ink,11*s);rr(x-120*s,y-90*s,560*s,62*s,30*s,'#fff',C.ink,10*s)};
+const sun=(x,y,r,t)=>{for(let i=0;i<12;i++){const a=i*T/12+t*.2;line(x+Math.cos(a)*r*1.25,y+Math.sin(a)*r*1.25,x+Math.cos(a)*r*1.6,y+Math.sin(a)*r*1.6,OR,r*.14)}circ(x,y,r,YE,C.ink,r*.08)};
+const moon=(x,y,r)=>{g.beginPath();g.arc(x,y,r,.5,T-.9);g.quadraticCurveTo(x-r*.1,y-r*.1,x+Math.cos(.5)*r,y+Math.sin(.5)*r);g.closePath();st('#ffeeb0',C.ink,r*.08)};
+const nope=(x,y,r,k)=>{if(k<=0)return;g.save();g.translate(x,y);const p=pop(k);g.scale(p,p);circ(0,0,r,null,'#fff',r*.3);line(-r*.7,-r*.7,r*.7,r*.7,'#fff',r*.3);circ(0,0,r,null,RE,r*.18);line(-r*.7,-r*.7,r*.7,r*.7,RE,r*.18);g.restore()};
+const ecol=(x,y,s,t,c='#8fc85a',o={})=>{g.save();g.globalAlpha*=o.al??1;g.translate(x,y);g.rotate(o.rot||0);rr(-s*1.3,-s*.62,s*2.6,s*1.24,s*.62,c,C.ink,s*.1);if(o.f!==0)face(s*.42,t,{brow:1,mood:.1,...o});g.restore()};
+const box=(x,y,w,h,c='#fff')=>rr(x-w/2,y-h/2,w,h,40,c,C.ink,10);
+const warn=(x,y,s,k=1)=>{if(k<=0)return;at0(x,y,s*pop(k),()=>{poly([[0,-110],[120,95],[-120,95]],YE,C.ink,16);line(0,-45,0,25,C.ink,24);circ(0,62,14,C.ink)})};
+const phone=(x,y,s,t)=>at0(x,y,s,()=>{rr(-130,-260,260,520,46,'#23262f',C.ink,13);rr(-102,-208,204,400,16,'#8fe0ff');for(let i=0;i<3;i++){g.beginPath();g.arc(150,-150,70+i*46+8*Math.sin(t*9),-.8,.8);st(0,OR,12)}});
