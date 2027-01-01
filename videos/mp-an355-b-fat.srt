@@ -1,0 +1,395 @@
+1
+00:00:00,450 --> 00:00:04,326
+Hannes drives a taxi. For two years, he has eaten almost no fat:
+
+2
+00:00:04,326 --> 00:00:08,747
+no butter, no cheese, no oil. But he drinks two liters of cola every day.
+
+3
+00:00:08,747 --> 00:00:11,835
+Now his belly is big, and his liver is full of fat.
+
+4
+00:00:11,835 --> 00:00:15,166
+And when the nurse takes his blood, it looks like milk!
+
+5
+00:00:15,166 --> 00:00:18,618
+Where does all this fat come from, if he doesn't eat any?
+
+6
+00:00:19,118 --> 00:00:21,954
+His liver makes it, from sugar! This is Palma.
+
+7
+00:00:21,954 --> 00:00:25,099
+She's palmitate, a fatty acid with sixteen carbons.
+
+8
+00:00:25,099 --> 00:00:29,291
+Nobody ate her. She grew, two carbons at a time, like a caterpillar.
+
+9
+00:00:29,291 --> 00:00:33,854
+Fat is the best store we have. One gram holds nine kilocalories, more than
+
+10
+00:00:33,854 --> 00:00:38,354
+double the energy of sugar. So whenever there's too much sugar, and a lot
+
+11
+00:00:38,354 --> 00:00:39,834
+of insulin, Palma grows.
+
+12
+00:00:40,984 --> 00:00:45,242
+She's built from acetyl-CoA, small pieces with two carbons.
+
+13
+00:00:45,242 --> 00:00:50,150
+They're born in the mitochondria. But Palma is built outside, in the
+
+14
+00:00:50,150 --> 00:00:54,553
+cytosol. And acetyl-CoA can't get through the inner membrane!
+
+15
+00:00:54,553 --> 00:00:59,461
+So the cell uses a trick. Acetyl-CoA joins oxaloacetate, and becomes
+
+16
+00:00:59,461 --> 00:01:03,935
+citrate. Citrate may go out. Outside, an enzyme cuts it again:
+
+17
+00:01:03,935 --> 00:01:08,410
+ATP citrate lyase. And there's the acetyl-CoA, in the cytosol.
+
+18
+00:01:08,410 --> 00:01:11,225
+So citrate in the cytosol is a message:
+
+19
+00:01:11,225 --> 00:01:14,040
+we have more than enough energy. Build!
+
+20
+00:01:15,190 --> 00:01:19,917
+Now comes the main switch. Acetyl-CoA carboxylase adds one carbon, from
+
+21
+00:01:19,917 --> 00:01:22,980
+carbon dioxide. Two become three: malonyl-CoA.
+
+22
+00:01:22,980 --> 00:01:27,508
+This costs ATP, and it needs biotin. It's the slow step of the whole
+
+23
+00:01:27,508 --> 00:01:30,971
+pathway. Insulin turns it on, and citrate does, too.
+
+24
+00:01:30,971 --> 00:01:34,233
+Glucagon, adrenaline, and low energy turn it off.
+
+25
+00:01:34,233 --> 00:01:37,429
+And when there's enough fat, Palma herself says:
+
+26
+00:01:37,429 --> 00:01:37,762
+stop!
+
+27
+00:01:38,912 --> 00:01:42,048
+Then comes the big machine: fatty acid synthase.
+
+28
+00:01:42,048 --> 00:01:44,921
+First, one piece with two carbons sits down.
+
+29
+00:01:44,921 --> 00:01:48,775
+In each round, malonyl-CoA comes in, and gives two carbons.
+
+30
+00:01:48,775 --> 00:01:51,780
+The third one leaves again, as carbon dioxide.
+
+31
+00:01:51,780 --> 00:01:54,784
+And each round takes electrons from two NADPH.
+
+32
+00:01:54,784 --> 00:01:58,507
+So the chain grows: two, four, six, eight, up to sixteen.
+
+33
+00:01:58,507 --> 00:02:01,120
+That's seven rounds, and fourteen NADPH.
+
+34
+00:02:01,120 --> 00:02:02,818
+At sixteen, Palma is free!
+
+35
+00:02:03,968 --> 00:02:07,851
+Quick check. Which enzyme is the main switch of fatty acid synthesis?
+
+36
+00:02:12,851 --> 00:02:17,896
+Acetyl-CoA carboxylase. It needs biotin, and it makes malonyl-CoA.
+
+37
+00:02:20,046 --> 00:02:24,509
+Where do all these NADPH come from? Most of them come from the pentose
+
+38
+00:02:24,509 --> 00:02:27,506
+phosphate pathway. Some come from malic enzyme.
+
+39
+00:02:27,506 --> 00:02:31,841
+Later, other enzymes can make Palma longer, or put in a double bond.
+
+40
+00:02:31,841 --> 00:02:35,348
+But they can't put one near the far end, the omega end.
+
+41
+00:02:35,348 --> 00:02:38,473
+So we can't make omega-3 and omega-6 fatty acids.
+
+42
+00:02:38,473 --> 00:02:43,063
+They must come from food. Without them, the skin gets dry and scaly, and
+
+43
+00:02:43,063 --> 00:02:44,211
+wounds heal badly.
+
+44
+00:02:45,361 --> 00:02:49,083
+A free fatty acid is like soap. Too many of them harm the cell.
+
+45
+00:02:49,083 --> 00:02:52,510
+So three are tied to one glycerol. This is a triglyceride.
+
+46
+00:02:52,510 --> 00:02:56,173
+The liver packs them into VLDL, and sends them into the blood.
+
+47
+00:02:56,173 --> 00:02:58,477
+That's the milk in the blood of Hannes!
+
+48
+00:02:58,477 --> 00:03:02,790
+At the fat cell, lipoprotein lipase cuts them, and the fatty acids go in.
+
+49
+00:03:02,790 --> 00:03:06,748
+There, they're tied to glycerol again. But a fat cell must make its
+
+50
+00:03:06,748 --> 00:03:10,766
+glycerol phosphate from glucose. So to store fat, it needs sugar and
+
+51
+00:03:10,766 --> 00:03:11,238
+insulin.
+
+52
+00:03:12,388 --> 00:03:16,197
+And when you fast? Insulin falls. Glucagon and adrenaline rise.
+
+53
+00:03:16,197 --> 00:03:19,764
+Now lipases in the fat cell wake up. The most famous one is
+
+54
+00:03:19,764 --> 00:03:23,936
+hormone-sensitive lipase. They cut the fatty acids off, one after the
+
+55
+00:03:23,936 --> 00:03:28,229
+other. Fatty acids can't swim in blood, so they ride on albumin, to the
+
+56
+00:03:28,229 --> 00:03:32,461
+heart, the muscles, and the liver. Glycerol swims alone, and the liver
+
+57
+00:03:32,461 --> 00:03:36,874
+makes new sugar from it. And insulin? Even a little of it stops all this.
+
+58
+00:03:38,024 --> 00:03:42,444
+Now the most beautiful trick. A cell shouldn't build fat and burn fat at
+
+59
+00:03:42,444 --> 00:03:45,452
+the same time. Fat is burned in the mitochondria.
+
+60
+00:03:45,452 --> 00:03:49,750
+And the door there is called CPT one. Malonyl-CoA, the building block,
+
+61
+00:03:49,750 --> 00:03:53,678
+locks this door! So while Palma grows, nobody burns her sisters.
+
+62
+00:03:53,678 --> 00:03:57,853
+When the building stops, malonyl-CoA disappears, and the door opens.
+
+63
+00:03:57,853 --> 00:04:01,475
+One molecule, two orders: build here, and don't burn there.
+
+64
+00:04:02,625 --> 00:04:06,822
+Quick check. Which molecule locks the door of the mitochondria for long
+
+65
+00:04:06,822 --> 00:04:07,531
+fatty acids?
+
+66
+00:04:12,532 --> 00:04:16,814
+Malonyl-CoA. So building and burning never run at full speed together.
+
+67
+00:04:18,963 --> 00:04:23,587
+Back to Hannes. Cola is full of sugar, and half of it is fructose, which
+
+68
+00:04:23,587 --> 00:04:26,091
+runs past the main brake of glycolysis.
+
+69
+00:04:26,091 --> 00:04:30,908
+So his insulin is high all day, there's a lot of citrate, and the switch is
+
+70
+00:04:30,908 --> 00:04:33,412
+always on. His liver builds and builds.
+
+71
+00:04:33,412 --> 00:04:36,173
+A part of the fat stays there: fatty liver.
+
+72
+00:04:36,173 --> 00:04:40,733
+The rest fills his blood. If triglycerides rise above one thousand, the
+
+73
+00:04:40,733 --> 00:04:43,751
+pancreas can get inflamed. That's an emergency!
+
+74
+00:04:43,751 --> 00:04:48,439
+The best treatment is cheap: water instead of cola, and a long walk every
+
+75
+00:04:48,439 --> 00:04:51,264
+day. Three months later, his blood is clear.
+
+76
+00:04:52,414 --> 00:04:55,516
+Quick check. Why does a fat cell need glucose to store fat?
+
+77
+00:05:00,515 --> 00:05:04,773
+To make glycerol phosphate. Fat cells can hardly use free glycerol.
+
+78
+00:05:06,923 --> 00:05:11,577
+Now, three patients. Case one. For two months, a man has been fed only
+
+79
+00:05:11,577 --> 00:05:16,297
+through a vein, without any fat. Now his skin is dry and scaly, and his
+
+80
+00:05:16,297 --> 00:05:19,089
+hair falls out. Which molecule is missing?
+
+81
+00:05:24,089 --> 00:05:28,960
+Linoleic acid. It's an omega-6 fatty acid, and the body can't make it.
+
+82
+00:05:31,110 --> 00:05:35,001
+Case two. A bodybuilder drinks ten raw egg whites every day.
+
+83
+00:05:35,001 --> 00:05:38,827
+Now he has a rash around his mouth, and his hair gets thin.
+
+84
+00:05:38,827 --> 00:05:43,496
+Raw egg white holds on to one vitamin. Which enzyme of fat building gets
+
+85
+00:05:43,496 --> 00:05:43,820
+weak?
+
+86
+00:05:48,820 --> 00:05:52,803
+Acetyl-CoA carboxylase. The missing vitamin is biotin.
+
+87
+00:05:52,803 --> 00:05:54,351
+Cooked eggs are fine.
+
+88
+00:05:56,502 --> 00:05:59,227
+Case three. A woman can't take statins.
+
+89
+00:05:59,227 --> 00:06:02,931
+She gets bempedoic acid. It blocks ATP citrate lyase.
+
+90
+00:06:02,931 --> 00:06:05,517
+What does her liver cell get less of?
+
+91
+00:06:10,518 --> 00:06:15,809
+Acetyl-CoA in the cytosol. It's also the building block of cholesterol, so
+
+92
+00:06:15,809 --> 00:06:16,810
+her LDL falls.
+
+93
+00:06:18,960 --> 00:06:23,549
+So remember Palma. The ship: citrate carries the carbons out.
+
+94
+00:06:23,549 --> 00:06:27,159
+The switch: acetyl-CoA carboxylase, with biotin.
+
+95
+00:06:27,159 --> 00:06:31,597
+The machine: seven rounds, fourteen NADPH, sixteen carbons.
+
+96
+00:06:31,597 --> 00:06:36,787
+The store: triglyceride in the fat cell, and insulin keeps it closed.
+
+97
+00:06:36,787 --> 00:06:39,570
+The lock: malonyl-CoA closes CPT one.
+
+98
+00:06:40,070 --> 00:06:45,058
+This is MedPath Academy. Next: a child with a lot of fat, who can't burn
+
+99
+00:06:45,058 --> 00:06:47,622
+it. And a cable car that saves lives.
