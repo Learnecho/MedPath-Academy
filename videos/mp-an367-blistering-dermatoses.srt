@@ -1,0 +1,587 @@
+1
+00:00:00,450 --> 00:00:03,057
+She hasn't eaten a real meal in three months.
+
+2
+00:00:03,057 --> 00:00:05,839
+Her mouth is full of sores. A rinse didn't help.
+
+3
+00:00:05,839 --> 00:00:08,388
+This morning, there's a blister on her back.
+
+4
+00:00:08,388 --> 00:00:11,749
+She touches it, and it breaks. Her neighbor is eighty-two.
+
+5
+00:00:11,749 --> 00:00:15,747
+He has blisters, too. But his are big and hard, like little balloons.
+
+6
+00:00:15,747 --> 00:00:19,919
+Two people, two kinds of blisters. Why does one break, and the other one
+
+7
+00:00:19,919 --> 00:00:20,209
+stay?
+
+8
+00:00:20,709 --> 00:00:24,995
+Meet Riva. She's a rivet. She holds your skin cells together, day and
+
+9
+00:00:24,995 --> 00:00:28,225
+night. And here's her secret. Ask only one question:
+
+10
+00:00:28,225 --> 00:00:32,449
+which rivet is broken? Then you know the blister, the mouth, and the
+
+11
+00:00:32,449 --> 00:00:34,002
+treatment. Hold on tight!
+
+12
+00:00:35,152 --> 00:00:39,437
+First, the map. Your skin is a brick wall, and three things hold it
+
+13
+00:00:39,437 --> 00:00:42,060
+together. Number one, between the bricks:
+
+14
+00:00:42,060 --> 00:00:45,770
+desmosomes. That's Riva! Her hands are called desmogleins.
+
+15
+00:00:45,770 --> 00:00:50,247
+Desmoglein one is strong at the top. Desmoglein three is strong at the
+
+16
+00:00:50,247 --> 00:00:54,724
+bottom, and in the mouth. Number two: the lowest brick is glued to the
+
+17
+00:00:54,724 --> 00:00:58,178
+floor. That's the hemidesmosome, with BP180 and BP230.
+
+18
+00:00:58,178 --> 00:01:01,440
+And number three, under the floor, there are ropes:
+
+19
+00:01:01,440 --> 00:01:05,214
+collagen seven. Now the rule. Is the split inside the wall?
+
+20
+00:01:05,214 --> 00:01:08,924
+Then the roof is thin. The blister is soft, and it breaks.
+
+21
+00:01:08,924 --> 00:01:12,250
+Is the split under the wall? Then the roof is thick.
+
+22
+00:01:12,250 --> 00:01:14,489
+The blister is tense, and it stays.
+
+23
+00:01:15,639 --> 00:01:20,009
+Disease one: pemphigus vulgaris. The body makes IgG antibodies against
+
+24
+00:01:20,009 --> 00:01:23,942
+desmoglein three, and later, often against desmoglein one, too.
+
+25
+00:01:23,942 --> 00:01:28,000
+Riva lets go! The bricks float apart. That's called acantholysis.
+
+26
+00:01:28,000 --> 00:01:30,435
+The split is just above the lowest row.
+
+27
+00:01:30,435 --> 00:01:34,430
+So the bottom cells stand there alone, like a row of tombstones.
+
+28
+00:01:34,430 --> 00:01:38,988
+The mouth needs desmoglein three. So it often starts in the mouth, months
+
+29
+00:01:38,988 --> 00:01:43,420
+before the skin. The blisters are soft, and mostly you see raw, painful
+
+30
+00:01:43,420 --> 00:01:46,354
+spots. Push the skin beside one, and it slides:
+
+31
+00:01:46,354 --> 00:01:50,412
+the Nikolsky sign. Now hold the skin under the fluorescence lamp.
+
+32
+00:01:50,412 --> 00:01:54,221
+The antibodies glow around every single cell, like a fishnet!
+
+33
+00:01:54,221 --> 00:01:56,655
+The treatment? Steroids, and rituximab.
+
+34
+00:01:56,655 --> 00:02:00,027
+It removes the B cells, the factory of the antibodies.
+
+35
+00:02:00,027 --> 00:02:04,397
+Without treatment, most people died, from infection and loss of fluid.
+
+36
+00:02:05,547 --> 00:02:09,784
+Now a riddle. In pemphigus foliaceus, only desmoglein one is attacked.
+
+37
+00:02:09,784 --> 00:02:12,931
+The split is very high, right under the horny layer.
+
+38
+00:02:12,931 --> 00:02:17,410
+So you hardly ever see a blister. You see crusts and scales, on the scalp,
+
+39
+00:02:17,410 --> 00:02:19,771
+the face, and the chest. And the mouth?
+
+40
+00:02:19,771 --> 00:02:23,947
+It's perfect! Why? In the mouth, desmoglein three does the job alone.
+
+41
+00:02:23,947 --> 00:02:26,913
+It compensates. And a germ knows this trick, too.
+
+42
+00:02:26,913 --> 00:02:30,908
+Some Staph bacteria make a toxin that cuts exactly desmoglein one.
+
+43
+00:02:30,908 --> 00:02:33,753
+In a small child, it travels through the blood:
+
+44
+00:02:33,753 --> 00:02:38,111
+staphylococcal scalded skin syndrome. The skin peels off in thin sheets,
+
+45
+00:02:38,111 --> 00:02:41,137
+but the mouth is fine, and it heals without scars.
+
+46
+00:02:41,137 --> 00:02:45,435
+Compare that with TEN: usually an adult, a drug, the whole epidermis is
+
+47
+00:02:45,435 --> 00:02:49,127
+dead, and the mouth is raw. And there's one dangerous cousin:
+
+48
+00:02:49,127 --> 00:02:53,606
+paraneoplastic pemphigus. Terrible sores in the mouth, and a hidden tumor,
+
+49
+00:02:53,606 --> 00:02:56,996
+often a lymphoma. It can even destroy the small airways.
+
+50
+00:02:58,146 --> 00:03:01,551
+Quick check. A man has crusts on his scalp and his chest.
+
+51
+00:03:01,551 --> 00:03:04,957
+His mouth is perfectly normal. Which protein is attacked?
+
+52
+00:03:09,957 --> 00:03:14,073
+Desmoglein one. In the mouth, desmoglein three holds the wall alone.
+
+53
+00:03:16,223 --> 00:03:21,101
+Now we go down to the floor. Bullous pemphigoid is the most common one, and
+
+54
+00:03:21,101 --> 00:03:24,223
+it's a disease of old age. IgG attacks the glue:
+
+55
+00:03:24,223 --> 00:03:28,385
+BP180 and BP230. So the whole epidermis lifts off, in one piece.
+
+56
+00:03:28,385 --> 00:03:31,767
+The roof is thick, and the blister is big and tense.
+
+57
+00:03:31,767 --> 00:03:36,579
+Push beside it, and nothing slides. It often starts with weeks of terrible
+
+58
+00:03:36,579 --> 00:03:40,286
+itching, and red plaques, before the first blister comes.
+
+59
+00:03:40,286 --> 00:03:43,278
+The mouth is usually fine. And under the lamp?
+
+60
+00:03:43,278 --> 00:03:46,465
+One straight line of IgG and C3, along the floor.
+
+61
+00:03:46,465 --> 00:03:51,277
+Who gets it? Often people with Parkinson's disease, dementia, or a stroke.
+
+62
+00:03:51,277 --> 00:03:54,984
+And ask for one kind of drug: the gliptins, for diabetes.
+
+63
+00:03:54,984 --> 00:03:59,667
+Stop them! Then a strong steroid cream on the skin often works well, and
+
+64
+00:03:59,667 --> 00:04:01,423
+it's safer than many pills.
+
+65
+00:04:02,573 --> 00:04:05,238
+Pemphigoid has three cousins. Cousin one:
+
+66
+00:04:05,238 --> 00:04:08,097
+mucous membrane pemphigoid. It leaves scars!
+
+67
+00:04:08,097 --> 00:04:12,907
+The gums are raw. And in the eye, the lid grows together with the eyeball.
+
+68
+00:04:12,907 --> 00:04:16,221
+She can go blind, so she needs an eye doctor, fast.
+
+69
+00:04:16,221 --> 00:04:20,835
+Cousin two: linear IgA disease. Again, one straight line, but it's IgA.
+
+70
+00:04:20,835 --> 00:04:24,345
+The blisters stand in a ring, like a string of pearls.
+
+71
+00:04:24,345 --> 00:04:28,244
+In children, near the groin. In adults, think of vancomycin.
+
+72
+00:04:28,244 --> 00:04:31,234
+Cousin three: epidermolysis bullosa acquisita.
+
+73
+00:04:31,234 --> 00:04:34,159
+Here, the ropes are attacked: collagen seven.
+
+74
+00:04:34,159 --> 00:04:38,708
+She gets blisters after every small bump, on the hands and the elbows.
+
+75
+00:04:38,708 --> 00:04:42,088
+They leave scars and tiny white cysts, called milia.
+
+76
+00:04:42,088 --> 00:04:46,442
+How do you tell it from pemphigoid? Split the skin with salt water.
+
+77
+00:04:46,442 --> 00:04:49,692
+Light on the roof: pemphigoid. Light on the floor:
+
+78
+00:04:49,692 --> 00:04:53,461
+collagen seven. And some babies are born with weak rivets.
+
+79
+00:04:53,461 --> 00:04:55,996
+That's inherited epidermolysis bullosa.
+
+80
+00:04:55,996 --> 00:04:59,245
+Weak keratin: the split is inside the lowest cell.
+
+81
+00:04:59,245 --> 00:05:02,365
+Weak laminin: at the floor. Weak collagen seven:
+
+82
+00:05:02,365 --> 00:05:06,524
+below it, with bad scars, and later, a high risk of skin cancer.
+
+83
+00:05:07,674 --> 00:05:11,387
+And now, the worst itch of all: dermatitis herpetiformis.
+
+84
+00:05:11,387 --> 00:05:15,881
+Small blisters in groups, on the elbows, the knees, and the buttocks.
+
+85
+00:05:15,881 --> 00:05:20,050
+But you rarely see them, because he has scratched them all open.
+
+86
+00:05:20,050 --> 00:05:22,721
+And the cause? It's in his bread! Gluten.
+
+87
+00:05:22,721 --> 00:05:27,410
+The body makes IgA against transglutaminase, and it lands on the tips of
+
+88
+00:05:27,410 --> 00:05:31,970
+the papillae, in little grains. Neutrophils rush in, and they lift the
+
+89
+00:05:31,970 --> 00:05:36,725
+skin. So nearly every patient has celiac disease, too, even without belly
+
+90
+00:05:36,725 --> 00:05:39,395
+pain. Dapsone stops the itch within days.
+
+91
+00:05:39,395 --> 00:05:44,215
+But test for G6PD first! And only a gluten-free diet heals the gut and the
+
+92
+00:05:44,215 --> 00:05:46,951
+skin. It also lowers the risk of lymphoma.
+
+93
+00:05:48,101 --> 00:05:51,206
+Quick check. He's eighty-two, and he takes a gliptin.
+
+94
+00:05:51,206 --> 00:05:54,370
+Itchy plaques for weeks, and then big, tense blisters.
+
+95
+00:05:54,370 --> 00:05:55,776
+What does the lamp show?
+
+96
+00:06:00,776 --> 00:06:04,233
+A straight line of IgG and C3, along the floor.
+
+97
+00:06:04,233 --> 00:06:05,630
+Bullous pemphigoid.
+
+98
+00:06:07,780 --> 00:06:10,479
+And here's a blister without any antibody.
+
+99
+00:06:10,479 --> 00:06:14,528
+The skin on the backs of her hands breaks at the smallest bump.
+
+100
+00:06:14,528 --> 00:06:17,870
+Blisters, scars, milia, and more hair on her cheeks.
+
+101
+00:06:17,870 --> 00:06:21,854
+But only where the sun shines! That's porphyria cutanea tarda.
+
+102
+00:06:21,854 --> 00:06:26,289
+In the liver, one enzyme is too weak: uroporphyrinogen decarboxylase.
+
+103
+00:06:26,289 --> 00:06:30,787
+So porphyrins pile up. The sunlight hits them, and they burn the skin.
+
+104
+00:06:30,787 --> 00:06:34,001
+Her urine can be dark, like tea. What wakes it up?
+
+105
+00:06:34,001 --> 00:06:37,535
+Hepatitis C, HIV, alcohol, estrogen, and too much iron.
+
+106
+00:06:37,535 --> 00:06:41,327
+So check the iron and the viruses! The treatment is simple:
+
+107
+00:06:41,327 --> 00:06:44,090
+protection from the sun, and letting blood.
+
+108
+00:06:44,090 --> 00:06:48,653
+Every bag of blood takes iron out. Or a low dose of hydroxychloroquine.
+
+109
+00:06:48,653 --> 00:06:53,280
+And no attacks of belly pain here! Those belong to the acute porphyrias.
+
+110
+00:06:54,430 --> 00:06:57,385
+So how do you prove it? Take two pieces of skin.
+
+111
+00:06:57,385 --> 00:07:01,017
+Piece one: the edge of a fresh blister, for the microscope.
+
+112
+00:07:01,017 --> 00:07:03,664
+It shows you where the split is. Piece two:
+
+113
+00:07:03,664 --> 00:07:06,804
+normal-looking skin, right beside it, for the lamp.
+
+114
+00:07:06,804 --> 00:07:11,298
+Why not the blister itself? Because there, the inflammation has destroyed
+
+115
+00:07:11,298 --> 00:07:15,669
+the antibodies. A blood test can count them, and warn you of a relapse.
+
+116
+00:07:15,669 --> 00:07:18,808
+And don't get fooled! Grouped blisters on red skin:
+
+117
+00:07:18,808 --> 00:07:21,271
+herpes. Honey-colored crusts in a child:
+
+118
+00:07:21,271 --> 00:07:24,657
+impetigo. Blisters in a strange shape: contact allergy.
+
+119
+00:07:24,657 --> 00:07:29,151
+And there are three alarms: dark skin that hurts, a raw mouth with fever,
+
+120
+00:07:29,151 --> 00:07:33,521
+and a red eye. Open skin loses water, heat, and protein, and germs walk
+
+121
+00:07:33,521 --> 00:07:36,415
+right in. So don't wait. Get help the same day!
+
+122
+00:07:37,565 --> 00:07:42,005
+Quick check. A baby has a fever, and his skin peels off in thin sheets.
+
+123
+00:07:42,005 --> 00:07:44,632
+His mouth is normal. What cuts the rivets?
+
+124
+00:07:49,632 --> 00:07:52,329
+A Staph toxin. It cuts desmoglein one.
+
+125
+00:07:54,479 --> 00:07:57,090
+Three patients. Case one. She's forty-eight.
+
+126
+00:07:57,090 --> 00:08:01,183
+She's had sores in her mouth for three months, and now there are soft
+
+127
+00:08:01,183 --> 00:08:04,446
+blisters on her back. The skin slides when you push it.
+
+128
+00:08:04,446 --> 00:08:05,870
+What does the lamp show?
+
+129
+00:08:10,869 --> 00:08:15,094
+A fishnet around the cells. It's pemphigus vulgaris, with antibodies
+
+130
+00:08:15,094 --> 00:08:16,647
+against desmoglein three.
+
+131
+00:08:18,797 --> 00:08:23,331
+Case two. He's thirty-six. His elbows and his buttocks itch like crazy.
+
+132
+00:08:23,331 --> 00:08:27,419
+He also has loose stools and low iron. What must he stop eating?
+
+133
+00:08:32,419 --> 00:08:36,478
+Gluten. It's dermatitis herpetiformis, with celiac disease.
+
+134
+00:08:38,628 --> 00:08:41,903
+Case three. She drinks a lot, and she has hepatitis C.
+
+135
+00:08:41,903 --> 00:08:46,450
+Every summer, she gets blisters on the backs of her hands, and her urine is
+
+136
+00:08:46,450 --> 00:08:49,179
+dark. Her iron is high. How do you treat her?
+
+137
+00:08:54,179 --> 00:08:56,737
+Let blood, and protect her from the sun.
+
+138
+00:08:56,737 --> 00:09:00,317
+And treat the hepatitis C. It's porphyria cutanea tarda.
+
+139
+00:09:02,467 --> 00:09:05,802
+Riva's list. Soft blisters and a sore mouth:
+
+140
+00:09:05,802 --> 00:09:10,123
+pemphigus vulgaris, a fishnet. Crusts and a normal mouth:
+
+141
+00:09:10,123 --> 00:09:13,686
+desmoglein one. Big, tense blisters in old age:
+
+142
+00:09:13,686 --> 00:09:17,097
+pemphigoid, a line. Terrible itch and gluten:
+
+143
+00:09:17,097 --> 00:09:20,280
+grains of IgA. Ropes torn: collagen seven.
+
+144
+00:09:20,280 --> 00:09:22,100
+Sun and iron: porphyria.
+
+145
+00:09:22,600 --> 00:09:26,411
+This is MedPath Academy. And the woman with the sore mouth?
+
+146
+00:09:26,411 --> 00:09:30,222
+After rituximab, she bit into an apple, with a loud crunch.
+
+147
+00:09:30,222 --> 00:09:33,323
+Next: when the sun leaves its mark. Skin cancer!
