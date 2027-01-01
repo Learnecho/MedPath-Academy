@@ -1,0 +1,511 @@
+1
+00:00:00,450 --> 00:00:03,330
+He's fifty-eight, and there's a lump in his thigh.
+
+2
+00:00:03,330 --> 00:00:05,923
+It doesn't hurt. Just fat, says his neighbor.
+
+3
+00:00:05,923 --> 00:00:08,803
+Cut it out, says his friend, it takes ten minutes!
+
+4
+00:00:08,803 --> 00:00:11,683
+And that could be the biggest mistake of his life.
+
+5
+00:00:11,683 --> 00:00:16,004
+One wrong cut can cost him the leg. So how do you tell a harmless lump from
+
+6
+00:00:16,004 --> 00:00:16,925
+a dangerous one?
+
+7
+00:00:17,425 --> 00:00:21,371
+Meet Milly. She's a tape measure, and she has four questions.
+
+8
+00:00:21,371 --> 00:00:24,800
+Is it bigger than five centimeters? Does it sit deep?
+
+9
+00:00:24,800 --> 00:00:28,099
+Is it growing? Did it come back? One yes is enough!
+
+10
+00:00:28,099 --> 00:00:31,722
+Then: an MRI, and a planned biopsy, in a sarcoma center.
+
+11
+00:00:31,722 --> 00:00:33,274
+Never just shell it out!
+
+12
+00:00:34,424 --> 00:00:38,207
+Why so strict? Harmless lumps are a hundred times more common.
+
+13
+00:00:38,207 --> 00:00:42,111
+Lipomas, cysts, a ganglion at the wrist, hard cords in the palm.
+
+14
+00:00:42,111 --> 00:00:46,381
+They're small and soft, they sit under the skin, and you can push them
+
+15
+00:00:46,381 --> 00:00:50,468
+around. But a sarcoma grows deep in the thigh, or behind the belly.
+
+16
+00:00:50,468 --> 00:00:53,274
+There's a lot of room, so it grows in silence.
+
+17
+00:00:53,274 --> 00:00:56,629
+And it has a trick! It looks as if it had a nice shell.
+
+18
+00:00:56,629 --> 00:01:01,082
+But the shell is full of tumor cells. Cut along the shell, and you spread
+
+19
+00:01:01,082 --> 00:01:05,657
+them everywhere. So the surgeon takes it out with a coat of healthy tissue.
+
+20
+00:01:05,657 --> 00:01:06,938
+That's a wide margin.
+
+21
+00:01:08,088 --> 00:01:11,975
+Family one: fat. The lipoma is soft, slow, and harmless.
+
+22
+00:01:11,975 --> 00:01:17,180
+It's the most common of them all. Its deep twin has thick walls inside, and
+
+23
+00:01:17,180 --> 00:01:22,386
+far too many copies of one gene: MDM2. That one pushes away the guard, p53.
+
+24
+00:01:22,386 --> 00:01:25,786
+In the leg, we call it atypical lipomatous tumor.
+
+25
+00:01:25,786 --> 00:01:29,257
+Behind the belly, well-differentiated liposarcoma.
+
+26
+00:01:29,257 --> 00:01:33,352
+It comes back, but it doesn't travel. Unless it turns wild:
+
+27
+00:01:33,352 --> 00:01:37,863
+dedifferentiated! Then it can spread. The cell to look for is the
+
+28
+00:01:37,863 --> 00:01:41,541
+lipoblast: drops of fat press dents into its nucleus.
+
+29
+00:01:41,541 --> 00:01:46,400
+And there are two more: myxoid liposarcoma, full of jelly, with a gene
+
+30
+00:01:46,400 --> 00:01:49,384
+swap, and the pleomorphic one, the wildest.
+
+31
+00:01:50,534 --> 00:01:53,118
+Family two: fibers. Here, looks can lie!
+
+32
+00:01:53,118 --> 00:01:57,575
+Nodular fasciitis: a lump on the forearm that grows within two weeks.
+
+33
+00:01:57,575 --> 00:02:00,159
+Under the microscope, it looks terrible.
+
+34
+00:02:00,159 --> 00:02:03,130
+But it's benign, and it can go away by itself.
+
+35
+00:02:03,130 --> 00:02:07,522
+The desmoid plays the opposite trick. It never spreads to the lungs.
+
+36
+00:02:07,522 --> 00:02:11,334
+But it creeps into everything around it, and it comes back.
+
+37
+00:02:11,334 --> 00:02:14,305
+It grows in the belly wall, after a pregnancy.
+
+38
+00:02:14,305 --> 00:02:17,599
+Or in the gut, in families with hundreds of polyps:
+
+39
+00:02:17,599 --> 00:02:22,379
+that's the gene APC. And a hard plate in the skin of the chest, for years?
+
+40
+00:02:22,379 --> 00:02:25,480
+DFSP. It grows through the fat like a honeycomb.
+
+41
+00:02:25,480 --> 00:02:29,678
+Two genes melt together, so the cell makes its own growth signal.
+
+42
+00:02:29,678 --> 00:02:31,164
+And imatinib blocks it!
+
+43
+00:02:32,314 --> 00:02:37,064
+Quick check. Two years after her pregnancy, a hard lump grows in her belly
+
+44
+00:02:37,064 --> 00:02:40,787
+wall. The cells look calm, but they creep into the muscle.
+
+45
+00:02:40,787 --> 00:02:42,264
+Can it send metastases?
+
+46
+00:02:47,264 --> 00:02:50,971
+No. A desmoid never travels. But it creeps, and it comes back.
+
+47
+00:02:53,121 --> 00:02:56,033
+Family three: muscle. Smooth muscle first.
+
+48
+00:02:56,033 --> 00:03:00,332
+The good one is the leiomyoma, like the fibroid in the uterus.
+
+49
+00:03:00,332 --> 00:03:04,215
+Long cells in crossing bundles, with nuclei like cigars.
+
+50
+00:03:04,215 --> 00:03:09,207
+The bad one is the leiomyosarcoma: wild nuclei, many divisions, and dead
+
+51
+00:03:09,207 --> 00:03:14,338
+areas. It loves the space behind the belly, the uterus, and the big veins.
+
+52
+00:03:14,338 --> 00:03:19,330
+And in the stomach, there's one that looks the same, but isn't muscle at
+
+53
+00:03:19,330 --> 00:03:23,213
+all: GIST! It comes from the pacemaker cells of the gut.
+
+54
+00:03:23,213 --> 00:03:26,264
+Its engine is called KIT, and it's stuck on.
+
+55
+00:03:26,264 --> 00:03:30,840
+CD117 and DOG1 are positive. And imatinib switches the engine off.
+
+56
+00:03:31,990 --> 00:03:35,518
+In children, it's skeletal muscle: rhabdomyosarcoma.
+
+57
+00:03:35,518 --> 00:03:39,181
+It's the most common soft tissue sarcoma of childhood.
+
+58
+00:03:39,181 --> 00:03:44,133
+Its name tags are desmin and myogenin. The embryonal type comes in little
+
+59
+00:03:44,133 --> 00:03:47,457
+ones. Behind the eye, so the eye gets pushed out.
+
+60
+00:03:47,457 --> 00:03:51,323
+In the bladder. Or in the vagina, like a bunch of grapes:
+
+61
+00:03:51,323 --> 00:03:56,343
+botryoid! The alveolar type comes in older children, in the arms and legs.
+
+62
+00:03:56,343 --> 00:03:59,057
+Two genes melt together: PAX3 and FOXO1.
+
+63
+00:03:59,057 --> 00:04:02,448
+That one is more dangerous. But there's good news:
+
+64
+00:04:02,448 --> 00:04:03,941
+chemo works well here.
+
+65
+00:04:05,091 --> 00:04:08,753
+Quick check. A tumor in the wall of the stomach.
+
+66
+00:04:08,753 --> 00:04:11,805
+Long cells. CD117 and DOG1 are positive.
+
+67
+00:04:11,805 --> 00:04:14,475
+Which drug switches its engine off?
+
+68
+00:04:19,476 --> 00:04:22,219
+Imatinib. It's a GIST, and it runs on KIT.
+
+69
+00:04:24,369 --> 00:04:27,770
+Family four: the gene swappers. Synovial sarcoma:
+
+70
+00:04:27,770 --> 00:04:32,699
+a young adult, and a lump near the knee or the foot, slowly, for years.
+
+71
+00:04:32,699 --> 00:04:36,378
+The name is a lie! It doesn't come from the synovium.
+
+72
+00:04:36,378 --> 00:04:39,848
+Chromosome X and chromosome eighteen swap a piece:
+
+73
+00:04:39,848 --> 00:04:43,805
+SS18 meets SSX. You see long cells, and sometimes glands.
+
+74
+00:04:43,805 --> 00:04:46,859
+It can reach the lungs even ten years later.
+
+75
+00:04:46,859 --> 00:04:50,955
+And it goes to lymph nodes, too. That's rare for a sarcoma!
+
+76
+00:04:50,955 --> 00:04:55,189
+Two others do that as well. Epithelioid sarcoma, in the hand:
+
+77
+00:04:55,189 --> 00:04:58,937
+it has lost INI1. And clear cell sarcoma, at the foot:
+
+78
+00:04:58,937 --> 00:05:00,673
+it looks like a melanoma.
+
+79
+00:05:01,823 --> 00:05:04,909
+Family five: vessels. The strawberry on a baby:
+
+80
+00:05:04,909 --> 00:05:08,718
+a hemangioma. It grows for months, and then it fades away.
+
+81
+00:05:08,718 --> 00:05:11,871
+Violet spots on a man with AIDS: Kaposi sarcoma.
+
+82
+00:05:11,871 --> 00:05:15,877
+A virus makes it: HHV-8. Treat the HIV, and it often shrinks.
+
+83
+00:05:15,877 --> 00:05:19,685
+And a bruise on the head of an old man, that doesn't heal?
+
+84
+00:05:19,685 --> 00:05:24,545
+Angiosarcoma! Also after radiation. Or in an arm that has been swollen for
+
+85
+00:05:24,545 --> 00:05:28,223
+years, after breast surgery. This one is very dangerous.
+
+86
+00:05:29,373 --> 00:05:34,328
+Family six: the coat of the nerve. The schwannoma sits beside the nerve, in
+
+87
+00:05:34,328 --> 00:05:39,019
+a shell. So you can peel it off! Crowded areas, loose areas, and nuclei
+
+88
+00:05:39,019 --> 00:05:42,323
+that stand in rows, like soldiers: Verocay bodies.
+
+89
+00:05:42,323 --> 00:05:46,155
+S100 is positive. The neurofibroma grows inside the nerve.
+
+90
+00:05:46,155 --> 00:05:50,847
+You can't peel it off. And a whole bag of worms means neurofibromatosis
+
+91
+00:05:50,847 --> 00:05:55,802
+one. Look for coffee spots, freckles in the armpit, and little bumps on the
+
+92
+00:05:55,802 --> 00:05:59,502
+iris. And what if such a lump suddenly grows, and hurts?
+
+93
+00:05:59,502 --> 00:06:03,863
+Then it has turned bad: a malignant peripheral nerve sheath tumor.
+
+94
+00:06:05,013 --> 00:06:07,531
+And when the cells have no name tag at all?
+
+95
+00:06:07,531 --> 00:06:11,690
+In old people, deep in the thigh: undifferentiated pleomorphic sarcoma.
+
+96
+00:06:11,690 --> 00:06:15,321
+So how dangerous is a sarcoma? Three questions give the grade.
+
+97
+00:06:15,321 --> 00:06:18,191
+How strange are the cells? How many are dividing?
+
+98
+00:06:18,191 --> 00:06:21,119
+How much is dead? Then add the size and the depth.
+
+99
+00:06:21,119 --> 00:06:23,754
+It flies with the blood, mostly to the lungs.
+
+100
+00:06:23,754 --> 00:06:27,913
+So scan the chest! And the treatment: surgery with a wide margin, often
+
+101
+00:06:27,913 --> 00:06:31,544
+radiation, and chemo or a targeted drug for those that listen.
+
+102
+00:06:32,694 --> 00:06:36,494
+Quick check. He has coffee spots on his skin, and many soft lumps.
+
+103
+00:06:36,494 --> 00:06:40,639
+One of them, deep in his thigh, has doubled in two months, and it hurts.
+
+104
+00:06:40,639 --> 00:06:41,618
+What do you fear?
+
+105
+00:06:46,618 --> 00:06:50,626
+A malignant nerve sheath tumor. His neurofibroma has turned bad.
+
+106
+00:06:52,776 --> 00:06:55,719
+Three patients. Case one. A lump in the thigh.
+
+107
+00:06:55,719 --> 00:06:58,406
+Nine centimeters, deep, hard, and growing.
+
+108
+00:06:58,406 --> 00:07:00,901
+It doesn't hurt. What's your next step?
+
+109
+00:07:05,900 --> 00:07:09,561
+MRI, then a planned core biopsy, in a sarcoma center.
+
+110
+00:07:09,561 --> 00:07:10,873
+Don't shell it out!
+
+111
+00:07:13,024 --> 00:07:18,221
+Case two. She's sixty-five. Behind her belly, there's a huge tumor of fat,
+
+112
+00:07:18,221 --> 00:07:20,960
+with thick walls. MDM2 has many copies.
+
+113
+00:07:20,960 --> 00:07:21,733
+What is it?
+
+114
+00:07:26,733 --> 00:07:31,421
+Well-differentiated liposarcoma. It comes back, and it can turn wild.
+
+115
+00:07:33,571 --> 00:07:37,917
+Case three. He's four. Within three weeks, one eye is pushed forward.
+
+116
+00:07:37,917 --> 00:07:41,382
+The biopsy shows small cells, with desmin and myogenin.
+
+117
+00:07:41,382 --> 00:07:42,075
+What is it?
+
+118
+00:07:47,075 --> 00:07:51,046
+Embryonal rhabdomyosarcoma. Name tags of skeletal muscle!
+
+119
+00:07:53,196 --> 00:07:56,956
+Milly's list. Big, deep, growing, or back again:
+
+120
+00:07:56,956 --> 00:08:01,735
+sarcoma center. MDM2: liposarcoma. Creeps, but never travels:
+
+121
+00:08:01,735 --> 00:08:06,827
+desmoid. KIT: GIST, and imatinib. Desmin and myogenin in a child:
+
+122
+00:08:06,827 --> 00:08:10,822
+rhabdomyosarcoma. X and eighteen: synovial sarcoma.
+
+123
+00:08:10,822 --> 00:08:14,113
+Strange, dividing, dead: that's the grade.
+
+124
+00:08:14,613 --> 00:08:17,794
+This is MedPath Academy. And the man with the lump?
+
+125
+00:08:17,794 --> 00:08:21,661
+He didn't listen to his friend. He went to the sarcoma center.
+
+126
+00:08:21,661 --> 00:08:24,281
+The tumor is out, and the leg is still on.
+
+127
+00:08:24,281 --> 00:08:27,587
+Today, he hikes. And his friend carries the backpack!
+
+128
+00:08:27,587 --> 00:08:28,522
+Next: the skin.
