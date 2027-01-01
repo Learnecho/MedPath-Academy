@@ -1,0 +1,459 @@
+1
+00:00:00,450 --> 00:00:04,805
+Luca takes photos at weddings. Eight years ago, he had a fever, a sore
+
+2
+00:00:04,805 --> 00:00:08,973
+throat, and a rash. After two weeks, it was gone, and he forgot it.
+
+3
+00:00:08,973 --> 00:00:12,270
+Now he's tired, and his mouth is full of white spots.
+
+4
+00:00:12,270 --> 00:00:15,007
+The test says H I V. He asks only one thing.
+
+5
+00:00:15,007 --> 00:00:17,496
+How long do I have? And his doctor says:
+
+6
+00:00:17,496 --> 00:00:20,171
+as long as everybody else. If we start now.
+
+7
+00:00:20,671 --> 00:00:24,666
+Meet Celia. She is a helper T cell, the captain of our defense.
+
+8
+00:00:24,666 --> 00:00:28,027
+On her coat, she wears a badge. It's called C D four.
+
+9
+00:00:28,027 --> 00:00:31,071
+And this badge is the door handle for the virus.
+
+10
+00:00:31,071 --> 00:00:35,384
+It gets in, it writes itself into her genes, and it turns her into a
+
+11
+00:00:35,384 --> 00:00:38,998
+factory. And without the captain, the whole team is lost.
+
+12
+00:00:40,148 --> 00:00:45,140
+Let's follow the virus. Step one: it grabs C D four, and a second handle.
+
+13
+00:00:45,140 --> 00:00:48,218
+Step two: it melts into the cell. Step three:
+
+14
+00:00:48,218 --> 00:00:52,184
+its enzyme, reverse transcriptase, turns R N A into D N A.
+
+15
+00:00:52,184 --> 00:00:56,150
+Step four: integrase pastes this D N A into Celia's genes.
+
+16
+00:00:56,150 --> 00:00:59,023
+Step five: she builds long virus proteins.
+
+17
+00:00:59,023 --> 00:01:03,331
+And step six: the protease cuts them, and a new virus is ready.
+
+18
+00:01:03,331 --> 00:01:06,408
+Six steps, and we can block almost every one.
+
+19
+00:01:07,558 --> 00:01:11,872
+But why always drugs together? Reverse transcriptase is a bad copyist.
+
+20
+00:01:11,872 --> 00:01:16,124
+It makes mistakes all the time, in billions of new viruses every day.
+
+21
+00:01:16,124 --> 00:01:19,143
+So against one drug, a survivor is already there.
+
+22
+00:01:19,143 --> 00:01:21,855
+Against a strong team, there is almost none.
+
+23
+00:01:21,855 --> 00:01:26,230
+And the pasted D N A sleeps in quiet cells, where no drug can reach it.
+
+24
+00:01:26,230 --> 00:01:29,064
+So we can control this virus, but not cure it.
+
+25
+00:01:29,064 --> 00:01:31,283
+Stop the tablets, and it comes back.
+
+26
+00:01:32,433 --> 00:01:36,169
+The first group are fake letters. We call them N R T Is:
+
+27
+00:01:36,169 --> 00:01:39,572
+tenofovir, emtricitabine, lamivudine, and abacavir.
+
+28
+00:01:39,572 --> 00:01:43,776
+They have no hand for the next letter. So the D N A chain ends.
+
+29
+00:01:43,776 --> 00:01:48,780
+And three of them, tenofovir, emtricitabine, and lamivudine, also hold down
+
+30
+00:01:48,780 --> 00:01:53,184
+hepatitis B. So if the patient has both, never stop them suddenly.
+
+31
+00:01:53,685 --> 00:01:57,523
+What is their price? Zidovudine, an old one, brings anemia.
+
+32
+00:01:57,523 --> 00:02:01,361
+The old form of tenofovir can hurt the kidney and the bone.
+
+33
+00:02:01,361 --> 00:02:05,915
+The newer form does it less. And abacavir needs a gene test before the
+
+34
+00:02:05,915 --> 00:02:08,583
+first tablet: H L A B fifty seven oh one.
+
+35
+00:02:08,583 --> 00:02:13,267
+If it's positive, never give it. Fever and a rash can come, and a second
+
+36
+00:02:13,267 --> 00:02:14,113
+try can kill.
+
+37
+00:02:15,262 --> 00:02:17,584
+Quick check. A woman should start abacavir.
+
+38
+00:02:17,584 --> 00:02:19,150
+Which test do you need first?
+
+39
+00:02:24,149 --> 00:02:27,139
+The gene test, H L A B fifty seven oh one.
+
+40
+00:02:29,289 --> 00:02:33,381
+The second group stops the paste. Their names end in -tegravir:
+
+41
+00:02:33,381 --> 00:02:36,889
+dolutegravir, and bictegravir. No pasting, no factory.
+
+42
+00:02:36,889 --> 00:02:40,852
+They're strong, and the virus hardly finds a way around them.
+
+43
+00:02:40,852 --> 00:02:45,724
+So today, most people start with one of them, plus one or two fake letters.
+
+44
+00:02:45,724 --> 00:02:48,062
+Often, it's one single tablet a day.
+
+45
+00:02:48,562 --> 00:02:51,924
+Their price? Some weight, a headache, and bad sleep.
+
+46
+00:02:51,924 --> 00:02:55,221
+And metals catch them: calcium, iron, and antacids.
+
+47
+00:02:55,221 --> 00:03:00,005
+So take them apart. With dolutegravir, creatinine climbs a little, but the
+
+48
+00:03:00,005 --> 00:03:04,272
+kidney is fine. And metformin climbs too, so its dose has a limit.
+
+49
+00:03:05,422 --> 00:03:08,949
+The third group sits like a wedge in the copy machine.
+
+50
+00:03:08,949 --> 00:03:12,542
+These are the N N R T Is. Efavirenz brings wild dreams.
+
+51
+00:03:12,542 --> 00:03:15,351
+Rilpivirine needs a meal, and stomach acid.
+
+52
+00:03:15,351 --> 00:03:18,160
+Nevirapine can hurt the skin and the liver.
+
+53
+00:03:18,160 --> 00:03:22,406
+And one small mistake of the virus can make some of them useless.
+
+54
+00:03:22,406 --> 00:03:27,174
+New since April twenty twenty six: doravirine with islatravir, for people
+
+55
+00:03:27,174 --> 00:03:29,591
+whose virus is already under control.
+
+56
+00:03:30,741 --> 00:03:35,051
+The fourth group blocks the protease. Their names end in -navir, like
+
+57
+00:03:35,051 --> 00:03:39,611
+darunavir. New viruses still come out, but they're unripe, and they can't
+
+58
+00:03:39,611 --> 00:03:44,295
+infect. The price: sugar and fats climb, and fat moves from the face to the
+
+59
+00:03:44,295 --> 00:03:48,105
+belly. And darunavir needs a helper, ritonavir or cobicistat.
+
+60
+00:03:48,105 --> 00:03:51,415
+It blocks the liver enzyme, so the drug stays longer.
+
+61
+00:03:51,415 --> 00:03:53,414
+But other drugs stay longer too.
+
+62
+00:03:54,564 --> 00:03:59,429
+Quick check. A man takes darunavir with ritonavir, and a steroid spray for
+
+63
+00:03:59,429 --> 00:04:04,228
+his nose. After three months, his face is round, and his belly has purple
+
+64
+00:04:04,228 --> 00:04:04,951
+lines. Why?
+
+65
+00:04:09,951 --> 00:04:13,996
+Ritonavir blocks the enzyme, so the steroid from the spray piles up.
+
+66
+00:04:16,146 --> 00:04:20,890
+Some drugs guard the door. Maraviroc covers the second handle, CCR five.
+
+67
+00:04:20,890 --> 00:04:24,712
+But some viruses use another one, so test the virus first.
+
+68
+00:04:24,712 --> 00:04:29,258
+Enfuvirtide stops the melting. And lenacapavir holds the shell of the
+
+69
+00:04:29,258 --> 00:04:34,200
+virus, the capsid. It can't open at the right time, and new shells come out
+
+70
+00:04:34,200 --> 00:04:37,890
+wrong. And one dose under the skin lasts for six months.
+
+71
+00:04:39,040 --> 00:04:41,506
+That's why it's so good before contact.
+
+72
+00:04:41,506 --> 00:04:46,123
+We call it PrEP: a daily tablet of tenofovir and emtricitabine, or a shot
+
+73
+00:04:46,123 --> 00:04:50,043
+of cabotegravir every two months, or lenacapavir twice a year.
+
+74
+00:04:50,043 --> 00:04:53,268
+But first, be sure that the H I V test is negative.
+
+75
+00:04:53,268 --> 00:04:57,695
+And after a contact, there's PEP. Start it as soon as possible, within
+
+76
+00:04:57,695 --> 00:05:01,046
+seventy two hours, and take it for twenty eight days.
+
+77
+00:05:01,546 --> 00:05:05,908
+And the best news: a person who takes the tablets, and has no virus in the
+
+78
+00:05:05,908 --> 00:05:08,148
+blood, doesn't pass it on through sex.
+
+79
+00:05:09,298 --> 00:05:13,402
+When C D four falls below two hundred, old germs get their chance.
+
+80
+00:05:13,402 --> 00:05:17,196
+Then, trimethoprim-sulfa protects the lung from Pneumocystis.
+
+81
+00:05:17,196 --> 00:05:21,300
+And below one hundred, it also protects the brain from Toxoplasma.
+
+82
+00:05:21,300 --> 00:05:25,964
+In the first weeks of treatment, the team wakes up, and suddenly sees these
+
+83
+00:05:25,964 --> 00:05:28,452
+old germs. Fever comes, and nodes swell.
+
+84
+00:05:28,452 --> 00:05:32,370
+That's called IRIS. It doesn't mean that the drugs have failed.
+
+85
+00:05:33,520 --> 00:05:37,529
+Quick check. Three hours ago, a nurse hurt herself with a needle from a
+
+86
+00:05:37,529 --> 00:05:39,731
+patient with H I V. What does she need?
+
+87
+00:05:44,731 --> 00:05:47,533
+PEP, right now. Three drugs, for twenty eight days.
+
+88
+00:05:49,684 --> 00:05:53,095
+Back to Luca. His C D four count is one hundred eighty.
+
+89
+00:05:53,095 --> 00:05:55,700
+On the same day, he gets his first tablet:
+
+90
+00:05:55,700 --> 00:05:58,243
+bictegravir, with two fake letters in it.
+
+91
+00:05:58,243 --> 00:06:02,833
+And a second one, to protect his lung. After a month, the virus has fallen
+
+92
+00:06:02,833 --> 00:06:07,113
+a hundred times. After three months, the test can't find it any more.
+
+93
+00:06:07,113 --> 00:06:08,912
+And Celia's team grows again.
+
+94
+00:06:09,413 --> 00:06:13,500
+In June, he's at a wedding again. He takes one photo, and one more.
+
+95
+00:06:13,500 --> 00:06:17,526
+Then, he gives the camera to a friend, and steps into the picture.
+
+96
+00:06:17,526 --> 00:06:19,478
+Because this time, it's his own.
+
+97
+00:06:20,627 --> 00:06:25,227
+Now, three patients. Case one. A man has H I V and hepatitis B.
+
+98
+00:06:25,227 --> 00:06:30,412
+He stops his tablets on his own. Two months later, his eyes are yellow.
+
+99
+00:06:30,412 --> 00:06:30,704
+Why?
+
+100
+00:06:35,703 --> 00:06:39,664
+Tenofovir also held down hepatitis B. Now it flares up.
+
+101
+00:06:41,814 --> 00:06:46,671
+Case two. A woman takes dolutegravir every morning, together with calcium
+
+102
+00:06:46,671 --> 00:06:50,196
+and iron, on an empty stomach. Now the virus is back.
+
+103
+00:06:50,196 --> 00:06:50,462
+Why?
+
+104
+00:06:55,462 --> 00:06:57,329
+The metals catch the drug in the gut.
+
+105
+00:06:59,479 --> 00:07:04,278
+Case three. A man starts H I V drugs. Three weeks later, he has a fever,
+
+106
+00:07:04,278 --> 00:07:08,077
+and his lymph nodes swell. But his virus is falling fast.
+
+107
+00:07:08,077 --> 00:07:08,810
+What is it?
+
+108
+00:07:13,810 --> 00:07:18,022
+IRIS. His defense wakes up. Look for the germ, and go on with the drugs.
+
+109
+00:07:20,172 --> 00:07:24,442
+So remember Celia. Fake letters: abacavir needs the gene test.
+
+110
+00:07:24,442 --> 00:07:28,161
+Integrase blockers: first choice, but not with metals.
+
+111
+00:07:28,161 --> 00:07:31,812
+Protease blockers: ritonavir blocks the liver enzyme.
+
+112
+00:07:31,812 --> 00:07:34,704
+Lenacapavir: the shell, twice a year. PEP:
+
+113
+00:07:34,704 --> 00:07:37,941
+within seventy two hours. Never one drug alone.
+
+114
+00:07:38,441 --> 00:07:42,431
+This is MedPath Academy. Next: an enemy from our own house.
+
+115
+00:07:42,431 --> 00:07:43,851
+Drugs against cancer.
