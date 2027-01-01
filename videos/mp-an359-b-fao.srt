@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:04,864
+Sami is fifteen months old. Yesterday, he had a fever, and he didn't want
+
+2
+00:00:04,864 --> 00:00:08,008
+to eat. This morning, his parents can't wake him up.
+
+3
+00:00:08,008 --> 00:00:12,421
+His blood sugar is twenty-eight. A body without food should burn fat, and
+
+4
+00:00:12,421 --> 00:00:16,231
+make ketones. But in Sami's blood, there are almost no ketones!
+
+5
+00:00:16,231 --> 00:00:18,589
+He has enough fat. Why can't he use it?
+
+6
+00:00:19,089 --> 00:00:23,893
+Fat is burned inside the mitochondria. But there's a wall in front of them.
+
+7
+00:00:23,893 --> 00:00:26,711
+This is Carla. She's carnitine, a cable car.
+
+8
+00:00:26,711 --> 00:00:29,658
+She carries long fatty acids through the wall.
+
+9
+00:00:29,658 --> 00:00:32,989
+Today, we'll ride with her, and watch how fat burns.
+
+10
+00:00:32,989 --> 00:00:35,615
+And we'll find out what's broken in Sami.
+
+11
+00:00:36,764 --> 00:00:40,249
+First, every fatty acid gets a ticket: coenzyme A.
+
+12
+00:00:40,249 --> 00:00:44,987
+This costs as much as two ATP. But with this big ticket, nobody gets
+
+13
+00:00:44,987 --> 00:00:49,866
+through the inner membrane. So at the first station, CPT one takes the
+
+14
+00:00:49,866 --> 00:00:52,862
+ticket off, and Carla takes the fatty acid.
+
+15
+00:00:52,862 --> 00:00:58,019
+She rides through the wall. At the second station, CPT two gives the fatty
+
+16
+00:00:58,019 --> 00:01:01,294
+acid a new ticket. And Carla rides back, empty.
+
+17
+00:01:01,294 --> 00:01:06,382
+CPT one is the slow step. And malonyl-CoA, the building block of new fat,
+
+18
+00:01:06,382 --> 00:01:10,284
+locks it. Short and medium fatty acids don't need Carla.
+
+19
+00:01:10,284 --> 00:01:11,539
+They get in alone.
+
+20
+00:01:12,689 --> 00:01:16,789
+Inside, the burning starts. It's called beta oxidation.
+
+21
+00:01:16,789 --> 00:01:21,784
+It's a circle with four steps. One: take electrons, and fill FADH2.
+
+22
+00:01:21,784 --> 00:01:26,183
+Two: add water. Three: take electrons again, and fill NADH.
+
+23
+00:01:26,183 --> 00:01:31,700
+Four: cut! One acetyl-CoA falls off, and the chain is two carbons shorter.
+
+24
+00:01:31,700 --> 00:01:37,142
+Then the circle starts again. Sixteen carbons need seven rounds, and give
+
+25
+00:01:37,142 --> 00:01:42,138
+eight acetyl-CoA. In the end, that's about one hundred and six ATP.
+
+26
+00:01:42,138 --> 00:01:44,822
+One glucose gives only about thirty.
+
+27
+00:01:45,972 --> 00:01:50,413
+Who lives on fat? The heart loves it. Muscles burn it, when they work for a
+
+28
+00:01:50,413 --> 00:01:54,440
+long time. Red blood cells can't, because they have no mitochondria.
+
+29
+00:01:54,440 --> 00:01:58,526
+And the brain hardly uses it. But in a fast, the liver needs it most.
+
+30
+00:01:58,526 --> 00:02:02,494
+Fat gives energy to make new sugar. And it gives acetyl-CoA to make
+
+31
+00:02:02,494 --> 00:02:06,877
+ketones, the food for the brain. So if fat can't burn, two things go wrong
+
+32
+00:02:06,877 --> 00:02:10,371
+together. Remember these words: low sugar, and low ketones.
+
+33
+00:02:11,521 --> 00:02:15,775
+Quick check. Which enzyme works at the first station, and is locked by
+
+34
+00:02:15,775 --> 00:02:16,504
+malonyl-CoA?
+
+35
+00:02:21,505 --> 00:02:24,595
+CPT one. It's the slow step of fat burning.
+
+36
+00:02:26,745 --> 00:02:31,337
+Back to the circle. Step one has different enzymes for different lengths:
+
+37
+00:02:31,337 --> 00:02:34,356
+for very long, for medium, and for short chains.
+
+38
+00:02:34,356 --> 00:02:37,249
+In Sami, the one for medium chains is missing:
+
+39
+00:02:37,249 --> 00:02:40,331
+MCAD. It's the most common defect of fat burning.
+
+40
+00:02:40,331 --> 00:02:44,546
+His chains get shorter, but at about eight carbons, they get stuck.
+
+41
+00:02:44,546 --> 00:02:49,200
+As long as he eats, nothing happens. But in a night with fever and without
+
+42
+00:02:49,200 --> 00:02:53,855
+food, his glycogen runs out. The liver has no energy for new sugar, and no
+
+43
+00:02:53,855 --> 00:02:58,258
+ketones for the brain. In the past, some of these babies died in their
+
+44
+00:02:58,258 --> 00:02:59,956
+sleep, and nobody knew why.
+
+45
+00:03:01,106 --> 00:03:05,445
+The stuck pieces hang on to Carla. In the blood, we find carnitine with
+
+46
+00:03:05,445 --> 00:03:09,845
+eight carbons. One drop of blood from the heel can show it, in the first
+
+47
+00:03:09,845 --> 00:03:14,123
+days of life. What does Sami need now? Glucose into the vein, at once!
+
+48
+00:03:14,123 --> 00:03:18,645
+And later? Never fast for long. With fever or vomiting, go to the hospital
+
+49
+00:03:18,645 --> 00:03:23,167
+early. And no oil with medium chains. With these rules, most children grow
+
+50
+00:03:23,167 --> 00:03:23,839
+up healthy.
+
+51
+00:03:24,989 --> 00:03:29,011
+Quick check. A child has low blood sugar, and almost no ketones.
+
+52
+00:03:29,011 --> 00:03:31,587
+What's the most likely group of diseases?
+
+53
+00:03:36,587 --> 00:03:40,589
+A defect of fat burning. The other possibility is too much insulin.
+
+54
+00:03:42,739 --> 00:03:45,140
+The other defects follow the same logic.
+
+55
+00:03:45,140 --> 00:03:48,862
+In primary carnitine deficiency, Carla gets lost in the urine.
+
+56
+00:03:48,862 --> 00:03:51,923
+The heart gets big and weak, and so do the muscles.
+
+57
+00:03:51,923 --> 00:03:56,304
+The treatment is carnitine. If CPT two is weak in an adult, muscles break
+
+58
+00:03:56,304 --> 00:04:00,266
+down after long exercise. It hurts, and the urine gets dark brown.
+
+59
+00:04:00,266 --> 00:04:04,347
+And if the enzyme for very long chains is missing, heart and muscles
+
+60
+00:04:04,347 --> 00:04:08,609
+suffer, too. These patients get oil with medium chains, because it goes
+
+61
+00:04:08,609 --> 00:04:09,629
+around the block.
+
+62
+00:04:10,779 --> 00:04:13,426
+Some chains have an odd number of carbons.
+
+63
+00:04:13,426 --> 00:04:15,883
+At the end, a piece with three is left:
+
+64
+00:04:15,883 --> 00:04:18,781
+propionyl-CoA. Some amino acids end here, too.
+
+65
+00:04:18,781 --> 00:04:22,940
+With biotin, it gets one more carbon. With vitamin B12, it becomes
+
+66
+00:04:22,940 --> 00:04:25,586
+succinyl-CoA, and goes into the TCA cycle.
+
+67
+00:04:25,586 --> 00:04:29,114
+If the first enzyme is missing, it's propionic acidemia.
+
+68
+00:04:29,114 --> 00:04:32,769
+If the second one is missing, methylmalonic acid piles up.
+
+69
+00:04:32,769 --> 00:04:37,431
+These newborns vomit, they breathe fast, and they have acid and ammonia in
+
+70
+00:04:37,431 --> 00:04:38,061
+the blood.
+
+71
+00:04:39,211 --> 00:04:43,931
+And two special customers. Very long chains, with more than twenty carbons,
+
+72
+00:04:43,931 --> 00:04:48,524
+are first cut in the peroxisomes. And phytanic acid, from dairy and beef,
+
+73
+00:04:48,524 --> 00:04:52,992
+has a side branch in the way. So first, it must lose one carbon, in the
+
+74
+00:04:52,992 --> 00:04:57,397
+peroxisome. This is alpha oxidation. If it fails, it's Refsum disease:
+
+75
+00:04:57,397 --> 00:05:01,487
+bad sight at night, numb feet, poor balance, and dry, scaly skin.
+
+76
+00:05:01,487 --> 00:05:04,382
+The treatment is a diet without phytanic acid.
+
+77
+00:05:05,532 --> 00:05:09,809
+Quick check. Which vitamin helps to turn methylmalonyl-CoA into
+
+78
+00:05:09,809 --> 00:05:10,692
+succinyl-CoA?
+
+79
+00:05:15,692 --> 00:05:20,881
+Vitamin B12. So methylmalonic acid rises when B12 is missing.
+
+80
+00:05:23,030 --> 00:05:27,614
+Now, three patients. Case one. A student runs his first marathon.
+
+81
+00:05:27,614 --> 00:05:31,633
+The next day, his legs hurt, and his urine is dark brown.
+
+82
+00:05:31,633 --> 00:05:35,582
+Short sprints were never a problem. His CK is very high.
+
+83
+00:05:35,582 --> 00:05:37,062
+Which enzyme is weak?
+
+84
+00:05:42,062 --> 00:05:46,979
+CPT two. In long exercise, muscles need fat, and his can't get in.
+
+85
+00:05:49,128 --> 00:05:53,230
+Case two. A girl of four has a big, weak heart, and weak muscles.
+
+86
+00:05:53,230 --> 00:05:55,880
+The carnitine in her blood is almost zero.
+
+87
+00:05:55,880 --> 00:05:58,594
+It's lost in her urine. What does she need?
+
+88
+00:06:03,594 --> 00:06:06,857
+Carnitine, every day, for life. Her heart can recover.
+
+89
+00:06:09,007 --> 00:06:13,073
+Case three. A boy in Jamaica eats an unripe fruit, called ackee.
+
+90
+00:06:13,073 --> 00:06:16,059
+He vomits, and his blood sugar falls to twenty.
+
+91
+00:06:16,059 --> 00:06:18,664
+What does the poison in this fruit block?
+
+92
+00:06:23,664 --> 00:06:27,897
+The burning of fat. It blocks the first step of the circle, like MCAD
+
+93
+00:06:27,897 --> 00:06:28,572
+deficiency.
+
+94
+00:06:30,722 --> 00:06:36,195
+So remember Carla. The stations: CPT one is the lock, and CPT two gives the
+
+95
+00:06:36,195 --> 00:06:40,428
+ticket back. The circle: electrons, water, electrons, cut.
+
+96
+00:06:40,428 --> 00:06:44,952
+The alarm: low sugar, and low ketones. The most common defect:
+
+97
+00:06:44,952 --> 00:06:48,528
+MCAD, so never fast for long. Three carbons left:
+
+98
+00:06:48,528 --> 00:06:51,739
+biotin, and then B12. Very long or branched:
+
+99
+00:06:51,739 --> 00:06:53,271
+the peroxisome helps.
+
+100
+00:06:53,771 --> 00:06:58,178
+This is MedPath Academy. Next: a girl whose breath smells of fruit.
+
+101
+00:06:58,178 --> 00:07:00,875
+And a rider who brings food to the brain.
