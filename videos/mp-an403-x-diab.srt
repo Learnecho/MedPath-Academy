@@ -1,0 +1,475 @@
+1
+00:00:00,450 --> 00:00:04,873
+Paulo sells ice cream at the beach. But this summer, he drinks five liters
+
+2
+00:00:04,873 --> 00:00:07,203
+of water a day, and he still feels dry.
+
+3
+00:00:07,203 --> 00:00:11,507
+He gets up six times a night. The letters on his price list look blurry.
+
+4
+00:00:11,507 --> 00:00:15,152
+And when he climbs the dunes with his cart, he can't breathe.
+
+5
+00:00:15,152 --> 00:00:18,738
+His blood is full of sugar. And still, his cells are hungry.
+
+6
+00:00:18,738 --> 00:00:19,694
+How can that be?
+
+7
+00:00:20,194 --> 00:00:23,395
+Meet Ina. She is insulin, and she opens the doors.
+
+8
+00:00:23,395 --> 00:00:26,531
+Without her, sugar knocks, and nobody lets it in.
+
+9
+00:00:26,531 --> 00:00:31,268
+In type one diabetes, Ina is gone. In type two, she's there, but the doors
+
+10
+00:00:31,268 --> 00:00:35,556
+hardly listen. And after years of shouting, her factory gets tired.
+
+11
+00:00:35,556 --> 00:00:37,925
+Today, you'll learn who can help her.
+
+12
+00:00:39,075 --> 00:00:41,699
+How does the body know when to call Ina?
+
+13
+00:00:41,699 --> 00:00:45,634
+Sugar enters the beta cell of the pancreas, and it's burned.
+
+14
+00:00:45,634 --> 00:00:48,783
+That makes A T P. A T P closes a potassium door.
+
+15
+00:00:48,783 --> 00:00:53,309
+So the charge in the cell rises, calcium runs in, and Ina is let out.
+
+16
+00:00:53,309 --> 00:00:55,867
+And after a meal, the gut shouts: more!
+
+17
+00:00:55,867 --> 00:00:58,490
+Its messengers are G L P one, and G I P.
+
+18
+00:00:58,490 --> 00:01:01,639
+Keep this picture. Almost every drug sits on it.
+
+19
+00:01:02,789 --> 00:01:05,891
+The direct way: give insulin. There are two jobs.
+
+20
+00:01:05,891 --> 00:01:09,626
+A slow insulin works all day, and it keeps the liver quiet:
+
+21
+00:01:09,626 --> 00:01:13,361
+glargine, or degludec. And a fast one goes with every meal:
+
+22
+00:01:13,361 --> 00:01:17,475
+lispro, or aspart. Regular insulin is the one for the vein, in an
+
+23
+00:01:17,475 --> 00:01:22,033
+emergency. And since twenty twenty six, there's a shot for a whole week,
+
+24
+00:01:22,033 --> 00:01:24,249
+for type two: icodec, and efsitora.
+
+25
+00:01:24,749 --> 00:01:27,805
+The big danger is low sugar. First, the alarm:
+
+26
+00:01:27,805 --> 00:01:31,591
+sweat, shaking, a racing heart. Then, the brain runs dry:
+
+27
+00:01:31,591 --> 00:01:36,441
+confusion, and seizures. Beta blockers can hide the racing heart, but not
+
+28
+00:01:36,441 --> 00:01:41,423
+the sweat. Give sugar by mouth. If the person can't swallow, give glucagon,
+
+29
+00:01:41,423 --> 00:01:45,874
+or sugar into a vein. And Ina also pushes potassium into the cells.
+
+30
+00:01:45,874 --> 00:01:47,468
+Remember that for later.
+
+31
+00:01:48,618 --> 00:01:51,381
+Metformin tells the liver: stop making sugar!
+
+32
+00:01:51,381 --> 00:01:55,618
+It doesn't call insulin. So there's no low sugar, and no weight gain.
+
+33
+00:01:55,618 --> 00:02:00,039
+The gut may complain at first, and after years, vitamin B twelve can run
+
+34
+00:02:00,039 --> 00:02:02,434
+low. Very rarely, lactic acid piles up.
+
+35
+00:02:02,434 --> 00:02:06,487
+That happens when the kidneys fail, or when a patient is in shock.
+
+36
+00:02:06,487 --> 00:02:10,294
+So stop it then. Below a filter rate of thirty, never give it.
+
+37
+00:02:11,444 --> 00:02:15,830
+Quick check. A man on metformin is in hospital with pneumonia and shock.
+
+38
+00:02:15,830 --> 00:02:19,303
+His kidneys make no urine. What do you do with metformin?
+
+39
+00:02:24,303 --> 00:02:26,588
+Stop it. Lactic acid could pile up.
+
+40
+00:02:28,738 --> 00:02:33,470
+Sulfonylureas, like glipizide and glimepiride, close the potassium door by
+
+41
+00:02:33,470 --> 00:02:36,731
+hand. So Ina comes out, even when there's no sugar.
+
+42
+00:02:36,731 --> 00:02:39,544
+That's why they bring low sugar, and weight.
+
+43
+00:02:39,544 --> 00:02:43,381
+The worst one is glyburide, in old people with weak kidneys.
+
+44
+00:02:43,381 --> 00:02:48,177
+Sugar falls, and falls again. So give dextrose, and octreotide, which tells
+
+45
+00:02:48,177 --> 00:02:49,583
+the beta cell to stop.
+
+46
+00:02:50,733 --> 00:02:55,167
+Now, the messengers from the gut. Semaglutide and dulaglutide copy G L P
+
+47
+00:02:55,167 --> 00:02:58,061
+one. Tirzepatide copies two messengers at once.
+
+48
+00:02:58,061 --> 00:03:02,617
+They call Ina only when sugar is high. The stomach empties slowly, and the
+
+49
+00:03:02,617 --> 00:03:06,681
+brain feels full. So weight falls, and many hearts and kidneys are
+
+50
+00:03:06,681 --> 00:03:09,083
+protected. Most are shots, once a week.
+
+51
+00:03:09,083 --> 00:03:13,578
+Semaglutide also comes as a tablet. And since December twenty twenty six,
+
+52
+00:03:13,578 --> 00:03:16,534
+there's a second one for type two: orforglipron.
+
+53
+00:03:17,033 --> 00:03:21,261
+The price: nausea, vomiting, gallstones, and sometimes an inflamed
+
+54
+00:03:21,261 --> 00:03:26,065
+pancreas. Never with medullary thyroid cancer, or M E N two, in the family.
+
+55
+00:03:26,065 --> 00:03:30,420
+New since November: a warning about sudden loss of sight in one eye.
+
+56
+00:03:30,420 --> 00:03:34,712
+It's rare. And the gliptins, like sitagliptin, only protect our own
+
+57
+00:03:34,712 --> 00:03:37,210
+messengers. They're gentle, but weaker.
+
+58
+00:03:37,210 --> 00:03:39,259
+Don't mix them with semaglutide.
+
+59
+00:03:40,409 --> 00:03:43,480
+The kidney filters all the sugar, and takes it back.
+
+60
+00:03:43,480 --> 00:03:46,315
+Empagliflozin and dapagliflozin block this pump.
+
+61
+00:03:46,315 --> 00:03:49,977
+So sugar leaves with the urine, and salt and water go with it.
+
+62
+00:03:49,977 --> 00:03:54,052
+And here's the surprise: weak hearts and sick kidneys do better, even
+
+63
+00:03:54,052 --> 00:03:57,182
+without diabetes. But sugar in the urine feeds yeast.
+
+64
+00:03:57,182 --> 00:04:00,667
+And there's a trap: ketoacidosis, with almost normal sugar.
+
+65
+00:04:00,667 --> 00:04:05,096
+So stop these drugs three to four days before surgery, and when the patient
+
+66
+00:04:05,096 --> 00:04:05,686
+can't eat.
+
+67
+00:04:06,837 --> 00:04:09,320
+Quick check. A woman takes dapagliflozin.
+
+68
+00:04:09,320 --> 00:04:12,590
+After surgery, she vomits, and breathes fast and deep.
+
+69
+00:04:12,590 --> 00:04:15,921
+Her sugar is one hundred eighty. What must you measure?
+
+70
+00:04:20,921 --> 00:04:24,665
+Ketones. It can be ketoacidosis, even with this sugar.
+
+71
+00:04:26,816 --> 00:04:30,092
+Pioglitazone makes fat cells listen to Ina again.
+
+72
+00:04:30,092 --> 00:04:34,371
+But it holds salt and water. So never give it with a weak heart.
+
+73
+00:04:34,371 --> 00:04:39,185
+And bones can break more easily. Acarbose blocks the scissors in the gut
+
+74
+00:04:39,185 --> 00:04:44,133
+that cut starch. Gas, and more gas! And if sugar falls, give pure glucose.
+
+75
+00:04:44,133 --> 00:04:45,805
+Table sugar can't be cut.
+
+76
+00:04:46,955 --> 00:04:50,072
+So, who gets what? Don't look only at the sugar.
+
+77
+00:04:50,072 --> 00:04:53,319
+Look at the person. A weak heart, or sick kidneys?
+
+78
+00:04:53,319 --> 00:04:57,800
+A flozin. A heart attack or a stroke in the past, or a lot of weight?
+
+79
+00:04:57,800 --> 00:05:02,540
+A drug like semaglutide. Very high sugar, and weight loss without trying?
+
+80
+00:05:02,540 --> 00:05:05,917
+Insulin. And low cost? Metformin, and sulfonylureas.
+
+81
+00:05:07,067 --> 00:05:10,455
+And when Ina is completely gone, the body burns fat.
+
+82
+00:05:10,455 --> 00:05:13,256
+Acids flood the blood. That's ketoacidosis.
+
+83
+00:05:13,256 --> 00:05:16,708
+The breath smells like fruit, and it's fast and deep.
+
+84
+00:05:16,708 --> 00:05:20,031
+First step: fluids. Second step: look at potassium.
+
+85
+00:05:20,031 --> 00:05:24,526
+Ina will push it into the cells. If it's below three point five, give
+
+86
+00:05:24,526 --> 00:05:27,066
+potassium first, or the heart can stop.
+
+87
+00:05:27,066 --> 00:05:28,369
+Third step: insulin.
+
+88
+00:05:28,869 --> 00:05:31,586
+Then the sugar falls, faster than the acid.
+
+89
+00:05:31,586 --> 00:05:34,366
+Below two hundred fifty, don't stop insulin!
+
+90
+00:05:34,366 --> 00:05:37,968
+Add sugar to the drip, and go on, until the acid is gone.
+
+91
+00:05:37,968 --> 00:05:42,265
+And give the slow insulin one to two hours before you stop the drip.
+
+92
+00:05:43,415 --> 00:05:48,169
+Quick check. A girl has ketoacidosis. Her potassium is three point zero.
+
+93
+00:05:48,169 --> 00:05:50,546
+Fluids are running. What comes next?
+
+94
+00:05:55,546 --> 00:05:59,215
+Potassium. And insulin only when it's above three point five.
+
+95
+00:06:01,366 --> 00:06:04,691
+Back to Paulo. His heart is stiff, and it fills badly.
+
+96
+00:06:04,691 --> 00:06:09,248
+That's why the dunes were so hard. So he gets metformin and empagliflozin.
+
+97
+00:06:09,248 --> 00:06:12,697
+And because of his weight, a weekly shot of semaglutide.
+
+98
+00:06:12,697 --> 00:06:16,576
+After six months, his sugar is good, and eleven kilos are gone.
+
+99
+00:06:16,576 --> 00:06:19,655
+In August, he pushes his cart up the highest dune.
+
+100
+00:06:19,655 --> 00:06:23,597
+At the top, he sits down in the sand. And he eats one ice cream.
+
+101
+00:06:23,597 --> 00:06:24,767
+A small one. Lemon.
+
+102
+00:06:25,917 --> 00:06:29,859
+Now, three patients. Case one. An old woman takes glyburide.
+
+103
+00:06:29,859 --> 00:06:34,327
+Her kidneys are weak. She's confused, and her sugar is thirty-eight.
+
+104
+00:06:34,327 --> 00:06:37,940
+She gets dextrose, but two hours later, it's low again.
+
+105
+00:06:37,940 --> 00:06:38,992
+What else helps?
+
+106
+00:06:43,992 --> 00:06:47,804
+Octreotide. It stops the beta cell, and she stays in hospital.
+
+107
+00:06:49,954 --> 00:06:54,772
+Case two. A man has type two diabetes, and a weak heart with swollen legs.
+
+108
+00:06:54,772 --> 00:06:56,596
+Which drug must he not take?
+
+109
+00:07:01,595 --> 00:07:05,015
+Pioglitazone. It holds water, and his heart would fail.
+
+110
+00:07:07,165 --> 00:07:11,739
+Case three. A woman wants semaglutide. Her brother had medullary thyroid
+
+111
+00:07:11,739 --> 00:07:13,581
+cancer. What do you tell her?
+
+112
+00:07:18,580 --> 00:07:22,537
+Not this drug, and not tirzepatide. A flozin is a good choice.
+
+113
+00:07:24,687 --> 00:07:29,867
+So remember Ina. Metformin: quiets the liver, not with failing kidneys.
+
+114
+00:07:29,867 --> 00:07:34,609
+Sulfonylureas: low sugar. Semaglutide: weight, heart, and nausea.
+
+115
+00:07:34,609 --> 00:07:38,184
+Flozins: heart and kidney, but watch for ketones.
+
+116
+00:07:38,184 --> 00:07:41,831
+Pioglitazone: not with a weak heart. Ketoacidosis:
+
+117
+00:07:41,831 --> 00:07:43,801
+fluids, potassium, insulin.
+
+118
+00:07:44,300 --> 00:07:48,167
+This is MedPath Academy. Next: the butterfly in the neck.
+
+119
+00:07:48,167 --> 00:07:49,117
+Thyroid drugs.
