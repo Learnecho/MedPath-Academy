@@ -1,0 +1,423 @@
+1
+00:00:00,450 --> 00:00:05,056
+Emre is thirty-four, and for three years, a machine has cleaned his blood.
+
+2
+00:00:05,056 --> 00:00:07,608
+Three times a week, four hours each time.
+
+3
+00:00:07,608 --> 00:00:10,534
+Then his sister Selin says: I have two kidneys.
+
+4
+00:00:10,534 --> 00:00:15,202
+Take one. The operation goes well. The new kidney turns pink, and the first
+
+5
+00:00:15,202 --> 00:00:19,435
+urine runs. But in Emre's blood, the guards have already smelled it.
+
+6
+00:00:19,435 --> 00:00:21,115
+A stranger is in the house!
+
+7
+00:00:21,615 --> 00:00:26,411
+Meet Kit. Kit is the new kidney, with a red scarf, and all his bags packed.
+
+8
+00:00:26,411 --> 00:00:29,801
+He only wants to work. But the T cells want him dead.
+
+9
+00:00:29,801 --> 00:00:33,446
+So Kit needs a team of drugs that keeps the guards quiet.
+
+10
+00:00:33,446 --> 00:00:37,410
+Quiet, but not asleep. Because then, germs and tumors walk in.
+
+11
+00:00:38,561 --> 00:00:42,423
+How does a T cell decide to attack? It needs three signals.
+
+12
+00:00:42,423 --> 00:00:45,107
+Signal one: it sees a foreign tag on Kit.
+
+13
+00:00:45,107 --> 00:00:48,707
+Signal two: a second handshake says, yes, this is real.
+
+14
+00:00:48,707 --> 00:00:52,635
+Signal three: a messenger called I L two says, now multiply!
+
+15
+00:00:52,635 --> 00:00:57,152
+And an army grows. Three signals. So we have three places to stop it.
+
+16
+00:00:57,152 --> 00:01:00,883
+And then we can also take away the letters for the D N A.
+
+17
+00:01:02,033 --> 00:01:07,026
+The strongest drug is tacrolimus. After signal one, calcium rises, and it
+
+18
+00:01:07,026 --> 00:01:12,018
+wakes up an enzyme, calcineurin. This enzyme switches on the gene for I L
+
+19
+00:01:12,018 --> 00:01:16,327
+two. Tacrolimus grabs a helper protein, and together they block
+
+20
+00:01:16,327 --> 00:01:21,387
+calcineurin. No I L two, no army. Cyclosporine does the same, with another
+
+21
+00:01:21,387 --> 00:01:21,866
+helper.
+
+22
+00:01:22,366 --> 00:01:27,114
+The price is bitter. They squeeze the small vessel that feeds the filter.
+
+23
+00:01:27,114 --> 00:01:30,431
+So the drug that saves the kidney can also hurt it.
+
+24
+00:01:30,431 --> 00:01:35,180
+Hands shake, pressure climbs, potassium goes up, and magnesium goes down.
+
+25
+00:01:35,180 --> 00:01:39,993
+Tacrolimus can bring diabetes. Cyclosporine makes the gums thick, and hair
+
+26
+00:01:39,993 --> 00:01:41,164
+grows on the face.
+
+27
+00:01:42,314 --> 00:01:45,701
+And the window is small. Too little: the guards attack.
+
+28
+00:01:45,701 --> 00:01:50,136
+Too much: the kidney suffers. So we measure the level in the blood, just
+
+29
+00:01:50,136 --> 00:01:54,509
+before the next dose. The enzyme C Y P three A four clears these drugs.
+
+30
+00:01:54,509 --> 00:01:59,005
+Clarithromycin, azole antifungals, and grapefruit block it, and the level
+
+31
+00:01:59,005 --> 00:02:03,379
+climbs. Rifampin, phenytoin, and Saint John's wort speed it up, and the
+
+32
+00:02:03,379 --> 00:02:04,118
+level falls.
+
+33
+00:02:05,268 --> 00:02:09,712
+Quick check. A woman with a new kidney gets clarithromycin for a cough.
+
+34
+00:02:09,712 --> 00:02:13,405
+Four days later, her hands shake, and her creatinine is up.
+
+35
+00:02:13,405 --> 00:02:13,655
+Why?
+
+36
+00:02:18,655 --> 00:02:22,097
+The enzyme is blocked, and tacrolimus has climbed too high.
+
+37
+00:02:24,248 --> 00:02:28,526
+The next place is signal three. Sirolimus and everolimus block mTOR.
+
+38
+00:02:28,526 --> 00:02:31,421
+So I L two calls, but the cell doesn't divide.
+
+39
+00:02:31,421 --> 00:02:36,015
+They don't squeeze the vessels. But wounds heal badly, so don't give them
+
+40
+00:02:36,015 --> 00:02:40,671
+right after surgery. Fats climb, the mouth gets sore, and protein can leak
+
+41
+00:02:40,671 --> 00:02:43,314
+into the urine. The lung can get inflamed.
+
+42
+00:02:44,464 --> 00:02:48,960
+And now, the letters. T cells and B cells must build their own purines.
+
+43
+00:02:48,960 --> 00:02:52,950
+Mycophenolate blocks this path, so they can't copy their D N A.
+
+44
+00:02:52,950 --> 00:02:55,546
+Other cells have a second way. Its price:
+
+45
+00:02:55,546 --> 00:02:59,219
+diarrhea, low blood counts, and damage to an unborn child.
+
+46
+00:02:59,219 --> 00:03:02,132
+So before a pregnancy, switch to azathioprine.
+
+47
+00:03:02,132 --> 00:03:05,425
+It's an older one, and it turns into mercaptopurine.
+
+48
+00:03:05,425 --> 00:03:08,908
+And you know the danger: with allopurinol, it piles up.
+
+49
+00:03:09,407 --> 00:03:12,147
+And prednisone works on many genes at once.
+
+50
+00:03:12,147 --> 00:03:16,925
+It helps from the first day. But sugar climbs, bones get thin, and the face
+
+51
+00:03:16,925 --> 00:03:19,792
+gets round. So we lower it as soon as we can.
+
+52
+00:03:20,943 --> 00:03:25,128
+Quick check. A woman has a healthy new kidney, and she wants a baby.
+
+53
+00:03:25,128 --> 00:03:28,882
+She takes tacrolimus, mycophenolate, and a little prednisone.
+
+54
+00:03:28,882 --> 00:03:30,851
+Which one must be changed first?
+
+55
+00:03:35,851 --> 00:03:38,532
+Mycophenolate. It can damage the child.
+
+56
+00:03:38,532 --> 00:03:40,527
+Azathioprine takes its place.
+
+57
+00:03:42,677 --> 00:03:46,763
+The first days are the most dangerous. So the operation starts with a
+
+58
+00:03:46,763 --> 00:03:49,546
+shield. Basiliximab covers the ear for I L two.
+
+59
+00:03:49,546 --> 00:03:53,513
+It's gentle. For patients with a high risk, there's a stronger one:
+
+60
+00:03:53,513 --> 00:03:56,533
+antibodies from a rabbit, which remove the T cells.
+
+61
+00:03:56,533 --> 00:04:00,383
+Fever and chills are common. And belatacept stops signal two, the
+
+62
+00:04:00,383 --> 00:04:04,765
+handshake. It's kind to the kidney. But never give it to someone who never
+
+63
+00:04:04,765 --> 00:04:08,377
+had the Epstein-Barr virus. A lymphoma can grow in the brain.
+
+64
+00:04:09,527 --> 00:04:12,644
+What if the guards attack anyway? Within minutes:
+
+65
+00:04:12,644 --> 00:04:15,316
+old antibodies, and the kidney turns blue.
+
+66
+00:04:15,316 --> 00:04:18,879
+A test before surgery prevents that. In weeks to months:
+
+67
+00:04:18,879 --> 00:04:22,124
+T cells. Creatinine climbs, often without any pain.
+
+68
+00:04:22,124 --> 00:04:26,768
+We take a small piece of the kidney, and we give high doses of a steroid.
+
+69
+00:04:26,768 --> 00:04:29,313
+Mostly, it works. And over years: scars.
+
+70
+00:04:29,313 --> 00:04:31,540
+Against them, we have no good drug.
+
+71
+00:04:32,690 --> 00:04:37,189
+And now, the open door. In the first month, we see the usual hospital
+
+72
+00:04:37,189 --> 00:04:40,515
+germs. From month one to six, the sleepers wake up:
+
+73
+00:04:40,515 --> 00:04:43,058
+C M V, Pneumocystis, and the B K virus.
+
+74
+00:04:43,058 --> 00:04:46,710
+So patients take valganciclovir, and trimethoprim-sulfa.
+
+75
+00:04:46,710 --> 00:04:50,232
+Later, cancers come more often, above all in the skin.
+
+76
+00:04:50,232 --> 00:04:53,492
+So: sunscreen, a hat, and a skin check every year.
+
+77
+00:04:53,492 --> 00:04:54,862
+And no live vaccines.
+
+78
+00:04:56,012 --> 00:05:00,674
+Quick check. Four months after a transplant, creatinine climbs slowly.
+
+79
+00:05:00,674 --> 00:05:04,138
+In the urine, there are cells with big, dark nuclei.
+
+80
+00:05:04,138 --> 00:05:06,936
+B K virus is in the blood. What do you do?
+
+81
+00:05:11,937 --> 00:05:15,381
+Lower the immune drugs. More steroids would feed the virus.
+
+82
+00:05:17,531 --> 00:05:22,034
+Back to Emre. Every morning at eight, and every evening at eight, his phone
+
+83
+00:05:22,034 --> 00:05:26,537
+rings, and he takes his tablets. After a month, his creatinine is one point
+
+84
+00:05:26,537 --> 00:05:29,358
+two. On Sundays, he used to sit at the machine.
+
+85
+00:05:29,358 --> 00:05:32,240
+Now, he walks by the river with Selin. She asks:
+
+86
+00:05:32,240 --> 00:05:34,942
+and, how's my kidney? He laughs, and he says:
+
+87
+00:05:34,942 --> 00:05:36,263
+our kidney says hello.
+
+88
+00:05:37,413 --> 00:05:41,096
+Now, three patients. Case one. A man takes tacrolimus.
+
+89
+00:05:41,096 --> 00:05:44,097
+For his low mood, he buys Saint John's wort.
+
+90
+00:05:44,097 --> 00:05:46,962
+Three weeks later, his kidney is rejected.
+
+91
+00:05:46,962 --> 00:05:47,234
+Why?
+
+92
+00:05:52,234 --> 00:05:56,489
+The herb speeds up C Y P three A four. The tacrolimus level fell.
+
+93
+00:05:58,639 --> 00:06:02,142
+Case two. A man with a new kidney takes azathioprine.
+
+94
+00:06:02,142 --> 00:06:05,380
+He gets gout, and somebody gives him allopurinol.
+
+95
+00:06:05,380 --> 00:06:06,635
+What is the danger?
+
+96
+00:06:11,636 --> 00:06:14,706
+The marrow. The drug isn't cleared, and the white cells crash.
+
+97
+00:06:16,856 --> 00:06:21,678
+Case three. Five months after a transplant, a man has fever, diarrhea, and
+
+98
+00:06:21,678 --> 00:06:25,457
+low white cells. He stopped valganciclovir two months ago.
+
+99
+00:06:25,457 --> 00:06:27,216
+Which germ do you think of?
+
+100
+00:06:32,216 --> 00:06:35,438
+C M V. Measure the virus in the blood, and treat it.
+
+101
+00:06:37,587 --> 00:06:42,901
+So remember Kit. Tacrolimus: blocks calcineurin, and squeezes the kidney.
+
+102
+00:06:42,901 --> 00:06:46,176
+Sirolimus: blocks mTOR, and slows the wounds.
+
+103
+00:06:46,176 --> 00:06:49,524
+Mycophenolate: not in pregnancy. Azathioprine:
+
+104
+00:06:49,524 --> 00:06:53,746
+not with allopurinol. Belatacept: only after Epstein-Barr.
+
+105
+00:06:53,746 --> 00:06:56,657
+And always ask: which other drug is new?
+
+106
+00:06:57,157 --> 00:07:02,486
+This is MedPath Academy. Next: sugar, insulin, and the drugs for diabetes.
