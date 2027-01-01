@@ -1,0 +1,475 @@
+1
+00:00:00,450 --> 00:00:03,290
+Ingrid bakes wedding cakes, five floors high.
+
+2
+00:00:03,290 --> 00:00:07,646
+She is forty-four. In the shower, she finds a small, hard lump in her
+
+3
+00:00:07,646 --> 00:00:12,317
+breast. The surgeon takes it out. And then the lab says something strange:
+
+4
+00:00:12,317 --> 00:00:15,599
+this tumor eats estrogen. Your own hormones feed it.
+
+5
+00:00:15,599 --> 00:00:18,250
+And Ingrid asks: so, can we let it starve?
+
+6
+00:00:18,750 --> 00:00:23,457
+We can. Meet Tami. She is tamoxifen, and she's an actress with two faces.
+
+7
+00:00:23,457 --> 00:00:27,197
+In the breast, she says no. In other places, she says yes.
+
+8
+00:00:27,197 --> 00:00:32,032
+If you understand her two faces, you understand all her good sides, and all
+
+9
+00:00:32,032 --> 00:00:32,806
+her dangers.
+
+10
+00:00:33,956 --> 00:00:37,712
+How does a hormone feed a tumor? Estrogen is small and fatty.
+
+11
+00:00:37,712 --> 00:00:40,852
+It slips right into the cell, and into the nucleus.
+
+12
+00:00:40,852 --> 00:00:45,224
+There, its receptor is waiting. Together, they switch on genes, and the
+
+13
+00:00:45,224 --> 00:00:48,118
+cell divides. So we have three ways to stop it.
+
+14
+00:00:48,118 --> 00:00:50,643
+Block the receptor. Destroy the receptor.
+
+15
+00:00:50,643 --> 00:00:54,768
+Or stop the making of the hormone. And first, the lab must find the
+
+16
+00:00:54,768 --> 00:00:57,416
+receptor in the tumor. No receptor, no use.
+
+17
+00:00:58,566 --> 00:01:03,372
+Way number one: Tami. She takes the seat of estrogen, and the genes in the
+
+18
+00:01:03,372 --> 00:01:07,074
+breast stay silent. She works before and after menopause.
+
+19
+00:01:07,074 --> 00:01:11,750
+The liver must wake her up first, with an enzyme called C Y P two D six.
+
+20
+00:01:11,750 --> 00:01:15,777
+Some antidepressants block it, like paroxetine and fluoxetine.
+
+21
+00:01:15,777 --> 00:01:18,375
+So choose another one, like venlafaxine.
+
+22
+00:01:18,875 --> 00:01:23,463
+Now, her second face. In the bone, she acts like estrogen, and that's good
+
+23
+00:01:23,463 --> 00:01:25,882
+after menopause: the bone stays strong.
+
+24
+00:01:25,882 --> 00:01:28,672
+But in the womb, she also acts like estrogen.
+
+25
+00:01:28,672 --> 00:01:31,959
+The lining grows, and sometimes it turns into cancer.
+
+26
+00:01:31,959 --> 00:01:34,439
+So bleeding after menopause is an alarm.
+
+27
+00:01:34,439 --> 00:01:37,044
+And the liver makes more clotting factors:
+
+28
+00:01:37,044 --> 00:01:40,888
+a clot in the leg, or in the lung. And she brings hot flashes.
+
+29
+00:01:41,389 --> 00:01:46,037
+Her cousin is raloxifene. Yes in the bone, no in the breast, and no in the
+
+30
+00:01:46,037 --> 00:01:49,995
+womb. So it doesn't feed the lining. But clots and hot flashes?
+
+31
+00:01:49,995 --> 00:01:50,749
+Still there.
+
+32
+00:01:51,898 --> 00:01:56,343
+Quick check. A woman of sixty-three has taken tamoxifen for four years.
+
+33
+00:01:56,343 --> 00:02:00,098
+Now, she's bleeding from the vagina. What must you look for?
+
+34
+00:02:05,098 --> 00:02:08,716
+Cancer of the lining of the womb. Tamoxifen makes it grow.
+
+35
+00:02:10,865 --> 00:02:14,976
+Way number two: stop the making. After menopause, the ovaries sleep.
+
+36
+00:02:14,976 --> 00:02:19,208
+But fat tissue still turns male hormones into estrogen, with an enzyme
+
+37
+00:02:19,208 --> 00:02:23,198
+called aromatase. Anastrozole, letrozole, and exemestane block it.
+
+38
+00:02:23,198 --> 00:02:27,672
+No womb cancer, and fewer clots. But without estrogen, the bones get thin,
+
+39
+00:02:27,672 --> 00:02:30,150
+and the joints hurt. So measure the bone.
+
+40
+00:02:30,150 --> 00:02:32,810
+And before menopause, they don't work alone.
+
+41
+00:02:32,810 --> 00:02:35,772
+The brain simply orders the ovaries to make more.
+
+42
+00:02:36,922 --> 00:02:39,471
+Way number three: destroy the receptor.
+
+43
+00:02:39,471 --> 00:02:42,542
+Fulvestrant does it, as a shot into the muscle.
+
+44
+00:02:42,542 --> 00:02:47,246
+But tumors learn. They change the receptor, so that it's always on, even
+
+45
+00:02:47,246 --> 00:02:50,382
+without estrogen. That's the E S R one mutation.
+
+46
+00:02:50,382 --> 00:02:54,499
+In twenty twenty six, several new tablets came against it, like
+
+47
+00:02:54,499 --> 00:02:57,505
+camizestrant, giredestrant, and vepdegestrant.
+
+48
+00:02:58,655 --> 00:03:02,592
+And there's a helper. To divide, the cell needs a starter:
+
+49
+00:03:02,592 --> 00:03:05,376
+C D K four and six. Three drugs block it.
+
+50
+00:03:05,376 --> 00:03:08,703
+Palbociclib and ribociclib lower the white cells.
+
+51
+00:03:08,703 --> 00:03:13,523
+Ribociclib can also make the Q T long. And abemaciclib brings diarrhea.
+
+52
+00:03:13,523 --> 00:03:18,207
+Together with a hormone blocker, they hold the cancer down for years.
+
+53
+00:03:19,357 --> 00:03:23,398
+Quick check. A woman is thirty-eight, and her periods are regular.
+
+54
+00:03:23,398 --> 00:03:27,805
+Her tumor has estrogen receptors. Why not just give her letrozole alone?
+
+55
+00:03:32,805 --> 00:03:35,845
+Her ovaries work. The brain would push them even harder.
+
+56
+00:03:37,995 --> 00:03:41,995
+Now a man: Mister Olsen, an old sailor, with pain in his back.
+
+57
+00:03:41,995 --> 00:03:46,511
+His prostate cancer eats testosterone. The order for it comes from the
+
+58
+00:03:46,511 --> 00:03:51,026
+brain, in small waves. Leuprolide copies this order, but all the time,
+
+59
+00:03:51,026 --> 00:03:54,123
+without a break. First, the testicles make more.
+
+60
+00:03:54,123 --> 00:03:58,638
+That's the flare. And after two to three weeks, the system shuts down.
+
+61
+00:03:58,638 --> 00:04:02,315
+In the flare, a tumor in the spine can press on the cord.
+
+62
+00:04:02,315 --> 00:04:05,412
+So first, block the receptor, with bicalutamide.
+
+63
+00:04:05,412 --> 00:04:09,863
+Or take degarelix or relugolix. They block the order at once, with no
+
+64
+00:04:09,863 --> 00:04:10,250
+flare.
+
+65
+00:04:10,750 --> 00:04:15,254
+But the adrenal glands and the tumor also cook a little testosterone.
+
+66
+00:04:15,254 --> 00:04:19,235
+Abiraterone closes this kitchen. But it closes cortisol, too.
+
+67
+00:04:19,235 --> 00:04:22,824
+The brain shouts louder, and the salt hormone piles up:
+
+68
+00:04:22,824 --> 00:04:25,370
+high blood pressure, and low potassium.
+
+69
+00:04:25,370 --> 00:04:28,176
+That's why it always comes with prednisone.
+
+70
+00:04:28,176 --> 00:04:31,048
+And enzalutamide blocks the receptor itself.
+
+71
+00:04:31,048 --> 00:04:34,115
+Its price: tired, falls, and rarely, a seizure.
+
+72
+00:04:35,265 --> 00:04:39,534
+Quick check. A man gets abiraterone, and he forgets the prednisone.
+
+73
+00:04:39,534 --> 00:04:43,421
+His pressure is one hundred eighty, and his potassium is low.
+
+74
+00:04:43,421 --> 00:04:43,676
+Why?
+
+75
+00:04:48,677 --> 00:04:52,710
+Less cortisol, more A C T H. So the salt hormone piles up.
+
+76
+00:04:54,859 --> 00:04:58,413
+And now, the bodyguards. They don't fight the cancer.
+
+77
+00:04:58,413 --> 00:05:03,442
+They protect the patient. Leucovorin saves healthy cells from methotrexate.
+
+78
+00:05:03,442 --> 00:05:06,526
+Mesna saves the bladder from cyclophosphamide.
+
+79
+00:05:06,526 --> 00:05:09,543
+Dexrazoxane saves the heart from doxorubicin.
+
+80
+00:05:09,543 --> 00:05:13,901
+And sodium thiosulfate saves the ears of children from cisplatin.
+
+81
+00:05:15,051 --> 00:05:19,556
+Sometimes, treatment works too well. Millions of cells burst in one day.
+
+82
+00:05:19,556 --> 00:05:22,433
+Potassium comes out, phosphate, and uric acid.
+
+83
+00:05:22,433 --> 00:05:25,124
+Phosphate catches the calcium. So remember:
+
+84
+00:05:25,124 --> 00:05:29,753
+three go up, and calcium goes down. The heart stumbles, and crystals block
+
+85
+00:05:29,753 --> 00:05:32,631
+the kidney. We prevent it with a lot of fluid.
+
+86
+00:05:32,631 --> 00:05:36,760
+Allopurinol stops new uric acid. And rasburicase eats the old one.
+
+87
+00:05:36,760 --> 00:05:40,701
+But never with G six P D deficiency. The red cells would burst.
+
+88
+00:05:41,851 --> 00:05:46,304
+Nausea has its own guards. Ondansetron blocks serotonin from the gut.
+
+89
+00:05:46,304 --> 00:05:50,370
+Aprepitant blocks substance P in the brain, for the days after.
+
+90
+00:05:50,370 --> 00:05:54,114
+Add dexamethasone and olanzapine, and most people can eat.
+
+91
+00:05:54,114 --> 00:05:57,470
+And when white cells are low, fever is an emergency.
+
+92
+00:05:57,470 --> 00:06:01,730
+Take blood cultures, and give a strong antibiotic within one hour.
+
+93
+00:06:01,730 --> 00:06:05,860
+Don't wait. Filgrastim helps the marrow to make new white cells.
+
+94
+00:06:07,010 --> 00:06:10,011
+Back to Ingrid. She takes her tablet every morning.
+
+95
+00:06:10,011 --> 00:06:14,246
+The hot flashes come, in the middle of the night, and in the middle of a
+
+96
+00:06:14,246 --> 00:06:16,541
+cake. She keeps a fan next to the oven.
+
+97
+00:06:16,541 --> 00:06:20,424
+Five years later, she bakes a cake for her own daughter's wedding.
+
+98
+00:06:20,424 --> 00:06:24,365
+Six floors. And on the top, there's a tiny actress, with two faces.
+
+99
+00:06:25,515 --> 00:06:29,091
+Now, three patients. Case one. A woman takes tamoxifen.
+
+100
+00:06:29,091 --> 00:06:32,731
+After a long flight, her left calf is thick and painful.
+
+101
+00:06:32,731 --> 00:06:33,446
+What is it?
+
+102
+00:06:38,446 --> 00:06:41,871
+A clot. In the liver, tamoxifen acts like estrogen.
+
+103
+00:06:44,021 --> 00:06:48,541
+Case two. A man with prostate cancer in his spine gets his first shot of
+
+104
+00:06:48,541 --> 00:06:51,491
+leuprolide. Five days later, his legs are weak.
+
+105
+00:06:51,491 --> 00:06:52,495
+What went wrong?
+
+106
+00:06:57,495 --> 00:06:59,920
+The flare. The receptor wasn't blocked first.
+
+107
+00:07:02,070 --> 00:07:06,160
+Case three. A boy with a huge lymphoma starts chemotherapy.
+
+108
+00:07:06,160 --> 00:07:08,863
+The next day, he makes almost no urine.
+
+109
+00:07:08,863 --> 00:07:11,982
+Potassium, phosphate, and uric acid are high.
+
+110
+00:07:11,982 --> 00:07:13,577
+And which value is low?
+
+111
+00:07:18,577 --> 00:07:20,683
+Calcium. It's tumor lysis syndrome.
+
+112
+00:07:22,833 --> 00:07:27,228
+So remember Tami. Tamoxifen: no in the breast, yes in the womb.
+
+113
+00:07:27,228 --> 00:07:31,203
+Aromatase blockers: after menopause, and watch the bones.
+
+114
+00:07:31,203 --> 00:07:33,993
+Leuprolide: first a flare, then silence.
+
+115
+00:07:33,993 --> 00:07:37,411
+Abiraterone: always with prednisone. Tumor lysis:
+
+116
+00:07:37,411 --> 00:07:40,968
+three up, calcium down. Fever with low white cells:
+
+117
+00:07:40,968 --> 00:07:42,851
+antibiotics within an hour.
+
+118
+00:07:43,350 --> 00:07:47,001
+This is MedPath Academy. Next: drugs with an address.
+
+119
+00:07:47,001 --> 00:07:48,171
+Targeted therapy.
