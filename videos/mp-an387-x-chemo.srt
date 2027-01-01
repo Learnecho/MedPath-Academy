@@ -1,0 +1,447 @@
+1
+00:00:00,450 --> 00:00:03,960
+Tarek is seventeen, and he's the best goalkeeper in town.
+
+2
+00:00:03,960 --> 00:00:06,361
+But for three weeks, he has been tired.
+
+3
+00:00:06,361 --> 00:00:10,733
+His gums bleed. And blue spots grow on his legs, without a single fall.
+
+4
+00:00:10,733 --> 00:00:13,689
+His blood is full of young, useless white cells.
+
+5
+00:00:13,689 --> 00:00:17,137
+Acute leukemia. And they double, and double, and double.
+
+6
+00:00:17,137 --> 00:00:19,477
+How do you stop cells that never stop?
+
+7
+00:00:19,977 --> 00:00:24,671
+Meet Vina. She is a flower from a warm garden, and she makes vincristine,
+
+8
+00:00:24,671 --> 00:00:27,178
+one of our oldest drugs against cancer.
+
+9
+00:00:27,178 --> 00:00:32,001
+Vina knows one secret. A cell that wants to divide must pass four stations.
+
+10
+00:00:32,001 --> 00:00:34,444
+And at every station, we can catch it.
+
+11
+00:00:35,594 --> 00:00:38,837
+Look at the clock of the cell. First, it grows.
+
+12
+00:00:38,837 --> 00:00:42,977
+Then comes S: it copies its D N A. Then, it checks the copy.
+
+13
+00:00:42,977 --> 00:00:47,738
+And then comes M: a spindle of thin ropes pulls the two copies apart.
+
+14
+00:00:47,738 --> 00:00:52,499
+Some drugs work at only one station. Others damage D N A at any time.
+
+15
+00:00:52,499 --> 00:00:56,224
+And when the damage is too big, the cell kills itself.
+
+16
+00:00:56,725 --> 00:00:59,516
+But our own fast cells stand on the same clock:
+
+17
+00:00:59,516 --> 00:01:03,612
+the bone marrow, the gut, the hair, and the cells for eggs and sperm.
+
+18
+00:01:03,612 --> 00:01:08,006
+That's why almost every one of these drugs brings low blood counts, a sore
+
+19
+00:01:08,006 --> 00:01:11,390
+mouth, hair loss, and trouble with having children later.
+
+20
+00:01:11,390 --> 00:01:14,181
+And most of them have one more favorite victim.
+
+21
+00:01:14,181 --> 00:01:15,962
+That's the part you must know.
+
+22
+00:01:17,112 --> 00:01:20,588
+Every round of treatment kills a fraction, not a number.
+
+23
+00:01:20,588 --> 00:01:23,071
+Imagine a thousand billion cancer cells.
+
+24
+00:01:23,071 --> 00:01:26,733
+One round kills nine hundred ninety-nine of every thousand.
+
+25
+00:01:26,733 --> 00:01:31,016
+Great! And still, a billion cells are left, and no scan can see them.
+
+26
+00:01:31,016 --> 00:01:33,871
+So we repeat, and the marrow rests in between.
+
+27
+00:01:33,871 --> 00:01:38,278
+And we mix drugs that hit different targets, and hurt different organs.
+
+28
+00:01:39,428 --> 00:01:42,439
+Station S. To copy D N A, a cell needs letters.
+
+29
+00:01:42,439 --> 00:01:46,986
+So we steal them. Methotrexate blocks the enzyme that recharges folate.
+
+30
+00:01:46,986 --> 00:01:51,598
+No folate, no letter T. The price: the mouth, the marrow, the liver, and
+
+31
+00:01:51,598 --> 00:01:54,352
+the lung. And there's a rescue: leucovorin.
+
+32
+00:01:54,352 --> 00:01:59,091
+It's folate that is already charged. Our healthy cells get help, after the
+
+33
+00:01:59,091 --> 00:02:00,372
+cancer has been hit.
+
+34
+00:02:00,872 --> 00:02:03,830
+Fluorouracil jams the last step to the letter T.
+
+35
+00:02:03,830 --> 00:02:07,342
+And be careful with names. Here, leucovorin is no rescue.
+
+36
+00:02:07,342 --> 00:02:11,778
+It makes the drug stronger! Before the first dose, we test a gene called
+
+37
+00:02:11,778 --> 00:02:15,413
+DPYD. Without this enzyme, the drug stays, and it can kill.
+
+38
+00:02:15,413 --> 00:02:19,726
+Cytarabine is a fake letter C. In high doses, it hurts the cerebellum.
+
+39
+00:02:19,726 --> 00:02:23,915
+And mercaptopurine is a fake purine, for the long months of leukemia
+
+40
+00:02:23,915 --> 00:02:24,531
+treatment.
+
+41
+00:02:25,681 --> 00:02:29,321
+Quick check. A girl with leukemia takes mercaptopurine.
+
+42
+00:02:29,321 --> 00:02:32,629
+For her high uric acid, somebody adds allopurinol.
+
+43
+00:02:32,629 --> 00:02:35,276
+Two weeks later, her blood counts crash.
+
+44
+00:02:35,276 --> 00:02:35,541
+Why?
+
+45
+00:02:40,541 --> 00:02:45,555
+Allopurinol blocks xanthine oxidase, and that enzyme clears mercaptopurine.
+
+46
+00:02:47,704 --> 00:02:51,191
+The next group glues the two strands of D N A together.
+
+47
+00:02:51,191 --> 00:02:53,854
+Then nothing opens, and nothing is copied.
+
+48
+00:02:53,854 --> 00:02:56,517
+Cyclophosphamide is woken up by the liver.
+
+49
+00:02:56,517 --> 00:03:01,018
+But one waste product, acrolein, burns the bladder, and the urine turns
+
+50
+00:03:01,018 --> 00:03:03,934
+red. Water helps, and mesna, which catches it.
+
+51
+00:03:03,934 --> 00:03:08,372
+Ifosfamide can also confuse the brain. And carmustine and temozolomide
+
+52
+00:03:08,372 --> 00:03:10,274
+reach tumors inside the brain.
+
+53
+00:03:10,774 --> 00:03:15,467
+Cisplatin is a metal glue. It hurts the kidney, and magnesium runs out.
+
+54
+00:03:15,467 --> 00:03:19,433
+It hurts the ear, the nerves, and no drug makes more nausea.
+
+55
+00:03:19,433 --> 00:03:23,994
+So give a lot of salt water. Its brother carboplatin is softer to the
+
+56
+00:03:23,994 --> 00:03:28,886
+kidney, but harder on the marrow. And after oxaliplatin, even a cold drink
+
+57
+00:03:28,886 --> 00:03:29,547
+can sting.
+
+58
+00:03:30,697 --> 00:03:35,357
+Two drugs make sparks with iron. Doxorubicin slips between the letters, and
+
+59
+00:03:35,357 --> 00:03:39,147
+blocks an enzyme that unties D N A. Its sparks hit the heart.
+
+60
+00:03:39,147 --> 00:03:42,814
+And the heart does not forget: every dose counts, for life.
+
+61
+00:03:42,814 --> 00:03:46,853
+So we check it with ultrasound. And dexrazoxane catches the iron.
+
+62
+00:03:46,853 --> 00:03:51,389
+Bleomycin's sparks hit the lung. It gets stiff, and a lot of extra oxygen
+
+63
+00:03:51,389 --> 00:03:54,558
+can make it worse. But the marrow is almost spared.
+
+64
+00:03:55,708 --> 00:04:00,055
+Quick check. Two years after chemotherapy, a woman can't climb the stairs
+
+65
+00:04:00,055 --> 00:04:02,794
+any more. Her heart is wide, and pumps weakly.
+
+66
+00:04:02,794 --> 00:04:03,866
+Which drug did it?
+
+67
+00:04:08,866 --> 00:04:12,025
+Doxorubicin. The damage adds up over a lifetime.
+
+68
+00:04:14,175 --> 00:04:17,338
+When D N A is opened, it twists into knots.
+
+69
+00:04:17,338 --> 00:04:21,604
+Two enzymes cut and untie it. Irinotecan stops number one.
+
+70
+00:04:21,604 --> 00:04:24,914
+Its price is diarrhea. Early, atropine helps.
+
+71
+00:04:24,914 --> 00:04:28,224
+Late, loperamide. Etoposide stops number two.
+
+72
+00:04:28,224 --> 00:04:31,534
+And years later, it can bring a new leukemia.
+
+73
+00:04:32,684 --> 00:04:37,334
+Now Vina's own station: M. The ropes of the spindle are built from small
+
+74
+00:04:37,334 --> 00:04:42,049
+bricks, called tubulin. Vincristine keeps the bricks apart, so no rope is
+
+75
+00:04:42,049 --> 00:04:45,473
+built. And taxanes, like paclitaxel, do the opposite.
+
+76
+00:04:45,473 --> 00:04:49,865
+The ropes can't come down again. Both ways, the cell is stuck in the
+
+77
+00:04:49,865 --> 00:04:51,157
+middle, and it dies.
+
+78
+00:04:51,657 --> 00:04:56,464
+But nerves use the same ropes as rails, to carry things to the fingers and
+
+79
+00:04:56,464 --> 00:05:00,946
+toes. So vincristine brings numb feet, weak ankles, and a lazy bowel.
+
+80
+00:05:00,946 --> 00:05:04,648
+It must only go into a vein, never into the spinal fluid.
+
+81
+00:05:04,648 --> 00:05:07,961
+That kills. Its sister vinblastine hits the marrow.
+
+82
+00:05:07,961 --> 00:05:12,768
+And paclitaxel can start an allergy, so we give medicine against it first.
+
+83
+00:05:13,918 --> 00:05:18,466
+Quick check. During treatment for leukemia, a boy trips over his own feet,
+
+84
+00:05:18,466 --> 00:05:20,925
+and he hasn't had a stool for five days.
+
+85
+00:05:20,925 --> 00:05:23,629
+His blood counts are fine. Which drug is it?
+
+86
+00:05:28,629 --> 00:05:31,519
+Vincristine. The rails in his nerves are broken.
+
+87
+00:05:33,670 --> 00:05:37,510
+Back to Tarek. Four drugs together: vincristine, a steroid, an
+
+88
+00:05:37,510 --> 00:05:42,032
+anthracycline, and asparaginase. Methotrexate goes into the spinal fluid,
+
+89
+00:05:42,032 --> 00:05:46,369
+because leukemia likes to hide there. His hair falls out, and his team
+
+90
+00:05:46,369 --> 00:05:50,457
+shaves their heads, too. After four weeks, the microscope finds no
+
+91
+00:05:50,457 --> 00:05:53,059
+leukemia. But we know: a billion can hide.
+
+92
+00:05:53,059 --> 00:05:56,094
+So the treatment goes on for more than two years.
+
+93
+00:05:56,594 --> 00:06:00,294
+And one Saturday in spring, Tarek is back between the posts.
+
+94
+00:06:00,294 --> 00:06:04,056
+The ball flies to the left corner. He jumps, and he holds it.
+
+95
+00:06:05,206 --> 00:06:10,030
+Now, three patients. Case one. A man gets three drugs for testicular
+
+96
+00:06:10,030 --> 00:06:15,350
+cancer. Now his ears ring, his creatinine climbs, and his magnesium is low.
+
+97
+00:06:15,350 --> 00:06:16,556
+Which drug is it?
+
+98
+00:06:21,555 --> 00:06:24,079
+Cisplatin: kidney, ear, and magnesium.
+
+99
+00:06:26,229 --> 00:06:29,772
+Case two. A woman gets her first round of fluorouracil.
+
+100
+00:06:29,772 --> 00:06:34,538
+After a few days, her mouth is raw, she has bloody diarrhea, and almost no
+
+101
+00:06:34,538 --> 00:06:36,921
+white cells. Which enzyme is missing?
+
+102
+00:06:41,921 --> 00:06:47,118
+D P D. It clears fluorouracil. The antidote is uridine triacetate.
+
+103
+00:06:49,268 --> 00:06:52,493
+Case three. A man was treated for Hodgkin lymphoma.
+
+104
+00:06:52,493 --> 00:06:56,918
+He's short of breath, with a dry cough, and fine crackles at both lung
+
+105
+00:06:56,918 --> 00:07:00,333
+bases. His blood counts stayed good. Which drug is it?
+
+106
+00:07:05,333 --> 00:07:09,105
+Bleomycin. Stop it, and give no more oxygen than he needs.
+
+107
+00:07:11,254 --> 00:07:15,770
+So remember Vina's clock. Station S: methotrexate, fluorouracil,
+
+108
+00:07:15,770 --> 00:07:21,061
+mercaptopurine. Any time: cyclophosphamide hurts the bladder, and cisplatin
+
+109
+00:07:21,061 --> 00:07:26,353
+the kidney and ear. Sparks: doxorubicin hits the heart, bleomycin the lung.
+
+110
+00:07:26,353 --> 00:07:29,175
+Station M: vincristine hurts the nerves.
+
+111
+00:07:29,175 --> 00:07:32,420
+A fraction dies each time, so mix, and repeat.
+
+112
+00:07:32,920 --> 00:07:36,952
+This is MedPath Academy. Next: the cancers that eat hormones.
