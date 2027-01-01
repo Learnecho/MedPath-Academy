@@ -1,0 +1,423 @@
+1
+00:00:00,450 --> 00:00:05,099
+Yanis is six. On Sunday, he ate a big plate of fresh fava beans at his
+
+2
+00:00:05,099 --> 00:00:10,015
+grandmother's house. Two days later, his eyes are yellow, he's very tired,
+
+3
+00:00:10,015 --> 00:00:14,930
+and his urine is as dark as cola. His hemoglobin has fallen from twelve to
+
+4
+00:00:14,930 --> 00:00:19,911
+six. The beans were fresh and clean. So what destroyed his red blood cells?
+
+5
+00:00:20,411 --> 00:00:24,268
+An empty battery! This is Phoebe. Her real name is NADPH.
+
+6
+00:00:24,268 --> 00:00:28,261
+She looks like NADH, but she wears a phosphate on her head.
+
+7
+00:00:28,261 --> 00:00:31,374
+NADH helps to make ATP. Phoebe has other jobs:
+
+8
+00:00:31,374 --> 00:00:36,246
+she builds, and she protects. And in a red blood cell, only one road can
+
+9
+00:00:36,246 --> 00:00:39,968
+fill her up. It's called the pentose phosphate pathway.
+
+10
+00:00:41,118 --> 00:00:44,274
+The road starts with glucose six phosphate.
+
+11
+00:00:44,274 --> 00:00:49,558
+Most of it goes down to glycolysis. But some of it takes a side road, in
+
+12
+00:00:49,558 --> 00:00:52,640
+the cytosol. The first enzyme is the gate:
+
+13
+00:00:52,640 --> 00:00:55,943
+glucose six phosphate dehydrogenase, or G6PD.
+
+14
+00:00:55,943 --> 00:01:00,493
+It takes electrons from the sugar, and fills the first Phoebe.
+
+15
+00:01:00,493 --> 00:01:05,851
+Then water opens the ring. Another enzyme fills a second Phoebe, and cuts
+
+16
+00:01:05,851 --> 00:01:10,181
+off one carbon, as carbon dioxide. Six carbons become five.
+
+17
+00:01:10,181 --> 00:01:15,245
+So one sugar fills two batteries. ATP isn't used, and ATP isn't made.
+
+18
+00:01:15,745 --> 00:01:19,453
+Who opens the gate? The empty battery itself, NADP plus.
+
+19
+00:01:19,453 --> 00:01:22,830
+When many batteries are empty, the gate works fast.
+
+20
+00:01:22,830 --> 00:01:25,677
+When all of them are full, it nearly stops.
+
+21
+00:01:26,827 --> 00:01:29,291
+What does Phoebe do with her electrons?
+
+22
+00:01:29,291 --> 00:01:33,649
+Four big jobs. One: she protects cells, because she keeps glutathione
+
+23
+00:01:33,649 --> 00:01:38,071
+ready. Two: she builds fatty acids, cholesterol, and steroid hormones.
+
+24
+00:01:38,071 --> 00:01:42,682
+So this road is busy in the liver, in the adrenal glands, and in a breast
+
+25
+00:01:42,682 --> 00:01:46,851
+that makes milk. Three: she helps cytochrome P450 to change drugs.
+
+26
+00:01:46,851 --> 00:01:50,451
+Four: she gives white blood cells a weapon against germs.
+
+27
+00:01:51,601 --> 00:01:54,768
+Look at a red blood cell. It carries oxygen all day.
+
+28
+00:01:54,768 --> 00:01:57,753
+Sometimes, oxygen turns into something dangerous:
+
+29
+00:01:57,753 --> 00:02:00,676
+hydrogen peroxide. Glutathione is the bodyguard.
+
+30
+00:02:00,676 --> 00:02:03,477
+Two glutathiones turn the peroxide into water.
+
+31
+00:02:03,477 --> 00:02:06,583
+But now they're tied together, and they can't work.
+
+32
+00:02:06,583 --> 00:02:09,994
+Phoebe gives them her electrons, and they're free again.
+
+33
+00:02:09,994 --> 00:02:12,735
+So: no Phoebe, no glutathione, no protection.
+
+34
+00:02:12,735 --> 00:02:15,110
+Other cells have more ways to fill her.
+
+35
+00:02:15,110 --> 00:02:19,251
+A red blood cell has no mitochondria, and it has only this one road.
+
+36
+00:02:20,401 --> 00:02:24,249
+Quick check. Which enzyme is the gate of the pentose phosphate pathway?
+
+37
+00:02:29,249 --> 00:02:33,779
+G6PD. It's the slow step, and it makes the first NADPH.
+
+38
+00:02:35,929 --> 00:02:40,234
+Back to Yanis. His G6PD is weak. On a normal day, that's enough.
+
+39
+00:02:40,234 --> 00:02:44,270
+But fava beans bring substances that make a lot of peroxide.
+
+40
+00:02:44,270 --> 00:02:48,373
+Soon, all his batteries are empty. Now hemoglobin is damaged.
+
+41
+00:02:48,373 --> 00:02:52,140
+It makes clumps, and they stick to the wall of the cell.
+
+42
+00:02:52,140 --> 00:02:56,915
+These are Heinz bodies. In the spleen, macrophages bite the clumps out.
+
+43
+00:02:56,915 --> 00:02:59,539
+What's left looks like a bitten cookie:
+
+44
+00:02:59,539 --> 00:03:03,171
+a bite cell. Other red cells burst inside the vessels.
+
+45
+00:03:03,171 --> 00:03:06,534
+Hemoglobin gets into the urine, and makes it dark.
+
+46
+00:03:06,534 --> 00:03:08,956
+And bilirubin makes his eyes yellow.
+
+47
+00:03:10,106 --> 00:03:14,301
+G6PD deficiency is the most common enzyme defect in the world.
+
+48
+00:03:14,301 --> 00:03:17,414
+More than four hundred million people have it.
+
+49
+00:03:17,414 --> 00:03:21,880
+The gene sits on the X chromosome, so mostly boys and men get ill.
+
+50
+00:03:21,880 --> 00:03:26,549
+It's common where malaria was common, because these red cells protect
+
+51
+00:03:26,549 --> 00:03:29,662
+against severe malaria. What starts an attack?
+
+52
+00:03:29,662 --> 00:03:32,504
+Most often, an infection. Fava beans, too.
+
+53
+00:03:32,504 --> 00:03:37,173
+And some drugs: primaquine, dapsone, rasburicase, nitrofurantoin, and
+
+54
+00:03:37,173 --> 00:03:41,368
+methylene blue. And in newborns, it can cause strong jaundice.
+
+55
+00:03:42,518 --> 00:03:45,066
+Doctors measure the enzyme. But be careful!
+
+56
+00:03:45,066 --> 00:03:49,274
+During an attack, the old red cells, with the least enzyme, are already
+
+57
+00:03:49,274 --> 00:03:53,244
+gone. The young ones still have a lot. So the test can look normal.
+
+58
+00:03:53,244 --> 00:03:56,444
+Repeat it after about three months. And the treatment?
+
+59
+00:03:56,444 --> 00:04:00,118
+Stop the trigger, give fluids, and give blood, if it's needed.
+
+60
+00:04:00,118 --> 00:04:04,503
+Yanis gets a list of things to avoid. And then, he can live a normal life.
+
+61
+00:04:05,653 --> 00:04:08,178
+Quick check. The blood smear shows bite cells.
+
+62
+00:04:08,178 --> 00:04:09,221
+Who took the bites?
+
+63
+00:04:14,221 --> 00:04:17,590
+Macrophages in the spleen. They cut out the Heinz bodies.
+
+64
+00:04:19,740 --> 00:04:24,333
+Now the second half of the road. What happens to the sugar with five
+
+65
+00:04:24,333 --> 00:04:29,129
+carbons? If a cell wants to divide, it makes ribose five phosphate, the
+
+66
+00:04:29,129 --> 00:04:33,858
+sugar for DNA and RNA. If it doesn't need ribose, two enzymes send the
+
+67
+00:04:33,858 --> 00:04:36,965
+carbons home. Transketolase moves two carbons.
+
+68
+00:04:36,965 --> 00:04:41,626
+Transaldolase moves three. At the end, three sugars with five carbons
+
+69
+00:04:41,626 --> 00:04:45,206
+become two sugars with six, and one piece with three.
+
+70
+00:04:45,206 --> 00:04:49,462
+They go back to glycolysis. These steps run in both directions.
+
+71
+00:04:49,462 --> 00:04:52,637
+So a cell can make ribose, even without Phoebe.
+
+72
+00:04:52,637 --> 00:04:56,352
+And transketolase needs a helper: thiamine, vitamin B1.
+
+73
+00:04:57,502 --> 00:05:01,952
+And the weapon? When a neutrophil has eaten a germ, NADPH oxidase takes
+
+74
+00:05:01,952 --> 00:05:05,148
+electrons from Phoebe, and throws them onto oxygen.
+
+75
+00:05:05,148 --> 00:05:08,532
+This makes superoxide, then peroxide, and then bleach.
+
+76
+00:05:08,532 --> 00:05:13,107
+It's called the respiratory burst. In chronic granulomatous disease, this
+
+77
+00:05:13,107 --> 00:05:17,369
+enzyme is broken. The cells eat the germs, but they can't kill them.
+
+78
+00:05:17,369 --> 00:05:21,944
+So children get abscesses, again and again, from Staphylococcus aureus or
+
+79
+00:05:21,944 --> 00:05:22,696
+Aspergillus.
+
+80
+00:05:23,846 --> 00:05:26,705
+Quick check. Which vitamin does transketolase need?
+
+81
+00:05:31,705 --> 00:05:36,975
+Thiamine, vitamin B1. In a deficiency, transketolase in red blood cells is
+
+82
+00:05:36,975 --> 00:05:37,331
+weak.
+
+83
+00:05:39,481 --> 00:05:44,395
+Now, three patients. Case one. A man takes primaquine against malaria.
+
+84
+00:05:44,395 --> 00:05:48,327
+Three days later, his urine is dark, and his back hurts.
+
+85
+00:05:48,327 --> 00:05:52,258
+The smear shows bite cells. But his G6PD test is normal.
+
+86
+00:05:52,258 --> 00:05:53,312
+What do you do?
+
+87
+00:05:58,312 --> 00:06:01,174
+Stop the drug, and repeat the test in three months.
+
+88
+00:06:01,174 --> 00:06:03,588
+The young red cells have hidden the defect.
+
+89
+00:06:05,737 --> 00:06:08,902
+Case two. A boy of three has had four abscesses.
+
+90
+00:06:08,902 --> 00:06:13,782
+Now he has Aspergillus in his lungs. He has a lot of neutrophils, but they
+
+91
+00:06:13,782 --> 00:06:16,815
+can't make superoxide. Which enzyme is broken?
+
+92
+00:06:21,814 --> 00:06:26,025
+NADPH oxidase. This is chronic granulomatous disease.
+
+93
+00:06:28,175 --> 00:06:31,817
+Case three. A man drinks a lot of alcohol, and hardly eats.
+
+94
+00:06:31,817 --> 00:06:36,015
+He's confused, he can't walk straight, and his eyes don't move well.
+
+95
+00:06:36,015 --> 00:06:38,423
+Transketolase in his red cells is weak.
+
+96
+00:06:38,423 --> 00:06:40,028
+What does he need at once?
+
+97
+00:06:45,028 --> 00:06:48,688
+Thiamine, into a vein, before or together with glucose.
+
+98
+00:06:48,688 --> 00:06:50,818
+This is Wernicke encephalopathy.
+
+99
+00:06:52,968 --> 00:06:56,440
+So remember Phoebe. The gate: G6PD. The gain:
+
+100
+00:06:56,440 --> 00:06:59,602
+two NADPH, and a sugar with five carbons.
+
+101
+00:06:59,602 --> 00:07:02,611
+The bodyguard: glutathione. The defect:
+
+102
+00:07:02,611 --> 00:07:06,236
+Heinz bodies, bite cells, dark urine. The test:
+
+103
+00:07:06,236 --> 00:07:09,785
+repeat it after three months. The second half:
+
+104
+00:07:09,785 --> 00:07:12,176
+transketolase, with vitamin B1.
+
+105
+00:07:12,676 --> 00:07:16,350
+This is MedPath Academy. Next: fructose and galactose.
+
+106
+00:07:16,350 --> 00:07:18,731
+And a baby who gets sick from milk.
