@@ -1,0 +1,407 @@
+1
+00:00:00,450 --> 00:00:02,765
+She's seventy-two, strong and cheerful.
+
+2
+00:00:02,765 --> 00:00:06,386
+She lifts a bag of potatoes. Crack! A sharp pain in her back.
+
+3
+00:00:06,386 --> 00:00:10,601
+A pulled muscle, she thinks. But at the doctor's, she's six centimeters
+
+4
+00:00:10,601 --> 00:00:14,341
+shorter than ten years ago. And all her blood tests are normal!
+
+5
+00:00:14,341 --> 00:00:18,793
+Calcium, phosphate, everything. How can a bone break, when nothing is wrong
+
+6
+00:00:18,793 --> 00:00:19,565
+in the blood?
+
+7
+00:00:20,065 --> 00:00:23,067
+Meet Blanca and Klaus. Blanca is an osteoblast:
+
+8
+00:00:23,067 --> 00:00:26,324
+she builds. Klaus is an osteoclast: he breaks down.
+
+9
+00:00:26,324 --> 00:00:30,667
+All your life, Klaus digs little holes, and Blanca fills them again.
+
+10
+00:00:30,667 --> 00:00:33,669
+In about ten years, your whole skeleton is new!
+
+11
+00:00:33,669 --> 00:00:38,076
+And every bone disease in this film is one mistake in their teamwork.
+
+12
+00:00:38,076 --> 00:00:39,609
+Let's find the mistakes!
+
+13
+00:00:40,759 --> 00:00:45,737
+Who gives the orders? Blanca herself! She sends a key, called RANK ligand.
+
+14
+00:00:45,737 --> 00:00:50,783
+It fits into Klaus, and he wakes up. And she also sends a trap that catches
+
+15
+00:00:50,783 --> 00:00:54,012
+the key: osteoprotegerin. Then, Klaus can sleep.
+
+16
+00:00:54,012 --> 00:00:57,914
+Parathyroid hormone makes more keys. Estrogen makes fewer.
+
+17
+00:00:57,914 --> 00:01:02,892
+And a good wall needs two things. First, the soft frame, made of collagen:
+
+18
+00:01:02,892 --> 00:01:06,390
+the osteoid. Then, the stone: calcium and phosphate.
+
+19
+00:01:06,390 --> 00:01:11,100
+And remember alkaline phosphatase. It goes up in the blood when Blanca
+
+20
+00:01:11,100 --> 00:01:11,840
+works hard.
+
+21
+00:01:12,990 --> 00:01:16,024
+Mistake one: Klaus digs more than Blanca fills.
+
+22
+00:01:16,024 --> 00:01:19,059
+The wall is good, but there's too little of it.
+
+23
+00:01:19,059 --> 00:01:22,093
+That's osteoporosis. Thin beams, and big holes.
+
+24
+00:01:22,093 --> 00:01:26,548
+That's why the blood is normal! After menopause, estrogen is missing:
+
+25
+00:01:26,548 --> 00:01:30,293
+more keys, more digging. With age, Blanca gets tired, too.
+
+26
+00:01:30,293 --> 00:01:34,684
+And cortisone pills, too much thyroid hormone, alcohol, smoking, and
+
+27
+00:01:34,684 --> 00:01:39,462
+myeloma can do the same. So when a young man has it, search for the cause!
+
+28
+00:01:39,462 --> 00:01:43,594
+It doesn't hurt, until it breaks: the spine, the hip, the wrist.
+
+29
+00:01:43,594 --> 00:01:48,049
+The test is called DEXA. A T score of minus two point five, or lower:
+
+30
+00:01:48,049 --> 00:01:52,891
+that's osteoporosis. What helps? Exercise, calcium, vitamin D, and no loose
+
+31
+00:01:52,891 --> 00:01:57,217
+carpets. Bisphosphonates stop Klaus. And denosumab catches the key.
+
+32
+00:01:58,367 --> 00:02:02,934
+Quick check. He's sixty-eight, with a T score of minus two point eight, and
+
+33
+00:02:02,934 --> 00:02:06,771
+no other disease. What are his calcium, phosphate, and alkaline
+
+34
+00:02:06,771 --> 00:02:07,502
+phosphatase?
+
+35
+00:02:12,501 --> 00:02:15,004
+All normal. The wall is good, just too thin.
+
+36
+00:02:17,154 --> 00:02:20,963
+Mistake two: the frame is there, but the stone is missing.
+
+37
+00:02:20,963 --> 00:02:24,181
+The bone is soft. In adults, that's osteomalacia.
+
+38
+00:02:24,181 --> 00:02:27,859
+In children, it's rickets. Mostly, vitamin D is missing:
+
+39
+00:02:27,859 --> 00:02:30,486
+no sun, bad absorption, or sick kidneys.
+
+40
+00:02:30,486 --> 00:02:34,820
+So calcium and phosphate are low, and parathyroid hormone goes up.
+
+41
+00:02:34,820 --> 00:02:37,578
+In the child, the growth plate stays soft:
+
+42
+00:02:37,578 --> 00:02:40,599
+bow legs, thick wrists, and beads on the ribs.
+
+43
+00:02:40,599 --> 00:02:45,459
+In the adult, the bones hurt everywhere, the thighs are weak, and he walks
+
+44
+00:02:45,459 --> 00:02:50,121
+like a duck. And on the X-ray, there are little cracks that don't heal:
+
+45
+00:02:50,121 --> 00:02:52,223
+Looser zones. So give vitamin D!
+
+46
+00:02:53,373 --> 00:02:57,042
+Mistake three: chaos! In some places, Klaus goes wild.
+
+47
+00:02:57,042 --> 00:03:01,186
+Blanca runs after him, and throws up walls, fast and crooked.
+
+48
+00:03:01,186 --> 00:03:04,719
+The bone gets thick, but weak. Under the microscope:
+
+49
+00:03:04,719 --> 00:03:08,251
+a mosaic, like a broken plate. That's Paget disease.
+
+50
+00:03:08,251 --> 00:03:13,347
+His hat doesn't fit anymore. He hears badly, because his skull squeezes the
+
+51
+00:03:13,347 --> 00:03:18,306
+nerve. His shin is bent. Blanca works like crazy, so alkaline phosphatase
+
+52
+00:03:18,306 --> 00:03:21,024
+is very high. But the calcium is normal.
+
+53
+00:03:21,024 --> 00:03:24,828
+The bone is full of vessels, so the heart can get tired.
+
+54
+00:03:24,828 --> 00:03:28,769
+And rarely, after many years, an osteosarcoma grows there.
+
+55
+00:03:28,769 --> 00:03:30,943
+Bisphosphonates calm Klaus down.
+
+56
+00:03:32,093 --> 00:03:36,466
+Quick check. He's seventy. His hat is too small, and he hears badly.
+
+57
+00:03:36,466 --> 00:03:40,646
+The alkaline phosphatase is very high, but the calcium is normal.
+
+58
+00:03:40,646 --> 00:03:41,354
+What is it?
+
+59
+00:03:46,354 --> 00:03:49,030
+Paget disease: thick, crooked, weak bone.
+
+60
+00:03:51,180 --> 00:03:53,682
+Mistake four: the boss shouts too loud.
+
+61
+00:03:53,682 --> 00:03:57,209
+Too much parathyroid hormone! Klaus digs day and night.
+
+62
+00:03:57,209 --> 00:04:00,737
+In the blood, calcium goes up, and phosphate goes down.
+
+63
+00:04:00,737 --> 00:04:03,367
+The finger bones are eaten from the side.
+
+64
+00:04:03,367 --> 00:04:08,113
+The skull looks like salt and pepper. And some holes fill with scar tissue
+
+65
+00:04:08,113 --> 00:04:11,513
+and old blood: brown tumors. But that's not a cancer!
+
+66
+00:04:11,513 --> 00:04:14,527
+Take out the sick gland, and the bone can heal.
+
+67
+00:04:14,527 --> 00:04:17,927
+And in kidney failure, everything goes wrong at once.
+
+68
+00:04:17,927 --> 00:04:22,288
+The phosphate stays in, vitamin D isn't switched on, and the hormone
+
+69
+00:04:22,288 --> 00:04:22,801
+screams.
+
+70
+00:04:23,951 --> 00:04:27,745
+And some are born with the mistake. Bad collagen, type one:
+
+71
+00:04:27,745 --> 00:04:32,439
+brittle bones. The child breaks its leg again and again, and the white of
+
+72
+00:04:32,439 --> 00:04:35,718
+the eye looks blue. That's osteogenesis imperfecta.
+
+73
+00:04:35,718 --> 00:04:40,348
+A growth brake that's stuck: FGFR3. Short arms and legs, a normal trunk,
+
+74
+00:04:40,348 --> 00:04:44,913
+and a big head. That's achondroplasia. And when Klaus can't dig at all?
+
+75
+00:04:44,913 --> 00:04:49,542
+Then the bone is white and dense, like marble, but it breaks like chalk!
+
+76
+00:04:49,542 --> 00:04:52,050
+There's no room for the marrow: anemia.
+
+77
+00:04:52,050 --> 00:04:54,879
+And the nerves are squeezed: blind and deaf.
+
+78
+00:04:54,879 --> 00:04:59,380
+That's osteopetrosis. What can help? A bone marrow transplant, because
+
+79
+00:04:59,380 --> 00:05:01,695
+Klaus is a child of the blood cells.
+
+80
+00:05:02,845 --> 00:05:07,121
+Quick check. She's two years old. She has bow legs, thick wrists, and beads
+
+81
+00:05:07,121 --> 00:05:09,458
+on the ribs. What is most likely missing?
+
+82
+00:05:14,458 --> 00:05:16,435
+Vitamin D. This is rickets.
+
+83
+00:05:18,585 --> 00:05:23,096
+Three patients. Case one. He's thirty-five, and he has taken cortisone
+
+84
+00:05:23,096 --> 00:05:26,383
+pills for two years. Now, a vertebra has collapsed.
+
+85
+00:05:26,383 --> 00:05:27,800
+What did the pills do?
+
+86
+00:05:32,800 --> 00:05:35,510
+They slowed Blanca down. The wall got too thin.
+
+87
+00:05:37,660 --> 00:05:42,367
+Case two. She has kidney stones, high calcium, low phosphate, and a brown
+
+88
+00:05:42,367 --> 00:05:45,011
+lump in her jaw. Which gland is too loud?
+
+89
+00:05:50,010 --> 00:05:53,580
+A parathyroid gland. The brown tumor is not a cancer.
+
+90
+00:05:55,731 --> 00:06:00,190
+Case three. A baby boy. On the X-ray, his bones are white like marble.
+
+91
+00:06:00,190 --> 00:06:03,566
+He's pale, and he can't see. Which cell doesn't work?
+
+92
+00:06:08,566 --> 00:06:12,167
+The osteoclast. Klaus can't dig: osteopetrosis.
+
+93
+00:06:14,318 --> 00:06:17,411
+So, Blanca's list. Thin wall, normal blood:
+
+94
+00:06:17,411 --> 00:06:21,727
+osteoporosis. Soft wall, no stone: osteomalacia, or rickets.
+
+95
+00:06:21,727 --> 00:06:25,108
+Thick, crooked wall, high alkaline phosphatase:
+
+96
+00:06:25,108 --> 00:06:29,784
+Paget. High calcium, eaten fingers: too much parathyroid hormone.
+
+97
+00:06:29,784 --> 00:06:32,589
+Blue sclera, many breaks: bad collagen.
+
+98
+00:06:32,589 --> 00:06:35,539
+Marble bone that breaks: Klaus can't dig.
+
+99
+00:06:36,039 --> 00:06:39,802
+This is MedPath Academy. And the woman with the potatoes?
+
+100
+00:06:39,802 --> 00:06:43,433
+She got a bisphosphonate, vitamin D, and a dance class.
+
+101
+00:06:43,433 --> 00:06:48,186
+Three years later: no new break. Next: how a broken bone heals, and what
+
+102
+00:06:48,186 --> 00:06:49,968
+happens when germs move in.
