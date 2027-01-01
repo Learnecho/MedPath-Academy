@@ -1,0 +1,507 @@
+1
+00:00:00,450 --> 00:00:03,652
+In the morning, she's fine. At noon, she sees double.
+
+2
+00:00:03,652 --> 00:00:07,942
+In the evening, her eyelids fall, and she's too weak to chew her bread.
+
+3
+00:00:07,942 --> 00:00:10,902
+She sleeps. And in the morning, she's fine again!
+
+4
+00:00:10,902 --> 00:00:13,561
+Her nerve is healthy. Her muscle is healthy.
+
+5
+00:00:13,561 --> 00:00:16,098
+So what's broken? The tiny gap in between!
+
+6
+00:00:16,598 --> 00:00:21,002
+Meet Rezi. He's a mailbox on a muscle: the receptor for acetylcholine.
+
+7
+00:00:21,002 --> 00:00:23,707
+The nerve sends letters. Rezi catches them.
+
+8
+00:00:23,707 --> 00:00:27,734
+And the muscle pulls! But there are four ways to break the mail.
+
+9
+00:00:27,734 --> 00:00:31,823
+After that, we walk up the nerve, all the way to the spinal cord.
+
+10
+00:00:31,823 --> 00:00:33,270
+Ready? You've got mail!
+
+11
+00:00:34,420 --> 00:00:38,906
+Watch one signal. It runs down the nerve, and opens the calcium gates.
+
+12
+00:00:38,906 --> 00:00:43,521
+Calcium pulls the bubbles to the edge, and they throw out their letters:
+
+13
+00:00:43,521 --> 00:00:46,853
+acetylcholine. They cross the gap, and land in Rezi.
+
+14
+00:00:46,853 --> 00:00:49,994
+He opens, sodium rushes in, and the muscle pulls.
+
+15
+00:00:49,994 --> 00:00:53,775
+Then a cleaner sweeps up the letters: acetylcholinesterase.
+
+16
+00:00:53,775 --> 00:00:58,518
+Now, remember two things. The nerve sends many more letters than it needs.
+
+17
+00:00:58,518 --> 00:01:03,196
+That's the safety margin. And when it fires again and again, each time it
+
+18
+00:01:03,196 --> 00:01:05,952
+sends a few less. That explains everything!
+
+19
+00:01:07,102 --> 00:01:10,874
+Break number one: myasthenia gravis. Antibodies sit on Rezi.
+
+20
+00:01:10,874 --> 00:01:15,589
+They block him, they pull him into the cell, and complement shoots holes in
+
+21
+00:01:15,589 --> 00:01:18,481
+the membrane. Now there are too few mailboxes!
+
+22
+00:01:18,481 --> 00:01:23,071
+The first signals still get through. But each time, the nerve sends a few
+
+23
+00:01:23,071 --> 00:01:25,522
+less. And soon, the muscle stays quiet.
+
+24
+00:01:25,522 --> 00:01:28,603
+So: use makes it worse, and rest makes it better.
+
+25
+00:01:28,603 --> 00:01:31,872
+The eyes come first: droopy lids, and double vision.
+
+26
+00:01:31,872 --> 00:01:34,953
+Then chewing, swallowing, speaking, and the neck.
+
+27
+00:01:34,953 --> 00:01:37,530
+Pupils, reflexes, and feeling are normal.
+
+28
+00:01:37,530 --> 00:01:40,171
+Put ice on the eyelid, and it opens again!
+
+29
+00:01:40,171 --> 00:01:44,195
+In some patients, the target isn't Rezi, but his neighbor, MuSK.
+
+30
+00:01:45,345 --> 00:01:48,495
+Where does the mistake begin? Often in the thymus.
+
+31
+00:01:48,495 --> 00:01:51,142
+So scan the chest, and look for a thymoma.
+
+32
+00:01:51,142 --> 00:01:55,680
+And the treatment? Pyridostigmine stops the cleaner, so the letters stay
+
+33
+00:01:55,680 --> 00:01:59,524
+longer. Steroids and other drugs calm down the immune system.
+
+34
+00:01:59,524 --> 00:02:03,053
+New ones block complement, or clear away the antibodies.
+
+35
+00:02:03,053 --> 00:02:05,952
+And for many, it helps to take out the thymus.
+
+36
+00:02:05,952 --> 00:02:10,552
+What's the danger? An infection, or the wrong drug, and she can't breathe
+
+37
+00:02:10,552 --> 00:02:15,153
+any more: myasthenic crisis! Help her breathe, and give immunoglobulin or
+
+38
+00:02:15,153 --> 00:02:16,161
+plasma exchange.
+
+39
+00:02:17,311 --> 00:02:21,487
+Quick check. She's thirty. In the evening, she sees double, and her lids
+
+40
+00:02:21,487 --> 00:02:24,851
+fall. Her reflexes are normal. What do the antibodies hit?
+
+41
+00:02:29,851 --> 00:02:32,569
+The acetylcholine receptor, on the muscle side.
+
+42
+00:02:34,719 --> 00:02:38,057
+Break number two: Lambert-Eaton. Here, Rezi is fine.
+
+43
+00:02:38,057 --> 00:02:41,394
+The antibodies close the calcium gates on the nerve.
+
+44
+00:02:41,394 --> 00:02:46,144
+So only a few letters come out. His thighs are weak, right from the start.
+
+45
+00:02:46,144 --> 00:02:50,573
+But now he squeezes for ten seconds. Calcium piles up inside, and the
+
+46
+00:02:50,573 --> 00:02:55,065
+letters fly. He gets stronger! The reflexes are missing, and after the
+
+47
+00:02:55,065 --> 00:02:59,237
+exercise, they come back. His mouth is dry, and he's constipated.
+
+48
+00:02:59,237 --> 00:03:01,869
+And now, the key question: does he smoke?
+
+49
+00:03:01,869 --> 00:03:06,619
+In about half of the patients, there's a small cell lung cancer behind it.
+
+50
+00:03:06,619 --> 00:03:10,598
+The cancer carries the same gates, so the antibodies hit both.
+
+51
+00:03:10,598 --> 00:03:14,513
+The drug is amifampridine. It keeps the signal on for longer.
+
+52
+00:03:15,663 --> 00:03:19,807
+Break number three: botulism. The toxin cuts the hook that pulls the
+
+53
+00:03:19,807 --> 00:03:24,317
+bubbles to the edge. No more letters! It comes from home-canned food, from
+
+54
+00:03:24,317 --> 00:03:28,643
+a wound, or from honey, in a baby. It starts at the top, and goes down:
+
+55
+00:03:28,643 --> 00:03:32,848
+droopy lids, double vision, wide pupils, a dry mouth, then the chest.
+
+56
+00:03:32,848 --> 00:03:35,530
+Give the antitoxin, and watch the breathing!
+
+57
+00:03:35,530 --> 00:03:39,918
+Break number four: too many letters. A farmer has sprayed his field, and
+
+58
+00:03:39,918 --> 00:03:42,782
+the poison blocks the cleaner. Everything runs:
+
+59
+00:03:42,782 --> 00:03:45,402
+tears, spit, urine, and water in the lungs.
+
+60
+00:03:45,402 --> 00:03:49,485
+Tiny pupils, and twitching muscles. Wash him, and give atropine and
+
+61
+00:03:49,485 --> 00:03:52,776
+pralidoxime, fast! And one trap in the operating room.
+
+62
+00:03:52,776 --> 00:03:56,676
+After the gas, a patient gets stiff and hot, and his CO2 climbs.
+
+63
+00:03:56,676 --> 00:04:00,881
+Malignant hyperthermia! The calcium store in his muscles won't close.
+
+64
+00:04:00,881 --> 00:04:02,953
+Stop the gas, and give dantrolene!
+
+65
+00:04:04,103 --> 00:04:08,175
+Quick check. A baby of four months. Since yesterday, he's floppy.
+
+66
+00:04:08,175 --> 00:04:11,934
+He can't suck, he can't cry loudly, and his pupils are wide.
+
+67
+00:04:11,934 --> 00:04:13,500
+What was on his pacifier?
+
+68
+00:04:18,500 --> 00:04:21,673
+Honey. Botulism spores can grow in a baby's gut.
+
+69
+00:04:23,823 --> 00:04:27,195
+Now, up the nerve! A nerve is a cable with a coat.
+
+70
+00:04:27,195 --> 00:04:31,242
+And the longest cables fail first. So it starts in the toes:
+
+71
+00:04:31,242 --> 00:04:34,750
+burning, and numb, like a sock. Later, like a glove.
+
+72
+00:04:34,750 --> 00:04:38,662
+The ankle reflex is gone. Why? Mostly diabetes or alcohol.
+
+73
+00:04:38,662 --> 00:04:41,629
+Also too little B12, chemo, or sick kidneys.
+
+74
+00:04:41,629 --> 00:04:44,867
+Thumb, index, and middle finger tingle at night?
+
+75
+00:04:44,867 --> 00:04:47,835
+The median nerve is squeezed: carpal tunnel.
+
+76
+00:04:47,835 --> 00:04:52,016
+High arches, hammer toes, and thin legs, just like the father?
+
+77
+00:04:52,016 --> 00:04:56,670
+Charcot-Marie-Tooth. And one nerve after the other, with sudden pain?
+
+78
+00:04:56,670 --> 00:04:58,019
+Think of vasculitis.
+
+79
+00:04:59,169 --> 00:05:03,846
+And here's the fast one. Two weeks after diarrhea with Campylobacter, his
+
+80
+00:05:03,846 --> 00:05:06,344
+feet are weak. The next day, his knees.
+
+81
+00:05:06,344 --> 00:05:09,612
+Then the arms, and the face. All reflexes are gone!
+
+82
+00:05:09,612 --> 00:05:13,584
+That's Guillain-Barré syndrome. The germ looks like the nerve.
+
+83
+00:05:13,584 --> 00:05:18,325
+So the antibodies hit both. In the spinal fluid, there's a lot of protein,
+
+84
+00:05:18,325 --> 00:05:21,656
+but the cells are normal. The danger? The breathing!
+
+85
+00:05:21,656 --> 00:05:24,859
+Measure how much air he can move, again and again.
+
+86
+00:05:24,859 --> 00:05:27,550
+And his pulse and blood pressure can jump.
+
+87
+00:05:27,550 --> 00:05:30,113
+Immunoglobulin or plasma exchange helps.
+
+88
+00:05:30,113 --> 00:05:33,188
+Steroids don't. Most people learn to walk again.
+
+89
+00:05:34,338 --> 00:05:36,972
+At the top: the nerve cell itself. ALS!
+
+90
+00:05:36,972 --> 00:05:41,768
+The upper motor neuron in the brain dies, and the lower one in the cord
+
+91
+00:05:41,768 --> 00:05:45,416
+dies, too. So you find a strange mix, in the same arm:
+
+92
+00:05:45,416 --> 00:05:48,389
+thin, twitching muscles, but brisk reflexes!
+
+93
+00:05:48,389 --> 00:05:53,252
+Feeling is normal. It starts in one hand, in one foot, or in the speech.
+
+94
+00:05:53,252 --> 00:05:58,251
+Sometimes the person changes, too: frontotemporal dementia, often with the
+
+95
+00:05:58,251 --> 00:06:01,359
+gene C9orf72. Riluzole slows it down a little.
+
+96
+00:06:01,359 --> 00:06:05,142
+And good care helps with breathing, eating, and talking.
+
+97
+00:06:05,142 --> 00:06:08,790
+Now a baby: floppy, no reflexes, but with bright eyes.
+
+98
+00:06:08,790 --> 00:06:12,640
+That's spinal muscular atrophy. The gene SMN1 is missing.
+
+99
+00:06:12,640 --> 00:06:15,748
+Today, we can treat it. So test every newborn!
+
+100
+00:06:15,748 --> 00:06:18,585
+And polio? It kills only the lower neuron.
+
+101
+00:06:18,585 --> 00:06:19,868
+One leg stays thin.
+
+102
+00:06:21,018 --> 00:06:24,621
+Quick check. His right hand is thin, and the muscles twitch.
+
+103
+00:06:24,621 --> 00:06:27,563
+But in the same arm, the reflexes are very brisk.
+
+104
+00:06:27,563 --> 00:06:29,364
+Feeling is normal. What is it?
+
+105
+00:06:34,364 --> 00:06:37,266
+ALS: upper and lower motor neuron, together.
+
+106
+00:06:39,416 --> 00:06:42,432
+Three patients. Case one. A man of sixty-two.
+
+107
+00:06:42,432 --> 00:06:47,392
+He smokes. Stairs are hard. After ten seconds of squeezing, he's stronger.
+
+108
+00:06:47,392 --> 00:06:50,006
+His mouth is dry. What do you look for?
+
+109
+00:06:55,007 --> 00:06:58,031
+Small cell lung cancer. This is Lambert-Eaton.
+
+110
+00:07:00,180 --> 00:07:03,852
+Case two. Ten days after diarrhea, she can't walk any more.
+
+111
+00:07:03,852 --> 00:07:06,963
+Now her arms are weak, too. Her reflexes are gone.
+
+112
+00:07:06,963 --> 00:07:09,203
+What do you measure again and again?
+
+113
+00:07:14,203 --> 00:07:17,843
+Her breathing: the vital capacity. Guillain-Barré can stop it.
+
+114
+00:07:19,993 --> 00:07:23,448
+Case three. He's eighteen, and he gets an anesthesia.
+
+115
+00:07:23,448 --> 00:07:26,707
+His jaw goes stiff. CO2 climbs fast, and he's hot.
+
+116
+00:07:26,707 --> 00:07:27,815
+What do you give?
+
+117
+00:07:32,815 --> 00:07:35,356
+Dantrolene. It closes the calcium store.
+
+118
+00:07:37,506 --> 00:07:41,719
+Rezi's list. Worse with use: myasthenia, look at the thymus.
+
+119
+00:07:41,719 --> 00:07:45,231
+Better with use: Lambert-Eaton, look at the lungs.
+
+120
+00:07:45,231 --> 00:07:48,461
+From the top down, with wide pupils: botulism.
+
+121
+00:07:48,461 --> 00:07:52,254
+Tiny pupils, and everything runs: the farmer's poison.
+
+122
+00:07:52,254 --> 00:07:55,836
+From the feet up, without reflexes: Guillain-Barré.
+
+123
+00:07:55,836 --> 00:07:58,504
+Thin muscles with brisk reflexes: ALS.
+
+124
+00:07:59,005 --> 00:08:02,569
+This is MedPath Academy. And the woman from the evening?
+
+125
+00:08:02,569 --> 00:08:05,878
+She takes her pyridostigmine, and her thymus is out.
+
+126
+00:08:05,878 --> 00:08:08,679
+Tonight, she eats her bread. With the crust!
+
+127
+00:08:08,679 --> 00:08:10,334
+Next: a lump in the thigh.
