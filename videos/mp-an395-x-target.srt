@@ -1,0 +1,447 @@
+1
+00:00:00,450 --> 00:00:04,910
+Rafael drives the night bus. For months, he has been tired, and he sweats
+
+2
+00:00:04,910 --> 00:00:08,149
+in his sleep. Under his left ribs, something presses.
+
+3
+00:00:08,149 --> 00:00:12,120
+It's his spleen. His blood has thirty times too many white cells.
+
+4
+00:00:12,120 --> 00:00:15,725
+And the doctor says: in your cells, one gas pedal is stuck.
+
+5
+00:00:15,725 --> 00:00:19,208
+Just one. And Rafael knows what to do with a stuck pedal.
+
+6
+00:00:19,208 --> 00:00:21,285
+You get under it, and you stop it.
+
+7
+00:00:21,785 --> 00:00:25,355
+Meet Nib. He's small, and he fits into only one place.
+
+8
+00:00:25,355 --> 00:00:28,132
+He is imatinib, a wedge for a stuck pedal.
+
+9
+00:00:28,132 --> 00:00:31,174
+Old chemotherapy hits every cell that divides.
+
+10
+00:00:31,174 --> 00:00:34,877
+Nib hits one single switch. And that changed everything.
+
+11
+00:00:36,027 --> 00:00:40,285
+Normal cells grow only on command. A signal comes from outside, a switch
+
+12
+00:00:40,285 --> 00:00:43,124
+turns on, and a chain carries it to the nucleus.
+
+13
+00:00:43,124 --> 00:00:47,027
+In many cancers, one switch is stuck, and the tumor lives from it.
+
+14
+00:00:47,027 --> 00:00:49,866
+Block it, and the cell dies. Three rules follow.
+
+15
+00:00:49,866 --> 00:00:52,350
+First, test the tumor: no switch, no drug.
+
+16
+00:00:52,350 --> 00:00:55,484
+Second, ask where else in the body this switch works.
+
+17
+00:00:55,484 --> 00:00:59,624
+There, you'll find the side effects. And third, tumors learn, and they
+
+18
+00:00:59,624 --> 00:01:00,689
+change the switch.
+
+19
+00:01:01,839 --> 00:01:05,096
+In Rafael's cells, two chromosomes swapped pieces.
+
+20
+00:01:05,096 --> 00:01:09,592
+So a new enzyme was born: B C R ABL. It runs on A T P, day and night.
+
+21
+00:01:09,592 --> 00:01:12,524
+Nib sits in the A T P pocket, and it's quiet.
+
+22
+00:01:12,524 --> 00:01:16,368
+His eyes swell, his legs hold water, and his muscles cramp.
+
+23
+00:01:16,368 --> 00:01:21,255
+But he works. Some tumors change the pocket, with a mutation called T three
+
+24
+00:01:21,255 --> 00:01:25,880
+fifteen I. Then ponatinib fits, or asciminib, which grips the enzyme at
+
+25
+00:01:25,880 --> 00:01:26,793
+another place.
+
+26
+00:01:27,943 --> 00:01:33,150
+All these small blockers end in -nib. They're tablets, they enter the cell,
+
+27
+00:01:33,150 --> 00:01:37,315
+and the liver enzyme C Y P three A four clears most of them.
+
+28
+00:01:37,315 --> 00:01:40,301
+In lung cancer, osimertinib blocks E G F R.
+
+29
+00:01:40,301 --> 00:01:45,230
+The skin needs E G F R, too. So a rash like acne appears, and diarrhea.
+
+30
+00:01:45,230 --> 00:01:49,049
+Alectinib blocks ALK, often in people who never smoked.
+
+31
+00:01:49,549 --> 00:01:52,436
+In melanoma, it's BRAF. Dabrafenib blocks it.
+
+32
+00:01:52,436 --> 00:01:57,185
+But alone, it wakes up the same chain in healthy skin, and new skin tumors
+
+33
+00:01:57,185 --> 00:02:00,201
+grow. So add trametinib, one step further down.
+
+34
+00:02:00,201 --> 00:02:03,602
+And for forty years, one switch could not be blocked:
+
+35
+00:02:03,602 --> 00:02:06,811
+RAS. Then came sotorasib, for one single mutation.
+
+36
+00:02:06,811 --> 00:02:11,560
+And since August twenty twenty six, daraxonrasib, the first one for cancer
+
+37
+00:02:11,560 --> 00:02:12,587
+of the pancreas.
+
+38
+00:02:13,737 --> 00:02:18,311
+Quick check. A woman takes a tablet against E G F R in her lung tumor.
+
+39
+00:02:18,311 --> 00:02:20,860
+Now, her face is full of small pimples.
+
+40
+00:02:20,860 --> 00:02:21,971
+Is it an allergy?
+
+41
+00:02:26,971 --> 00:02:31,104
+No. The skin also needs E G F R. Treat the skin, and go on.
+
+42
+00:02:33,255 --> 00:02:36,600
+Now the big ones: antibodies. Their names end in -mab.
+
+43
+00:02:36,600 --> 00:02:39,015
+They go into a vein, or under the skin.
+
+44
+00:02:39,015 --> 00:02:42,732
+They stay outside the cell, and no liver enzyme clears them.
+
+45
+00:02:42,732 --> 00:02:45,396
+Trastuzumab grabs HER two on breast cancer.
+
+46
+00:02:45,396 --> 00:02:49,112
+But the heart uses HER two as well. So the pump gets weaker.
+
+47
+00:02:49,112 --> 00:02:52,395
+We check it with ultrasound, and mostly, it recovers.
+
+48
+00:02:52,395 --> 00:02:56,979
+And some antibodies carry a backpack full of poison, right into the tumor.
+
+49
+00:02:57,479 --> 00:03:02,131
+Cetuximab blocks E G F R in bowel cancer, but only if RAS is normal.
+
+50
+00:03:02,131 --> 00:03:05,210
+With a stuck RAS, the signal starts below it.
+
+51
+00:03:05,210 --> 00:03:10,136
+It also lowers magnesium. Bevacizumab takes away the blood supply of the
+
+52
+00:03:10,136 --> 00:03:14,857
+tumor. So wounds heal badly, the bowel can tear, and pressure climbs.
+
+53
+00:03:14,857 --> 00:03:17,936
+And rituximab removes B cells, by C D twenty.
+
+54
+00:03:17,936 --> 00:03:22,451
+Test for hepatitis B first! It can wake up, and destroy the liver.
+
+55
+00:03:23,602 --> 00:03:27,255
+Quick check. A man with bowel cancer has a RAS mutation.
+
+56
+00:03:27,255 --> 00:03:28,821
+Should he get cetuximab?
+
+57
+00:03:33,821 --> 00:03:37,194
+No. RAS sits below the blocked receptor, and it stays on.
+
+58
+00:03:39,344 --> 00:03:42,123
+Some tumors have a hole in their own toolbox.
+
+59
+00:03:42,123 --> 00:03:45,705
+Cells with a broken BRCA gene can't repair a double break.
+
+60
+00:03:45,705 --> 00:03:48,298
+They live from a second tool, called PARP.
+
+61
+00:03:48,298 --> 00:03:52,744
+Olaparib takes it away. Healthy cells still have BRCA, and they survive.
+
+62
+00:03:52,744 --> 00:03:56,758
+And myeloma cells make so much protein that they need a shredder.
+
+63
+00:03:56,758 --> 00:03:59,722
+Bortezomib blocks it, and they choke. Its price:
+
+64
+00:03:59,722 --> 00:04:02,686
+painful nerves, and shingles. So give acyclovir.
+
+65
+00:04:03,836 --> 00:04:06,656
+But our own T cells can kill a tumor, too.
+
+66
+00:04:06,656 --> 00:04:10,281
+Why don't they? They have brakes. One is C T L A four.
+
+67
+00:04:10,281 --> 00:04:13,907
+Another is P D one. And the tumor steps on this brake.
+
+68
+00:04:13,907 --> 00:04:18,875
+Pembrolizumab and nivolumab cover P D one, and ipilimumab covers the other
+
+69
+00:04:18,875 --> 00:04:23,642
+one. The T cells wake up. And some people whose melanoma had spread are
+
+70
+00:04:23,642 --> 00:04:25,589
+still alive, ten years later.
+
+71
+00:04:26,090 --> 00:04:28,837
+But without brakes, T cells attack us, too.
+
+72
+00:04:28,837 --> 00:04:33,500
+The skin itches. The gut bleeds. The lung, the liver, and the thyroid get
+
+73
+00:04:33,500 --> 00:04:37,142
+inflamed. The pituitary can fail, and, rarely, the heart.
+
+74
+00:04:37,142 --> 00:04:40,783
+So think of it with every new symptom, even months later.
+
+75
+00:04:40,783 --> 00:04:44,935
+Stop the drug, and give steroids. Lost hormones must be replaced.
+
+76
+00:04:44,935 --> 00:04:48,321
+And cortisol always comes before the thyroid hormone.
+
+77
+00:04:49,471 --> 00:04:52,639
+Quick check. A man gets ipilimumab and nivolumab.
+
+78
+00:04:52,639 --> 00:04:56,388
+Now he has nine watery stools a day, and no germ is found.
+
+79
+00:04:56,388 --> 00:04:57,358
+What do you do?
+
+80
+00:05:02,358 --> 00:05:05,621
+Hold the drugs, and give steroids. It's his own T cells.
+
+81
+00:05:07,771 --> 00:05:12,257
+And we can build T cells. We take them from the patient, and give them a
+
+82
+00:05:12,257 --> 00:05:16,868
+new sensor for the tumor. CAR T cells. But when they win, they scream with
+
+83
+00:05:16,868 --> 00:05:19,796
+cytokines. Fever, low pressure, and low oxygen.
+
+84
+00:05:19,796 --> 00:05:24,283
+That's cytokine release syndrome, and tocilizumab blocks the signal, I L
+
+85
+00:05:24,283 --> 00:05:28,831
+six. But if the patient is confused and can't find words, it's the brain.
+
+86
+00:05:28,831 --> 00:05:30,451
+Then, steroids come first.
+
+87
+00:05:31,601 --> 00:05:34,193
+Back to Rafael. He takes one tablet a day.
+
+88
+00:05:34,193 --> 00:05:36,908
+After two months, his blood count is normal.
+
+89
+00:05:36,908 --> 00:05:40,672
+After a year, the test hardly finds the stuck pedal any more.
+
+90
+00:05:40,672 --> 00:05:44,004
+His eyelids are puffy in the morning. He doesn't mind.
+
+91
+00:05:44,004 --> 00:05:48,324
+He's alive. And at five in the morning, he opens the doors of his bus.
+
+92
+00:05:48,324 --> 00:05:52,088
+First stop: the hospital. A young nurse gets in, and he says:
+
+93
+00:05:52,088 --> 00:05:53,261
+this ride is on me.
+
+94
+00:05:54,411 --> 00:05:59,404
+Now, three patients. Case one. A woman should get rituximab for lymphoma.
+
+95
+00:05:59,404 --> 00:06:02,277
+Her hepatitis B core antibody is positive.
+
+96
+00:06:02,277 --> 00:06:03,577
+What does she need?
+
+97
+00:06:08,577 --> 00:06:12,335
+A drug against hepatitis B, before and after rituximab.
+
+98
+00:06:14,486 --> 00:06:18,922
+Case two. After ipilimumab, a man has headaches, he's weak, and his
+
+99
+00:06:18,922 --> 00:06:23,026
+pressure is low. His cortisol and his thyroid hormone are low.
+
+100
+00:06:23,026 --> 00:06:24,549
+What do you give first?
+
+101
+00:06:29,549 --> 00:06:32,462
+Cortisol first. Then, the thyroid hormone.
+
+102
+00:06:34,612 --> 00:06:39,362
+Case three. Three days after CAR T cells, a woman has a high fever, low
+
+103
+00:06:39,362 --> 00:06:42,708
+pressure, and she needs oxygen. Her mind is clear.
+
+104
+00:06:42,708 --> 00:06:43,845
+Which drug helps?
+
+105
+00:06:48,845 --> 00:06:52,197
+Tocilizumab. It blocks the receptor of I L six.
+
+106
+00:06:54,347 --> 00:06:57,909
+So remember Nib. Test first: no switch, no drug.
+
+107
+00:06:57,909 --> 00:07:01,545
+E G F R: a rash. HER two: the heart. Bevacizumab:
+
+108
+00:07:01,545 --> 00:07:05,106
+bleeding and bad wounds. Rituximab: hepatitis B.
+
+109
+00:07:05,106 --> 00:07:09,484
+Checkpoint drugs: our own T cells attack, so give steroids.
+
+110
+00:07:09,484 --> 00:07:12,229
+CAR T: tocilizumab against the storm.
+
+111
+00:07:12,729 --> 00:07:16,804
+This is MedPath Academy. Next: a kidney in a foreign land.
+
+112
+00:07:16,804 --> 00:07:17,998
+Transplant drugs.
