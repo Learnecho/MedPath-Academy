@@ -1,0 +1,503 @@
+1
+00:00:00,450 --> 00:00:04,105
+Kofi bakes bread every night. For two months now, he coughs.
+
+2
+00:00:04,105 --> 00:00:08,065
+His shirt is wet when he wakes up, and his trousers are too wide.
+
+3
+00:00:08,065 --> 00:00:10,502
+This morning, there's blood in the sink.
+
+4
+00:00:10,502 --> 00:00:12,878
+At the top of his lung, there's a hole.
+
+5
+00:00:12,878 --> 00:00:15,863
+And in this hole live a hundred million bacteria.
+
+6
+00:00:16,363 --> 00:00:20,168
+Meet Riff. He is rifampin, a painter with an orange can.
+
+7
+00:00:20,168 --> 00:00:22,955
+His paint colors sweat, tears, and urine.
+
+8
+00:00:22,955 --> 00:00:27,915
+But his real job is inside the germ. There, he stops the copy machine for
+
+9
+00:00:27,915 --> 00:00:32,196
+its genes. Riff is strong. But alone, he would lose this fight.
+
+10
+00:00:32,196 --> 00:00:34,779
+And that's the secret of tuberculosis.
+
+11
+00:00:35,929 --> 00:00:39,148
+Why is this germ so hard to kill? First, its coat.
+
+12
+00:00:39,148 --> 00:00:43,140
+It's thick, and full of wax, so most antibiotics can't get in.
+
+13
+00:00:43,140 --> 00:00:47,840
+Second, it's slow. A gut germ divides every twenty minutes, this one only
+
+14
+00:00:47,840 --> 00:00:50,994
+once a day. And what doesn't grow is hard to hit.
+
+15
+00:00:50,994 --> 00:00:55,244
+Third, it hides: inside our macrophages, and in dead, sour tissue.
+
+16
+00:00:55,744 --> 00:00:58,204
+And there's a fourth reason: the numbers.
+
+17
+00:00:58,204 --> 00:01:02,584
+In about one of a million germs, a gene has changed, and one drug doesn't
+
+18
+00:01:02,584 --> 00:01:06,964
+work any more. So in a big hole, some survivors are already there, before
+
+19
+00:01:06,964 --> 00:01:10,684
+the first tablet. Give one drug, and only they stay, and grow.
+
+20
+00:01:10,684 --> 00:01:13,324
+But who survives two drugs at the same time?
+
+21
+00:01:13,324 --> 00:01:16,204
+One in a million times a million. Almost nobody.
+
+22
+00:01:17,354 --> 00:01:21,601
+So we send a team of four: rifampin, isoniazid, pyrazinamide, and
+
+23
+00:01:21,601 --> 00:01:26,436
+ethambutol. All four for two months. Then, rifampin and isoniazid for four
+
+24
+00:01:26,436 --> 00:01:31,206
+more months. In the first weeks, the fast germs die, and the cough stops.
+
+25
+00:01:31,206 --> 00:01:35,714
+But the sleepers are still there. Who stops too early, wakes them up.
+
+26
+00:01:36,213 --> 00:01:40,709
+Today, there's also a plan of only four months, for many patients from
+
+27
+00:01:40,709 --> 00:01:45,333
+twelve years on. It uses rifapentine, a long-acting brother of Riff, and
+
+28
+00:01:45,333 --> 00:01:46,168
+moxifloxacin.
+
+29
+00:01:47,318 --> 00:01:49,608
+Quick check. A man takes his four drugs.
+
+30
+00:01:49,608 --> 00:01:52,756
+After three weeks, he feels well, and he wants to stop.
+
+31
+00:01:52,756 --> 00:01:53,959
+What do you tell him?
+
+32
+00:01:58,959 --> 00:02:01,477
+Finish the plan. The sleepers are still alive.
+
+33
+00:02:03,626 --> 00:02:07,853
+Now, one by one. Riff grabs the R N A polymerase of the germ.
+
+34
+00:02:07,853 --> 00:02:11,525
+That's the machine that copies a gene into a message.
+
+35
+00:02:11,525 --> 00:02:16,375
+No message, no protein, and the germ dies, even when it's half asleep.
+
+36
+00:02:16,375 --> 00:02:21,433
+His orange paint is harmless. But it stains soft contact lenses for ever.
+
+37
+00:02:21,933 --> 00:02:24,760
+Yet Riff is loud, and he wakes up our liver.
+
+38
+00:02:24,760 --> 00:02:27,972
+It makes more enzymes, above all CYP three A four.
+
+39
+00:02:27,972 --> 00:02:30,606
+And they destroy other drugs much faster:
+
+40
+00:02:30,606 --> 00:02:35,168
+the birth control pill, warfarin, methadone, tacrolimus, and many H I V
+
+41
+00:02:35,168 --> 00:02:38,444
+drugs. So a woman on the pill needs another method.
+
+42
+00:02:38,444 --> 00:02:42,556
+And with some H I V drugs, we send his quiet brother, rifabutin.
+
+43
+00:02:43,706 --> 00:02:47,574
+Quick check. A woman takes warfarin, and her blood test is fine.
+
+44
+00:02:47,574 --> 00:02:50,839
+Now she starts rifampin. What happens to the warfarin?
+
+45
+00:02:55,839 --> 00:02:59,528
+The level falls. The liver clears it faster, and clots can come.
+
+46
+00:03:01,678 --> 00:03:04,843
+Isoniazid goes for the coat. He arrives locked.
+
+47
+00:03:04,843 --> 00:03:08,480
+Only an enzyme of the germ, called KatG, can open him.
+
+48
+00:03:08,480 --> 00:03:11,982
+Then, he blocks the making of mycolic acid, the wax.
+
+49
+00:03:11,982 --> 00:03:15,349
+The new coat has holes, and the growing germ dies.
+
+50
+00:03:15,349 --> 00:03:19,053
+But when the gene for KatG is broken, nobody opens him.
+
+51
+00:03:19,053 --> 00:03:20,265
+That's resistance.
+
+52
+00:03:20,765 --> 00:03:24,660
+And his price? He uses up vitamin B six, and nerves need it.
+
+53
+00:03:24,660 --> 00:03:27,191
+First, the feet tingle, then they burn.
+
+54
+00:03:27,191 --> 00:03:31,865
+So we add vitamin B six. He can also hurt the liver, and this is a boxed
+
+55
+00:03:31,865 --> 00:03:36,668
+warning. Some people clear him slowly, so they feel his side effects more.
+
+56
+00:03:36,668 --> 00:03:41,277
+And an overdose brings seizures. The antidote is, again, vitamin B six.
+
+57
+00:03:42,427 --> 00:03:47,189
+Pyrazinamide loves sour places. Inside the macrophage, and in dead tissue,
+
+58
+00:03:47,189 --> 00:03:51,758
+he kills the sleepers. Thanks to him, we need six months, and not nine.
+
+59
+00:03:51,758 --> 00:03:54,268
+But he's the hardest one for the liver.
+
+60
+00:03:54,268 --> 00:03:58,708
+And he keeps uric acid in the body. So a big toe can get red and hot.
+
+61
+00:03:59,858 --> 00:04:03,808
+Ethambutol is the guard. He stops the sugar layer under the wax.
+
+62
+00:04:03,808 --> 00:04:07,325
+And he protects the team, in case isoniazid doesn't work.
+
+63
+00:04:07,325 --> 00:04:11,891
+But his price is the eye. The picture gets blurred, and red and green look
+
+64
+00:04:11,891 --> 00:04:16,026
+the same. So test the eyes before the start, and again every month.
+
+65
+00:04:16,026 --> 00:04:20,469
+He leaves through the kidney. So with weak kidneys, he comes less often.
+
+66
+00:04:21,619 --> 00:04:24,162
+So three of the four can hurt the liver:
+
+67
+00:04:24,162 --> 00:04:27,851
+rifampin, isoniazid, and pyrazinamide. Ethambutol doesn't.
+
+68
+00:04:27,851 --> 00:04:32,557
+When the eyes turn yellow, or the patient vomits, stop the three, and test
+
+69
+00:04:32,557 --> 00:04:36,944
+the liver. When it's calm again, they come back, one after the other.
+
+70
+00:04:38,094 --> 00:04:40,653
+Quick check. A woman takes all four drugs.
+
+71
+00:04:40,653 --> 00:04:44,308
+She says: the red apples and the green apples look the same.
+
+72
+00:04:44,308 --> 00:04:45,344
+Which drug is it?
+
+73
+00:04:50,343 --> 00:04:53,709
+Ethambutol. Stop it now, before the eye nerve dies.
+
+74
+00:04:55,860 --> 00:04:58,372
+Many people carry this germ, but it sleeps.
+
+75
+00:04:58,372 --> 00:05:02,695
+They don't cough, their X-ray is clean, and nobody can catch it from them.
+
+76
+00:05:02,695 --> 00:05:06,843
+That's latent tuberculosis. Here, the germs are few, so a small team is
+
+77
+00:05:06,843 --> 00:05:10,991
+enough. Rifampin for four months. Or isoniazid with rifapentine, once a
+
+78
+00:05:10,991 --> 00:05:15,256
+week, for three months. Treat it above all with H I V, and before a T N F
+
+79
+00:05:15,256 --> 00:05:18,235
+blocker. But first, be sure that nothing is active.
+
+80
+00:05:18,235 --> 00:05:21,215
+One drug in a hole full of germs breeds resistance.
+
+81
+00:05:22,365 --> 00:05:25,003
+And when rifampin and isoniazid both fail?
+
+82
+00:05:25,003 --> 00:05:28,648
+In the past, that meant up to two years, with daily shots.
+
+83
+00:05:28,648 --> 00:05:31,161
+Today, it's often six months of tablets:
+
+84
+00:05:31,161 --> 00:05:34,491
+bedaquiline, pretomanid, linezolid, and moxifloxacin.
+
+85
+00:05:34,491 --> 00:05:37,632
+Bedaquiline turns off the power plant of the germ.
+
+86
+00:05:37,632 --> 00:05:42,030
+But he makes the Q T longer. Pretomanid stops the wax, and poisons the
+
+87
+00:05:42,030 --> 00:05:46,240
+germ. And linezolid can lower the blood cells, and hurt the nerves.
+
+88
+00:05:47,390 --> 00:05:50,960
+This germ has two cousins. The first one makes leprosy.
+
+89
+00:05:50,960 --> 00:05:54,400
+It loves cool places: the skin, and the nerves in it.
+
+90
+00:05:54,400 --> 00:05:59,203
+We give three drugs: rifampin, dapsone, and clofazimine, for six or twelve
+
+91
+00:05:59,203 --> 00:06:03,293
+months. Dapsone can break red cells, when G six P D is missing.
+
+92
+00:06:03,293 --> 00:06:06,343
+And it can turn the blood brown like chocolate.
+
+93
+00:06:06,343 --> 00:06:08,550
+Clofazimine makes the skin darker.
+
+94
+00:06:09,050 --> 00:06:14,058
+The second cousin is called MAC. It attacks sick lungs, and people with
+
+95
+00:06:14,058 --> 00:06:18,573
+very few C D four cells. Here, azithromycin works, together with
+
+96
+00:06:18,573 --> 00:06:21,465
+ethambutol. But never azithromycin alone.
+
+97
+00:06:22,615 --> 00:06:26,724
+Back to Kofi. Every day, a nurse watches him swallow his tablets.
+
+98
+00:06:26,724 --> 00:06:31,402
+In the first week, he calls her. He's scared, because his urine is orange.
+
+99
+00:06:31,402 --> 00:06:34,373
+She laughs. That's only Riff, and he's working.
+
+100
+00:06:34,373 --> 00:06:38,292
+In week six, his feet burn. He had left out the small vitamin.
+
+101
+00:06:38,292 --> 00:06:39,745
+Now, he takes it again.
+
+102
+00:06:40,245 --> 00:06:43,220
+After two months, no germ is left in his sputum.
+
+103
+00:06:43,220 --> 00:06:47,868
+So two of the drugs can go home. After six months, the hole is only a small
+
+104
+00:06:47,868 --> 00:06:50,967
+scar. At four in the morning, Kofi opens the oven.
+
+105
+00:06:50,967 --> 00:06:53,756
+He takes a deep breath, and he doesn't cough.
+
+106
+00:06:53,756 --> 00:06:56,049
+And the first bread is for the nurse.
+
+107
+00:06:57,199 --> 00:07:00,621
+Now, three patients. Case one. A woman feels well.
+
+108
+00:07:00,621 --> 00:07:05,274
+Her blood test for tuberculosis is positive, but her X-ray is clean.
+
+109
+00:07:05,274 --> 00:07:08,080
+Next month, she'll start a T N F blocker.
+
+110
+00:07:08,080 --> 00:07:09,107
+What do you do?
+
+111
+00:07:14,107 --> 00:07:18,159
+Treat the sleeping germ first, for example with rifampin for four months.
+
+112
+00:07:20,308 --> 00:07:23,916
+Case two. A small child has seizures that don't stop.
+
+113
+00:07:23,916 --> 00:07:28,135
+Diazepam hardly helps. At home, the family has tablets against
+
+114
+00:07:28,135 --> 00:07:30,517
+tuberculosis. What is the antidote?
+
+115
+00:07:35,517 --> 00:07:39,111
+Vitamin B six in the vein, for isoniazid poisoning.
+
+116
+00:07:41,261 --> 00:07:46,096
+Case three. A man starts dapsone. Now his lips are blue, and oxygen doesn't
+
+117
+00:07:46,096 --> 00:07:49,255
+help. His blood looks like chocolate. What is it?
+
+118
+00:07:54,255 --> 00:07:58,056
+Methemoglobin. Dapsone has changed the iron in his red cells.
+
+119
+00:08:00,206 --> 00:08:03,156
+So remember Riff and his team. Rifampin:
+
+120
+00:08:03,156 --> 00:08:06,694
+orange, and the liver clears other drugs faster.
+
+121
+00:08:06,694 --> 00:08:09,938
+Isoniazid: give vitamin B six. Pyrazinamide:
+
+122
+00:08:09,938 --> 00:08:12,814
+sour places, and uric acid. Ethambutol:
+
+123
+00:08:12,814 --> 00:08:15,910
+the eyes. Latent: few germs, a small team.
+
+124
+00:08:15,910 --> 00:08:19,449
+And never one drug alone against active disease.
+
+125
+00:08:19,949 --> 00:08:24,806
+This is MedPath Academy. Next: an enemy that is built almost like us.
+
+126
+00:08:24,806 --> 00:08:26,214
+Drugs against fungi.
