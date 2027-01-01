@@ -1,0 +1,503 @@
+1
+00:00:00,450 --> 00:00:03,197
+Her elbows are covered with silver scales.
+
+2
+00:00:03,197 --> 00:00:06,926
+She wears long sleeves, even in July. Is it an infection?
+
+3
+00:00:06,926 --> 00:00:10,196
+No. Is it dirt? No! Her skin is simply in a hurry.
+
+4
+00:00:10,196 --> 00:00:14,055
+A normal skin cell needs about four weeks to reach the top.
+
+5
+00:00:14,055 --> 00:00:17,522
+Hers need only a few days! Who is pushing the button?
+
+6
+00:00:17,522 --> 00:00:19,680
+And why do her fingers hurt, too?
+
+7
+00:00:20,180 --> 00:00:23,143
+Meet Kera. She's a skin cell, a brick in your wall.
+
+8
+00:00:23,143 --> 00:00:27,501
+She's born at the bottom, she rides up, she gets flat, and she falls off as
+
+9
+00:00:27,501 --> 00:00:30,173
+dust. Today, she shows you the itchy diseases.
+
+10
+00:00:30,173 --> 00:00:32,613
+And here's her trick: which floor is sick?
+
+11
+00:00:32,613 --> 00:00:35,286
+What does it look like? And where on the body?
+
+12
+00:00:36,436 --> 00:00:40,207
+Let's read the skin like a house. On top, the horny layer:
+
+13
+00:00:40,207 --> 00:00:42,807
+flat, dead bricks. Below, the epidermis:
+
+14
+00:00:42,807 --> 00:00:45,668
+living bricks. Then the floor: the junction.
+
+15
+00:00:45,668 --> 00:00:48,918
+And under it, the dermis, with vessels and nerves.
+
+16
+00:00:48,918 --> 00:00:51,649
+Now, four words. Water between the bricks:
+
+17
+00:00:51,649 --> 00:00:55,614
+spongiosis. That's eczema. A thick wall with too many bricks:
+
+18
+00:00:55,614 --> 00:01:00,100
+acanthosis. Nuclei still in the top layer, because everybody was in a
+
+19
+00:01:00,100 --> 00:01:04,001
+hurry: parakeratosis. And T cells in a band along the floor:
+
+20
+00:01:04,001 --> 00:01:06,796
+interface dermatitis. Then look at the map!
+
+21
+00:01:06,796 --> 00:01:09,851
+The outside of the elbows and knees: psoriasis.
+
+22
+00:01:09,851 --> 00:01:12,712
+The inside, in the folds: atopic dermatitis.
+
+23
+00:01:12,712 --> 00:01:15,247
+And a rash with a strange, sharp shape?
+
+24
+00:01:15,247 --> 00:01:17,393
+Something touched the skin there.
+
+25
+00:01:18,543 --> 00:01:21,979
+Disease one: psoriasis. In the skin sits a guard:
+
+26
+00:01:21,979 --> 00:01:26,048
+the dendritic cell. It sends out interleukin twenty-three.
+
+27
+00:01:26,048 --> 00:01:28,853
+That keeps a special T cell awake: TH17.
+
+28
+00:01:28,853 --> 00:01:32,992
+And this one shouts: interleukin seventeen, and twenty-two!
+
+29
+00:01:32,992 --> 00:01:37,902
+Now the bricks divide like crazy, and neutrophils climb up to the top.
+
+30
+00:01:37,902 --> 00:01:41,058
+So the new drugs block exactly these signals.
+
+31
+00:01:41,058 --> 00:01:44,214
+And what starts it? Genes, above all HLA-Cw6.
+
+32
+00:01:44,214 --> 00:01:48,774
+A strep throat: then you see many small drops, guttate psoriasis.
+
+33
+00:01:48,774 --> 00:01:51,649
+A scratch: that's the Koebner phenomenon.
+
+34
+00:01:51,649 --> 00:01:54,595
+And drugs, like beta blockers and lithium.
+
+35
+00:01:55,745 --> 00:01:59,762
+What do you see? A sharp, salmon-pink plaque with silver scales.
+
+36
+00:01:59,762 --> 00:02:02,335
+Elbows, knees, scalp, and the lower back.
+
+37
+00:02:02,335 --> 00:02:05,849
+Scrape off the scale, and there are tiny drops of blood:
+
+38
+00:02:05,849 --> 00:02:09,803
+the Auspitz sign. Why? Over the vessels, the wall is very thin.
+
+39
+00:02:09,803 --> 00:02:12,376
+Under the microscope: long, regular pegs.
+
+40
+00:02:12,376 --> 00:02:15,765
+Nuclei in the horny layer. The granular layer is gone.
+
+41
+00:02:15,765 --> 00:02:19,154
+And little heaps of neutrophils: Munro microabscesses.
+
+42
+00:02:19,154 --> 00:02:21,790
+Now the nails: pits, and yellow oil drops.
+
+43
+00:02:21,790 --> 00:02:25,492
+So ask about the joints! Up to one in three gets arthritis.
+
+44
+00:02:25,492 --> 00:02:30,136
+And check weight, sugar, and blood pressure, because the heart is at risk,
+
+45
+00:02:30,136 --> 00:02:33,588
+too. And if the whole body is red? That's an emergency.
+
+46
+00:02:33,588 --> 00:02:35,910
+He loses water, heat, and protection.
+
+47
+00:02:37,060 --> 00:02:39,672
+Quick check. Silver scales on both elbows.
+
+48
+00:02:39,672 --> 00:02:42,533
+You scrape, and there are tiny drops of blood.
+
+49
+00:02:42,533 --> 00:02:44,834
+Which signals do the new drugs block?
+
+50
+00:02:49,834 --> 00:02:52,195
+Interleukin twenty-three and seventeen.
+
+51
+00:02:52,195 --> 00:02:53,103
+It's psoriasis.
+
+52
+00:02:55,253 --> 00:03:00,029
+Disease two: atopic dermatitis. Here, the wall is leaky, because the mortar
+
+53
+00:03:00,029 --> 00:03:02,895
+is bad. Often, one gene is broken: filaggrin.
+
+54
+00:03:02,895 --> 00:03:05,761
+Water gets out. Dust, soap, and germs get in.
+
+55
+00:03:05,761 --> 00:03:10,474
+And Staph aureus loves it there! The immune system answers with TH2 cells.
+
+56
+00:03:10,474 --> 00:03:15,059
+They send interleukin four and thirteen, and interleukin thirty-one, for
+
+57
+00:03:15,059 --> 00:03:17,861
+the itch. He scratches. The wall gets worse.
+
+58
+00:03:17,861 --> 00:03:20,536
+And it itches even more: a vicious circle!
+
+59
+00:03:20,536 --> 00:03:25,121
+Babies have it on the cheeks. Older children, in the folds of the elbows
+
+60
+00:03:25,121 --> 00:03:29,516
+and knees. After years of rubbing, the skin gets thick, like leather.
+
+61
+00:03:29,516 --> 00:03:32,381
+And often, there's asthma and hay fever, too:
+
+62
+00:03:32,381 --> 00:03:35,566
+the atopic triad. What helps? Cream, cream, cream!
+
+63
+00:03:35,566 --> 00:03:39,578
+Then a steroid cream. And for bad cases, antibodies against the
+
+64
+00:03:39,578 --> 00:03:40,406
+interleukins.
+
+65
+00:03:41,556 --> 00:03:45,140
+Disease three: contact dermatitis. It comes in two kinds.
+
+66
+00:03:45,140 --> 00:03:49,855
+The allergic kind needs a memory. A tiny molecule, like nickel, sticks to a
+
+67
+00:03:49,855 --> 00:03:54,319
+protein of the skin. A guard carries it to the lymph node, and there, T
+
+68
+00:03:54,319 --> 00:03:57,337
+cells learn it. The first time, you see nothing.
+
+69
+00:03:57,337 --> 00:04:01,676
+The next time, after one or two days, it itches, and there are little
+
+70
+00:04:01,676 --> 00:04:04,882
+blisters. That's type four: T cells, no antibodies!
+
+71
+00:04:04,882 --> 00:04:08,466
+The classics are nickel, poison ivy, perfume, and rubber.
+
+72
+00:04:08,466 --> 00:04:13,056
+The irritant kind needs no memory. Soap, solvents, and wet hands all day.
+
+73
+00:04:13,056 --> 00:04:16,388
+It can hit anybody, and it burns more than it itches.
+
+74
+00:04:16,388 --> 00:04:19,532
+So how do you find it? By the shape! A watch band.
+
+75
+00:04:19,532 --> 00:04:22,298
+An earring. A patch test finds the allergen.
+
+76
+00:04:22,298 --> 00:04:25,002
+And the best medicine? Take the thing away!
+
+77
+00:04:26,152 --> 00:04:30,021
+Quick check. She has an itchy patch with little blisters, right under the
+
+78
+00:04:30,021 --> 00:04:32,459
+metal button of her jeans. Which cells did it?
+
+79
+00:04:37,459 --> 00:04:40,132
+T cells. Nickel, and a type four allergy.
+
+80
+00:04:42,282 --> 00:04:45,478
+Disease four: lichen planus. Remember the letter P.
+
+81
+00:04:45,478 --> 00:04:48,987
+Purple, polygonal, planar, pruritic papules and plaques.
+
+82
+00:04:48,987 --> 00:04:51,431
+So: small, flat, shiny, and very itchy.
+
+83
+00:04:51,431 --> 00:04:55,253
+You find them on the inside of the wrists, and on the ankles.
+
+84
+00:04:55,253 --> 00:04:57,885
+Look closely: fine white lines, like lace.
+
+85
+00:04:57,885 --> 00:05:00,893
+Those are Wickham striae. And look in the mouth!
+
+86
+00:05:00,893 --> 00:05:03,587
+A white net on the cheek, or painful sores.
+
+87
+00:05:03,587 --> 00:05:07,598
+Keep an eye on them, because now and then, a cancer grows there.
+
+88
+00:05:07,598 --> 00:05:12,172
+Under the microscope, a band of T cells hugs the floor, and the pegs look
+
+89
+00:05:12,172 --> 00:05:15,556
+like the teeth of a saw. Between them lie dead bricks:
+
+90
+00:05:15,556 --> 00:05:20,193
+Civatte bodies. Think of hepatitis C, and of drugs like thiazides and beta
+
+91
+00:05:20,193 --> 00:05:22,888
+blockers. And on the head, it leaves scars.
+
+92
+00:05:22,888 --> 00:05:25,018
+There, the hair doesn't come back.
+
+93
+00:05:26,168 --> 00:05:30,340
+And two lookalikes. Greasy, yellow scales on the scalp, on the eyebrows,
+
+94
+00:05:30,340 --> 00:05:32,832
+and beside the nose: seborrheic dermatitis.
+
+95
+00:05:32,832 --> 00:05:37,004
+A yeast helps it along: Malassezia. When it's very strong, think of HIV.
+
+96
+00:05:37,004 --> 00:05:39,901
+And number two: first, one big patch on the chest.
+
+97
+00:05:39,901 --> 00:05:44,131
+A week or two later, many small ones, along the lines of the skin, like a
+
+98
+00:05:44,131 --> 00:05:46,449
+Christmas tree. That's pityriasis rosea.
+
+99
+00:05:46,449 --> 00:05:49,636
+It goes away by itself. But syphilis can look the same!
+
+100
+00:05:49,636 --> 00:05:51,954
+So if there's any risk, do a blood test.
+
+101
+00:05:53,104 --> 00:05:56,375
+Quick check. Flat, purple, shiny bumps on the wrists.
+
+102
+00:05:56,375 --> 00:05:59,769
+They itch a lot. Inside the cheek, there's a white net.
+
+103
+00:05:59,769 --> 00:06:01,497
+Which virus do you test for?
+
+104
+00:06:06,497 --> 00:06:09,106
+Hepatitis C. This is lichen planus.
+
+105
+00:06:11,256 --> 00:06:13,834
+Three patients. Case one. A boy of six.
+
+106
+00:06:13,834 --> 00:06:17,800
+The folds of his elbows are red, and he scratches all night.
+
+107
+00:06:17,800 --> 00:06:21,964
+He also has asthma. Which protein is often missing in his skin?
+
+108
+00:06:26,964 --> 00:06:30,100
+Filaggrin. The wall leaks: atopic dermatitis.
+
+109
+00:06:32,250 --> 00:06:36,884
+Case two. A man of forty-four. Silver scales on his scalp, and pits in his
+
+110
+00:06:36,884 --> 00:06:40,203
+nails. Now two fingers are swollen at the last joint.
+
+111
+00:06:40,203 --> 00:06:41,330
+What does he have?
+
+112
+00:06:46,331 --> 00:06:50,613
+Psoriatic arthritis. Treat it early, before the joints are destroyed.
+
+113
+00:06:52,762 --> 00:06:55,630
+Case three. She washes hair, forty heads a week.
+
+114
+00:06:55,630 --> 00:06:58,318
+Her hands are red and cracked, and they burn.
+
+115
+00:06:58,318 --> 00:07:00,648
+The patch test is negative. What is it?
+
+116
+00:07:05,648 --> 00:07:08,963
+Irritant dermatitis. Water and soap broke the wall.
+
+117
+00:07:08,963 --> 00:07:10,068
+Gloves and cream!
+
+118
+00:07:12,218 --> 00:07:17,410
+Kera's list. Outside, silver scales: psoriasis, interleukin seventeen.
+
+119
+00:07:17,410 --> 00:07:20,821
+In the folds, a leaky wall: atopic dermatitis.
+
+120
+00:07:20,821 --> 00:07:25,790
+A strange shape: contact dermatitis. Purple, flat, with white lace:
+
+121
+00:07:25,790 --> 00:07:28,831
+lichen planus. Greasy scales: seborrheic.
+
+122
+00:07:28,831 --> 00:07:32,909
+One big patch, then a Christmas tree: pityriasis rosea.
+
+123
+00:07:33,409 --> 00:07:37,521
+This is MedPath Academy. And the woman with the long sleeves?
+
+124
+00:07:37,521 --> 00:07:42,104
+An antibody against interleukin twenty-three slowed everything down.
+
+125
+00:07:42,104 --> 00:07:44,732
+It's July, and she's wearing a T-shirt.
+
+126
+00:07:44,732 --> 00:07:46,956
+Next: the red alarms of the skin.
