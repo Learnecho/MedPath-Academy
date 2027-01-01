@@ -1,0 +1,531 @@
+1
+00:00:00,450 --> 00:00:05,102
+He's fifteen, and he plays basketball. For two months, his knee has hurt.
+
+2
+00:00:05,102 --> 00:00:08,353
+At night, too. Everybody says: that's just growing!
+
+3
+00:00:08,353 --> 00:00:10,838
+Then he gets an X-ray. And there it is:
+
+4
+00:00:10,838 --> 00:00:13,897
+a cloud, where no cloud should be. Is it cancer?
+
+5
+00:00:13,897 --> 00:00:18,295
+Or is it harmless? Three simple questions nearly give you the answer.
+
+6
+00:00:18,295 --> 00:00:20,207
+Before anybody takes a biopsy!
+
+7
+00:00:20,707 --> 00:00:24,237
+Meet Roxy. She's an X-ray plate, and she loves addresses.
+
+8
+00:00:24,237 --> 00:00:26,714
+Because every bone tumor has an address!
+
+9
+00:00:26,714 --> 00:00:29,686
+So she asks: how old are you? Where in the bone?
+
+10
+00:00:29,686 --> 00:00:32,906
+And what does the tumor make? Age, address, product.
+
+11
+00:00:32,906 --> 00:00:34,578
+Let's walk down the street!
+
+12
+00:00:35,728 --> 00:00:39,526
+Here's the street: a long bone. The end is the epiphysis.
+
+13
+00:00:39,526 --> 00:00:43,190
+Then comes the growth plate. Behind it, the metaphysis.
+
+14
+00:00:43,190 --> 00:00:47,122
+And the long middle is the diaphysis. Who lives at the end?
+
+15
+00:00:47,122 --> 00:00:51,719
+Giant cell tumor, in young adults. And chondroblastoma, in teenagers.
+
+16
+00:00:51,719 --> 00:00:55,584
+Who lives in the metaphysis, where the bone grows fastest?
+
+17
+00:00:55,584 --> 00:00:58,382
+Osteosarcoma, and many harmless neighbors.
+
+18
+00:00:58,382 --> 00:01:01,780
+And in the middle? Ewing sarcoma. Now, the product.
+
+19
+00:01:01,780 --> 00:01:05,112
+A cloud means bone. Rings and arcs mean cartilage.
+
+20
+00:01:05,112 --> 00:01:08,310
+Only a hole? This tumor eats, and makes nothing.
+
+21
+00:01:08,310 --> 00:01:11,908
+And the border tells you its mood. A sharp white line:
+
+22
+00:01:11,908 --> 00:01:14,973
+slow and calm. No line at all: fast and angry.
+
+23
+00:01:16,123 --> 00:01:20,866
+House one: osteosarcoma. It's the most common bone cancer in teenagers.
+
+24
+00:01:20,866 --> 00:01:23,872
+It sits around the knee, mostly in the femur.
+
+25
+00:01:23,872 --> 00:01:27,346
+Why there? Because there, the cells divide the most.
+
+26
+00:01:27,346 --> 00:01:31,755
+The cancer cells make bone themselves: wild osteoid, like a cloud.
+
+27
+00:01:31,755 --> 00:01:35,295
+The tumor breaks out, and lifts the skin of the bone.
+
+28
+00:01:35,295 --> 00:01:38,702
+That gives a sunburst, and at the edge, a triangle:
+
+29
+00:01:38,702 --> 00:01:43,646
+the Codman triangle. Who is at risk? Children who lost the gene RB, or the
+
+30
+00:01:43,646 --> 00:01:46,585
+gene p53. And old people with Paget disease.
+
+31
+00:01:46,585 --> 00:01:49,257
+It travels with the blood, to the lungs.
+
+32
+00:01:49,257 --> 00:01:53,733
+The plan: chemo, then surgery that saves the leg, then chemo again.
+
+33
+00:01:54,883 --> 00:01:58,293
+Quick check. A boy of fifteen has pain above the knee.
+
+34
+00:01:58,293 --> 00:02:02,019
+The X-ray shows a cloud, a sunburst, and a Codman triangle.
+
+35
+00:02:02,019 --> 00:02:03,851
+What do the tumor cells make?
+
+36
+00:02:08,851 --> 00:02:12,511
+Osteoid. Bone-making cancer cells mean osteosarcoma.
+
+37
+00:02:14,661 --> 00:02:18,080
+House two: the middle of the bone. Ewing sarcoma!
+
+38
+00:02:18,080 --> 00:02:20,872
+A child has pain, swelling, and a fever.
+
+39
+00:02:20,872 --> 00:02:24,291
+The CRP is high. It looks just like an infection!
+
+40
+00:02:24,291 --> 00:02:29,455
+That's the trap. On the X-ray, the bone is full of tiny holes, as if moths
+
+41
+00:02:29,455 --> 00:02:34,689
+had eaten it. And the skin of the bone puts down layer after layer, like an
+
+42
+00:02:34,689 --> 00:02:39,504
+onion. Under the microscope: small, round, blue cells, full of sugar.
+
+43
+00:02:39,504 --> 00:02:44,459
+They carry CD99. The cause? Chromosome eleven and chromosome twenty-two
+
+44
+00:02:44,459 --> 00:02:48,227
+swap a piece. Two genes melt into one: EWSR1 and FLI1.
+
+45
+00:02:48,227 --> 00:02:51,228
+Now a switch is stuck on. It spreads early.
+
+46
+00:02:51,228 --> 00:02:55,275
+So everybody gets strong chemo, plus surgery or radiation.
+
+47
+00:02:56,425 --> 00:03:00,741
+House three: an adult over forty, with a dull ache in the pelvis, for
+
+48
+00:03:00,741 --> 00:03:05,057
+years. Chondrosarcoma! It makes cartilage, so you see rings and arcs.
+
+49
+00:03:05,057 --> 00:03:07,747
+And it scoops out the bone from the inside.
+
+50
+00:03:07,747 --> 00:03:10,437
+The grade decides. Low grade stays at home.
+
+51
+00:03:10,437 --> 00:03:14,628
+High grade flies to the lungs. Chemo and radiation hardly touch it.
+
+52
+00:03:14,628 --> 00:03:17,067
+So the surgeon must take out all of it.
+
+53
+00:03:18,217 --> 00:03:21,843
+House four: the very end of the bone, right at the joint.
+
+54
+00:03:21,843 --> 00:03:24,770
+A young adult, and the growth plate is closed.
+
+55
+00:03:24,770 --> 00:03:27,442
+The X-ray shows a hole, like soap bubbles:
+
+56
+00:03:27,442 --> 00:03:31,831
+giant cell tumor. But look closely! The giant cells aren't the tumor.
+
+57
+00:03:31,831 --> 00:03:36,221
+They're only the eaters. The real tumor cells stand between them, and
+
+58
+00:03:36,221 --> 00:03:39,465
+shout: eat, eat! Their shout is called RANK ligand.
+
+59
+00:03:39,465 --> 00:03:43,855
+An antibody can catch it: denosumab. This tumor is benign, but rough.
+
+60
+00:03:43,855 --> 00:03:48,436
+It eats the bone, it often comes back, and now and then, it even reaches
+
+61
+00:03:48,436 --> 00:03:49,072
+the lungs.
+
+62
+00:03:50,222 --> 00:03:54,493
+Quick check. A woman of thirty has a hole at the very end of her radius,
+
+63
+00:03:54,493 --> 00:03:58,527
+right at the joint. No white border. Which cells are the real tumor?
+
+64
+00:04:03,527 --> 00:04:07,315
+The cells in between. They call the giant cells with RANK ligand.
+
+65
+00:04:09,465 --> 00:04:13,863
+Now, the harmless neighbors. Osteochondroma, the most common of all:
+
+66
+00:04:13,863 --> 00:04:16,450
+a stalk of bone with a cap of cartilage.
+
+67
+00:04:16,450 --> 00:04:20,848
+It points away from the joint. When you stop growing, it stops, too.
+
+68
+00:04:20,848 --> 00:04:24,793
+Does it grow again in an adult? Then think of chondrosarcoma!
+
+69
+00:04:24,793 --> 00:04:27,962
+Many of them run in families: that's an EXT gene.
+
+70
+00:04:27,962 --> 00:04:31,066
+Next: cartilage inside a small bone of the hand.
+
+71
+00:04:31,066 --> 00:04:34,429
+That's an enchondroma. Many of them: Ollier disease.
+
+72
+00:04:34,429 --> 00:04:37,663
+Many, plus blood vessel tumors: Maffucci syndrome.
+
+73
+00:04:37,663 --> 00:04:42,513
+Those can turn bad. And a tiny nest, under two centimeters, in a young man.
+
+74
+00:04:42,513 --> 00:04:45,165
+It hurts at night, and one aspirin helps.
+
+75
+00:04:45,165 --> 00:04:49,174
+Why? The nest makes prostaglandins! That's an osteoid osteoma.
+
+76
+00:04:49,174 --> 00:04:53,184
+Its big brother sits in the spine, and aspirin helps him less:
+
+77
+00:04:53,184 --> 00:04:54,090
+osteoblastoma.
+
+78
+00:04:55,240 --> 00:04:59,713
+More lookalikes, quickly. Ground glass, and a thigh bone bent like a
+
+79
+00:04:59,713 --> 00:05:04,450
+shepherd's stick: fibrous dysplasia. Add coffee spots and early puberty:
+
+80
+00:05:04,450 --> 00:05:09,121
+McCune-Albright. A child breaks an arm, and a chip of bone falls to the
+
+81
+00:05:09,121 --> 00:05:12,739
+bottom of a hole: a simple cyst. Little lakes of blood:
+
+82
+00:05:12,739 --> 00:05:17,410
+an aneurysmal bone cyst. A small spot, found by chance, near the growth
+
+83
+00:05:17,410 --> 00:05:20,437
+plate: a nonossifying fibroma. Leave it alone!
+
+84
+00:05:20,437 --> 00:05:23,792
+Punched holes in a child's skull: Langerhans cells.
+
+85
+00:05:23,792 --> 00:05:28,266
+And two impostors. Too much parathyroid hormone makes a brown tumor.
+
+86
+00:05:28,266 --> 00:05:30,897
+And an infection can look like anything.
+
+87
+00:05:32,047 --> 00:05:36,557
+Over forty, the rule turns around. Now, most bone tumors are visitors!
+
+88
+00:05:36,557 --> 00:05:40,938
+They come from the breast, the lung, the kidney, the thyroid, or the
+
+89
+00:05:40,938 --> 00:05:43,901
+prostate. They settle where the red marrow is:
+
+90
+00:05:43,901 --> 00:05:47,573
+the spine, the ribs, the pelvis. Most of them make holes.
+
+91
+00:05:47,573 --> 00:05:51,503
+But the prostate wakes the builders, so it makes white spots.
+
+92
+00:05:51,503 --> 00:05:55,304
+And myeloma? Punched holes, high calcium, and sick kidneys.
+
+93
+00:05:55,304 --> 00:05:58,848
+What's the danger? The bone breaks. The calcium climbs.
+
+94
+00:05:58,848 --> 00:06:02,327
+Or the spinal cord gets squeezed: that's an emergency!
+
+95
+00:06:02,327 --> 00:06:05,677
+Steroids, and an MRI, now. And only one single spot?
+
+96
+00:06:05,677 --> 00:06:08,511
+Take a biopsy, before you call it a visitor.
+
+97
+00:06:09,661 --> 00:06:13,139
+So when must you worry? Pain at night. Pain at rest.
+
+98
+00:06:13,139 --> 00:06:16,751
+Pain for weeks. Or a lump that grows. First, an X-ray.
+
+99
+00:06:16,751 --> 00:06:20,430
+Then an MRI of the whole bone, and a scan of the lungs.
+
+100
+00:06:20,430 --> 00:06:23,172
+And now, the golden rule: don't just cut!
+
+101
+00:06:23,172 --> 00:06:25,914
+The needle leaves a trail of tumor cells.
+
+102
+00:06:25,914 --> 00:06:28,991
+And the surgeon must take out that trail, too.
+
+103
+00:06:28,991 --> 00:06:32,001
+A needle in the wrong place can cost the leg.
+
+104
+00:06:32,001 --> 00:06:34,810
+So the biopsy belongs in a sarcoma center.
+
+105
+00:06:34,810 --> 00:06:37,887
+And after the chemo, one question counts most:
+
+106
+00:06:37,887 --> 00:06:39,894
+how much of the tumor is dead?
+
+107
+00:06:41,044 --> 00:06:45,106
+Quick check. A man of twenty has pain in his shin, every night.
+
+108
+00:06:45,106 --> 00:06:49,683
+One aspirin, and it's gone. The X-ray shows a tiny nest in thick, white
+
+109
+00:06:49,683 --> 00:06:50,780
+bone. What is it?
+
+110
+00:06:55,780 --> 00:06:59,144
+Osteoid osteoma. The nest makes prostaglandins.
+
+111
+00:07:01,294 --> 00:07:04,243
+Three patients. Case one. A girl of ten.
+
+112
+00:07:04,243 --> 00:07:09,625
+Fever, and pain in her thigh. In the middle of the femur, the X-ray shows
+
+113
+00:07:09,625 --> 00:07:14,269
+an onion skin. The biopsy: small, round, blue cells, with CD99.
+
+114
+00:07:14,269 --> 00:07:16,038
+Which gene is behind it?
+
+115
+00:07:21,038 --> 00:07:26,588
+EWSR1 with FLI1: Ewing sarcoma. Fever doesn't rule out cancer!
+
+116
+00:07:28,737 --> 00:07:31,789
+Case two. A man of seventy, with pain in his back.
+
+117
+00:07:31,789 --> 00:07:35,512
+The X-ray shows many white spots in the spine and the pelvis.
+
+118
+00:07:35,512 --> 00:07:36,977
+Where does it come from?
+
+119
+00:07:41,976 --> 00:07:45,838
+The prostate. Its metastases make new bone, so they look white.
+
+120
+00:07:47,988 --> 00:07:52,486
+Case three. A woman of forty-five. Since childhood, she has had a bony lump
+
+121
+00:07:52,486 --> 00:07:55,425
+above the knee. Now it grows again, and it hurts.
+
+122
+00:07:55,425 --> 00:07:58,544
+The cap of cartilage is thick. What do you think of?
+
+123
+00:08:03,544 --> 00:08:06,979
+A chondrosarcoma. A cap must not grow in an adult.
+
+124
+00:08:09,129 --> 00:08:12,437
+Roxy's address book. Teenager, knee, a cloud:
+
+125
+00:08:12,437 --> 00:08:15,524
+osteosarcoma. Child, the middle, an onion:
+
+126
+00:08:15,524 --> 00:08:19,420
+Ewing. Over forty, the pelvis, rings: chondrosarcoma.
+
+127
+00:08:19,420 --> 00:08:22,875
+Young adult, the very end, bubbles: giant cell.
+
+128
+00:08:22,875 --> 00:08:26,550
+Pain at night, and aspirin helps: osteoid osteoma.
+
+129
+00:08:26,550 --> 00:08:29,932
+Over forty, many spots: metastases or myeloma.
+
+130
+00:08:30,432 --> 00:08:34,274
+This is MedPath Academy. And the boy? It was osteosarcoma.
+
+131
+00:08:34,274 --> 00:08:37,122
+But the biopsy was done in the right place.
+
+132
+00:08:37,122 --> 00:08:41,693
+He kept his leg. Today he coaches the little ones, and he never says:
+
+133
+00:08:41,693 --> 00:08:45,998
+that's just growing. Next: two hands, and two kinds of arthritis.
