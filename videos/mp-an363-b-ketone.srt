@@ -1,0 +1,371 @@
+1
+00:00:00,450 --> 00:00:04,480
+Lea is fourteen. For two weeks, she has been thirsty all day, and she's
+
+2
+00:00:04,480 --> 00:00:08,738
+getting thinner. Now she vomits, her belly hurts, and she breathes fast and
+
+3
+00:00:08,738 --> 00:00:12,654
+deep. Her breath smells of fruit. Her blood sugar is five hundred and
+
+4
+00:00:12,654 --> 00:00:15,663
+forty, and her blood is acidic. Lea is full of sugar!
+
+5
+00:00:15,663 --> 00:00:18,785
+So why does her body burn fat, as if she were starving?
+
+6
+00:00:19,285 --> 00:00:22,699
+Meet Keo. He's a ketone body, a rider who brings food.
+
+7
+00:00:22,699 --> 00:00:27,441
+In a long fast, he's a hero: he carries energy from the liver to the brain.
+
+8
+00:00:27,441 --> 00:00:30,919
+But what if thousands of riders start at the same time?
+
+9
+00:00:30,919 --> 00:00:34,839
+That's what happens in Lea, because nobody tells them to stop.
+
+10
+00:00:35,989 --> 00:00:40,988
+Where does Keo come from? Only from the liver, from its mitochondria.
+
+11
+00:00:40,988 --> 00:00:44,973
+In a fast, a lot of fat burns, and acetyl-CoA piles up.
+
+12
+00:00:44,973 --> 00:00:50,263
+The TCA cycle can't take it all, because its oxaloacetate is used to make
+
+13
+00:00:50,263 --> 00:00:54,900
+new sugar. So the liver joins two pieces, and gets four carbons.
+
+14
+00:00:54,900 --> 00:00:58,812
+HMG-CoA synthase adds two more. This is the slow step.
+
+15
+00:00:58,812 --> 00:01:01,855
+Then HMG-CoA lyase cuts, and Keo is ready:
+
+16
+00:01:01,855 --> 00:01:06,855
+acetoacetate, with four carbons. Many riders get electrons from NADH.
+
+17
+00:01:06,855 --> 00:01:10,622
+They become Keo's sister, Bea: beta hydroxybutyrate.
+
+18
+00:01:10,622 --> 00:01:14,172
+And a few lose one carbon, and turn into acetone.
+
+19
+00:01:14,172 --> 00:01:17,578
+It leaves with the breath, and smells of fruit.
+
+20
+00:01:18,728 --> 00:01:21,589
+Keo and Bea swim in the blood without any help.
+
+21
+00:01:21,589 --> 00:01:25,484
+The brain, the heart, the muscles, and the kidneys take them in.
+
+22
+00:01:25,484 --> 00:01:29,988
+There, Bea turns back into Keo. An enzyme, called thiophorase, gives him a
+
+23
+00:01:29,988 --> 00:01:33,275
+CoA. Then he's cut into two acetyl-CoA, and they burn.
+
+24
+00:01:33,275 --> 00:01:37,657
+But the liver has no thiophorase! So the cook can't eat the food for the
+
+25
+00:01:37,657 --> 00:01:41,735
+guests. And red blood cells can't use ketones, because they have no
+
+26
+00:01:41,735 --> 00:01:42,527
+mitochondria.
+
+27
+00:01:43,677 --> 00:01:47,387
+Quick check. The liver makes ketone bodies, but it can't use them.
+
+28
+00:01:47,387 --> 00:01:48,736
+Which enzyme is missing?
+
+29
+00:01:53,737 --> 00:01:57,901
+Thiophorase. So all the riders leave the liver, and feed other organs.
+
+30
+00:02:00,051 --> 00:02:04,570
+Now look at a long fast. On the first day, glycogen from the liver holds
+
+31
+00:02:04,570 --> 00:02:09,277
+the blood sugar. Then the liver makes new sugar, partly from the protein of
+
+32
+00:02:09,277 --> 00:02:13,169
+your muscles. If this went on, the muscles would soon be gone.
+
+33
+00:02:13,169 --> 00:02:15,742
+So after two or three days, ketones rise.
+
+34
+00:02:15,742 --> 00:02:20,073
+After some weeks, they give the brain about two thirds of its energy.
+
+35
+00:02:20,073 --> 00:02:24,152
+Now the brain needs much less glucose, and the muscles are saved.
+
+36
+00:02:24,152 --> 00:02:27,416
+In a healthy fast, a little insulin is always there.
+
+37
+00:02:27,416 --> 00:02:31,057
+So fat burns slowly, and the blood doesn't get too acidic.
+
+38
+00:02:32,207 --> 00:02:37,164
+In Lea, this brake is gone. Her immune system has destroyed the cells that
+
+39
+00:02:37,164 --> 00:02:39,843
+make insulin. This is type one diabetes.
+
+40
+00:02:39,843 --> 00:02:44,867
+Without insulin, glucose can't get into muscle and fat, and the liver makes
+
+41
+00:02:44,867 --> 00:02:48,618
+even more of it. And the fat cells open all their doors!
+
+42
+00:02:48,618 --> 00:02:52,570
+Fatty acids flood the liver, and thousands of riders leave.
+
+43
+00:02:52,570 --> 00:02:57,326
+Ketone bodies are acids. They use up bicarbonate, the pH falls, and the
+
+44
+00:02:57,326 --> 00:03:02,082
+anion gap rises. Now the lungs help. They blow off carbon dioxide, with
+
+45
+00:03:02,082 --> 00:03:05,164
+deep, fast breaths. That's Kussmaul breathing.
+
+46
+00:03:06,314 --> 00:03:10,322
+And the sugar? It spills into the urine, and it pulls water with it.
+
+47
+00:03:10,322 --> 00:03:13,269
+Lea loses liters of water, and a lot of potassium.
+
+48
+00:03:13,269 --> 00:03:17,690
+But here's a trap! In her blood test, potassium looks normal, or even high.
+
+49
+00:03:17,690 --> 00:03:21,581
+That's because, without insulin, potassium moves out of the cells.
+
+50
+00:03:21,581 --> 00:03:25,589
+In truth, her body is nearly empty. And as soon as you give insulin,
+
+51
+00:03:25,589 --> 00:03:29,362
+potassium runs back into the cells. In the blood, it falls fast.
+
+52
+00:03:29,362 --> 00:03:31,013
+And that can stop the heart.
+
+53
+00:03:32,163 --> 00:03:35,922
+So the treatment has an order. First: fluids, into the vein.
+
+54
+00:03:35,922 --> 00:03:38,680
+Second: check the potassium, and replace it.
+
+55
+00:03:38,680 --> 00:03:41,625
+Third: insulin. And what's the goal of insulin?
+
+56
+00:03:41,625 --> 00:03:46,199
+It must stop the riders! So when the blood sugar comes down, add glucose,
+
+57
+00:03:46,199 --> 00:03:49,145
+and go on with insulin, until the acid is gone.
+
+58
+00:03:49,145 --> 00:03:53,594
+In children, the brain can swell. So watch for headache and sleepiness.
+
+59
+00:03:54,744 --> 00:03:57,309
+Quick check. What must you know before you give insulin?
+
+60
+00:04:02,309 --> 00:04:05,358
+The potassium. If it's very low, replace it first.
+
+61
+00:04:07,509 --> 00:04:10,315
+One more trap. The urine strip sees only Keo.
+
+62
+00:04:10,315 --> 00:04:13,558
+It can't see Bea. And in Lea, there's much more Bea.
+
+63
+00:04:13,558 --> 00:04:16,801
+So the strip can look weak, although she's very ill.
+
+64
+00:04:16,801 --> 00:04:19,669
+During the treatment, Bea turns back into Keo.
+
+65
+00:04:19,669 --> 00:04:22,849
+So the strip gets darker, although Lea gets better!
+
+66
+00:04:22,849 --> 00:04:26,841
+The answer is simple: measure beta hydroxybutyrate in the blood.
+
+67
+00:04:27,990 --> 00:04:30,959
+Quick check. Which ketone body does the urine strip miss?
+
+68
+00:04:35,959 --> 00:04:40,521
+Beta hydroxybutyrate. It's the most common one in ketoacidosis.
+
+69
+00:04:42,671 --> 00:04:47,705
+Now, three patients. Case one. A man drank a lot of alcohol for three days.
+
+70
+00:04:47,705 --> 00:04:52,740
+He ate nothing, and now he vomits. His sugar is seventy, his pH is low, and
+
+71
+00:04:52,740 --> 00:04:55,425
+the urine strip is only weakly positive.
+
+72
+00:04:55,425 --> 00:04:56,633
+What does he need?
+
+73
+00:05:01,633 --> 00:05:06,181
+Thiamine, glucose, and salt water. This is alcoholic ketoacidosis.
+
+74
+00:05:06,181 --> 00:05:07,835
+He doesn't need insulin.
+
+75
+00:05:09,985 --> 00:05:13,311
+Case two. A woman with diabetes takes empagliflozin.
+
+76
+00:05:13,311 --> 00:05:16,444
+She ate nothing for two days before an operation.
+
+77
+00:05:16,444 --> 00:05:20,920
+Now she vomits, and breathes deeply. Her sugar is only one hundred and
+
+78
+00:05:20,920 --> 00:05:22,711
+eighty. What do you measure?
+
+79
+00:05:27,711 --> 00:05:32,594
+Ketones in the blood, and the pH. With this drug, ketoacidosis can hide
+
+80
+00:05:32,594 --> 00:05:34,244
+behind a harmless sugar.
+
+81
+00:05:36,394 --> 00:05:40,047
+Case three. After a night without food, a baby is sleepy.
+
+82
+00:05:40,047 --> 00:05:43,060
+The sugar is very low, and the blood is acidic.
+
+83
+00:05:43,060 --> 00:05:47,802
+But there are almost no ketones. His body can't break down leucine either.
+
+84
+00:05:47,802 --> 00:05:49,341
+Which enzyme is missing?
+
+85
+00:05:54,341 --> 00:05:59,352
+HMG-CoA lyase. It makes ketone bodies, and it's also the last step of
+
+86
+00:05:59,352 --> 00:06:00,660
+leucine breakdown.
+
+87
+00:06:02,809 --> 00:06:06,906
+So remember Keo. The kitchen: mitochondria of the liver.
+
+88
+00:06:06,906 --> 00:06:10,125
+The slow step: HMG-CoA synthase. The guests:
+
+89
+00:06:10,125 --> 00:06:13,490
+brain, heart, and muscle, but never the liver.
+
+90
+00:06:13,490 --> 00:06:17,953
+The brake: insulin. Ketoacidosis: fluids, potassium, insulin.
+
+91
+00:06:17,953 --> 00:06:20,879
+And the trap: the strip doesn't see Bea.
+
+92
+00:06:21,379 --> 00:06:26,216
+This is MedPath Academy. Next: small molecules that make pain and fever.
+
+93
+00:06:26,216 --> 00:06:28,433
+And a white pill that stops them.
