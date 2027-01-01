@@ -184,7 +184,7 @@
 {
 "id": "b-hmp",
 "unit": 2,
-"title": "Pentose phosphate pathway, fructose, galactose and the polyol pathway",
+"title": "The pentose phosphate pathway and G6PD deficiency",
 "scope": "",
 "old": true
 },
@@ -198,14 +198,14 @@
 {
 "id": "b-fat",
 "unit": 2,
-"title": "Fatty acid synthesis, oxidation and ketone bodies",
+"title": "Fatty acid synthesis, fat storage and lipolysis",
 "scope": "",
 "old": true
 },
 {
 "id": "b-fao",
 "unit": 2,
-"title": "Carnitine and fatty acid oxidation disorders",
+"title": "Fatty acid oxidation, the carnitine shuttle and its disorders",
 "scope": "carnitine shuttle, MCAD, VLCAD, hypoketotic hypoglycemia, odd-chain fats, propionic and methylmalonic acid, omega and alpha oxidation, Refsum",
 "old": false
 },
