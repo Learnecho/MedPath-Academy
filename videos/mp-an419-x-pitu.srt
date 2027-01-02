@@ -1,0 +1,407 @@
+1
+00:00:00,450 --> 00:00:03,786
+Goran plays the guitar, every Friday, in a small bar.
+
+2
+00:00:03,786 --> 00:00:06,618
+But now, his fingers hit two strings at once.
+
+3
+00:00:06,618 --> 00:00:11,150
+His ring had to be cut off. His shoes went from forty-two to forty-five.
+
+4
+00:00:11,150 --> 00:00:15,618
+And in the old photo on the wall, he looks like his own little brother.
+
+5
+00:00:15,618 --> 00:00:18,576
+He's forty-four. Who still grows at forty-four?
+
+6
+00:00:19,076 --> 00:00:23,651
+Meet Okta. She is octreotide: a small ring, built of eight amino acids.
+
+7
+00:00:23,651 --> 00:00:26,229
+She carries a lantern, and tells glands:
+
+8
+00:00:26,229 --> 00:00:30,418
+time to sleep. She copies somatostatin, a hormone from the brain.
+
+9
+00:00:30,418 --> 00:00:33,382
+Today, we visit the pituitary, front and back.
+
+10
+00:00:33,382 --> 00:00:37,957
+For every hormone there, you'll learn who copies it, and who blocks it.
+
+11
+00:00:39,107 --> 00:00:42,722
+The brain gives orders, and the pituitary passes them on.
+
+12
+00:00:42,722 --> 00:00:47,478
+The front makes growth hormone, prolactin, and the signals for the thyroid,
+
+13
+00:00:47,478 --> 00:00:51,474
+the adrenals, and the sex glands. The back stores two hormones:
+
+14
+00:00:51,474 --> 00:00:54,835
+vasopressin, and oxytocin. And one rule is important.
+
+15
+00:00:54,835 --> 00:00:59,020
+Most of the front waits for a go. Only prolactin waits for a stop.
+
+16
+00:00:59,020 --> 00:01:00,669
+And this stop is dopamine.
+
+17
+00:01:01,819 --> 00:01:04,793
+Growth hormone tells the liver: make I G F one!
+
+18
+00:01:04,793 --> 00:01:09,475
+And I G F one makes bones longer. If a child has too little, we give it as
+
+19
+00:01:09,475 --> 00:01:13,461
+a shot: somatropin every evening, or a newer form, once a week.
+
+20
+00:01:13,461 --> 00:01:16,055
+It also helps girls with Turner syndrome.
+
+21
+00:01:16,055 --> 00:01:20,484
+Watch the sugar, and headaches. And if the child limps, X-ray the hip!
+
+22
+00:01:20,484 --> 00:01:23,395
+The growing head of the bone may have slipped.
+
+23
+00:01:24,545 --> 00:01:27,671
+Goran has the opposite: a tumor that makes too much.
+
+24
+00:01:27,671 --> 00:01:30,436
+The first choice is surgery, through the nose.
+
+25
+00:01:30,436 --> 00:01:34,945
+If the hormone stays high, Okta comes. Octreotide and lanreotide are shots,
+
+26
+00:01:34,945 --> 00:01:39,393
+once a month. And since twenty twenty five, there's paltusotine, a tablet,
+
+27
+00:01:39,393 --> 00:01:42,639
+once a day. They quiet the tumor, and often shrink it.
+
+28
+00:01:42,639 --> 00:01:46,126
+The price: gallstones, loose stool, and a change in sugar.
+
+29
+00:01:46,626 --> 00:01:50,926
+If that isn't enough, pegvisomant covers the receptor in the liver.
+
+30
+00:01:50,926 --> 00:01:54,777
+So I G F one falls. But growth hormone in the blood goes up!
+
+31
+00:01:54,777 --> 00:01:58,243
+So never follow growth hormone here. Follow I G F one.
+
+32
+00:01:58,243 --> 00:02:01,259
+And watch the liver, and the size of the tumor.
+
+33
+00:02:02,409 --> 00:02:05,654
+Quick check. A woman takes pegvisomant for acromegaly.
+
+34
+00:02:05,654 --> 00:02:07,577
+Which value shows that it works?
+
+35
+00:02:12,577 --> 00:02:15,389
+I G F one. Growth hormone stays high.
+
+36
+00:02:17,539 --> 00:02:21,213
+Okta can quiet much more. Bleeding veins in the gullet:
+
+37
+00:02:21,213 --> 00:02:25,889
+she lowers the flow to the gut. Flushing and diarrhea from a carcinoid
+
+38
+00:02:25,889 --> 00:02:29,963
+tumor: she stops the serotonin. And low sugar from glyburide:
+
+39
+00:02:29,963 --> 00:02:31,633
+she quiets the beta cell.
+
+40
+00:02:32,783 --> 00:02:36,850
+Now, prolactin. A woman has milk, but no child, and no periods.
+
+41
+00:02:36,850 --> 00:02:41,305
+A small tumor makes prolactin. And here, tablets come before surgery!
+
+42
+00:02:41,305 --> 00:02:44,210
+Cabergoline copies dopamine, the stop signal.
+
+43
+00:02:44,210 --> 00:02:47,244
+So prolactin falls, and even big tumors shrink.
+
+44
+00:02:47,244 --> 00:02:51,891
+Nausea and dizziness are common. Some people start to gamble, or to shop
+
+45
+00:02:51,891 --> 00:02:56,346
+without end. Ask about it! With high doses for years, check the heart
+
+46
+00:02:56,346 --> 00:02:56,798
+valves.
+
+47
+00:02:57,297 --> 00:03:01,787
+And it works the other way round, too. Drugs that block dopamine, like
+
+48
+00:03:01,787 --> 00:03:04,802
+risperidone or metoclopramide, raise prolactin.
+
+49
+00:03:04,802 --> 00:03:08,009
+So ask about tablets, before you look for a tumor.
+
+50
+00:03:09,159 --> 00:03:12,079
+Now, the back. Vasopressin tells the kidney:
+
+51
+00:03:12,079 --> 00:03:16,858
+keep the water! It works on a receptor, V two, and opens water channels.
+
+52
+00:03:16,858 --> 00:03:20,376
+Without it, a person loses ten liters of urine a day.
+
+53
+00:03:20,376 --> 00:03:24,956
+That was called diabetes insipidus. The new name is A V P deficiency.
+
+54
+00:03:24,956 --> 00:03:28,805
+Desmopressin copies vasopressin, but almost only on V two.
+
+55
+00:03:28,805 --> 00:03:32,191
+So it saves water, and hardly squeezes the vessels.
+
+56
+00:03:32,691 --> 00:03:36,273
+It also shakes two clotting factors out of the vessel wall:
+
+57
+00:03:36,273 --> 00:03:40,584
+factor eight, and von Willebrand. So it helps in mild bleeding disease.
+
+58
+00:03:40,584 --> 00:03:44,713
+And it helps children who wet the bed. But then, drink little in the
+
+59
+00:03:44,713 --> 00:03:48,356
+evening! Or water stays, sodium falls, and the brain swells:
+
+60
+00:03:48,356 --> 00:03:52,485
+headache, confusion, seizures. And if the kidney itself is deaf, for
+
+61
+00:03:52,485 --> 00:03:54,670
+example from lithium, it can't help.
+
+62
+00:03:55,820 --> 00:04:00,279
+Quick check. After surgery on the pituitary, a boy makes nine liters of
+
+63
+00:04:00,279 --> 00:04:03,232
+urine, clear as water. Which drug does he need?
+
+64
+00:04:08,231 --> 00:04:10,916
+Desmopressin. His vasopressin is missing.
+
+65
+00:04:13,066 --> 00:04:16,821
+And too much vasopressin? Then water stays, and sodium falls.
+
+66
+00:04:16,821 --> 00:04:21,131
+The cause may be a lung tumor, or carbamazepine, or an antidepressant.
+
+67
+00:04:21,131 --> 00:04:23,962
+First: drink less. Then salt tablets, or urea.
+
+68
+00:04:23,962 --> 00:04:26,794
+Tolvaptan blocks V two, and pure water leaves.
+
+69
+00:04:26,794 --> 00:04:31,349
+But start it only in the hospital. If sodium rises too fast, nerves in the
+
+70
+00:04:31,349 --> 00:04:35,166
+brain stem lose their coat. So not more than eight in one day.
+
+71
+00:04:35,166 --> 00:04:38,921
+And with seizures? Strong salt water, into the vein, at once.
+
+72
+00:04:40,071 --> 00:04:44,198
+Quick check. A woman with a sodium of one hundred fifteen has a seizure.
+
+73
+00:04:44,198 --> 00:04:45,517
+What does she need now?
+
+74
+00:04:50,517 --> 00:04:53,314
+Strong salt water, three percent, into the vein.
+
+75
+00:04:55,464 --> 00:04:58,732
+The last one is oxytocin. It makes the womb squeeze.
+
+76
+00:04:58,732 --> 00:05:02,881
+It can start labor. And after birth, it's the first choice against
+
+77
+00:05:02,881 --> 00:05:07,532
+bleeding. Too much of it, and the womb never rests, and the child gets too
+
+78
+00:05:07,532 --> 00:05:11,680
+little oxygen. Then stop the drip. And because oxytocin looks like
+
+79
+00:05:11,680 --> 00:05:14,069
+vasopressin, water can stay here, too.
+
+80
+00:05:15,219 --> 00:05:18,013
+Back to Goran. Surgery took most of the tumor.
+
+81
+00:05:18,013 --> 00:05:22,508
+Then came Okta, once a month. He sleeps without snoring, and the headaches
+
+82
+00:05:22,508 --> 00:05:25,119
+are gone. His fingers are a little thinner.
+
+83
+00:05:25,119 --> 00:05:29,553
+But bones don't shrink. So a friend built him a guitar with a wider neck.
+
+84
+00:05:29,553 --> 00:05:34,109
+On Friday, he's back in the bar. The first song is for the young man in the
+
+85
+00:05:34,109 --> 00:05:34,473
+photo.
+
+86
+00:05:35,623 --> 00:05:39,268
+Now, three patients. Case one. A woman takes risperidone.
+
+87
+00:05:39,268 --> 00:05:42,082
+She has milk in her breasts, and no periods.
+
+88
+00:05:42,082 --> 00:05:43,233
+What is the cause?
+
+89
+00:05:48,233 --> 00:05:51,629
+The drug. It blocks dopamine, so prolactin rises.
+
+90
+00:05:53,779 --> 00:05:57,964
+Case two. An old man takes desmopressin, so that he can sleep through the
+
+91
+00:05:57,964 --> 00:06:00,601
+night. Now he's confused. What do you measure?
+
+92
+00:06:05,601 --> 00:06:07,560
+Sodium. He holds too much water.
+
+93
+00:06:09,711 --> 00:06:13,864
+Case three. A boy gets growth hormone. He limps, and his knee hurts.
+
+94
+00:06:13,864 --> 00:06:14,964
+What do you X-ray?
+
+95
+00:06:19,964 --> 00:06:22,340
+The hip. The head of the thigh bone may have slipped.
+
+96
+00:06:24,490 --> 00:06:29,643
+So remember Okta. Octreotide: quiets tumors, and makes gallstones.
+
+97
+00:06:29,643 --> 00:06:33,000
+Pegvisomant: follow I G F one. Cabergoline:
+
+98
+00:06:33,000 --> 00:06:36,592
+copies dopamine, before surgery. Desmopressin:
+
+99
+00:06:36,592 --> 00:06:41,276
+saves water, watch sodium. Tolvaptan: water out, but slowly.
+
+100
+00:06:41,276 --> 00:06:43,463
+Oxytocin: the womb squeezes.
+
+101
+00:06:43,963 --> 00:06:48,033
+This is MedPath Academy. Next: one woman, and three wishes.
+
+102
+00:06:48,033 --> 00:06:49,551
+Reproductive hormones.
