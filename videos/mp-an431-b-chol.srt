@@ -1,0 +1,431 @@
+1
+00:00:00,450 --> 00:00:02,936
+Viktor had a heart attack. He was scared.
+
+2
+00:00:02,936 --> 00:00:05,786
+For three months, he ate no eggs and no butter.
+
+3
+00:00:05,786 --> 00:00:09,727
+Then he got his blood test. And his cholesterol had hardly moved!
+
+4
+00:00:09,727 --> 00:00:12,213
+It was still much too high. Did he cheat?
+
+5
+00:00:12,213 --> 00:00:15,184
+No. So where does all this cholesterol come from?
+
+6
+00:00:15,684 --> 00:00:19,147
+It comes from inside. This is Colette. She's cholesterol:
+
+7
+00:00:19,147 --> 00:00:23,097
+four rings, one short tail, and one little hand that likes water.
+
+8
+00:00:23,097 --> 00:00:26,742
+Everybody is angry with her. But without her, you'd be dead.
+
+9
+00:00:26,742 --> 00:00:31,117
+Today, we'll see how she's born, who holds the brake, and how she leaves
+
+10
+00:00:31,117 --> 00:00:31,664
+the body.
+
+11
+00:00:32,814 --> 00:00:37,155
+First, what is she good for? In the cell wall, she keeps everything firm,
+
+12
+00:00:37,155 --> 00:00:41,080
+but not stiff. From her, the body makes bile acids, to digest fat.
+
+13
+00:00:41,080 --> 00:00:43,399
+It makes cortisol and the sex hormones.
+
+14
+00:00:43,399 --> 00:00:47,681
+And her last-but-one form in the skin turns into vitamin D, when the sun
+
+15
+00:00:47,681 --> 00:00:51,249
+shines. But there's one problem. Nobody can break her rings.
+
+16
+00:00:51,249 --> 00:00:55,471
+So you can't burn her for energy. She can only leave through the liver.
+
+17
+00:00:56,621 --> 00:01:01,002
+Now, the birth. It starts small: with acetyl-CoA, two carbons.
+
+18
+00:01:01,002 --> 00:01:04,607
+In the liver, three of them join, and make HMG-CoA.
+
+19
+00:01:04,607 --> 00:01:07,716
+That's six carbons. Then comes the big step.
+
+20
+00:01:07,716 --> 00:01:12,946
+HMG-CoA reductase makes mevalonate. It costs two NADPH, and there's no way
+
+21
+00:01:12,946 --> 00:01:16,338
+back. This is the slow step, and the main brake.
+
+22
+00:01:16,338 --> 00:01:20,861
+Then ATP helps to make a small building block with five carbons.
+
+23
+00:01:20,861 --> 00:01:25,101
+Six of these blocks make squalene, a long chain with thirty.
+
+24
+00:01:25,101 --> 00:01:28,917
+The chain folds into rings. Three carbons are cut off.
+
+25
+00:01:28,917 --> 00:01:32,592
+And here she is: Colette, with twenty-seven carbons.
+
+26
+00:01:33,742 --> 00:01:36,260
+On the way, the road has a side street.
+
+27
+00:01:36,260 --> 00:01:40,780
+At fifteen carbons, some blocks leave. They become coenzyme Q, for the
+
+28
+00:01:40,780 --> 00:01:45,364
+mitochondria. Or an oily hook, that holds proteins like RAS on the cell
+
+29
+00:01:45,364 --> 00:01:49,432
+wall. That's why blocking the road can have other effects, too.
+
+30
+00:01:50,582 --> 00:01:54,223
+Quick check. Which enzyme is the slow step in making cholesterol?
+
+31
+00:01:59,222 --> 00:02:04,381
+HMG-CoA reductase. It makes mevalonate, and it's the target of the statins.
+
+32
+00:02:06,531 --> 00:02:11,197
+Who decides how much is made? The cell has a sensor in the wall of the ER.
+
+33
+00:02:11,197 --> 00:02:14,161
+When there's enough Colette, the sensor sleeps.
+
+34
+00:02:14,161 --> 00:02:16,935
+When she's missing, it travels to the Golgi.
+
+35
+00:02:16,935 --> 00:02:21,412
+There, it's cut, and a small part, called SREBP, goes into the nucleus.
+
+36
+00:02:21,412 --> 00:02:25,952
+It switches on two genes. One: more HMG-CoA reductase, so the cell makes
+
+37
+00:02:25,952 --> 00:02:30,429
+more. Two: more LDL receptors, so the cell catches more from the blood.
+
+38
+00:02:31,579 --> 00:02:35,656
+Now we understand Viktor. Most of our cholesterol is home-made.
+
+39
+00:02:35,656 --> 00:02:38,567
+When he ate less, his liver simply made more.
+
+40
+00:02:38,567 --> 00:02:42,773
+And how much LDL stays in the blood depends most on the number of
+
+41
+00:02:42,773 --> 00:02:46,979
+receptors. Food still matters. Saturated fat lowers the number of
+
+42
+00:02:46,979 --> 00:02:50,279
+receptors. But for Viktor, food alone isn't enough.
+
+43
+00:02:51,429 --> 00:02:56,256
+So his doctor gives him a statin. It looks like HMG-CoA, and it sits in the
+
+44
+00:02:56,256 --> 00:02:59,539
+seat of the enzyme. Now, the liver cell makes less.
+
+45
+00:02:59,539 --> 00:03:03,529
+It gets hungry. SREBP wakes up, and builds more LDL receptors.
+
+46
+00:03:03,529 --> 00:03:08,228
+They fish the LDL out of his blood. That's the real trick of the statins!
+
+47
+00:03:08,228 --> 00:03:11,060
+After six weeks, his LDL has fallen by half.
+
+48
+00:03:11,060 --> 00:03:15,566
+If his muscles get weak, or his urine gets dark, he must call at once.
+
+49
+00:03:16,716 --> 00:03:21,421
+Hormones turn the switch, too. After a meal, insulin takes a phosphate off
+
+50
+00:03:21,421 --> 00:03:26,126
+the enzyme, and it works. In a fast, glucagon and an empty battery put the
+
+51
+00:03:26,126 --> 00:03:28,988
+phosphate on, and it rests. That makes sense.
+
+52
+00:03:28,988 --> 00:03:31,722
+Nobody builds a house when there's no food.
+
+53
+00:03:32,872 --> 00:03:35,614
+Quick check. A statin lowers LDL in the blood.
+
+54
+00:03:35,614 --> 00:03:38,534
+What does the liver cell do, to make this happen?
+
+55
+00:03:43,534 --> 00:03:47,603
+It builds more LDL receptors, and takes LDL out of the blood.
+
+56
+00:03:49,753 --> 00:03:53,818
+Now, the way out. In the liver, an enzyme with a long name, seven alpha
+
+57
+00:03:53,818 --> 00:03:56,280
+hydroxylase, turns Colette into bile acids.
+
+58
+00:03:56,280 --> 00:03:59,887
+This is the slow step, and bile acids themselves are the brake.
+
+59
+00:03:59,887 --> 00:04:03,838
+Then the liver adds glycine or taurine, and they get even better with
+
+60
+00:04:03,838 --> 00:04:06,701
+water. In the gut, they break fat into tiny drops.
+
+61
+00:04:06,701 --> 00:04:10,881
+And at the end of the small bowel, ninety-five percent of them go back to
+
+62
+00:04:10,881 --> 00:04:13,687
+the liver. They make this round many times a day.
+
+63
+00:04:13,687 --> 00:04:15,691
+Only a little is lost in the stool.
+
+64
+00:04:16,841 --> 00:04:21,323
+We can use this, too. Cholestyramine holds the bile acids in the gut, so
+
+65
+00:04:21,323 --> 00:04:24,871
+they leave with the stool. Now, the liver needs new ones.
+
+66
+00:04:24,871 --> 00:04:27,922
+It takes more Colette, and builds more receptors.
+
+67
+00:04:27,922 --> 00:04:31,470
+And ezetimibe closes the door for cholesterol in the gut.
+
+68
+00:04:31,470 --> 00:04:35,579
+But if the end of the small bowel is missing, for example after an
+
+69
+00:04:35,579 --> 00:04:38,069
+operation, too many bile acids are lost.
+
+70
+00:04:38,069 --> 00:04:39,749
+Then comes watery diarrhea.
+
+71
+00:04:40,899 --> 00:04:43,906
+And sometimes, the balance in the bile is wrong.
+
+72
+00:04:43,906 --> 00:04:48,353
+Colette doesn't like water. In the gallbladder, bile acids and lecithin
+
+73
+00:04:48,353 --> 00:04:52,799
+keep her in solution. With too much of her, or too few bile acids, or a
+
+74
+00:04:52,799 --> 00:04:55,555
+lazy gallbladder, she falls out as crystals.
+
+75
+00:04:55,555 --> 00:05:00,065
+Crystals grow into a yellow stone. Estrogen, fast weight loss, and drugs
+
+76
+00:05:00,065 --> 00:05:02,445
+called fibrates make this more likely.
+
+77
+00:05:03,595 --> 00:05:07,944
+And what if a baby can't finish her? In Smith-Lemli-Opitz syndrome, the
+
+78
+00:05:07,944 --> 00:05:12,417
+last enzyme is missing. Cholesterol is too low, and the step before piles
+
+79
+00:05:12,417 --> 00:05:16,521
+up. Before birth, a signal called sonic hedgehog needs cholesterol.
+
+80
+00:05:16,521 --> 00:05:20,871
+So these children have a small head, a cleft palate, and the second and
+
+81
+00:05:20,871 --> 00:05:24,057
+third toes are joined. Colette isn't just a villain!
+
+82
+00:05:25,207 --> 00:05:29,343
+Quick check. What is the slow step on the way from cholesterol to bile
+
+83
+00:05:29,343 --> 00:05:29,697
+acids?
+
+84
+00:05:34,697 --> 00:05:38,846
+Seven alpha hydroxylase. Bile acids themselves slow it down.
+
+85
+00:05:40,997 --> 00:05:44,894
+Now, three patients. Case one. A woman takes simvastatin.
+
+86
+00:05:44,894 --> 00:05:47,560
+She gets an antibiotic, clarithromycin.
+
+87
+00:05:47,560 --> 00:05:51,594
+Five days later, her legs are weak, and her urine is brown.
+
+88
+00:05:51,594 --> 00:05:52,551
+What happened?
+
+89
+00:05:57,552 --> 00:06:00,621
+The antibiotic blocks the breakdown of the statin.
+
+90
+00:06:00,621 --> 00:06:04,305
+Her muscles are destroyed. Stop the statin, and give fluids!
+
+91
+00:06:06,454 --> 00:06:11,305
+Case two. A man with Crohn disease lost the last part of his small bowel.
+
+92
+00:06:11,305 --> 00:06:14,296
+Now, he has watery diarrhea after every meal.
+
+93
+00:06:14,296 --> 00:06:15,957
+What irritates his colon?
+
+94
+00:06:20,957 --> 00:06:24,676
+Bile acids. They aren't taken back, so they reach the colon.
+
+95
+00:06:24,676 --> 00:06:26,287
+Cholestyramine holds them.
+
+96
+00:06:28,436 --> 00:06:33,027
+Case three. A baby grows badly. He has a cleft palate, and two toes are
+
+97
+00:06:33,027 --> 00:06:36,196
+joined on each foot. His cholesterol is very low.
+
+98
+00:06:36,196 --> 00:06:37,941
+What piles up in his blood?
+
+99
+00:06:42,941 --> 00:06:45,622
+Seven-dehydrocholesterol, the step before.
+
+100
+00:06:45,622 --> 00:06:47,410
+He can't finish cholesterol.
+
+101
+00:06:49,560 --> 00:06:54,694
+So remember Colette. Her job: walls, hormones, bile acids, vitamin D.
+
+102
+00:06:54,694 --> 00:06:58,116
+Her birth: HMG-CoA reductase is the slow step.
+
+103
+00:06:58,116 --> 00:07:01,985
+The sensor: SREBP makes the enzyme and the receptor.
+
+104
+00:07:01,985 --> 00:07:05,035
+Statins: a hungry liver builds receptors.
+
+105
+00:07:05,035 --> 00:07:09,202
+The way out: only as bile, with seven alpha hydroxylase.
+
+106
+00:07:09,202 --> 00:07:12,475
+Stones: too much of her, too few bile acids.
+
+107
+00:07:12,975 --> 00:07:16,033
+This is MedPath Academy. Next: lipoproteins.
+
+108
+00:07:16,033 --> 00:07:19,161
+A boy whose blood looks like strawberry milk.
