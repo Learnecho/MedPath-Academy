@@ -36,7 +36,7 @@ A student **transcript** page tracks lessons mastered and exam scores. Progress 
 - `content/h0.js` … `h3.js`: histology syllabus, slide helpers and lessons.
 - `content/g1.js`, `g2.js`: genetics syllabus and lessons (unit 1 and unit 2).
 - `content/a0.js`: anatomy syllabus (4 units) and the course logic chain; `a1.js`: unit 1 (back and limbs); `a2.js`/`a2b.js`: unit 2 (thorax, abdomen, pelvis); `a3.js`/`a3b.js`: unit 3 (head and neck); `a4.js`/`a4b.js`: unit 4 (neuroanatomy and embryology) — each lesson with its first-principles chain.
-- `content/rx0.js`: pharmacology syllabus (4 units) and course logic chain; `rx1.js`–`rx10.js`: the first 30 lessons (ids `x-…`), three per file; `rx11.js` on: new lessons, each with its first-principles chain. (Prefix `r` because `x1`–`x9.js` are physiology extras.)
+- `content/rx0.js`: pharmacology syllabus (4 units) and course logic chain; `rx1.js`–`rx10.js`: the first 30 lessons (ids `x-…`), three per file; `rx11.js`–`rx15.js`: new lessons, each with its first-principles chain. (Prefix `r` because `x1`–`x9.js` are physiology extras.)
 - `anatomy/index.html` + `anatomy/img/`: the Anatomy atlas & full course (standalone page; progress saved in the browser under `mp-anat-atlas-v1`; `#L-<id>` opens a lesson). The MedPath-to-atlas lesson map is `MP.atlas` at the end of `content/a0.js`.
 - `content/ph1.js` … `ph6.js`: physiology expansion lessons (added to the existing physiology units).
 - `anim/index.html`, `anim/engine.js`, `anim/engine.css`: the animated lesson player (`anim/#<slug>`; no hash shows the library). `anim/lessons/<slug>.js`: one file per animated lesson. `content/ran.js`: the catalog (`MP.anims`), which links each animated lesson to its MedPath lesson ids. Scores saved under `mp-anim-v1`.
