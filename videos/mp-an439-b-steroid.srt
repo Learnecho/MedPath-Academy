@@ -1,0 +1,403 @@
+1
+00:00:00,450 --> 00:00:05,050
+Noor is ten days old. She vomits. She's losing weight, and her heart beats
+
+2
+00:00:05,050 --> 00:00:09,464
+in a strange rhythm. In her blood, there's too little salt, and far too
+
+3
+00:00:09,464 --> 00:00:14,002
+much potassium! Something in a tiny gland above her kidney isn't working.
+
+4
+00:00:14,002 --> 00:00:15,805
+One single enzyme is missing.
+
+5
+00:00:16,305 --> 00:00:19,268
+Here's the one who knows the way. This is Starla.
+
+6
+00:00:19,268 --> 00:00:23,683
+She's the StAR protein: a star who brings cholesterol through the gate of
+
+7
+00:00:23,683 --> 00:00:27,190
+the mitochondria. Without her, no steroid hormone is born.
+
+8
+00:00:27,190 --> 00:00:31,242
+Come with her, and we'll ride all three lines of the hormone train.
+
+9
+00:00:31,242 --> 00:00:33,963
+Then we'll know which line is closed in Noor.
+
+10
+00:00:35,113 --> 00:00:39,748
+Every steroid hormone starts as cholesterol, with twenty-seven carbons.
+
+11
+00:00:39,748 --> 00:00:42,685
+When the signal comes, Starla opens the gate.
+
+12
+00:00:42,685 --> 00:00:46,536
+This is the slow step. Inside, an enzyme cuts off the tail.
+
+13
+00:00:46,536 --> 00:00:50,975
+Six carbons fall away. What's left is pregnenolone, with twenty-one.
+
+14
+00:00:50,975 --> 00:00:55,740
+From here, all lines begin. In the adrenal gland, the signal is a hormone
+
+15
+00:00:55,740 --> 00:00:59,852
+from the pituitary, called ACTH. More ACTH means more hormones.
+
+16
+00:00:59,852 --> 00:01:01,093
+And a bigger gland!
+
+17
+00:01:02,243 --> 00:01:06,841
+The adrenal cortex has three floors, and each floor has its own line.
+
+18
+00:01:06,841 --> 00:01:09,973
+On the outer floor: aldosterone. It holds salt.
+
+19
+00:01:09,973 --> 00:01:13,372
+In the middle: cortisol. It's for sugar and stress.
+
+20
+00:01:13,372 --> 00:01:17,170
+On the inner floor: weak male hormones, called androgens.
+
+21
+00:01:17,170 --> 00:01:20,969
+Salt, sugar, sex. The deeper you go, the sweeter it gets.
+
+22
+00:01:22,119 --> 00:01:27,037
+Who sets the switches? Only four enzymes, and their numbers tell you which
+
+23
+00:01:27,037 --> 00:01:31,623
+carbon they work on. Seventeen hydroxylase is the switch to the side.
+
+24
+00:01:31,623 --> 00:01:34,680
+Without it, everything stays on the salt line.
+
+25
+00:01:34,680 --> 00:01:38,867
+With it, the train can go to cortisol, and to the sex hormones.
+
+26
+00:01:38,867 --> 00:01:43,585
+Twenty-one hydroxylase works on the salt line and on the cortisol line.
+
+27
+00:01:43,585 --> 00:01:46,377
+Then eleven hydroxylase finishes cortisol.
+
+28
+00:01:46,377 --> 00:01:50,962
+And only the outer floor has aldosterone synthase, for the last step.
+
+29
+00:01:50,962 --> 00:01:54,352
+Angiotensin two and potassium give the order there.
+
+30
+00:01:55,502 --> 00:01:57,713
+Quick check. What does the StAR protein do?
+
+31
+00:02:02,714 --> 00:02:05,422
+It brings cholesterol into the mitochondria.
+
+32
+00:02:05,422 --> 00:02:08,253
+This is the slow step of all steroid hormones.
+
+33
+00:02:10,403 --> 00:02:13,796
+Back to Noor. Twenty-one hydroxylase is missing.
+
+34
+00:02:13,796 --> 00:02:16,624
+The salt line is closed: no aldosterone.
+
+35
+00:02:16,624 --> 00:02:20,230
+So she loses sodium and water, and potassium rises.
+
+36
+00:02:20,230 --> 00:02:24,047
+The cortisol line is closed, too. So the brain shouts:
+
+37
+00:02:24,047 --> 00:02:28,996
+more ACTH! The gland grows, and everything runs to the only open line:
+
+38
+00:02:28,996 --> 00:02:32,885
+androgens. Before birth, they've changed how she looks.
+
+39
+00:02:32,885 --> 00:02:35,925
+At birth, nobody was sure: a girl or a boy?
+
+40
+00:02:35,925 --> 00:02:40,308
+She has a uterus and ovaries. She needs salt water, sugar, and
+
+41
+00:02:40,308 --> 00:02:41,722
+hydrocortisone, now!
+
+42
+00:02:42,872 --> 00:02:47,371
+How can we find it early? In front of the closed door, a hormone piles up:
+
+43
+00:02:47,371 --> 00:02:51,749
+seventeen hydroxyprogesterone. Many countries test every newborn for it.
+
+44
+00:02:51,749 --> 00:02:54,303
+One drop of blood from the heel is enough.
+
+45
+00:02:54,303 --> 00:02:58,802
+Boys look normal at birth, so without the test, they can die of salt loss.
+
+46
+00:02:58,802 --> 00:03:03,058
+For life, these children need cortisol, and a hormone that holds salt.
+
+47
+00:03:03,058 --> 00:03:05,368
+When they're ill, the dose must go up.
+
+48
+00:03:06,518 --> 00:03:10,078
+If eleven hydroxylase is missing, androgens rise, too.
+
+49
+00:03:10,078 --> 00:03:14,692
+But there's a surprise. In front of this door, a salt holder piles up.
+
+50
+00:03:14,692 --> 00:03:19,372
+So the patient keeps salt. The blood pressure is high, and potassium is
+
+51
+00:03:19,372 --> 00:03:19,636
+low.
+
+52
+00:03:20,786 --> 00:03:25,000
+And if seventeen hydroxylase is missing, the side lines are closed.
+
+53
+00:03:25,000 --> 00:03:29,339
+No cortisol, and no sex hormones. Everything runs down the salt line.
+
+54
+00:03:29,339 --> 00:03:32,044
+So again: high pressure, and low potassium.
+
+55
+00:03:32,044 --> 00:03:34,559
+But puberty never comes. Here's a trick.
+
+56
+00:03:34,559 --> 00:03:37,830
+If the number starts with one, the pressure is high.
+
+57
+00:03:37,830 --> 00:03:40,974
+If it ends with one, there are too many androgens.
+
+58
+00:03:40,974 --> 00:03:42,043
+Eleven does both.
+
+59
+00:03:43,193 --> 00:03:47,296
+Quick check. A child has too many androgens, and high blood pressure.
+
+60
+00:03:47,296 --> 00:03:48,722
+Which enzyme is missing?
+
+61
+00:03:53,722 --> 00:03:57,582
+Eleven hydroxylase. It starts with one, and it ends with one.
+
+62
+00:03:59,732 --> 00:04:04,838
+Now, the sex hormones. In the testis, two enzymes make testosterone, with
+
+63
+00:04:04,838 --> 00:04:10,015
+nineteen carbons. In the skin and the prostate, five alpha reductase makes
+
+64
+00:04:10,015 --> 00:04:14,703
+it stronger: D H T. Before birth, DHT shapes the outer male organs.
+
+65
+00:04:14,703 --> 00:04:18,690
+Later, it makes the prostate grow, and the hair fall out.
+
+66
+00:04:18,690 --> 00:04:23,237
+Finasteride blocks it. If the enzyme is missing, a child with X Y
+
+67
+00:04:23,237 --> 00:04:26,176
+chromosomes may look like a girl at birth.
+
+68
+00:04:26,176 --> 00:04:30,583
+At puberty, testosterone rises, and the body becomes more male.
+
+69
+00:04:31,733 --> 00:04:35,241
+And the female hormones? Estrogen is made from androgens.
+
+70
+00:04:35,241 --> 00:04:39,056
+The enzyme is called aromatase. It takes one more carbon away:
+
+71
+00:04:39,056 --> 00:04:42,872
+now there are eighteen. In the ovary, two cells work together.
+
+72
+00:04:42,872 --> 00:04:47,487
+The outer one makes the androgen, and the inner one turns it into estrogen.
+
+73
+00:04:47,487 --> 00:04:52,041
+Fat tissue has aromatase, too. That's why after menopause, body fat is the
+
+74
+00:04:52,041 --> 00:04:56,595
+main source of estrogen. Aromatase blockers stop it, and they treat breast
+
+75
+00:04:56,595 --> 00:04:57,026
+cancer.
+
+76
+00:04:58,176 --> 00:05:00,848
+How do they work? Steroid hormones are oily.
+
+77
+00:05:00,848 --> 00:05:05,037
+They travel on carrier proteins, and they slip through the cell wall.
+
+78
+00:05:05,037 --> 00:05:08,984
+Inside, they meet a receptor, and together, they switch on genes.
+
+79
+00:05:08,984 --> 00:05:12,506
+So their work starts slowly, and it lasts for a long time.
+
+80
+00:05:13,656 --> 00:05:17,246
+Quick check. Which enzyme turns testosterone into estrogen?
+
+81
+00:05:22,246 --> 00:05:26,154
+Aromatase. Five alpha reductase makes DHT instead.
+
+82
+00:05:28,305 --> 00:05:33,138
+Now, three patients. Case one. A girl of seventeen has never had a period.
+
+83
+00:05:33,138 --> 00:05:36,600
+Her blood pressure is high, and her potassium is low.
+
+84
+00:05:36,600 --> 00:05:40,649
+She has no breasts, and no body hair. Which enzyme is missing?
+
+85
+00:05:45,650 --> 00:05:50,299
+Seventeen hydroxylase. No sex hormones, and too much on the salt line.
+
+86
+00:05:52,449 --> 00:05:57,550
+Case two. A boy takes hydrocortisone for twenty-one hydroxylase deficiency.
+
+87
+00:05:57,550 --> 00:06:01,290
+Now he has pneumonia, with a high fever, and he vomits.
+
+88
+00:06:01,290 --> 00:06:03,943
+What do you do with his hydrocortisone?
+
+89
+00:06:08,943 --> 00:06:11,360
+Raise the dose, and give it by injection.
+
+90
+00:06:11,360 --> 00:06:13,423
+His body can't make more in stress.
+
+91
+00:06:15,573 --> 00:06:20,612
+Case three. A woman takes ketoconazole tablets in a high dose for Cushing
+
+92
+00:06:20,612 --> 00:06:22,891
+disease. Her cortisol falls. Why?
+
+93
+00:06:27,891 --> 00:06:32,096
+It blocks enzymes that make steroids, from the first cut of cholesterol on.
+
+94
+00:06:34,246 --> 00:06:39,276
+So remember Starla. The gate: cholesterol into the mitochondria, the slow
+
+95
+00:06:39,276 --> 00:06:43,204
+step. Three floors: salt, sugar, sex. Twenty-one missing:
+
+96
+00:06:43,204 --> 00:06:46,374
+salt loss, and many androgens. Eleven missing:
+
+97
+00:06:46,374 --> 00:06:49,613
+androgens and high pressure. Seventeen missing:
+
+98
+00:06:49,613 --> 00:06:53,334
+high pressure, and no puberty. At the end of the line:
+
+99
+00:06:53,334 --> 00:06:54,505
+DHT, or estrogen.
+
+100
+00:06:55,005 --> 00:06:58,015
+This is MedPath Academy. Next: amino acids.
+
+101
+00:06:58,015 --> 00:07:00,744
+Where does the muscle of a sick man go?
