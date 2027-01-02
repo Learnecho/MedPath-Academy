@@ -1,0 +1,419 @@
+1
+00:00:00,450 --> 00:00:04,791
+Kian is eight years old. His belly hurts so much that he can't stand up.
+
+2
+00:00:04,791 --> 00:00:07,745
+The nurse takes some blood. And she gets a shock.
+
+3
+00:00:07,745 --> 00:00:12,146
+His blood looks like strawberry milk! In the tube, a thick layer of cream
+
+4
+00:00:12,146 --> 00:00:15,341
+floats on top. It's fat. Who should have unloaded it?
+
+5
+00:00:15,841 --> 00:00:18,702
+Fat and blood don't mix, so fat needs a ship.
+
+6
+00:00:18,702 --> 00:00:21,373
+This is Vela. She's a balloon full of fat.
+
+7
+00:00:21,373 --> 00:00:24,806
+Her belt, her key, and her address label are proteins.
+
+8
+00:00:24,806 --> 00:00:29,448
+Today, we'll fly with her through the body, and find out where Kian's fat
+
+9
+00:00:29,448 --> 00:00:30,084
+got stuck.
+
+10
+00:00:31,234 --> 00:00:34,645
+Every ship is built the same way. Inside, the oily cargo:
+
+11
+00:00:34,645 --> 00:00:37,577
+triglycerides, and cholesterol with a fatty acid.
+
+12
+00:00:37,577 --> 00:00:41,825
+Outside, one layer of phospholipids, and proteins that do the thinking.
+
+13
+00:00:41,825 --> 00:00:45,236
+The more fat inside, the bigger and the lighter the ship.
+
+14
+00:00:45,236 --> 00:00:48,946
+So chylomicrons float on top, and HDL, full of protein, sinks.
+
+15
+00:00:48,946 --> 00:00:53,075
+Remember three proteins. B is the belt, that holds the ship together.
+
+16
+00:00:53,075 --> 00:00:57,384
+C two is the key, that opens the fat. And E is the address label for the
+
+17
+00:00:57,384 --> 00:00:57,743
+liver.
+
+18
+00:00:58,893 --> 00:01:01,683
+Journey one starts in the gut, after a meal.
+
+19
+00:01:01,683 --> 00:01:04,283
+The gut cell packs fat into a giant ship:
+
+20
+00:01:04,283 --> 00:01:07,453
+the chylomicron. Its belt is called B forty-eight.
+
+21
+00:01:07,453 --> 00:01:12,209
+It doesn't go straight to the liver. It's too big for the small vessels, so
+
+22
+00:01:12,209 --> 00:01:15,189
+it takes the lymph. In the blood, it meets HDL.
+
+23
+00:01:15,189 --> 00:01:18,106
+HDL lends it the key, C two, and the label, E.
+
+24
+00:01:19,256 --> 00:01:23,129
+On the wall of the small vessels, there's an unloading crew.
+
+25
+00:01:23,129 --> 00:01:25,775
+It's called lipoprotein lipase, or L P L.
+
+26
+00:01:25,775 --> 00:01:28,292
+Insulin calls it to work in fat tissue.
+
+27
+00:01:28,292 --> 00:01:33,133
+It needs the key, C two. Then it cuts the triglycerides, and fatty acids go
+
+28
+00:01:33,133 --> 00:01:36,748
+into the muscle and into the fat cell. The ship shrinks.
+
+29
+00:01:36,748 --> 00:01:41,395
+What's left is a remnant. The liver reads the label, E, and takes it in.
+
+30
+00:01:42,545 --> 00:01:44,810
+And now we know what's wrong with Kian.
+
+31
+00:01:44,810 --> 00:01:48,874
+His unloading crew is missing. He was born without lipoprotein lipase.
+
+32
+00:01:48,874 --> 00:01:53,170
+The giant ships can't unload. They pile up, and they make the blood white.
+
+33
+00:01:53,170 --> 00:01:56,828
+They block tiny vessels in the pancreas, and it digests itself.
+
+34
+00:01:56,828 --> 00:02:00,254
+That's his pain. On his skin, there are small yellow bumps.
+
+35
+00:02:00,254 --> 00:02:04,434
+What helps? Almost no fat in the food. And for adults, new drugs lower a
+
+36
+00:02:04,434 --> 00:02:07,918
+protein called C three, which is the brake on fat clearance.
+
+37
+00:02:09,068 --> 00:02:13,721
+Quick check. Which protein is the key, that switches on lipoprotein lipase?
+
+38
+00:02:18,721 --> 00:02:22,876
+Apo C two. If it's missing, the fat piles up, just like in Kian.
+
+39
+00:02:25,026 --> 00:02:28,986
+Journey two starts in the liver. Here, Vela is born as a VLDL.
+
+40
+00:02:28,986 --> 00:02:33,521
+Her belt is longer: B one hundred. She carries fat that the liver made,
+
+41
+00:02:33,521 --> 00:02:38,183
+often from sugar and alcohol. She unloads in muscle and fat, and she gets
+
+42
+00:02:38,183 --> 00:02:42,718
+smaller. Now she's called IDL. She loses her label, and the rest of her
+
+43
+00:02:42,718 --> 00:02:45,976
+fat. What's left is small, and full of cholesterol:
+
+44
+00:02:45,976 --> 00:02:46,231
+LDL.
+
+45
+00:02:47,381 --> 00:02:51,910
+LDL has only the belt. But one part of B one hundred fits into the LDL
+
+46
+00:02:51,910 --> 00:02:55,986
+receptor. The liver cell pulls it in, and uses the cholesterol.
+
+47
+00:02:55,986 --> 00:03:00,192
+The receptor goes back to the surface, more than a hundred times.
+
+48
+00:03:00,192 --> 00:03:02,715
+But a protein called PCSK9 can tell it:
+
+49
+00:03:02,715 --> 00:03:05,820
+don't come back! Then the receptor is destroyed.
+
+50
+00:03:05,820 --> 00:03:10,479
+If LDL isn't caught, it stays in the blood for days, and creeps into the
+
+51
+00:03:10,479 --> 00:03:11,255
+artery wall.
+
+52
+00:03:12,405 --> 00:03:15,241
+Some families are born with too few receptors.
+
+53
+00:03:15,241 --> 00:03:17,830
+It's called familial hypercholesterolemia.
+
+54
+00:03:17,830 --> 00:03:20,851
+About one person in two hundred and fifty has it.
+
+55
+00:03:20,851 --> 00:03:24,365
+LDL is very high from birth. Look at the Achilles tendon:
+
+56
+00:03:24,365 --> 00:03:28,988
+it's thick, and lumpy. Without treatment, a heart attack can come at forty.
+
+57
+00:03:28,988 --> 00:03:32,132
+If both genes are broken, it can come in childhood.
+
+58
+00:03:32,132 --> 00:03:35,338
+So when you find one patient, test the whole family.
+
+59
+00:03:36,488 --> 00:03:40,432
+Quick check. What holds LDL, so that the liver receptor can catch it?
+
+60
+00:03:45,432 --> 00:03:50,292
+Apo B one hundred. It's the belt of VLDL, IDL, and LDL.
+
+61
+00:03:52,442 --> 00:03:57,034
+And journey three goes backwards. HDL starts small and flat, like an empty
+
+62
+00:03:57,034 --> 00:04:01,378
+plate. Its protein is called A one. It visits cells that have too much
+
+63
+00:04:01,378 --> 00:04:04,295
+cholesterol, and a pump puts some on the plate.
+
+64
+00:04:04,295 --> 00:04:08,080
+An enzyme, LCAT, ties a fatty acid to it, so it sinks inside.
+
+65
+00:04:08,080 --> 00:04:12,486
+The plate becomes a ball, and brings the cholesterol back to the liver.
+
+66
+00:04:12,486 --> 00:04:14,906
+In Tangier disease, the pump is broken.
+
+67
+00:04:14,906 --> 00:04:18,319
+HDL is almost zero, and the tonsils are big and orange.
+
+68
+00:04:19,469 --> 00:04:24,055
+Two more families. If label E is the wrong type, called E two, the liver
+
+69
+00:04:24,055 --> 00:04:26,729
+can't read it. Remnants stay in the blood.
+
+70
+00:04:26,729 --> 00:04:29,723
+Look at the palms: yellow lines in the creases!
+
+71
+00:04:29,723 --> 00:04:34,117
+And if the cell can't put on the belt at all, no ship leaves the gut.
+
+72
+00:04:34,117 --> 00:04:37,556
+That's abetalipoproteinemia. Babies have fatty stools.
+
+73
+00:04:37,556 --> 00:04:42,205
+Red cells get spikes. And without vitamin E, nerves and eyes are damaged.
+
+74
+00:04:43,355 --> 00:04:48,033
+Now, the drugs, and where they work. Statins make the liver hungry, so it
+
+75
+00:04:48,033 --> 00:04:52,646
+builds more receptors. Ezetimibe closes the cholesterol door in the gut.
+
+76
+00:04:52,646 --> 00:04:56,043
+Antibodies catch PCSK9, so the receptors live longer.
+
+77
+00:04:56,043 --> 00:05:00,528
+All of these lower LDL. For high triglycerides, fibrates call for more
+
+78
+00:05:00,528 --> 00:05:05,014
+lipoprotein lipase. And omega-3 in a high dose slows down the birth of
+
+79
+00:05:05,014 --> 00:05:08,667
+VLDL. Above a thousand, the first danger isn't the heart.
+
+80
+00:05:08,667 --> 00:05:09,820
+It's the pancreas.
+
+81
+00:05:10,970 --> 00:05:14,897
+Quick check. The Achilles tendon is thick, and LDL is very high.
+
+82
+00:05:14,897 --> 00:05:16,738
+What's missing in this family?
+
+83
+00:05:21,738 --> 00:05:25,956
+Working LDL receptors. It's familial hypercholesterolemia.
+
+84
+00:05:28,107 --> 00:05:33,012
+Now, three patients. Case one. A man drinks a lot, and his diabetes isn't
+
+85
+00:05:33,012 --> 00:05:37,986
+treated. He has terrible belly pain. His triglycerides are three thousand.
+
+86
+00:05:37,986 --> 00:05:39,867
+What's the danger right now?
+
+87
+00:05:44,868 --> 00:05:49,812
+Acute pancreatitis. Stop the alcohol, give insulin if he needs it, and cut
+
+88
+00:05:49,812 --> 00:05:50,346
+the fat.
+
+89
+00:05:52,496 --> 00:05:56,575
+Case two. A woman has yellow lines in the creases of her palms.
+
+90
+00:05:56,575 --> 00:05:59,423
+Cholesterol and triglycerides are both high.
+
+91
+00:05:59,423 --> 00:06:01,042
+Which protein is changed?
+
+92
+00:06:06,042 --> 00:06:10,177
+Apo E. Two copies of type E two: the liver can't read the label.
+
+93
+00:06:12,327 --> 00:06:16,023
+Case three. A baby has fatty stools, and grows badly.
+
+94
+00:06:16,023 --> 00:06:19,510
+His red cells have spikes. His LDL is almost zero.
+
+95
+00:06:19,510 --> 00:06:22,369
+Which vitamin must he get in a high dose?
+
+96
+00:06:27,368 --> 00:06:32,311
+Vitamin E. He can't build ships with belt B, so the fat-soluble vitamins
+
+97
+00:06:32,311 --> 00:06:32,929
+get lost.
+
+98
+00:06:35,079 --> 00:06:40,204
+So remember Vela. B is the belt, C two is the key, E is the address.
+
+99
+00:06:40,204 --> 00:06:43,822
+Chylomicron: fat from food, by way of the lymph.
+
+100
+00:06:43,822 --> 00:06:47,063
+LPL missing: milky blood, and pancreatitis.
+
+101
+00:06:47,063 --> 00:06:50,757
+VLDL becomes IDL, and then LDL. Receptor missing:
+
+102
+00:06:50,757 --> 00:06:53,847
+thick tendons, and an early heart attack.
+
+103
+00:06:53,847 --> 00:06:56,033
+HDL: brings cholesterol home.
+
+104
+00:06:56,533 --> 00:06:59,956
+This is MedPath Academy. Next: steroid hormones.
+
+105
+00:06:59,956 --> 00:07:03,949
+A newborn who loses salt, and a star who opens the gate.
