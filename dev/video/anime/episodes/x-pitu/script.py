@@ -1,0 +1,37 @@
+S=[
+("hook","a","Goran plays the guitar, every Friday, in a small bar. But now, his fingers hit two strings at once. His ring had to be cut off. His shoes went from forty-two to forty-five. And in the old photo on the wall, he looks like his own little brother. He's forty-four. Who still grows at forty-four?"),
+("hook","b","Meet Okta. She is octreotide: a small ring, built of eight amino acids. She carries a lantern, and tells glands: time to sleep. She copies somatostatin, a hormone from the brain. Today, we visit the pituitary, front and back. For every hormone there, you'll learn who copies it, and who blocks it."),
+("map","a","The brain gives orders, and the pituitary passes them on. The front makes growth hormone, prolactin, and the signals for the thyroid, the adrenals, and the sex glands. The back stores two hormones: vasopressin, and oxytocin. And one rule is important. Most of the front waits for a go. Only prolactin waits for a stop. And this stop is dopamine."),
+("gh","a","Growth hormone tells the liver: make I G F one! And I G F one makes bones longer. If a child has too little, we give it as a shot: somatropin every evening, or a newer form, once a week. It also helps girls with Turner syndrome. Watch the sugar, and headaches. And if the child limps, X-ray the hip! The growing head of the bone may have slipped."),
+("acr","a","Goran has the opposite: a tumor that makes too much. The first choice is surgery, through the nose. If the hormone stays high, Okta comes. Octreotide and lanreotide are shots, once a month. And since twenty twenty five, there's paltusotine, a tablet, once a day. They quiet the tumor, and often shrink it. The price: gallstones, loose stool, and a change in sugar."),
+("acr","b","If that isn't enough, pegvisomant covers the receptor in the liver. So I G F one falls. But growth hormone in the blood goes up! So never follow growth hormone here. Follow I G F one. And watch the liver, and the size of the tumor."),
+("ck1","a","Quick check. A woman takes pegvisomant for acromegaly. Which value shows that it works?"),
+("ck1","b","I G F one. Growth hormone stays high."),
+("okt","a","Okta can quiet much more. Bleeding veins in the gullet: she lowers the flow to the gut. Flushing and diarrhea from a carcinoid tumor: she stops the serotonin. And low sugar from glyburide: she quiets the beta cell."),
+("pro","a","Now, prolactin. A woman has milk, but no child, and no periods. A small tumor makes prolactin. And here, tablets come before surgery! Cabergoline copies dopamine, the stop signal. So prolactin falls, and even big tumors shrink. Nausea and dizziness are common. Some people start to gamble, or to shop without end. Ask about it! With high doses for years, check the heart valves."),
+("pro","b","And it works the other way round, too. Drugs that block dopamine, like risperidone or metoclopramide, raise prolactin. So ask about tablets, before you look for a tumor."),
+("adh","a","Now, the back. Vasopressin tells the kidney: keep the water! It works on a receptor, V two, and opens water channels. Without it, a person loses ten liters of urine a day. That was called diabetes insipidus. The new name is A V P deficiency. Desmopressin copies vasopressin, but almost only on V two. So it saves water, and hardly squeezes the vessels."),
+("adh","b","It also shakes two clotting factors out of the vessel wall: factor eight, and von Willebrand. So it helps in mild bleeding disease. And it helps children who wet the bed. But then, drink little in the evening! Or water stays, sodium falls, and the brain swells: headache, confusion, seizures. And if the kidney itself is deaf, for example from lithium, it can't help."),
+("ck2","a","Quick check. After surgery on the pituitary, a boy makes nine liters of urine, clear as water. Which drug does he need?"),
+("ck2","b","Desmopressin. His vasopressin is missing."),
+("sia","a","And too much vasopressin? Then water stays, and sodium falls. The cause may be a lung tumor, or carbamazepine, or an antidepressant. First: drink less. Then salt tablets, or urea. Tolvaptan blocks V two, and pure water leaves. But start it only in the hospital. If sodium rises too fast, nerves in the brain stem lose their coat. So not more than eight in one day. And with seizures? Strong salt water, into the vein, at once."),
+("ck3","a","Quick check. A woman with a sodium of one hundred fifteen has a seizure. What does she need now?"),
+("ck3","b","Strong salt water, three percent, into the vein."),
+("oxy","a","The last one is oxytocin. It makes the womb squeeze. It can start labor. And after birth, it's the first choice against bleeding. Too much of it, and the womb never rests, and the child gets too little oxygen. Then stop the drip. And because oxytocin looks like vasopressin, water can stay here, too."),
+("back","a","Back to Goran. Surgery took most of the tumor. Then came Okta, once a month. He sleeps without snoring, and the headaches are gone. His fingers are a little thinner. But bones don't shrink. So a friend built him a guitar with a wider neck. On Friday, he's back in the bar. The first song is for the young man in the photo."),
+("case1","a","Now, three patients. Case one. A woman takes risperidone. She has milk in her breasts, and no periods. What is the cause?"),
+("case1","b","The drug. It blocks dopamine, so prolactin rises."),
+("case2","a","Case two. An old man takes desmopressin, so that he can sleep through the night. Now he's confused. What do you measure?"),
+("case2","b","Sodium. He holds too much water."),
+("case3","a","Case three. A boy gets growth hormone. He limps, and his knee hurts. What do you X-ray?"),
+("case3","b","The hip. The head of the thigh bone may have slipped."),
+("end","a","So remember Okta. Octreotide: quiets tumors, and makes gallstones. Pegvisomant: follow I G F one. Cabergoline: copies dopamine, before surgery. Desmopressin: saves water, watch sodium. Tolvaptan: water out, but slowly. Oxytocin: the womb squeezes."),
+("end","b","This is MedPath Academy. Next: one woman, and three wishes. Reproductive hormones."),
+]
+SAY=[("X-ray","ex-ray")]
+IPA={'goran': 'ɡˈɔːɹɑːn', 'okta': 'ˈɑːktə', 'octreotide': 'ɑːktɹˈiːətˌaɪd', 'lanreotide': 'lænɹˈiːətˌaɪd', 'paltusotine': 'pæltˈuːsətˌiːn', 'pegvisomant': 'pɛɡvˈɪsəmˌænt', 'somatropin': 'sˌoʊmətɹˈoʊpɪn', 'somatostatin': 'səmˌætəstˈætɪn', 'cabergoline': 'kəbˈɜːɡəlˌiːn', 'risperidone': 'ɹɪspˈɛɹɪdˌoʊn', 'metoclopramide': 'mˌɛtəklˈoʊpɹəmˌaɪd', 'desmopressin': 'dˌɛzmoʊpɹˈɛsɪn', 'vasopressin': 'vˌeɪzoʊpɹˈɛsɪn', 'oxytocin': 'ˌɑːksɪtˈoʊsɪn', 'tolvaptan': 'toʊlvˈæptæn', 'prolactin': 'pɹoʊlˈæktɪn', 'insipidus': 'ɪnsˈɪpɪdəs', 'carbamazepine': 'kˌɑːɹbəmˈæzəpˌiːn', 'acromegaly': 'ˌækɹoʊmˈɛɡəli', 'glyburide': 'ɡlˈaɪbjɚɹˌaɪd', 'urea': 'jʊɹˈiːə', 'willebrand': 'wˈɪləbɹˌænd', 'gullet': 'ɡˈʌlɪt', 'adrenals': 'ɐdɹˈiːnəlz', 'carcinoid': 'kˈɑːɹsɪnˌɔɪd', 'diabetes': 'dˌaɪəbˈiːɾiːz', 'diarrhea': 'dˌaɪɚɹˈiːə', 'dopamine': 'dˈoʊpəmˌiːn', 'gallstones': 'ɡˈɔːlstoʊnz', 'hormone': 'hˈɔːɹmoʊn', 'lithium': 'lˈɪθiəm', 'nausea': 'nˈɔːziə', 'pituitary': 'pɪtˈuːɪtˌɛɹi', 'seizure': 'sˈiːʒɚ', 'seizures': 'sˈiːʒɚz', 'serotonin': 'sˌɛɹətˈoʊnɪn', 'sodium': 'sˈoʊdiəm', 'thyroid': 'θˈaɪɹɔɪd', 'vein': 'vˈeɪn', 'von': 'vˌɑːn'}
+MED=1
+KEY=-1
+BPM=108
+POPS=[("map","a",.03),("gh","a",.03),("acr","a",.03),("okt","a",.03),("pro","a",.03),("adh","a",.03),("sia","a",.03),("oxy","a",.03)]
+HITS=[("hook","a",.9),("hook","b",.03),("acr","b",.3),("sia","a",.6),("back","a",.9)]
